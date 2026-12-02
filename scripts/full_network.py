@@ -23,7 +23,7 @@ def retry_delay(value, minimum=3600):
             return minimum
 
 class Network:
-    def __init__(self, storage, checkpoint, deadline):
+    def __init__(self, storage, checkpoint, deadline, base_interval=80, jitter=30):
         self.storage = storage
         self.checkpoint = checkpoint
         self.deadline = deadline
@@ -31,7 +31,9 @@ class Network:
         self.session = requests.Session()
         self.session.headers['User-Agent'] = AGENT
         self.policy = None
-        self.interval = 80
+        self.base_interval = base_interval
+        self.jitter = jitter
+        self.interval = base_interval
         self.started = time.time()
         self.count = 0
 
@@ -54,7 +56,7 @@ class Network:
             raise StopCollection('time budget exhausted')
         time.sleep(wait)
         self.state.update(status='running', heartbeatAt=time.time(), requestCount=self.count+1, elapsed=time.time()-self.started)
-        self.state['nextRequestAt'] = time.time()+self.interval+random.uniform(0,30)
+        self.state['nextRequestAt'] = time.time()+self.interval+random.uniform(0,self.jitter)
         self.storage.save_state(self.state)
         self.checkpoint()
         self.count += 1
@@ -85,7 +87,7 @@ class Network:
             self.stop('robots unavailable',3600)
         delay = self.policy.crawl_delay(AGENT)
         rate = self.policy.request_rate(AGENT)
-        self.interval = max(80, delay or 0, rate.seconds/rate.requests if rate and rate.requests else 0)
+        self.interval = max(self.base_interval, delay or 0, rate.seconds/rate.requests if rate and rate.requests else 0)
         self.state['nextRequestAt'] = max(self.state.get('nextRequestAt',0),time.time()+self.interval)
         self.storage.save_state(self.state)
         self.checkpoint()
