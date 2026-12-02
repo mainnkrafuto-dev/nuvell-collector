@@ -1,0 +1,166 @@
+{
+  "dexNo": 7786,
+  "heading": "進化：式場を創出せし花嫁 絹高ゆいな",
+  "formation": "進化",
+  "name": "式場を創出せし花嫁 絹高ゆいな",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7785/#f7786",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7786.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストブライダル4"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,106",
+          "18,207",
+          "289.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,225",
+          "102"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ魔法陣 光属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 カウンターキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆味方にふれるとHPと状態異常を回復 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ターゲットロックオン衝撃波4 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20106",
+      "attack": "18207",
+      "speed": "289.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6225",
+      "speed": "102"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ魔法陣 光属性耐性",
+        "abilities": [
+          "アンチワープ",
+          "アンチ魔法陣",
+          "光属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 カウンターキラー",
+        "abilities": [
+          "アンチ転送壁",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆味方にふれるとHPと状態異常を回復 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ターゲットロックオン衝撃波4 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ターゲットロックオン衝撃波4 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24006",
+      "attack": "24432",
+      "speed": "391.5"
+    }
+  },
+  "observedAt": 1796250833
+}
