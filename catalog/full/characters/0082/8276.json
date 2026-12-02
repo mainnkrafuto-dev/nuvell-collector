@@ -1,0 +1,133 @@
+{
+  "dexNo": 8276,
+  "heading": "獣神化前：ジャーム",
+  "formation": "獣神化前",
+  "name": "ジャーム",
+  "element": "火",
+  "race": "幻妖",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8276/#f8276",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8276.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "轟絶 〜異形なる恐怖〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "22,699",
+          "23,243",
+          "175.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にいる敵に、状態異常弾で攻撃 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶毒フレア （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "22699",
+      "attack": "23243",
+      "speed": "175.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にいる敵に、状態異常弾で攻撃 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶毒フレア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶毒フレア （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [
+    "missing stat: タス最大値"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "required_missing"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796228494
+}
