@@ -80,6 +80,11 @@ jobs:
           python scripts/collect_images.py --existing existing-images/catalog/icons existing-images/catalog/branches
       - if: steps.gate.outputs.run == 'true'
         run: python -u scripts/collect_images.py --execute --existing existing-images/catalog/icons existing-images/catalog/branches
+      - name: Generate recovery integrity manifests
+        if: failure() || cancelled()
+        run: |
+          if test -d catalog/images; then python scripts/recovery_manifest.py catalog/images; fi
+          if test -d catalog/image-state; then python scripts/recovery_manifest.py catalog/image-state; fi
       - uses: actions/upload-artifact@v4
         if: failure() || cancelled()
         with:
