@@ -1,0 +1,151 @@
+{
+  "dexNo": 8621,
+  "heading": "進化：夏を謳歌せしお嬢様 花丸寿利",
+  "formation": "進化",
+  "name": "夏を謳歌せしお嬢様 花丸寿利",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8620/#f8621",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8621.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンスト夏休み2025"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,371",
+          "21,251",
+          "281.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,250",
+          "99.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチワープ アンチブロック 友情ブースト"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆重力バリア/連撃キラーになる 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーEL （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20371",
+      "attack": "21251",
+      "speed": "281.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7250",
+      "speed": "99.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチワープ アンチブロック 友情ブースト",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチワープ",
+          "アンチブロック",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆重力バリア/連撃キラーになる 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーEL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーEL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24271",
+      "attack": "28501",
+      "speed": "381.22"
+    }
+  },
+  "observedAt": 1796209691
+}
