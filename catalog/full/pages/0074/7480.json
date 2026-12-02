@@ -1,0 +1,41 @@
+{
+  "url": "https://game.technophere.com/monst/char/7480/",
+  "expected": [
+    7481,
+    7482
+  ],
+  "observed": [
+    7480
+  ],
+  "missing": [
+    7482,
+    7481
+  ],
+  "errors": [
+    {
+      "dexNo": 7481,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7481",
+        "火",
+        "サムライ",
+        "反射",
+        "超バランス",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 7482,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7482",
+        "火",
+        "サムライ",
+        "貫通",
+        "超砲撃",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

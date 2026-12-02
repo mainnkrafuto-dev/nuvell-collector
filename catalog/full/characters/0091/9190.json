@@ -1,0 +1,166 @@
+{
+  "dexNo": 9190,
+  "heading": "進化：死刑囚 アパート",
+  "formation": "進化",
+  "name": "死刑囚 アパート",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9189/#f9190",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9190.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "サカモトデイズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,896",
+          "18,030",
+          "277.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,200",
+          "98.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチウィンド 友情ブーストM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にすべての敵を糸で攻撃 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶ソリッドバレット （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18896",
+      "attack": "18030",
+      "speed": "277.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6200",
+      "speed": "98.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチウィンド 友情ブーストM",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチウィンド",
+          "友情ブーストM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア アンチ減速壁",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にすべての敵を糸で攻撃 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶ソリッドバレット （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶ソリッドバレット （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22796",
+      "attack": "24230",
+      "speed": "376.1"
+    }
+  },
+  "observedAt": 1796154087
+}

@@ -1,0 +1,143 @@
+{
+  "dexNo": 6455,
+  "heading": "獣神化前：ちはや",
+  "formation": "獣神化前",
+  "name": "ちはや",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6455/#f6455",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6455.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "水限定"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,823",
+          "38,290",
+          "241.33"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,450",
+          "51.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ストライクショット",
+          "パワーがアップ 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶貫通拡散弾EL5 （水）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18823",
+      "attack": "38290",
+      "speed": "241.33"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3450",
+      "speed": "51.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "パワーがアップ 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶貫通拡散弾EL5 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶貫通拡散弾EL5 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22723",
+      "attack": "41740",
+      "speed": "293.18"
+    }
+  },
+  "observedAt": 1796083731
+}

@@ -1,0 +1,146 @@
+{
+  "dexNo": 9564,
+  "heading": "進化：剣王 ギレーヌ",
+  "formation": "進化",
+  "name": "剣王 ギレーヌ",
+  "element": "火",
+  "race": "獣",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9563/#f9564",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9564.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "無職転生コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,549",
+          "21,788",
+          "288.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,450",
+          "102"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチワープ アンチ魔法陣 アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵を光の太刀で攻撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶次元斬 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19549",
+      "attack": "21788",
+      "speed": "288.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7450",
+      "speed": "102"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチワープ アンチ魔法陣 アンチ転送壁",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチワープ",
+          "アンチ魔法陣",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵を光の太刀で攻撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶次元斬 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶次元斬 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23449",
+      "attack": "29238",
+      "speed": "390.23"
+    }
+  },
+  "observedAt": 1796085179
+}

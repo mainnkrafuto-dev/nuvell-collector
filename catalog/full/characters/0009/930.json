@@ -1,0 +1,158 @@
+{
+  "dexNo": 930,
+  "heading": "進化：懺悔の智天使 ウリエル",
+  "formation": "進化",
+  "name": "懺悔の智天使 ウリエル",
+  "element": "光",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/929/#f930",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/930.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2013＆2014"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,025",
+          "21,839",
+          "290.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,125",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "仲間たちを率いて敵へ撃ちこむ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字レーザーL （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20025",
+      "attack": "21839",
+      "speed": "290.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2125",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間たちを率いて敵へ撃ちこむ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字レーザーL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字レーザーL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23925",
+      "attack": "23964",
+      "speed": "319.73"
+    }
+  },
+  "observedAt": 1796083731
+}

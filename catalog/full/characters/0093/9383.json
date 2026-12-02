@@ -1,0 +1,130 @@
+{
+  "dexNo": 9383,
+  "heading": "進化前：蜂楽 廻",
+  "formation": "進化前",
+  "name": "蜂楽 廻",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/9383/#f9383",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9383.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ブルーロックコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,457",
+          "9,259",
+          "255.53"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,350",
+          "38.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "友情コンボ×2"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ヘキサゴンボム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7457",
+      "attack": "9259",
+      "speed": "255.53"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1350",
+      "speed": "38.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "友情コンボ×2",
+        "abilities": [
+          "友情コンボ×2"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ヘキサゴンボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ヘキサゴンボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8857",
+      "attack": "10609",
+      "speed": "293.78"
+    }
+  },
+  "observedAt": 1796095753
+}

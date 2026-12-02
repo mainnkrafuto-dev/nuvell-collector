@@ -1,0 +1,118 @@
+{
+  "dexNo": 8997,
+  "heading": "進化前：ミニストル・シニャル",
+  "formation": "進化前",
+  "name": "ミニストル・シニャル",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/8997/#f8997",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8997.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "鋼鉄の誓い3〜異色の乙女〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,477",
+          "14,245",
+          "319.23"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ユナイトブリッツ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15477",
+      "attack": "14245",
+      "speed": "319.23"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ユナイトブリッツ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ユナイトブリッツ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796162543
+}

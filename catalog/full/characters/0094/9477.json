@@ -1,0 +1,115 @@
+{
+  "dexNo": 9477,
+  "heading": "進化前：シリウス",
+  "formation": "進化前",
+  "name": "シリウス",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/9477/#f9477",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9477.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "リゼロコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,538",
+          "22,643",
+          "243.77"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶ホーミング6 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17538",
+      "attack": "22643",
+      "speed": "243.77"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶ホーミング6 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶ホーミング6 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "missing stat: タス最大値"
+  ],
+  "statsWithTasu": {},
+  "observedAt": 1796090596
+}

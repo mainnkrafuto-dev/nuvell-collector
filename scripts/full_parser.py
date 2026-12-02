@@ -1,0 +1,81 @@
+"""Offline parser; no network or catalog mutations."""
+import re
+from decimal import Decimal, InvalidOperation
+from bs4 import BeautifulSoup
+
+def parse(html, url):
+    doc = BeautifulSoup(html, 'html.parser')
+    records, errors = [], []
+    metadata = {}
+    for dt in doc.select('dt'):
+        dd = dt.find_next_sibling()
+        if dd and dd.name == 'dd':
+            key = dt.get_text(' ', strip=True)
+            if key in ('入手方法', '登場'):
+                metadata.setdefault(key, []).append(dd.get_text(' ', strip=True))
+    seen = set()
+    for h in doc.select('h3[id^=f]'):
+        if not re.fullmatch(r'f\d+', h['id']):
+            continue
+        n = int(h['id'][1:])
+        form = h.find_next_sibling()
+        if n in seen or not form or 'msl-form' not in form.get('class', []):
+            errors.append({'dexNo': n, 'reason': 'duplicate or missing form'})
+            continue
+        seen.add(n)
+        tags = [x.get_text(strip=True) for x in form.select('.msl-form__basic .msl-tag')]
+        if len(tags) != 6 or tags[0] != f'No.{n}' or tags[1] not in ('火','水','木','光','闇') or tags[3] not in ('反射','貫通') or tags[4] not in ('バランス','パワー','スピード','砲撃','超バランス','超パワー','超スピード','超砲撃'):
+            errors.append({'dexNo': n, 'reason': 'invalid basic tags', 'tags': tags})
+            continue
+        heading = h.get_text(' ', strip=True)
+        formation, _, name = heading.partition('：')
+        img = form.select_one('.msl-form__icon img')
+        record = dict(dexNo=n, heading=heading, formation=formation if name else None,
+                      name=name or heading, element=tags[1], race=tags[2], shot=tags[3],
+                      battleType=tags[4], rarity=tags[5], source_url=url+'#f'+str(n),
+                      image_source=(img.get('data-src') or img.get('src')) if img else None,
+                      pageMetadata=metadata, tables=[], stats={}, abilityRows={}, issues=[])
+        for table in form.select('table'):
+            raw = []
+            for tr in table.select('tr'):
+                cells = [c.get_text(' ', strip=True) for c in tr.find_all(['th','td'], recursive=False)]
+                raw.append(cells)
+                th, td = tr.find('th'), tr.find('td')
+                if not th or not td:
+                    continue
+                label = th.get_text(' ', strip=True)
+                if 'msl-table--stats' in table.get('class', []):
+                    vals = tr.find_all('td')
+                    if len(vals) == 3:
+                        try:
+                            nums = [str(Decimal(v.get_text(strip=True).replace(',', ''))) for v in vals]
+                            record['stats'][label] = dict(zip(('hp','attack','speed'), nums))
+                        except InvalidOperation:
+                            record['issues'].append('invalid stat: '+label)
+                else:
+                    entry = {'label': label, 'text': td.get_text(' ', strip=True),
+                             'abilities': [x.get_text(strip=True) for x in td.select('.msl-abil')],
+                             'subtexts': [x.get_text(' ', strip=True) for x in td.select('.msl-sub')],
+                             'lines': [{'text': x.get_text(' ', strip=True), 'annotations': [y.get_text(strip=True) for y in x.select('small')]} for x in td.select('.msl-line')]}
+                    record['abilityRows'].setdefault(label, []).append(entry)
+            record['tables'].append({'classes': table.get('class', []), 'rows': raw})
+        required = ('Lv120','タス最大値') if formation == '真獣神化' else ('Lv極',) if formation in ('進化前','真獣神化前') else ('Lv極','タス最大値')
+        for label in required:
+            if label not in record['stats']:
+                record['issues'].append('missing stat: '+label)
+        for label in ('アビリティ','ストライクショット','友情コンボ'):
+            if label not in record['abilityRows']:
+                record['issues'].append('missing row: '+label)
+        if formation in ('獣神化','獣神化・改','真獣神化') and 'Lv120' not in record['stats']:
+            record['issues'].append('missing Lv120')
+        record['statAvailability'] = {label: ('present' if label in record['stats'] else 'required_missing' if label in required or (label == 'Lv120' and formation in ('獣神化','獣神化・改','真獣神化')) else 'not_listed') for label in ('Lv極','Lv120','タス最大値')}
+        record['statsWithTasu'] = {}
+        tasu = record['stats'].get('タス最大値')
+        if tasu:
+            for level in ('Lv極','Lv120'):
+                if level in record['stats']:
+                    record['statsWithTasu'][level] = {k: str(Decimal(v)+Decimal(tasu[k])) for k,v in record['stats'][level].items()}
+        records.append(record)
+    if not records:
+        errors.append({'reason':'no valid forms'})
+    return records, errors

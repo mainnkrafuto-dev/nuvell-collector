@@ -1,0 +1,166 @@
+{
+  "dexNo": 9218,
+  "heading": "進化：仙姿たる白無垢の魔人 寿ヒトミ",
+  "formation": "進化",
+  "name": "仙姿たる白無垢の魔人 寿ヒトミ",
+  "element": "水",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9217/#f9218",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9218.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストブライダル6"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,141",
+          "17,374",
+          "358.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,925",
+          "126.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ転送壁 アンチ減速床 重力バリアキラー"
+        ],
+        [
+          "ゲージショット",
+          "ソウルスティール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一定期間、パワーフィールドを展開する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発EL （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21141",
+      "attack": "17374",
+      "speed": "358.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5925",
+      "speed": "126.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ転送壁 アンチ減速床 重力バリアキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ転送壁",
+          "アンチ減速床",
+          "重力バリアキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ソウルスティール",
+        "abilities": [
+          "ソウルスティール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一定期間、パワーフィールドを展開する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発EL （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発EL （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25041",
+      "attack": "23299",
+      "speed": "485.35"
+    }
+  },
+  "observedAt": 1796152629
+}

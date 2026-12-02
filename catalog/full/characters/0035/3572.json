@@ -1,0 +1,151 @@
+{
+  "dexNo": 3572,
+  "heading": "神化：十戒の賢者 モーセ",
+  "formation": "神化",
+  "name": "十戒の賢者 モーセ",
+  "element": "水",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3570/#f3572",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3572.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,408",
+          "23,102",
+          "394.57"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,400",
+          "59.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール 火属性キラー"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、味方にふれると自身と味方の位置を順番に移動し攻撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "跳弾 （無） 副友情 スプリットバレット （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16408",
+      "attack": "23102",
+      "speed": "394.57"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3400",
+      "speed": "59.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール 火属性キラー",
+        "abilities": [
+          "超アンチダメージウォール",
+          "火属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、味方にふれると自身と味方の位置を順番に移動し攻撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "跳弾 （無） 副友情 スプリットバレット （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "跳弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 スプリットバレット （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20608",
+      "attack": "26502",
+      "speed": "454.07"
+    }
+  },
+  "observedAt": 1796083731
+}

@@ -1,0 +1,135 @@
+{
+  "dexNo": 9088,
+  "heading": "進化前：クレア＆レイン",
+  "formation": "進化前",
+  "name": "クレア＆レイン",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/9088/#f9088",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9088.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "このすばコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,836",
+          "11,648",
+          "285.83"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,125",
+          "28.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶全属性ホーミング10 （全）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10836",
+      "attack": "11648",
+      "speed": "285.83"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1125",
+      "speed": "28.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶全属性ホーミング10 （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶全属性ホーミング10 （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "12236",
+      "attack": "12773",
+      "speed": "313.88"
+    }
+  },
+  "observedAt": 1796159006
+}

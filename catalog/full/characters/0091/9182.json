@@ -1,0 +1,165 @@
+{
+  "dexNo": 9182,
+  "heading": "進化：坂本推し 虎丸尚",
+  "formation": "進化",
+  "name": "坂本推し 虎丸尚",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9181/#f9182",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9182.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "サカモトデイズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,462",
+          "17,525",
+          "289.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,975",
+          "102"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチワープ 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵を斧で攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶貫通ホーミング18 （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19462",
+      "attack": "17525",
+      "speed": "289.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5975",
+      "speed": "102"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチワープ 友情ブースト",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチワープ",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁",
+        "abilities": [
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵を斧で攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶貫通ホーミング18 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶貫通ホーミング18 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23362",
+      "attack": "23500",
+      "speed": "391.7"
+    }
+  },
+  "observedAt": 1796154467
+}

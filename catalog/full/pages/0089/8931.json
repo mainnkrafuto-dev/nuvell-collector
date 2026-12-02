@@ -1,0 +1,28 @@
+{
+  "url": "https://game.technophere.com/monst/char/8931/",
+  "expected": [
+    8931
+  ],
+  "observed": [],
+  "missing": [
+    8931
+  ],
+  "errors": [
+    {
+      "dexNo": 8931,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.8931",
+        "木",
+        "魔族",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    },
+    {
+      "reason": "no valid forms"
+    }
+  ],
+  "complete": false
+}

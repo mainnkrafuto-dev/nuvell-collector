@@ -1,0 +1,148 @@
+{
+  "dexNo": 9413,
+  "heading": "進化：Saint Snow 鹿角聖良＆鹿角理亞",
+  "formation": "進化",
+  "name": "Saint Snow 鹿角聖良＆鹿角理亞",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/9412/#f9413",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9413.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ラブライブコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,650",
+          "14,066",
+          "382.83"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,075",
+          "57.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 超マインスイーパーM ロングシールドモード"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速床 ボスキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆一定期間、ふれた敵をアクセラレータ状態にし、防御力をダウン 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "SS短縮拡大爆破弾 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14650",
+      "attack": "14066",
+      "speed": "382.83"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2075",
+      "speed": "57.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 超マインスイーパーM ロングシールドモード",
+        "abilities": [
+          "アンチワープ",
+          "超マインスイーパーM",
+          "ロングシールドモード"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速床 ボスキラー",
+        "abilities": [
+          "アンチ減速床",
+          "ボスキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆一定期間、ふれた敵をアクセラレータ状態にし、防御力をダウン 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "SS短縮拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "SS短縮拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17110",
+      "attack": "16141",
+      "speed": "440.63"
+    }
+  },
+  "observedAt": 1796094093
+}

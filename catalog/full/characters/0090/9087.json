@@ -1,0 +1,138 @@
+{
+  "dexNo": 9087,
+  "heading": "進化：正義を司る検察官 セナ",
+  "formation": "進化",
+  "name": "正義を司る検察官 セナ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/9086/#f9087",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9087.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "このすばコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,245",
+          "13,658",
+          "269.6"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,650",
+          "95.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパー アンチブロック 友情コンボ×2"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた壁すべてに一定期間、ヒーリングウォールを張る 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライアングルボム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13245",
+      "attack": "13658",
+      "speed": "269.6"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4650",
+      "speed": "95.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパー アンチブロック 友情コンボ×2",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパー",
+          "アンチブロック",
+          "友情コンボ×2"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた壁すべてに一定期間、ヒーリングウォールを張る 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライアングルボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライアングルボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15705",
+      "attack": "18308",
+      "speed": "364.8"
+    }
+  },
+  "observedAt": 1796159108
+}

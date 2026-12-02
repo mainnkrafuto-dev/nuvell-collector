@@ -1,0 +1,165 @@
+{
+  "dexNo": 8873,
+  "heading": "進化：聖夜の腹ペコ妖魚 イソックリーパー",
+  "formation": "進化",
+  "name": "聖夜の腹ペコ妖魚 イソックリーパー",
+  "element": "木",
+  "race": "幻獣",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8872/#f8873",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8873.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストクリスマス2025"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,364",
+          "17,933",
+          "276.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,125",
+          "97.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 魔封じ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ワンウェイレーザーEL （木）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19364",
+      "attack": "17933",
+      "speed": "276.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6125",
+      "speed": "97.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ魔法陣",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 魔封じ",
+        "abilities": [
+          "アンチ減速壁",
+          "魔封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ワンウェイレーザーEL （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ワンウェイレーザーEL （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23264",
+      "attack": "24058",
+      "speed": "374.52"
+    }
+  },
+  "observedAt": 1796180372
+}

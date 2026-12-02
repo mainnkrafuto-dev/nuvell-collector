@@ -1,0 +1,130 @@
+{
+  "dexNo": 9320,
+  "heading": "進化前：髙羽史彦",
+  "formation": "進化前",
+  "name": "髙羽史彦",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/9320/#f9320",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9320.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "呪術廻戦コラボ第3弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,921",
+          "12,199",
+          "218.03"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "575",
+          "10.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ハイプラズマ （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11921",
+      "attack": "12199",
+      "speed": "218.03"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "575",
+      "speed": "10.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ハイプラズマ （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ハイプラズマ （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13321",
+      "attack": "12774",
+      "speed": "228.23"
+    }
+  },
+  "observedAt": 1796098775
+}

@@ -1,0 +1,166 @@
+{
+  "dexNo": 9207,
+  "heading": "進化：魅惑の香りを振り撒く舞姫 お抹",
+  "formation": "進化",
+  "name": "魅惑の香りを振り撒く舞姫 お抹",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9207/#f9207",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9207.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "転界の遺跡"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,038",
+          "18,051",
+          "360.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,175",
+          "128.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 超アンチウィンド アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ 攻撃力チャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "回復拡大爆破弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19038",
+      "attack": "18051",
+      "speed": "360.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6175",
+      "speed": "128.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 超アンチウィンド アンチ魔法陣",
+        "abilities": [
+          "アンチダメージウォール",
+          "超アンチウィンド",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ 攻撃力チャージ",
+        "abilities": [
+          "アンチワープ",
+          "攻撃力チャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "回復拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "回復拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22938",
+      "attack": "24226",
+      "speed": "488.72"
+    }
+  },
+  "observedAt": 1796153237
+}

@@ -1,0 +1,165 @@
+{
+  "dexNo": 9209,
+  "heading": "進化：死の刻限を与えし粛清者 サンドラ",
+  "formation": "進化",
+  "name": "死の刻限を与えし粛清者 サンドラ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9209/#f9209",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9209.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "転界の遺跡"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,188",
+          "17,033",
+          "270.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,825",
+          "95.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチブロック 超アンチ減速壁"
+        ],
+        [
+          "ゲージショット",
+          "カウンターキラーM"
+        ],
+        [
+          "ストライクショット",
+          "パワーがアップ＆最初にふれた壁に一定期間、加速壁を張る 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶貫通ホーミング18 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19188",
+      "attack": "17033",
+      "speed": "270.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5825",
+      "speed": "95.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチブロック 超アンチ減速壁",
+        "abilities": [
+          "アンチワープ",
+          "アンチブロック",
+          "超アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "カウンターキラーM",
+        "abilities": [
+          "カウンターキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "パワーがアップ＆最初にふれた壁に一定期間、加速壁を張る 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶貫通ホーミング18 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶貫通ホーミング18 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23088",
+      "attack": "22858",
+      "speed": "365.63"
+    }
+  },
+  "observedAt": 1796153045
+}

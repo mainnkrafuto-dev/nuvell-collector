@@ -1,0 +1,161 @@
+{
+  "dexNo": 9281,
+  "heading": "進化：SAMURAI BLUE オラゴン",
+  "formation": "進化",
+  "name": "SAMURAI BLUE オラゴン",
+  "element": "水",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9281/#f9281",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9281.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "サッカー日本代表イベント"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,126",
+          "17,154",
+          "312"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,875",
+          "110.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "敵多底力 ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、スピードとパワーがアップ＆ブロックを無効化する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "クイックチャージショット （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18126",
+      "attack": "17154",
+      "speed": "312"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5875",
+      "speed": "110.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール アンチワープ",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "敵多底力 ダッシュ",
+        "abilities": [
+          "敵多底力",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、スピードとパワーがアップ＆ブロックを無効化する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クイックチャージショット （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クイックチャージショット （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22026",
+      "attack": "23029",
+      "speed": "422.5"
+    }
+  },
+  "observedAt": 1796099980
+}

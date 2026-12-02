@@ -1,0 +1,130 @@
+{
+  "dexNo": 3086,
+  "heading": "進化前：マナ",
+  "formation": "進化前",
+  "name": "マナ",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3086/#f3086",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3086.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,173",
+          "13,911",
+          "290.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,350",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ストライクショット",
+          "全員の撃種を変更し、味方を動かし敵へ撃ちこむ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "インボリュートスフィア （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13173",
+      "attack": "13911",
+      "speed": "290.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1350",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "全員の撃種を変更し、味方を動かし敵へ撃ちこむ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "インボリュートスフィア （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "インボリュートスフィア （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15633",
+      "attack": "15261",
+      "speed": "318.97"
+    }
+  },
+  "observedAt": 1796083731
+}

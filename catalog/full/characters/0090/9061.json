@@ -1,0 +1,166 @@
+{
+  "dexNo": 9061,
+  "heading": "進化：野心を燃やす大老 井伊直弼",
+  "formation": "進化",
+  "name": "野心を燃やす大老 井伊直弼",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9060/#f9061",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9061.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝5"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,704",
+          "18,102",
+          "259.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,225",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチウィンド バイタルキラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速床 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一定期間、パワーフィールドを展開する 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵貫通分裂弾 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18704",
+      "attack": "18102",
+      "speed": "259.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6225",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチウィンド バイタルキラーM",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチウィンド",
+          "バイタルキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速床 SSターン短縮",
+        "abilities": [
+          "アンチ減速床",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一定期間、パワーフィールドを展開する 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵貫通分裂弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵貫通分裂弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22604",
+      "attack": "24327",
+      "speed": "351.1"
+    }
+  },
+  "observedAt": 1796160153
+}

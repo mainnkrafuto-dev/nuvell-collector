@@ -1,0 +1,147 @@
+{
+  "dexNo": 9330,
+  "heading": "進化：初心者狩り 羽生＆羽場",
+  "formation": "進化",
+  "name": "初心者狩り 羽生＆羽場",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/9329/#f9330",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9330.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "呪術廻戦コラボ第3弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,570",
+          "11,505",
+          "296.27"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,925",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール アンチ減速壁"
+        ],
+        [
+          "ゲージショット",
+          "ダッシュM"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆敵にふれる毎に弾を周囲に放つ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶ブーメラン （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13570",
+      "attack": "11505",
+      "speed": "296.27"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3925",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール アンチ減速壁",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ダッシュM",
+        "abilities": [
+          "ダッシュM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆敵にふれる毎に弾を周囲に放つ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶ブーメラン （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶ブーメラン （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16030",
+      "attack": "15430",
+      "speed": "400.82"
+    }
+  },
+  "observedAt": 1796098232
+}

@@ -1,0 +1,151 @@
+{
+  "dexNo": 9198,
+  "heading": "進化：平和な日常 坂本太郎＆葵＆花",
+  "formation": "進化",
+  "name": "平和な日常 坂本太郎＆葵＆花",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9198/#f9198",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9198.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "報酬（期間限定）"
+    ],
+    "登場": [
+      "サカモトデイズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "22,194",
+          "20,986",
+          "242.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,150",
+          "85.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチワープ アンチ減速壁 リジェネM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一定期間、回復フィールドを展開する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶状態異常回復ブラスト （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "22194",
+      "attack": "20986",
+      "speed": "242.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7150",
+      "speed": "85.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチワープ アンチ減速壁 リジェネM",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチワープ",
+          "アンチ減速壁",
+          "リジェネM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一定期間、回復フィールドを展開する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶状態異常回復ブラスト （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶状態異常回復ブラスト （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "26094",
+      "attack": "28136",
+      "speed": "328.35"
+    }
+  },
+  "observedAt": 1796153622
+}

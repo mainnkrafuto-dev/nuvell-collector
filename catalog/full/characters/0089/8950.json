@@ -1,0 +1,166 @@
+{
+  "dexNo": 8950,
+  "heading": "進化：強要の吉書魔人 書染進太郎",
+  "formation": "進化",
+  "name": "強要の吉書魔人 書染進太郎",
+  "element": "闇",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8949/#f8950",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8950.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具11"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,663",
+          "23,860",
+          "220.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,150",
+          "78.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ転送壁 友情ブーストM ロングシールドモード"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "パワーがアップ＆味方にふれると自身と味方の位置を順番に移動し攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射レーザーEL4 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20663",
+      "attack": "23860",
+      "speed": "220.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8150",
+      "speed": "78.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ転送壁 友情ブーストM ロングシールドモード",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ転送壁",
+          "友情ブーストM",
+          "ロングシールドモード"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "パワーがアップ＆味方にふれると自身と味方の位置を順番に移動し攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射レーザーEL4 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射レーザーEL4 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24563",
+      "attack": "32010",
+      "speed": "298.57"
+    }
+  },
+  "observedAt": 1796164558
+}

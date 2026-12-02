@@ -1,0 +1,152 @@
+{
+  "dexNo": 8902,
+  "heading": "進化：S.M.S小隊 ミハエル＆クラン",
+  "formation": "進化",
+  "name": "S.M.S小隊 ミハエル＆クラン",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8902/#f8902",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8902.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "マクロスシリーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,015",
+          "16,017",
+          "177.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "5,525",
+          "62.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "ダッシュM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方を一定期間、リジェネ状態にする 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "6方向爆撃 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18015",
+      "attack": "16017",
+      "speed": "177.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "5525",
+      "speed": "62.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ダッシュM",
+        "abilities": [
+          "ダッシュM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方を一定期間、リジェネ状態にする 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "6方向爆撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "6方向爆撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20475",
+      "attack": "21542",
+      "speed": "239.12"
+    }
+  },
+  "observedAt": 1796179330
+}

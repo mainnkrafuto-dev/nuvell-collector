@@ -1,0 +1,144 @@
+{
+  "dexNo": 3814,
+  "heading": "進化：情愛の新春天使 マナ",
+  "formation": "進化",
+  "name": "情愛の新春天使 マナ",
+  "element": "火",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3814/#f3814",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3814.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "新春2019超獣神祭"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,507",
+          "24,599",
+          "389.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,600",
+          "59.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーEL バリア"
+        ],
+        [
+          "ストライクショット",
+          "全員の撃種を変更し、命の炎の力で味方を動かし敵へ撃ちこむ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "インボリュートスフィア （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18507",
+      "attack": "24599",
+      "speed": "389.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3600",
+      "speed": "59.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーEL バリア",
+        "abilities": [
+          "マインスイーパーEL",
+          "バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "全員の撃種を変更し、命の炎の力で味方を動かし敵へ撃ちこむ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "インボリュートスフィア （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "インボリュートスフィア （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22407",
+      "attack": "28199",
+      "speed": "449.33"
+    }
+  },
+  "observedAt": 1796083731
+}

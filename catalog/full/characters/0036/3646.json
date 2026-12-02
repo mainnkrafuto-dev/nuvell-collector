@@ -1,0 +1,159 @@
+{
+  "dexNo": 3646,
+  "heading": "進化：聖告の大天使 ガブリエル MV",
+  "formation": "進化",
+  "name": "聖告の大天使 ガブリエル MV",
+  "element": "木",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3646/#f3646",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3646.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ソラノカナタ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,965",
+          "20,951",
+          "290.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,050",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "光属性キラー 闇属性キラー"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプで敵を貫く＆DW、バリア、ワープ、地雷が無効 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "電撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19965",
+      "attack": "20951",
+      "speed": "290.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2050",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "光属性キラー 闇属性キラー",
+        "abilities": [
+          "光属性キラー",
+          "闇属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプで敵を貫く＆DW、バリア、ワープ、地雷が無効 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "電撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "電撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23865",
+      "attack": "23001",
+      "speed": "319.33"
+    }
+  },
+  "observedAt": 1796083731
+}

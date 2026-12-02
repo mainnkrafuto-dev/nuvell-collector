@@ -1,0 +1,1463 @@
+{
+  "characters": [
+    {
+      "dexNo": 8003,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8003.webp",
+      "anchor_text": "真獣神化：変革する神の光 ウリエル",
+      "icon": "catalog/branches/8003.webp",
+      "name": "ウリエル",
+      "groupName": "ウリエル",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/929/#f8003",
+      "existingDexNo": 8004,
+      "element": "光",
+      "race": "妖精",
+      "shot": "貫通",
+      "battleType": "超バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "damage-wall",
+        "wind",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "ダメージウォール",
+        "ウィンド",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 4745,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4745.webp",
+      "anchor_text": "獣神化・改：新たなる世界 碇シンジ",
+      "icon": "catalog/branches/4745.webp",
+      "name": "シンジ",
+      "groupName": "シンジ",
+      "formation": "獣神化・改",
+      "source_url": "https://game.technophere.com/monst/char/1288/#f4745",
+      "existingDexNo": 4746,
+      "element": "水",
+      "race": "エヴァパイロット",
+      "shot": "反射",
+      "battleType": "超バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "magic-circle",
+        "damage-wall",
+        "gravity-barrier"
+      ],
+      "category": "gacha",
+      "subtype": "seasonal",
+      "classificationStatus": "matched_alias",
+      "gimmicks": [
+        "魔法陣",
+        "ダメージウォール",
+        "重力バリア"
+      ]
+    },
+    {
+      "dexNo": 5623,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5623.webp",
+      "anchor_text": "獣神化・改：デッドラビッツInc.【R】",
+      "icon": "catalog/branches/5623.webp",
+      "name": "デッドラビッツ",
+      "groupName": "デッドラビッツ",
+      "formation": "獣神化・改",
+      "source_url": "https://game.technophere.com/monst/char/1683/#f5623",
+      "existingDexNo": 5624,
+      "element": "木",
+      "race": "妖精",
+      "shot": "反射",
+      "battleType": "超バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "magic-circle",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "魔法陣",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 7309,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7309.webp",
+      "anchor_text": "獣神化・改：祝福を届けし聖告の大天使 ガブリエル",
+      "icon": "catalog/branches/7309.webp",
+      "name": "ガブリエル",
+      "groupName": "ガブリエル",
+      "formation": "獣神化・改",
+      "source_url": "https://game.technophere.com/monst/char/1742/#f7309",
+      "existingDexNo": 7310,
+      "element": "木",
+      "race": "妖精",
+      "shot": "反射",
+      "battleType": "超砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "mine",
+        "magic-circle",
+        "warp",
+        "damage-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "地雷",
+        "魔法陣",
+        "ワープ",
+        "ダメージウォール"
+      ]
+    },
+    {
+      "dexNo": 6811,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6811.webp",
+      "anchor_text": "獣神化：鋼の心を持つ錬金術師 エドワード",
+      "icon": "catalog/branches/6811.webp",
+      "name": "エルリック兄弟",
+      "groupName": "エルリック兄弟",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/2768/#f6811",
+      "existingDexNo": 6812,
+      "element": "木",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "damage-wall",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "seasonal",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "ダメージウォール",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 7860,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7860.webp",
+      "anchor_text": "獣神化・改：心を束ねし情愛の天使 マナ",
+      "icon": "catalog/branches/7860.webp",
+      "name": "マナ",
+      "groupName": "マナ",
+      "formation": "獣神化・改",
+      "source_url": "https://game.technophere.com/monst/char/3086/#f7860",
+      "existingDexNo": 7861,
+      "element": "火",
+      "race": "聖騎士",
+      "shot": "反射",
+      "battleType": "超砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "slow-wall",
+        "mine",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "減速壁",
+        "地雷",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 5815,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5815.webp",
+      "anchor_text": "獣神化：真なる十戒へ導く者 モーセ",
+      "icon": "catalog/branches/5815.webp",
+      "name": "モーセ",
+      "groupName": "モーセ",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/3570/#f5815",
+      "existingDexNo": 5816,
+      "element": "水",
+      "race": "魔人",
+      "shot": "貫通",
+      "battleType": "スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "mine"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "地雷"
+      ]
+    },
+    {
+      "dexNo": 5847,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5847.webp",
+      "anchor_text": "獣神化：艶麗なる誘いの大歌仙 小野小町",
+      "icon": "catalog/branches/5847.webp",
+      "name": "小野小町",
+      "groupName": "小野小町",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/3659/#f5847",
+      "existingDexNo": 5848,
+      "element": "火",
+      "race": "魔人",
+      "shot": "貫通",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "mine",
+        "wind"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "地雷",
+        "ウィンド"
+      ]
+    },
+    {
+      "dexNo": 7862,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7862.webp",
+      "anchor_text": "獣神化・改：おせちを堪能せし情愛の天使 マナ",
+      "icon": "catalog/branches/7862.webp",
+      "name": "マナ（新春）",
+      "groupName": "マナ",
+      "formation": "獣神化・改",
+      "source_url": "https://game.technophere.com/monst/char/3814/#f7862",
+      "existingDexNo": 7863,
+      "element": "火",
+      "race": "聖騎士",
+      "shot": "反射",
+      "battleType": "超砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "slow-wall",
+        "mine",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "variant_matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "減速壁",
+        "地雷",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 5625,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5625.webp",
+      "anchor_text": "獣神化・改：デッドラビッツInc.【R】MCG",
+      "icon": "catalog/branches/5625.webp",
+      "name": "デッドラビッツMCG",
+      "groupName": "デッドラビッツ",
+      "formation": "獣神化・改",
+      "source_url": "https://game.technophere.com/monst/char/3975/#f5625",
+      "existingDexNo": 5626,
+      "element": "木",
+      "race": "妖精",
+      "shot": "反射",
+      "battleType": "超バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "magic-circle",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "variant_matched",
+      "gimmicks": [
+        "ワープ",
+        "魔法陣",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 6592,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6592.webp",
+      "anchor_text": "獣神化：愛妻を護りし賢哲なるエジプト王 ツタンカーメン",
+      "icon": "catalog/branches/6592.webp",
+      "name": "ツタンカーメン",
+      "groupName": "ツタンカーメン",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/4239/#f6592",
+      "existingDexNo": 6593,
+      "element": "木",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "mine"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "地雷"
+      ]
+    },
+    {
+      "dexNo": 5817,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5817.webp",
+      "anchor_text": "獣神化：高鳴る正月へ導く者 モーセ",
+      "icon": "catalog/branches/5817.webp",
+      "name": "モーセ（新春）",
+      "groupName": "モーセ",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/4517/#f5817",
+      "existingDexNo": 5818,
+      "element": "水",
+      "race": "魔人",
+      "shot": "貫通",
+      "battleType": "スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "mine"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "variant_matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "地雷"
+      ]
+    },
+    {
+      "dexNo": 6588,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6588.webp",
+      "anchor_text": "獣神化：魂震わす業魔調伏の魔法童女 風神雷神",
+      "icon": "catalog/branches/6588.webp",
+      "name": "風神雷神",
+      "groupName": "風神雷神",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/4649/#f6588",
+      "existingDexNo": 6589,
+      "element": "水",
+      "race": "神",
+      "shot": "貫通",
+      "battleType": "砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "warp",
+        "slow-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "ワープ",
+        "減速壁"
+      ]
+    },
+    {
+      "dexNo": 5807,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5807.webp",
+      "anchor_text": "獣神化：「覚醒天使」 カノン",
+      "icon": "catalog/branches/5807.webp",
+      "name": "カノン",
+      "groupName": "カノン",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/5806/#f5807",
+      "existingDexNo": 5808,
+      "element": "木",
+      "race": "妖精",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "slow-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "減速壁"
+      ]
+    },
+    {
+      "dexNo": 5960,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5960.webp",
+      "anchor_text": "獣神化：美濃国の「刺客」 帰蝶",
+      "icon": "catalog/branches/5960.webp",
+      "name": "帰蝶",
+      "groupName": "帰蝶",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/5959/#f5960",
+      "existingDexNo": 5961,
+      "element": "闇",
+      "race": "サムライ",
+      "shot": "反射",
+      "battleType": "砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "magic-circle",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "魔法陣",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 6308,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6308.webp",
+      "anchor_text": "獣神化：切愛なる心の「剪定者」 ジャック・ザ・リッパー",
+      "icon": "catalog/branches/6308.webp",
+      "name": "ジャックザリッパー",
+      "groupName": "ジャックザリッパー",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/6307/#f6308",
+      "existingDexNo": 6309,
+      "element": "光",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "warp",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "ワープ",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 6362,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6362.webp",
+      "anchor_text": "獣神化：深淵の「調律者」アビス",
+      "icon": "catalog/branches/6362.webp",
+      "name": "アビス",
+      "groupName": "アビス",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/6361/#f6362",
+      "existingDexNo": 6363,
+      "element": "闇",
+      "race": "魔王",
+      "shot": "貫通",
+      "battleType": "スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "mine",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "地雷",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 6456,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6456.webp",
+      "anchor_text": "獣神化：変革を起こす「詠い手」 ちはや",
+      "icon": "catalog/branches/6456.webp",
+      "name": "ちはや",
+      "groupName": "ちはや",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/6455/#f6456",
+      "existingDexNo": 6457,
+      "element": "水",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "パワー",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "mine",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "地雷",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 6554,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6554.webp",
+      "anchor_text": "獣神化：赤き雷光の「獅子皇」 アルスラーン",
+      "icon": "catalog/branches/6554.webp",
+      "name": "アルスラーン",
+      "groupName": "アルスラーン",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/6553/#f6554",
+      "existingDexNo": 6555,
+      "element": "火",
+      "race": "聖騎士",
+      "shot": "貫通",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "slow-wall",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "減速壁",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 6567,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6567.webp",
+      "anchor_text": "獣神化：弓の魔法少女 鹿目まどか",
+      "icon": "catalog/branches/6567.webp",
+      "name": "鹿目まどか",
+      "groupName": "鹿目まどか",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/6566/#f6567",
+      "existingDexNo": 6568,
+      "element": "光",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "magic-circle",
+        "transfer-wall",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "seasonal",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "魔法陣",
+        "転送壁",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 6701,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6701.webp",
+      "anchor_text": "獣神化：誓約の「錬金術師」 ファウスト",
+      "icon": "catalog/branches/6701.webp",
+      "name": "ファウスト",
+      "groupName": "ファウスト",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/6700/#f6701",
+      "existingDexNo": 6702,
+      "element": "火",
+      "race": "聖騎士",
+      "shot": "貫通",
+      "battleType": "パワー",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "slow-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "減速壁"
+      ]
+    },
+    {
+      "dexNo": 6737,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6737.webp",
+      "anchor_text": "獣神化：ヤクモ：大荒神武装",
+      "icon": "catalog/branches/6737.webp",
+      "name": "ヤクモ",
+      "groupName": "ヤクモ",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/6736/#f6737",
+      "existingDexNo": 6738,
+      "element": "木",
+      "race": "聖騎士",
+      "shot": "反射",
+      "battleType": "スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "mine",
+        "block",
+        "magic-circle"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "地雷",
+        "ブロック",
+        "魔法陣"
+      ]
+    },
+    {
+      "dexNo": 6871,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6871.webp",
+      "anchor_text": "獣神化：愛しき記憶の「返還者」 メモリー",
+      "icon": "catalog/branches/6871.webp",
+      "name": "メモリー",
+      "groupName": "メモリー",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/6870/#f6871",
+      "existingDexNo": 6872,
+      "element": "闇",
+      "race": "ロボット",
+      "shot": "貫通",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "damage-wall",
+        "magic-circle"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "ダメージウォール",
+        "魔法陣"
+      ]
+    },
+    {
+      "dexNo": 7050,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7050.webp",
+      "anchor_text": "獣神化：乱世を翔る「革命家」 キリンジ",
+      "icon": "catalog/branches/7050.webp",
+      "name": "キリンジ",
+      "groupName": "キリンジ",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7049/#f7050",
+      "existingDexNo": 7051,
+      "element": "光",
+      "race": "聖騎士",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "warp",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "ワープ",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 7068,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7068.webp",
+      "anchor_text": "獣神化：歓喜を届けし「音学の女神」ミューズ",
+      "icon": "catalog/branches/7068.webp",
+      "name": "ミューズ",
+      "groupName": "ミューズ",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7067/#f7068",
+      "existingDexNo": 7069,
+      "element": "木",
+      "race": "神",
+      "shot": "反射",
+      "battleType": "スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "wind",
+        "warp",
+        "magic-circle"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "ウィンド",
+        "ワープ",
+        "魔法陣"
+      ]
+    },
+    {
+      "dexNo": 7194,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7194.webp",
+      "anchor_text": "獣神化：自由なき世界の「打開者」サトリ",
+      "icon": "catalog/branches/7194.webp",
+      "name": "サトリ",
+      "groupName": "サトリ",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7193/#f7194",
+      "existingDexNo": 7195,
+      "element": "光",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "パワー",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "mine",
+        "transfer-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "地雷",
+        "転送壁"
+      ]
+    },
+    {
+      "dexNo": 7367,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7367.webp",
+      "anchor_text": "真獣神化：マギア：純白の魔法少女",
+      "icon": "catalog/branches/7367.webp",
+      "name": "マギア",
+      "groupName": "マギア",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7366/#f7367",
+      "existingDexNo": 7368,
+      "element": "闇",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "超スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "mine",
+        "slow-wall",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "地雷",
+        "減速壁",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 7442,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7442.webp",
+      "anchor_text": "獣神化：sinギルティ：断罪",
+      "icon": "catalog/branches/7442.webp",
+      "name": "ギルティ",
+      "groupName": "ギルティ",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7441/#f7442",
+      "existingDexNo": 7443,
+      "element": "水",
+      "race": "ドラゴン",
+      "shot": "貫通",
+      "battleType": "パワー",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "slow-wall",
+        "transfer-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "減速壁",
+        "転送壁"
+      ]
+    },
+    {
+      "dexNo": 7481,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7481.webp",
+      "anchor_text": "真獣神化：マサムネ：使命の閃刃",
+      "icon": "catalog/branches/7481.webp",
+      "name": "マサムネ",
+      "groupName": "マサムネ",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7480/#f7481",
+      "existingDexNo": 7482,
+      "element": "火",
+      "race": "サムライ",
+      "shot": "反射",
+      "battleType": "超バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "mine",
+        "block",
+        "transfer-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "地雷",
+        "ブロック",
+        "転送壁"
+      ]
+    },
+    {
+      "dexNo": 7608,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7608.webp",
+      "anchor_text": "獣神化：「激怒」の龍娘 ゲキリン",
+      "icon": "catalog/branches/7608.webp",
+      "name": "ゲキリン",
+      "groupName": "ゲキリン",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7607/#f7608",
+      "existingDexNo": 7609,
+      "element": "光",
+      "race": "妖精",
+      "shot": "貫通",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "mine",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "地雷",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 7771,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7771.webp",
+      "anchor_text": "真獣神化：ナイトメア：ドリームスタイル",
+      "icon": "catalog/branches/7771.webp",
+      "name": "ナイトメア",
+      "groupName": "ナイトメア",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7770/#f7771",
+      "existingDexNo": 7772,
+      "element": "木",
+      "race": "魔族",
+      "shot": "貫通",
+      "battleType": "超スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "transfer-wall",
+        "block",
+        "magic-circle"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "転送壁",
+        "ブロック",
+        "魔法陣"
+      ]
+    },
+    {
+      "dexNo": 7842,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7842.webp",
+      "anchor_text": "獣神化：巌窟の「復讐者」 モンテ・クリスト",
+      "icon": "catalog/branches/7842.webp",
+      "name": "モンテクリスト",
+      "groupName": "モンテクリスト",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7841/#f7842",
+      "existingDexNo": 7843,
+      "element": "火",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "transfer-wall",
+        "warp",
+        "slow-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "転送壁",
+        "ワープ",
+        "減速壁"
+      ]
+    },
+    {
+      "dexNo": 7992,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7992.webp",
+      "anchor_text": "真獣神化：久遠：死神＜シロフォニスト＞",
+      "icon": "catalog/branches/7992.webp",
+      "name": "久遠",
+      "groupName": "久遠",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/7991/#f7992",
+      "existingDexNo": 7993,
+      "element": "水",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "超スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "mine",
+        "transfer-wall",
+        "slow-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "地雷",
+        "転送壁",
+        "減速壁"
+      ]
+    },
+    {
+      "dexNo": 8047,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8047.webp",
+      "anchor_text": "獣神化：彼岸の「渡し守」三途",
+      "icon": "catalog/branches/8047.webp",
+      "name": "三途",
+      "groupName": "三途",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8046/#f8047",
+      "existingDexNo": 8048,
+      "element": "闇",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "mine",
+        "warp",
+        "slow-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "地雷",
+        "ワープ",
+        "減速壁"
+      ]
+    },
+    {
+      "dexNo": 8152,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8152.webp",
+      "anchor_text": "獣神化：ヴァニタス：悪魔狩り",
+      "icon": "catalog/branches/8152.webp",
+      "name": "ヴァニタス",
+      "groupName": "ヴァニタス",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8151/#f8152",
+      "existingDexNo": 8153,
+      "element": "木",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "mine",
+        "transfer-wall",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "地雷",
+        "転送壁",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 8197,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8197.webp",
+      "anchor_text": "真獣神化：エル：堕天モード",
+      "icon": "catalog/branches/8197.webp",
+      "name": "エル",
+      "groupName": "エル",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8196/#f8197",
+      "existingDexNo": 8198,
+      "element": "光",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "超スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "block",
+        "transfer-wall",
+        "slow-floor"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "ブロック",
+        "転送壁",
+        "減速床"
+      ]
+    },
+    {
+      "dexNo": 8334,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8334.webp",
+      "anchor_text": "獣神化：芸術の「再生者」 ルネサンス",
+      "icon": "catalog/branches/8334.webp",
+      "name": "ルネサンス",
+      "groupName": "ルネサンス",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8333/#f8334",
+      "existingDexNo": 8335,
+      "element": "水",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "warp",
+        "magic-circle",
+        "transfer-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "ワープ",
+        "魔法陣",
+        "転送壁"
+      ]
+    },
+    {
+      "dexNo": 8530,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8530.webp",
+      "anchor_text": "真獣神化：夢世界の「便利屋」メビウス",
+      "icon": "catalog/branches/8530.webp",
+      "name": "メビウス",
+      "groupName": "メビウス",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8529/#f8530",
+      "existingDexNo": 8531,
+      "element": "火",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "超スピード",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "mine",
+        "slow-wall",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "地雷",
+        "減速壁",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 8551,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8551.webp",
+      "anchor_text": "獣神化：変革を起こす「決意ノ忍」 いろは",
+      "icon": "catalog/branches/8551.webp",
+      "name": "いろは",
+      "groupName": "いろは",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8550/#f8551",
+      "existingDexNo": 8552,
+      "element": "闇",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "block",
+        "magic-circle",
+        "transfer-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "ブロック",
+        "魔法陣",
+        "転送壁"
+      ]
+    },
+    {
+      "dexNo": 8658,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8658.webp",
+      "anchor_text": "真獣神化：ニケ：ビクトリアス・フォーム",
+      "icon": "catalog/branches/8658.webp",
+      "name": "ニケ",
+      "groupName": "ニケ",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8657/#f8658",
+      "existingDexNo": 8659,
+      "element": "木",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "超砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "warp",
+        "slow-wall",
+        "transfer-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "ワープ",
+        "減速壁",
+        "転送壁"
+      ]
+    },
+    {
+      "dexNo": 8681,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8681.webp",
+      "anchor_text": "獣神化：争いを生む「不和の女神」エリス",
+      "icon": "catalog/branches/8681.webp",
+      "name": "エリス",
+      "groupName": "エリス",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8680/#f8681",
+      "existingDexNo": 8682,
+      "element": "火",
+      "race": "神",
+      "shot": "貫通",
+      "battleType": "砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "mine",
+        "block",
+        "magic-circle"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "user_confirmed",
+      "gimmicks": [
+        "ワープ",
+        "地雷",
+        "ブロック",
+        "魔法陣"
+      ]
+    },
+    {
+      "dexNo": 8884,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8884.webp",
+      "anchor_text": "獣神化：ジュゲム：不滅の男",
+      "icon": "catalog/branches/8884.webp",
+      "name": "ジュゲム",
+      "groupName": "ジュゲム",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8883/#f8884",
+      "existingDexNo": 8885,
+      "element": "光",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "パワー",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "mine",
+        "block",
+        "slow-floor"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "地雷",
+        "ブロック",
+        "減速床"
+      ]
+    },
+    {
+      "dexNo": 8928,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8928.webp",
+      "anchor_text": "真獣神化：リンネ：六道武装之神巫",
+      "icon": "catalog/branches/8928.webp",
+      "name": "リンネ",
+      "groupName": "リンネ",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/8927/#f8928",
+      "existingDexNo": 8929,
+      "element": "闇",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "超パワー",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "wind",
+        "block",
+        "slow-floor"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "ウィンド",
+        "ブロック",
+        "減速床"
+      ]
+    },
+    {
+      "dexNo": 9068,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9068.webp",
+      "anchor_text": "獣神化：ミライ：セキュリティAI",
+      "icon": "catalog/branches/9068.webp",
+      "name": "ミライ",
+      "groupName": "ミライ",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/9067/#f9068",
+      "existingDexNo": 9069,
+      "element": "木",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "warp",
+        "block",
+        "transfer-wall",
+        "slow-floor"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ワープ",
+        "ブロック",
+        "転送壁",
+        "減速床"
+      ]
+    },
+    {
+      "dexNo": 9203,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9203.webp",
+      "anchor_text": "真獣神化：エボニー＆アイボリー：ストレンジバディ",
+      "icon": "catalog/branches/9203.webp",
+      "name": "エボニー＆アイボリー",
+      "groupName": "エボニー&アイボリー",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/9202/#f9203",
+      "existingDexNo": 9204,
+      "element": "水",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "超砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "mine",
+        "slow-wall",
+        "transfer-wall",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "地雷",
+        "減速壁",
+        "転送壁",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 9293,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9293.webp",
+      "anchor_text": "獣神化：審判を下す「箱庭の魔女」アルカ",
+      "icon": "catalog/branches/9293.webp",
+      "name": "アルカ",
+      "groupName": "アルカ",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/9292/#f9293",
+      "existingDexNo": 9294,
+      "element": "闇",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "warp",
+        "wind",
+        "block"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "ワープ",
+        "ウィンド",
+        "ブロック"
+      ]
+    },
+    {
+      "dexNo": 9432,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9432.webp",
+      "anchor_text": "獣神化：サクリファイス：復讐代行",
+      "icon": "catalog/branches/9432.webp",
+      "name": "サクリファイス",
+      "groupName": "サクリファイス",
+      "formation": "獣神化",
+      "source_url": "https://game.technophere.com/monst/char/9431/#f9432",
+      "existingDexNo": 9433,
+      "element": "水",
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "パワー",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "block",
+        "slow-wall",
+        "transfer-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "ダメージウォール",
+        "ブロック",
+        "減速壁",
+        "転送壁"
+      ]
+    },
+    {
+      "dexNo": 9532,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9532.webp",
+      "anchor_text": "真獣神化：想い実る「恋の少女」カグヤ",
+      "icon": "catalog/branches/9532.webp",
+      "name": "カグヤ",
+      "groupName": "カグヤ",
+      "formation": "真獣神化",
+      "source_url": "https://game.technophere.com/monst/char/9531/#f9532",
+      "existingDexNo": 9533,
+      "element": "光",
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "超砲撃",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "gravity-barrier",
+        "mine",
+        "transfer-wall",
+        "slow-floor"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "matched",
+      "gimmicks": [
+        "重力バリア",
+        "地雷",
+        "転送壁",
+        "減速床"
+      ]
+    },
+    {
+      "dexNo": 8195,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8195.webp",
+      "icon": "catalog/branches/8195.webp",
+      "anchor_text": "獣神化・改：笑顔を釣り上げし笑福神 えびす",
+      "name": "えびす",
+      "groupName": "えびす",
+      "formation": "獣神化・改",
+      "source_url": "https://game.technophere.com/monst/char/5862/#f8195",
+      "existingDexNo": 9106,
+      "element": "火",
+      "race": "神",
+      "shot": "貫通",
+      "battleType": "超バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "mine",
+        "magic-circle",
+        "deceleration-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "user_confirmed",
+      "gimmicks": [
+        "ダメージウォール",
+        "地雷",
+        "魔法陣",
+        "減速壁"
+      ]
+    }
+  ]
+}

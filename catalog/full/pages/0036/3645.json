@@ -1,0 +1,28 @@
+{
+  "url": "https://game.technophere.com/monst/char/3645/",
+  "expected": [
+    7864
+  ],
+  "observed": [
+    3645,
+    5061
+  ],
+  "missing": [
+    7864
+  ],
+  "errors": [
+    {
+      "dexNo": 7864,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7864",
+        "火",
+        "聖騎士",
+        "反射",
+        "超砲撃",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

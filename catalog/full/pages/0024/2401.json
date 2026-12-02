@@ -1,0 +1,28 @@
+{
+  "url": "https://game.technophere.com/monst/char/2401/",
+  "expected": [
+    7311
+  ],
+  "observed": [
+    2401,
+    4186
+  ],
+  "missing": [
+    7311
+  ],
+  "errors": [
+    {
+      "dexNo": 7311,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7311",
+        "木",
+        "妖精",
+        "反射",
+        "超砲撃",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

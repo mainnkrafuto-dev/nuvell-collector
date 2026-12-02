@@ -1,0 +1,41 @@
+{
+  "url": "https://game.technophere.com/monst/char/3975/",
+  "expected": [
+    5625,
+    5626
+  ],
+  "observed": [
+    3975
+  ],
+  "missing": [
+    5626,
+    5625
+  ],
+  "errors": [
+    {
+      "dexNo": 5625,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.5625",
+        "木",
+        "妖精",
+        "反射",
+        "超バランス",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 5626,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.5626",
+        "木",
+        "妖精",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

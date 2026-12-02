@@ -1,0 +1,138 @@
+{
+  "dexNo": 9171,
+  "heading": "進化：マフィア上戸 陸少糖",
+  "formation": "進化",
+  "name": "マフィア上戸 陸少糖",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/9170/#f9171",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9171.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "サカモトデイズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,559",
+          "17,038",
+          "344.53"
+        ],
+        [
+          "タス最大値",
+          "2,640",
+          "1,650",
+          "34"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超マインスイーパーM アンチブロック アンチ減速床 友情ブーストM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵に酒瓶を投げる 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ランページウォールボム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13559",
+      "attack": "17038",
+      "speed": "344.53"
+    },
+    "タス最大値": {
+      "hp": "2640",
+      "attack": "1650",
+      "speed": "34"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超マインスイーパーM アンチブロック アンチ減速床 友情ブーストM",
+        "abilities": [
+          "超マインスイーパーM",
+          "アンチブロック",
+          "アンチ減速床",
+          "友情ブーストM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵に酒瓶を投げる 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ランページウォールボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ランページウォールボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16199",
+      "attack": "18688",
+      "speed": "378.53"
+    }
+  },
+  "observedAt": 1796155053
+}

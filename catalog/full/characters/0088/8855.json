@@ -1,0 +1,165 @@
+{
+  "dexNo": 8855,
+  "heading": "進化：クロウ＆ブラックフェザー・ドラゴン",
+  "formation": "進化",
+  "name": "クロウ＆ブラックフェザー・ドラゴン",
+  "element": "木",
+  "race": "ドラゴン",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8855/#f8855",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8855.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "遊戯王コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,485",
+          "17,783",
+          "259.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,050",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド アンチ転送壁"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 防御力チャージ"
+        ],
+        [
+          "ストライクショット",
+          "HPを消費しパワーがアップ＆ダメージウォール/重力バリア/ワープ/地雷を無効化する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶貫通毒ロックオン衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19485",
+      "attack": "17783",
+      "speed": "259.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6050",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド アンチ転送壁",
+        "abilities": [
+          "アンチウィンド",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 防御力チャージ",
+        "abilities": [
+          "アンチ減速壁",
+          "防御力チャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "HPを消費しパワーがアップ＆ダメージウォール/重力バリア/ワープ/地雷を無効化する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶貫通毒ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶貫通毒ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23385",
+      "attack": "23833",
+      "speed": "351.2"
+    }
+  },
+  "observedAt": 1796181271
+}

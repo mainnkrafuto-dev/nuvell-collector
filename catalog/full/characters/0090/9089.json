@@ -1,0 +1,153 @@
+{
+  "dexNo": 9089,
+  "heading": "進化：王女に仕える近衛 クレア＆レイン",
+  "formation": "進化",
+  "name": "王女に仕える近衛 クレア＆レイン",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/9088/#f9089",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9089.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "このすばコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,302",
+          "11,162",
+          "296.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,800",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチワープ アンチ減速床 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "防御力チャージ"
+        ],
+        [
+          "ストライクショット",
+          "ダメージウォール/重力バリア/ワープ/地雷を無効化する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶全属性ホーミング15 （全）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13302",
+      "attack": "11162",
+      "speed": "296.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3800",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチワープ アンチ減速床 友情ブースト",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチワープ",
+          "アンチ減速床",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "防御力チャージ",
+        "abilities": [
+          "防御力チャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ダメージウォール/重力バリア/ワープ/地雷を無効化する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶全属性ホーミング15 （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶全属性ホーミング15 （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15762",
+      "attack": "14962",
+      "speed": "400.62"
+    }
+  },
+  "observedAt": 1796159006
+}

@@ -1,0 +1,41 @@
+{
+  "url": "https://game.technophere.com/monst/char/7770/",
+  "expected": [
+    7771,
+    7772
+  ],
+  "observed": [
+    7770
+  ],
+  "missing": [
+    7772,
+    7771
+  ],
+  "errors": [
+    {
+      "dexNo": 7771,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7771",
+        "木",
+        "魔族",
+        "貫通",
+        "超スピード",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 7772,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7772",
+        "木",
+        "魔族",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

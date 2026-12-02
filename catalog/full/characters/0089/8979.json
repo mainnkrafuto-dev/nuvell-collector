@@ -1,0 +1,166 @@
+{
+  "dexNo": 8979,
+  "heading": "進化：一級魔法使い ゼンゼ",
+  "formation": "進化",
+  "name": "一級魔法使い ゼンゼ",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8979/#f8979",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8979.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "葬送のフリーレンコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,495",
+          "17,843",
+          "254.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,100",
+          "90.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチダメージウォール 超アンチワープ 弱点キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速床"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にすべての敵を髪の毛で攻撃 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ハイクロススティンガー （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20495",
+      "attack": "17843",
+      "speed": "254.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6100",
+      "speed": "90.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチダメージウォール 超アンチワープ 弱点キラー",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチダメージウォール",
+          "超アンチワープ",
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速床",
+        "abilities": [
+          "アンチ減速床"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にすべての敵を髪の毛で攻撃 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ハイクロススティンガー （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ハイクロススティンガー （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24395",
+      "attack": "23943",
+      "speed": "344.6"
+    }
+  },
+  "observedAt": 1796163385
+}

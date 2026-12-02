@@ -1,0 +1,172 @@
+{
+  "dexNo": 8948,
+  "heading": "神化：栄冠のかるたクィーン 狩多るか",
+  "formation": "神化",
+  "name": "栄冠のかるたクィーン 狩多るか",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8946/#f8948",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8948.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具11"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,928",
+          "18,179",
+          "279.17"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,225",
+          "99.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ドレインS"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ショット前にアイテムが1段階成長 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインインボリュートスフィア （木） 副友情 乱回復弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19928",
+      "attack": "18179",
+      "speed": "279.17"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6225",
+      "speed": "99.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチワープ",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ドレインS",
+        "abilities": [
+          "アンチ減速壁",
+          "ドレインS"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ショット前にアイテムが1段階成長 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインインボリュートスフィア （木） 副友情 乱回復弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインインボリュートスフィア （木）",
+            "annotations": [
+              "（木）"
+            ]
+          },
+          {
+            "text": "副友情 乱回復弾 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24128",
+      "attack": "24404",
+      "speed": "378.62"
+    }
+  },
+  "observedAt": 1796164641
+}

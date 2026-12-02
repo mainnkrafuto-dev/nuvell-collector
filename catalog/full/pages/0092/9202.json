@@ -1,0 +1,41 @@
+{
+  "url": "https://game.technophere.com/monst/char/9202/",
+  "expected": [
+    9203,
+    9204
+  ],
+  "observed": [
+    9202
+  ],
+  "missing": [
+    9204,
+    9203
+  ],
+  "errors": [
+    {
+      "dexNo": 9203,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.9203",
+        "水",
+        "亜人",
+        "貫通",
+        "超砲撃",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 9204,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.9204",
+        "水",
+        "亜人",
+        "反射",
+        "超スピード",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

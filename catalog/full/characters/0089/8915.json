@@ -1,0 +1,165 @@
+{
+  "dexNo": 8915,
+  "heading": "進化：福を呼ぶ大道芸少女 ユククル",
+  "formation": "進化",
+  "name": "福を呼ぶ大道芸少女 ユククル",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8914/#f8915",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8915.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "2025年末降臨"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,263",
+          "17,491",
+          "348.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,000",
+          "124.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック 防御力チャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方を一定期間、リジェネ状態にする 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21263",
+      "attack": "17491",
+      "speed": "348.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6000",
+      "speed": "124.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック 防御力チャージ",
+        "abilities": [
+          "アンチブロック",
+          "防御力チャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方を一定期間、リジェネ状態にする 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25163",
+      "attack": "23491",
+      "speed": "472.9"
+    }
+  },
+  "observedAt": 1796178488
+}

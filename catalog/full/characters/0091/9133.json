@@ -1,0 +1,173 @@
+{
+  "dexNo": 9133,
+  "heading": "神化：モン学の無意識電撃少女 潤海みはる",
+  "formation": "神化",
+  "name": "モン学の無意識電撃少女 潤海みはる",
+  "element": "火",
+  "race": "ユニバース",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9131/#f9133",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9133.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "私立モンスト学院6"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,338",
+          "18,014",
+          "287.27"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,150",
+          "101.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチウィンド アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶電撃 （無） 副友情 大爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19338",
+      "attack": "18014",
+      "speed": "287.27"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6150",
+      "speed": "101.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチウィンド アンチ魔法陣",
+        "abilities": [
+          "アンチワープ",
+          "アンチウィンド",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア SSターンチャージ",
+        "abilities": [
+          "アンチ重力バリア",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶電撃 （無） 副友情 大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶電撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 大爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23538",
+      "attack": "24164",
+      "speed": "388.42"
+    }
+  },
+  "observedAt": 1796156792
+}

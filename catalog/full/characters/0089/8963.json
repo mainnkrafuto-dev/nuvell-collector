@@ -1,0 +1,138 @@
+{
+  "dexNo": 8963,
+  "heading": "進化：三級魔法使い ラヴィーネ＆カンネ",
+  "formation": "進化",
+  "name": "三級魔法使い ラヴィーネ＆カンネ",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/8962/#f8963",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8963.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "葬送のフリーレンコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,061",
+          "17,205",
+          "349.6"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,675",
+          "34.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール アンチブロック 超アンチ減速壁 リジェネM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵を水を操る魔法＜リームシュトローア＞で攻撃 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強グロウスフィア （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14061",
+      "attack": "17205",
+      "speed": "349.6"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1675",
+      "speed": "34.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール アンチブロック 超アンチ減速壁 リジェネM",
+        "abilities": [
+          "超アンチダメージウォール",
+          "アンチブロック",
+          "超アンチ減速壁",
+          "リジェネM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵を水を操る魔法＜リームシュトローア＞で攻撃 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強グロウスフィア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強グロウスフィア （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16521",
+      "attack": "18880",
+      "speed": "384.45"
+    }
+  },
+  "observedAt": 1796164272
+}

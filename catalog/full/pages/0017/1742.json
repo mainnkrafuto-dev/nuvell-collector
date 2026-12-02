@@ -1,0 +1,45 @@
+{
+  "url": "https://game.technophere.com/monst/char/1742/",
+  "expected": [
+    7309,
+    7310
+  ],
+  "observed": [
+    1742,
+    1743,
+    1744,
+    4184,
+    4185
+  ],
+  "missing": [
+    7310,
+    7309
+  ],
+  "errors": [
+    {
+      "dexNo": 7309,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7309",
+        "木",
+        "妖精",
+        "反射",
+        "超砲撃",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 7310,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7310",
+        "木",
+        "妖精",
+        "貫通",
+        "超スピード",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

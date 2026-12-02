@@ -1,0 +1,46 @@
+{
+  "url": "https://game.technophere.com/monst/char/1288/",
+  "expected": [
+    4745,
+    4746
+  ],
+  "observed": [
+    1288,
+    1289,
+    1290,
+    1291,
+    2935,
+    2936
+  ],
+  "missing": [
+    4746,
+    4745
+  ],
+  "errors": [
+    {
+      "dexNo": 4745,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.4745",
+        "水",
+        "エヴァパイロット",
+        "反射",
+        "超バランス",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 4746,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.4746",
+        "光",
+        "エヴァパイロット",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

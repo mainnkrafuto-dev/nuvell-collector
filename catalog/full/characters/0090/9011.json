@@ -1,0 +1,153 @@
+{
+  "dexNo": 9011,
+  "heading": "進化：クラスメイト 寿みなみ",
+  "formation": "進化",
+  "name": "クラスメイト 寿みなみ",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/9010/#f9011",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9011.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "推しの子コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,555",
+          "12,194",
+          "384.37"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,200",
+          "38.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチワープ ザコキラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 回復"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方を一定期間、アクセラレータ/バブリー状態にする 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶スパークバレット （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13555",
+      "attack": "12194",
+      "speed": "384.37"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1200",
+      "speed": "38.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチワープ ザコキラーM",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチワープ",
+          "ザコキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 回復",
+        "abilities": [
+          "アンチ減速壁",
+          "回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方を一定期間、アクセラレータ/バブリー状態にする 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶スパークバレット （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶スパークバレット （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16015",
+      "attack": "13394",
+      "speed": "422.62"
+    }
+  },
+  "observedAt": 1796162358
+}

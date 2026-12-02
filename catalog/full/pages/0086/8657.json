@@ -1,0 +1,41 @@
+{
+  "url": "https://game.technophere.com/monst/char/8657/",
+  "expected": [
+    8658,
+    8659
+  ],
+  "observed": [
+    8657
+  ],
+  "missing": [
+    8659,
+    8658
+  ],
+  "errors": [
+    {
+      "dexNo": 8658,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.8658",
+        "木",
+        "亜人",
+        "反射",
+        "超砲撃",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 8659,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.8659",
+        "木",
+        "亜人",
+        "反射",
+        "超砲撃",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

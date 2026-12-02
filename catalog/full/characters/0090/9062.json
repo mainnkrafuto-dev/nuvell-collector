@@ -1,0 +1,173 @@
+{
+  "dexNo": 9062,
+  "heading": "神化：非情なる赤鬼 井伊直弼",
+  "formation": "神化",
+  "name": "非情なる赤鬼 井伊直弼",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9060/#f9062",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9062.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝5"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,899",
+          "18,390",
+          "335.77"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,275",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド アンチ転送壁 無属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 連撃キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶爆発 （無） 副友情 スピードアップS （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20899",
+      "attack": "18390",
+      "speed": "335.77"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6275",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド アンチ転送壁 無属性耐性",
+        "abilities": [
+          "アンチウィンド",
+          "アンチ転送壁",
+          "無属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 連撃キラー",
+        "abilities": [
+          "アンチ減速壁",
+          "連撃キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶爆発 （無） 副友情 スピードアップS （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 スピードアップS （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25099",
+      "attack": "24665",
+      "speed": "454.77"
+    }
+  },
+  "observedAt": 1796160153
+}

@@ -1,0 +1,28 @@
+{
+  "url": "https://game.technophere.com/monst/char/8886/",
+  "expected": [
+    8886
+  ],
+  "observed": [],
+  "missing": [
+    8886
+  ],
+  "errors": [
+    {
+      "dexNo": 8886,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.8886",
+        "火",
+        "サムライ",
+        "貫通",
+        "超砲撃",
+        "★6"
+      ]
+    },
+    {
+      "reason": "no valid forms"
+    }
+  ],
+  "complete": false
+}

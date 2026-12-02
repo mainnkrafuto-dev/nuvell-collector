@@ -1,0 +1,69 @@
+{
+  "url": "https://game.technophere.com/monst/char/929/",
+  "expected": [
+    8003,
+    8004
+  ],
+  "observed": [
+    929,
+    930,
+    931,
+    2239,
+    2240
+  ],
+  "missing": [
+    8004,
+    8003
+  ],
+  "errors": [
+    {
+      "dexNo": 8003,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.8003",
+        "光",
+        "妖精",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 8004,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.8004",
+        "光",
+        "妖精",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 4893,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.4893",
+        "光",
+        "妖精",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 4894,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.4894",
+        "光",
+        "妖精",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

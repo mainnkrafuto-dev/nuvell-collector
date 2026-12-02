@@ -1,0 +1,44 @@
+{
+  "url": "https://game.technophere.com/monst/char/1683/",
+  "expected": [
+    5623,
+    5624
+  ],
+  "observed": [
+    1683,
+    1684,
+    1685,
+    2881
+  ],
+  "missing": [
+    5624,
+    5623
+  ],
+  "errors": [
+    {
+      "dexNo": 5623,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.5623",
+        "木",
+        "妖精",
+        "反射",
+        "超バランス",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 5624,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.5624",
+        "木",
+        "妖精",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

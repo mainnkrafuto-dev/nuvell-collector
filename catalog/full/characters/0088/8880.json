@@ -1,0 +1,167 @@
+{
+  "dexNo": 8880,
+  "heading": "進化：聖夜を祝いしもの セントアモーレ",
+  "formation": "進化",
+  "name": "聖夜を祝いしもの セントアモーレ",
+  "element": "闇",
+  "race": "幻妖",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8879/#f8880",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8880.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストクリスマス2025"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,112",
+          "18,483",
+          "276.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,325",
+          "97.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーL アンチ減速床 弱点キラー（ラック） 超レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "超アンチ減速壁（ラック） 幻竜封じM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた味方のパワーを一定期間アップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19112",
+      "attack": "18483",
+      "speed": "276.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6325",
+      "speed": "97.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーL アンチ減速床 弱点キラー（ラック） 超レーザーストップ",
+        "abilities": [
+          "マインスイーパーL",
+          "アンチ減速床",
+          "弱点キラー（ラック）",
+          "超レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチ減速壁（ラック） 幻竜封じM",
+        "abilities": [
+          "超アンチ減速壁（ラック）",
+          "幻竜封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた味方のパワーを一定期間アップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23012",
+      "attack": "24808",
+      "speed": "374.15"
+    }
+  },
+  "observedAt": 1796180185
+}

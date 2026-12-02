@@ -1,0 +1,165 @@
+{
+  "dexNo": 9032,
+  "heading": "進化：新宿クラスタ ブレイド&ツルギ&キザミ",
+  "formation": "進化",
+  "name": "新宿クラスタ ブレイド&ツルギ&キザミ",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9032/#f9032",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9032.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "報酬（期間限定）"
+    ],
+    "登場": [
+      "推しの子コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,399",
+          "18,185",
+          "280.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,175",
+          "99.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 カウンターキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆最初にふれた敵種族に大ダメージ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強衛星弾8 （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19399",
+      "attack": "18185",
+      "speed": "280.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6175",
+      "speed": "99.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア マインスイーパーM",
+        "abilities": [
+          "アンチ重力バリア",
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 カウンターキラー",
+        "abilities": [
+          "アンチ転送壁",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆最初にふれた敵種族に大ダメージ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強衛星弾8 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強衛星弾8 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23299",
+      "attack": "24360",
+      "speed": "380.28"
+    }
+  },
+  "observedAt": 1796161286
+}

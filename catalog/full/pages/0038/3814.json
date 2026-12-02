@@ -1,0 +1,44 @@
+{
+  "url": "https://game.technophere.com/monst/char/3814/",
+  "expected": [
+    7862,
+    7863
+  ],
+  "observed": [
+    3814,
+    3815,
+    5059,
+    5060
+  ],
+  "missing": [
+    7863,
+    7862
+  ],
+  "errors": [
+    {
+      "dexNo": 7862,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7862",
+        "火",
+        "聖騎士",
+        "反射",
+        "超砲撃",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 7863,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7863",
+        "火",
+        "聖騎士",
+        "貫通",
+        "超バランス",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

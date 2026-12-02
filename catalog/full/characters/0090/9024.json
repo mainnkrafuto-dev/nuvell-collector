@@ -1,0 +1,151 @@
+{
+  "dexNo": 9024,
+  "heading": "進化：甘い幸せの贈り物 有馬かな",
+  "formation": "進化",
+  "name": "甘い幸せの贈り物 有馬かな",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9023/#f9024",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9024.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "推しの子コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,945",
+          "20,914",
+          "359.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,150",
+          "127.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパーM アンチ減速床 リジェネ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ショット前にアイテムが1段階成長＆ふれた味方のSSターンを一定ターン短縮する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "友情アップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19945",
+      "attack": "20914",
+      "speed": "359.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7150",
+      "speed": "127.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパーM アンチ減速床 リジェネ",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパーM",
+          "アンチ減速床",
+          "リジェネ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ショット前にアイテムが1段階成長＆ふれた味方のSSターンを一定ターン短縮する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "友情アップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "友情アップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23845",
+      "attack": "28064",
+      "speed": "486.97"
+    }
+  },
+  "observedAt": 1796161738
+}

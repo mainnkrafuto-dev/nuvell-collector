@@ -1,0 +1,166 @@
+{
+  "dexNo": 9191,
+  "heading": "進化：ORDER 篁",
+  "formation": "進化",
+  "name": "ORDER 篁",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9191/#f9191",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9191.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "サカモトデイズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,237",
+          "20,201",
+          "295.93"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,900",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール マインスイーパーM 超アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック バイタルキラーM（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にすべての敵を居合で攻撃 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶長薙ぎ払い （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16237",
+      "attack": "20201",
+      "speed": "295.93"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6900",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール マインスイーパーM 超アンチウィンド",
+        "abilities": [
+          "超アンチダメージウォール",
+          "マインスイーパーM",
+          "超アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック バイタルキラーM（ラック）",
+        "abilities": [
+          "アンチブロック",
+          "バイタルキラーM（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にすべての敵を居合で攻撃 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶長薙ぎ払い （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶長薙ぎ払い （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20137",
+      "attack": "27101",
+      "speed": "401.33"
+    }
+  },
+  "observedAt": 1796153997
+}

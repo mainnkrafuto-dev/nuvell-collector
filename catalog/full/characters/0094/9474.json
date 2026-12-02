@@ -1,0 +1,147 @@
+{
+  "dexNo": 9474,
+  "heading": "進化：『八つ腕』のクルガン",
+  "formation": "進化",
+  "name": "『八つ腕』のクルガン",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/9473/#f9474",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9474.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "リゼロコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,950",
+          "19,047",
+          "187.43"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "6,500",
+          "66.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック 連撃キラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーが一定期間アップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "連気弾 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14950",
+      "attack": "19047",
+      "speed": "187.43"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "6500",
+      "speed": "66.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ マインスイーパーM",
+        "abilities": [
+          "アンチワープ",
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック 連撃キラー",
+        "abilities": [
+          "アンチブロック",
+          "連撃キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーが一定期間アップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "連気弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "連気弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17410",
+      "attack": "25547",
+      "speed": "253.73"
+    }
+  },
+  "observedAt": 1796090824
+}

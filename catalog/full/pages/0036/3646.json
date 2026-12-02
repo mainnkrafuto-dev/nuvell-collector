@@ -1,0 +1,28 @@
+{
+  "url": "https://game.technophere.com/monst/char/3646/",
+  "expected": [
+    7312
+  ],
+  "observed": [
+    3646,
+    4187
+  ],
+  "missing": [
+    7312
+  ],
+  "errors": [
+    {
+      "dexNo": 7312,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.7312",
+        "木",
+        "妖精",
+        "反射",
+        "超砲撃",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

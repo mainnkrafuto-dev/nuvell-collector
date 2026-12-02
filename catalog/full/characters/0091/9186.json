@@ -1,0 +1,138 @@
+{
+  "dexNo": 9186,
+  "heading": "進化：X(スラー)の右腕 鹿島",
+  "formation": "進化",
+  "name": "X(スラー)の右腕 鹿島",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/9185/#f9186",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9186.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "サカモトデイズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,444",
+          "12,974",
+          "252.4"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,425",
+          "89.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール アンチ転送壁 レーザーストップ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ショット前にアイテムが1段階成長 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強エナジーボール （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14444",
+      "attack": "12974",
+      "speed": "252.4"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4425",
+      "speed": "89.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール アンチ転送壁 レーザーストップ",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "アンチ転送壁",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ショット前にアイテムが1段階成長 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強エナジーボール （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強エナジーボール （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16904",
+      "attack": "17399",
+      "speed": "341.65"
+    }
+  },
+  "observedAt": 1796154303
+}
