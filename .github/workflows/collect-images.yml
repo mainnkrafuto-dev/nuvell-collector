@@ -6,6 +6,9 @@ on:
         type: choice
         options: [validate, start, stop]
         default: validate
+  workflow_run:
+    workflows: ['Collect full character data']
+    types: [completed]
   schedule:
     - cron: '47 */6 * * *'
 permissions:
@@ -15,12 +18,14 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
       - name: Determine eligibility
         id: gate
         env:
