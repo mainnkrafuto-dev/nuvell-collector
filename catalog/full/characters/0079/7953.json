@@ -1,0 +1,151 @@
+{
+  "dexNo": 7953,
+  "heading": "進化：人に為り変わりし怪猫 赤岩一角",
+  "formation": "進化",
+  "name": "人に為り変わりし怪猫 赤岩一角",
+  "element": "木",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7952/#f7953",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7953.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "里見八犬伝3"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,169",
+          "27,245",
+          "207.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "9,375",
+          "73.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチブロック アンチ転送壁 亜侍封じL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、白爆発を放つ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶乱気弾 （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20169",
+      "attack": "27245",
+      "speed": "207.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "9375",
+      "speed": "73.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチブロック アンチ転送壁 亜侍封じL",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチブロック",
+          "アンチ転送壁",
+          "亜侍封じL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、白爆発を放つ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶乱気弾 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶乱気弾 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24069",
+      "attack": "36620",
+      "speed": "280.73"
+    }
+  },
+  "observedAt": 1796240827
+}
