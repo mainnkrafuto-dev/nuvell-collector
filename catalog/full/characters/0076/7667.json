@@ -1,0 +1,151 @@
+{
+  "dexNo": 7667,
+  "heading": "進化：断頭台のアウラ",
+  "formation": "進化",
+  "name": "断頭台のアウラ",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7666/#f7667",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7667.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "葬送のフリーレンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,196",
+          "21,308",
+          "256.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,275",
+          "90.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチダメージウォール マインスイーパーL 回復"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に服従させる魔法＜アゼリューゼ＞を唱える 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強SS短縮弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19196",
+      "attack": "21308",
+      "speed": "256.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7275",
+      "speed": "90.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチダメージウォール マインスイーパーL 回復",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチダメージウォール",
+          "マインスイーパーL",
+          "回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に服従させる魔法＜アゼリューゼ＞を唱える 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強SS短縮弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強SS短縮弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23096",
+      "attack": "28583",
+      "speed": "347.55"
+    }
+  },
+  "observedAt": 1796255665
+}
