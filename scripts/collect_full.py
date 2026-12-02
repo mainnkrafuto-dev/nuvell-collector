@@ -2,6 +2,7 @@
 import argparse
 import re
 import subprocess
+from git_checkpoint import checkpoint as git_checkpoint
 import time
 from pathlib import Path
 from urllib.parse import urldefrag
@@ -13,20 +14,7 @@ ROOT = Path('catalog')
 STORE = Storage(ROOT/'full')
 
 def checkpoint():
-    subprocess.run(['git','add','catalog/full'],check=True)
-    if subprocess.run(['git','diff','--cached','--quiet']).returncode != 0:
-        subprocess.run(['git','commit','-m','Checkpoint full catalog'],check=True)
-    if subprocess.check_output(['git','rev-list','--count','origin/main..HEAD'],text=True).strip() == '0':
-        return
-    for attempt in range(3):
-        if subprocess.run(['git','push']).returncode == 0:
-            return
-        subprocess.run(['git','fetch','origin','main'],check=True)
-        if subprocess.run(['git','rebase','origin/main']).returncode != 0:
-            subprocess.run(['git','rebase','--abort'],check=False)
-            raise RuntimeError('checkpoint conflict; recovery artifact required')
-        time.sleep(2 ** attempt)
-    raise RuntimeError('checkpoint push failed; recovery artifact required')
+    git_checkpoint(['catalog/full'], 'Checkpoint full catalog')
 
 def targets():
     result = {}
