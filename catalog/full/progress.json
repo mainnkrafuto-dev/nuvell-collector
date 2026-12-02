@@ -2,15 +2,15 @@
   "enabled": true,
   "notBefore": 1796141308.5673041,
   "failures": 0,
-  "nextRequestAt": 1796199687.7463872,
+  "nextRequestAt": 1796199780.1983275,
   "lastError": null,
   "retryAfter": null,
   "stoppedAt": null,
-  "requestCount": 2,
-  "elapsed": 104.55205416679382,
+  "requestCount": 3,
+  "elapsed": 213.99199724197388,
   "status": "running",
   "startedAt": 1796199473.7544987,
-  "heartbeatAt": 1796199578.3065467,
+  "heartbeatAt": 1796199687.7464924,
   "endReason": null,
   "endedAt": null,
   "lastRun": {
@@ -21,5 +21,6 @@
     "requestCount": 44
   },
   "complete": false,
-  "reviewRequired": false
+  "reviewRequired": false,
+  "rateLimitStreak": 0
 }
