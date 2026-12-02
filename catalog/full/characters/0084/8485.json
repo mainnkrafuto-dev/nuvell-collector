@@ -1,0 +1,166 @@
+{
+  "dexNo": 8485,
+  "heading": "進化：ベース＆ボーカル 廣井きくり",
+  "formation": "進化",
+  "name": "ベース＆ボーカル 廣井きくり",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8484/#f8485",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8485.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "紙パック（期間限定）"
+    ],
+    "登場": [
+      "ぼっちざろっくコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,368",
+          "17,610",
+          "279.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,025",
+          "98.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ マインスイーパーM 超アンチ減速壁"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 バイタルキラー（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆ふれた敵をふっとばす 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "クリープスフィア （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18368",
+      "attack": "17610",
+      "speed": "279.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6025",
+      "speed": "98.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ マインスイーパーM 超アンチ減速壁",
+        "abilities": [
+          "超アンチワープ",
+          "マインスイーパーM",
+          "超アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 バイタルキラー（ラック）",
+        "abilities": [
+          "アンチ転送壁",
+          "バイタルキラー（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆ふれた敵をふっとばす 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クリープスフィア （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クリープスフィア （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22268",
+      "attack": "23635",
+      "speed": "378.27"
+    }
+  },
+  "observedAt": 1796215147
+}
