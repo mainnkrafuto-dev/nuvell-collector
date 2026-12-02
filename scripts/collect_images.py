@@ -3,10 +3,11 @@ import argparse
 import io
 import os
 import tempfile
+import subprocess
 import time
 from pathlib import Path
 from PIL import Image
-from full_storage import Storage
+from full_storage import Storage, read
 from full_network import Network, StopCollection
 from image_stage_gate import ready
 from plan_images import inventory
@@ -45,9 +46,45 @@ def main():
         return
     if not ready(ROOT):
         raise SystemExit('Detail stage incomplete')
-    # This entry point is deliberately not enabled for unattended execution.
-    # A durable checkpoint implementation must be supplied by the runner.
-    raise SystemExit('Image execution disabled until durable checkpoint runner is configured')
+    state = STATE.state()
+    detail = read(ROOT / 'progress.json', {})
+    state['nextRequestAt'] = max(state.get('nextRequestAt', 0), detail.get('nextRequestAt', 0))
+    state['notBefore'] = max(state.get('notBefore', 0), detail.get('notBefore', 0))
+    if time.time() < state['notBefore']:
+        raise SystemExit('Cooldown active')
+    state['enabled'] = True
+    STATE.save_state(state)
+    def checkpoint():
+        subprocess.run(['git', 'add', 'catalog/image-state'], check=True)
+        if IMAGES.exists():
+            subprocess.run(['git', 'add', str(IMAGES)], check=True)
+        if subprocess.run(['git', 'diff', '--cached', '--quiet']).returncode == 1:
+            subprocess.run(['git', 'commit', '-m', 'Checkpoint image collection'], check=True)
+        subprocess.run(['git', 'push'], check=True)
+    net = Network(STATE, checkpoint, time.time() + 350*60)
+    try:
+        pending = [r for r in plan['records'] if r['status'] == 'candidate']
+        if pending:
+            net.load_policy()
+        for row in pending:
+            response = net.fetch(row['url'])
+            if response.status_code != 200:
+                net.stop(f"Image HTTP {response.status_code}", 86400)
+            n = row['dexNo']
+            save_image(response.content, IMAGES / f'{n//100:04d}' / f'{n}.webp')
+            checkpoint()
+        net.state.update(status='review' if plan['counts'].get('review_url') else 'complete', enabled=False)
+    except StopCollection as exc:
+        if net.state.get('status') == 'running':
+            net.state.update(status='stopped', endReason=str(exc))
+        print(str(exc), flush=True)
+    except Exception as exc:
+        net.state.update(status='error', endReason=type(exc).__name__)
+        raise
+    finally:
+        net.state.update(enabled=False, endedAt=time.time(), requestCount=net.count)
+        STATE.save_state(net.state)
+        checkpoint()
 
 if __name__ == '__main__':
     main()
