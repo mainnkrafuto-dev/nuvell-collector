@@ -1,0 +1,151 @@
+{
+  "dexNo": 7986,
+  "heading": "進化：姿形変化 エムル",
+  "formation": "進化",
+  "name": "姿形変化 エムル",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7986/#f7986",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7986.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ログイン（期間限定）"
+    ],
+    "登場": [
+      "シャングリラフロンティアコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,313",
+          "20,952",
+          "349.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,150",
+          "124.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 魔法陣ブースト アンチ転送壁 回復M"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方のSSターンを一定ターン短縮する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18313",
+      "attack": "20952",
+      "speed": "349.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7150",
+      "speed": "124.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 魔法陣ブースト アンチ転送壁 回復M",
+        "abilities": [
+          "アンチダメージウォール",
+          "魔法陣ブースト",
+          "アンチ転送壁",
+          "回復M"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方のSSターンを一定ターン短縮する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22213",
+      "attack": "28102",
+      "speed": "473.9"
+    }
+  },
+  "observedAt": 1796239242
+}
