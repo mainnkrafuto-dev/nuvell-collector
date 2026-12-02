@@ -1,0 +1,135 @@
+{
+  "dexNo": 8037,
+  "heading": "進化前：グラハム・エーカー＆ユニオンフラッグカスタム",
+  "formation": "進化前",
+  "name": "グラハム・エーカー＆ユニオンフラッグカスタム",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/8037/#f8037",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8037.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,992",
+          "12,517",
+          "299.23"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,200",
+          "29.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶次元斬 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10992",
+      "attack": "12517",
+      "speed": "299.23"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1200",
+      "speed": "29.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶次元斬 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶次元斬 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "12392",
+      "attack": "13717",
+      "speed": "328.98"
+    }
+  },
+  "observedAt": 1796237905
+}
