@@ -54,6 +54,8 @@ def main():
         raise SystemExit('Cooldown active')
     if state.get('endReason') == 'access denied; manual review required' or state.get('endReason') == 'unexpected redirect; manual review required':
         raise SystemExit('Manual review required')
+    if state.get('manualReview'):
+        raise SystemExit('Manual review required')
     state['enabled'] = True
     STATE.save_state(state)
     def checkpoint():
@@ -62,7 +64,15 @@ def main():
             subprocess.run(['git', 'add', str(IMAGES)], check=True)
         if subprocess.run(['git', 'diff', '--cached', '--quiet']).returncode == 1:
             subprocess.run(['git', 'commit', '-m', 'Checkpoint image collection'], check=True)
-        subprocess.run(['git', 'push'], check=True)
+        for attempt in range(3):
+            if subprocess.run(['git', 'push', 'origin', 'HEAD:main']).returncode == 0:
+                return
+            subprocess.run(['git', 'fetch', 'origin', 'main'], check=True)
+            if subprocess.run(['git', 'rebase', 'origin/main']).returncode != 0:
+                subprocess.run(['git', 'rebase', '--abort'], check=False)
+                raise RuntimeError('Image checkpoint conflict')
+            time.sleep(2 ** attempt)
+        raise RuntimeError('Image checkpoint push failed')
     net = Network(STATE, checkpoint, time.time() + 350*60, base_interval=max(10, state.get('imageInterval', 10)), jitter=0)
     try:
         pending = [r for r in plan['records'] if r['status'] == 'candidate']
@@ -74,6 +84,8 @@ def main():
                 net.stop(f"Image HTTP {response.status_code}", 86400)
             n = row['dexNo']
             save_image(response.content, IMAGES / f'{n//100:04d}' / f'{n}.webp')
+            net.state['consecutive429'] = 0
+            STATE.save_state(net.state)
             checkpoint()
         net.state.update(status='review' if plan['counts'].get('review_url') else 'complete', enabled=False)
     except StopCollection as exc:
@@ -81,9 +93,14 @@ def main():
             net.state.update(status='stopped', endReason=str(exc))
         if str(exc) == 'HTTP 429':
             net.state['imageInterval'] = min(300, max(10, net.base_interval) * 2)
+            net.state['consecutive429'] = net.state.get('consecutive429', 0) + 1
+            if net.state['consecutive429'] >= 3:
+                net.state.update(manualReview=True, status='review')
+        elif str(exc) not in ('time budget exhausted', 'server error', 'ConnectionError', 'Timeout', 'ReadTimeout', 'ConnectTimeout'):
+            net.state['manualReview'] = True
         print(str(exc), flush=True)
     except Exception as exc:
-        net.state.update(status='error', endReason=type(exc).__name__)
+        net.state.update(status='error', endReason=type(exc).__name__, manualReview=True)
         raise
     finally:
         net.state.update(enabled=False, endedAt=time.time(), requestCount=net.count)
