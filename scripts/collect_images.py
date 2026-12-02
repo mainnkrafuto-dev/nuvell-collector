@@ -3,6 +3,7 @@ import argparse
 import io
 import os
 import tempfile
+import shutil
 import subprocess
 import time
 from pathlib import Path
@@ -24,13 +25,21 @@ def save_image(data, path):
             raise ValueError('unexpected image format or dimensions')
         im.load()
     path.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp = tempfile.mkstemp(dir=path.parent)
+    if shutil.disk_usage(path.parent).free < max(64*1024*1024, len(data)*4):
+        raise OSError('Insufficient disk space for image checkpoint')
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix='.tmp-')
     try:
         with os.fdopen(fd, 'wb') as f:
             f.write(data)
             f.flush()
             os.fsync(f.fileno())
         os.replace(tmp, path)
+        if os.name == 'posix':
+            dirfd = os.open(path.parent, os.O_RDONLY)
+            try:
+                os.fsync(dirfd)
+            finally:
+                os.close(dirfd)
     finally:
         if os.path.exists(tmp):
             os.unlink(tmp)
