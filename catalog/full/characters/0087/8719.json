@@ -1,0 +1,166 @@
+{
+  "dexNo": 8719,
+  "heading": "進化：お祝いのエンターテイナー イッチーニ",
+  "formation": "進化",
+  "name": "お祝いのエンターテイナー イッチーニ",
+  "element": "水",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8718/#f8719",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8719.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "12周年"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,220",
+          "23,059",
+          "230.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,875",
+          "81.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド アンチ魔法陣 アンチ減速床 神キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれると回復するユニットを一定期間、出現させる 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発EL （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21220",
+      "attack": "23059",
+      "speed": "230.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7875",
+      "speed": "81.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド アンチ魔法陣 アンチ減速床 神キラー",
+        "abilities": [
+          "アンチウィンド",
+          "アンチ魔法陣",
+          "アンチ減速床",
+          "神キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれると回復するユニットを一定期間、出現させる 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発EL （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発EL （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25120",
+      "attack": "30934",
+      "speed": "312.0"
+    }
+  },
+  "observedAt": 1796205052
+}
