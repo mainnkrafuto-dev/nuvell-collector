@@ -1,0 +1,158 @@
+{
+  "dexNo": 8380,
+  "heading": "神化：モン学の好色家庭科教師 西井原つるみ",
+  "formation": "神化",
+  "name": "モン学の好色家庭科教師 西井原つるみ",
+  "element": "火",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8378/#f8380",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8380.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "私立モンスト学院5"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,743",
+          "18,588",
+          "327.63"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,375",
+          "116.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチブロック アンチ魔法陣 SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無） 副友情 スピードアップS （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17743",
+      "attack": "18588",
+      "speed": "327.63"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6375",
+      "speed": "116.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチブロック アンチ魔法陣 SSターンチャージ",
+        "abilities": [
+          "アンチワープ",
+          "アンチブロック",
+          "アンチ魔法陣",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無） 副友情 スピードアップS （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 スピードアップS （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21943",
+      "attack": "24963",
+      "speed": "444.08"
+    }
+  },
+  "observedAt": 1796220345
+}
