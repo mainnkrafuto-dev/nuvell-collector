@@ -1,0 +1,135 @@
+{
+  "dexNo": 8427,
+  "heading": "進化前：鈴木園子",
+  "formation": "進化前",
+  "name": "鈴木園子",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/8427/#f8427",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8427.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "コナンコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "8,596",
+          "10,364",
+          "327.77"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "500",
+          "16.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーポッド （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "8596",
+      "attack": "10364",
+      "speed": "327.77"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "500",
+      "speed": "16.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーポッド （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーポッド （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9996",
+      "attack": "10864",
+      "speed": "343.92"
+    }
+  },
+  "observedAt": 1796218112
+}
