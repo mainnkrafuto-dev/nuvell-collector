@@ -1,0 +1,152 @@
+{
+  "dexNo": 7978,
+  "heading": "進化：エリアボス マッドディグ",
+  "formation": "進化",
+  "name": "エリアボス マッドディグ",
+  "element": "水",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7977/#f7978",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7978.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "シャングリラフロンティアコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,919",
+          "12,311",
+          "253.6"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,200",
+          "89.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ魔法陣 アンチ転送壁"
+        ],
+        [
+          "ゲージショット",
+          "アップポジションキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵をふっとばす 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶十字ウェーブ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11919",
+      "attack": "12311",
+      "speed": "253.6"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4200",
+      "speed": "89.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ魔法陣 アンチ転送壁",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ魔法陣",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アップポジションキラー",
+        "abilities": [
+          "アップポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵をふっとばす 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶十字ウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶十字ウェーブ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14379",
+      "attack": "16511",
+      "speed": "342.85"
+    }
+  },
+  "observedAt": 1796239713
+}
