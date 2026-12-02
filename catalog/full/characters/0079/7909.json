@@ -1,0 +1,165 @@
+{
+  "dexNo": 7909,
+  "heading": "進化：夏を旅する女帝 リップレー",
+  "formation": "進化",
+  "name": "夏を旅する女帝 リップレー",
+  "element": "水",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7908/#f7909",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7909.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンスト夏休み2024"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,854",
+          "18,304",
+          "253.07"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,250",
+          "90.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣 アップポジションキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた敵のレーザーバリアを一定期間、消滅させる 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーEL （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19854",
+      "attack": "18304",
+      "speed": "253.07"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6250",
+      "speed": "90.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣 アップポジションキラー",
+        "abilities": [
+          "アンチ魔法陣",
+          "アップポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ アンチブロック",
+        "abilities": [
+          "アンチワープ",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた敵のレーザーバリアを一定期間、消滅させる 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーEL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーEL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23754",
+      "attack": "24554",
+      "speed": "343.17"
+    }
+  },
+  "observedAt": 1796242533
+}
