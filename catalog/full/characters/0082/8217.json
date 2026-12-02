@@ -1,0 +1,166 @@
+{
+  "dexNo": 8217,
+  "heading": "進化：夢幻合体 はつゆめんばーず",
+  "formation": "進化",
+  "name": "夢幻合体 はつゆめんばーず",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8216/#f8217",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8217.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具10"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,672",
+          "23,812",
+          "213.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,125",
+          "74.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチウィンド 全属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ アップポジションキラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、眠らせる 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強睡眠弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18672",
+      "attack": "23812",
+      "speed": "213.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8125",
+      "speed": "74.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチウィンド 全属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチウィンド",
+          "全属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ アップポジションキラー",
+        "abilities": [
+          "アンチワープ",
+          "アップポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、眠らせる 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強睡眠弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強睡眠弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22572",
+      "attack": "31937",
+      "speed": "288.53"
+    }
+  },
+  "observedAt": 1796230864
+}
