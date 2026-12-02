@@ -1,0 +1,153 @@
+{
+  "dexNo": 7796,
+  "heading": "進化：壁を越える兆し 市川レノ",
+  "formation": "進化",
+  "name": "壁を越える兆し 市川レノ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7795/#f7796",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7796.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "怪獣8号コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,128",
+          "14,703",
+          "363.37"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,450",
+          "36.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール 超アンチワープ 火属性キラー 火属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵を凍結弾で攻撃 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "剛氷塊 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15128",
+      "attack": "14703",
+      "speed": "363.37"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1450",
+      "speed": "36.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール 超アンチワープ 火属性キラー 火属性耐性",
+        "abilities": [
+          "超アンチダメージウォール",
+          "超アンチワープ",
+          "火属性キラー",
+          "火属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵を凍結弾で攻撃 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "剛氷塊 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "剛氷塊 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17588",
+      "attack": "16153",
+      "speed": "399.92"
+    }
+  },
+  "observedAt": 1796250548
+}
