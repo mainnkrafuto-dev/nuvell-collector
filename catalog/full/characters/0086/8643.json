@@ -1,0 +1,166 @@
+{
+  "dexNo": 8643,
+  "heading": "進化：オクムラ・マモン・クニカズ",
+  "formation": "進化",
+  "name": "オクムラ・マモン・クニカズ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8643/#f8643",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8643.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ペルソナコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,156",
+          "17,713",
+          "259.57"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,025",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア マインスイーパーM 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ビットンブレイカー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆最初にふれた敵に、ふれると友情コンボが発動する分身をセットする 10ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶フレア （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20156",
+      "attack": "17713",
+      "speed": "259.57"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6025",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア マインスイーパーM 友情ブースト",
+        "abilities": [
+          "アンチ重力バリア",
+          "マインスイーパーM",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ビットンブレイカー",
+        "abilities": [
+          "アンチ減速壁",
+          "ビットンブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆最初にふれた敵に、ふれると友情コンボが発動する分身をセットする 10ターン",
+        "abilities": [],
+        "subtexts": [
+          "10ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶フレア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶フレア （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24056",
+      "attack": "23738",
+      "speed": "351.37"
+    }
+  },
+  "observedAt": 1796208473
+}
