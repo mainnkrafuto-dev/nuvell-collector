@@ -8,6 +8,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: mainnkrafuto-dev/nuvell
+          ref: e4f6ed68ad74457556293a49074f07a369ff2ebd
+          path: fixtures
+          persist-credentials: false
+          sparse-checkout: catalog/branches/8680.html
+          sparse-checkout-cone-mode: false
+      - run: mkdir -p catalog/branches && cp fixtures/catalog/branches/8680.html catalog/branches/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
