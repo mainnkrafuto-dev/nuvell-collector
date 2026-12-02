@@ -1,0 +1,151 @@
+{
+  "dexNo": 7984,
+  "heading": "進化：エリアボス クラウンスパイダー",
+  "formation": "進化",
+  "name": "エリアボス クラウンスパイダー",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7983/#f7984",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7984.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "シャングリラフロンティアコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,501",
+          "20,680",
+          "340.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,075",
+          "120.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパーM アンチ魔法陣 機鉱封じM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵を岩で攻撃 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶リワインドブラスター （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18501",
+      "attack": "20680",
+      "speed": "340.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7075",
+      "speed": "120.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパーM アンチ魔法陣 機鉱封じM",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパーM",
+          "アンチ魔法陣",
+          "機鉱封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵を岩で攻撃 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶リワインドブラスター （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶リワインドブラスター （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22401",
+      "attack": "27755",
+      "speed": "461.23"
+    }
+  },
+  "observedAt": 1796239424
+}
