@@ -14,10 +14,19 @@ STORE = Storage(ROOT/'full')
 
 def checkpoint():
     subprocess.run(['git','add','catalog/full'],check=True)
-    if subprocess.run(['git','diff','--cached','--quiet']).returncode == 0:
+    if subprocess.run(['git','diff','--cached','--quiet']).returncode != 0:
+        subprocess.run(['git','commit','-m','Checkpoint full catalog'],check=True)
+    if subprocess.check_output(['git','rev-list','--count','origin/main..HEAD'],text=True).strip() == '0':
         return
-    subprocess.run(['git','commit','-m','Checkpoint full catalog'],check=True)
-    subprocess.run(['git','push'],check=True)
+    for attempt in range(3):
+        if subprocess.run(['git','push']).returncode == 0:
+            return
+        subprocess.run(['git','fetch','origin','main'],check=True)
+        if subprocess.run(['git','rebase','origin/main']).returncode != 0:
+            subprocess.run(['git','rebase','--abort'],check=False)
+            raise RuntimeError('checkpoint conflict; recovery artifact required')
+        time.sleep(2 ** attempt)
+    raise RuntimeError('checkpoint push failed; recovery artifact required')
 
 def targets():
     result = {}
