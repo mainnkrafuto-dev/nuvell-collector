@@ -52,6 +52,8 @@ def main():
     state['notBefore'] = max(state.get('notBefore', 0), detail.get('notBefore', 0))
     if time.time() < state['notBefore']:
         raise SystemExit('Cooldown active')
+    if state.get('endReason') == 'access denied; manual review required' or state.get('endReason') == 'unexpected redirect; manual review required':
+        raise SystemExit('Manual review required')
     state['enabled'] = True
     STATE.save_state(state)
     def checkpoint():
@@ -61,7 +63,7 @@ def main():
         if subprocess.run(['git', 'diff', '--cached', '--quiet']).returncode == 1:
             subprocess.run(['git', 'commit', '-m', 'Checkpoint image collection'], check=True)
         subprocess.run(['git', 'push'], check=True)
-    net = Network(STATE, checkpoint, time.time() + 350*60)
+    net = Network(STATE, checkpoint, time.time() + 350*60, base_interval=max(10, state.get('imageInterval', 10)), jitter=0)
     try:
         pending = [r for r in plan['records'] if r['status'] == 'candidate']
         if pending:
@@ -77,6 +79,8 @@ def main():
     except StopCollection as exc:
         if net.state.get('status') == 'running':
             net.state.update(status='stopped', endReason=str(exc))
+        if str(exc) == 'HTTP 429':
+            net.state['imageInterval'] = min(300, max(10, net.base_interval) * 2)
         print(str(exc), flush=True)
     except Exception as exc:
         net.state.update(status='error', endReason=type(exc).__name__)
