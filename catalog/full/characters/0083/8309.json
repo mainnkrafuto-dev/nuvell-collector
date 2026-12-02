@@ -1,0 +1,165 @@
+{
+  "dexNo": 8309,
+  "heading": "進化：三獣士 アルビス",
+  "formation": "進化",
+  "name": "三獣士 アルビス",
+  "element": "水",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8309/#f8309",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8309.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "転スラコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,156",
+          "18,007",
+          "259.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,150",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に電撃で攻撃 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライデントチップソー （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18156",
+      "attack": "18007",
+      "speed": "259.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6150",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパーM",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 SSターンチャージ",
+        "abilities": [
+          "アンチ転送壁",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に電撃で攻撃 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライデントチップソー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライデントチップソー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22056",
+      "attack": "24157",
+      "speed": "351.53"
+    }
+  },
+  "observedAt": 1796227340
+}
