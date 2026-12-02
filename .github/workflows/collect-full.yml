@@ -11,6 +11,7 @@ on:
     - cron: '*/10 * * * *'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: catalog-collection
   cancel-in-progress: false
@@ -73,6 +74,28 @@ jobs:
           else
             python -u scripts/collect_full.py
           fi
+      - name: Continue collection after normal time budget exit
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode || 'scheduled' }}
+        run: |
+          if [ "$MODE" = validate ] || [ "$MODE" = stop ]; then exit 0; fi
+          git fetch origin main
+          git show origin/main:catalog/full/progress.json > /tmp/nuvell-progress.json
+          python - <<'PY'
+          import json, os, subprocess, time
+          with open('/tmp/nuvell-progress.json') as f:
+              p = json.load(f)
+          if (p.get('enabled') is True and p.get('status') == 'waiting'
+              and p.get('endReason') == 'time budget exhausted'
+              and not p.get('manualReview') and not p.get('reviewRequired')
+              and not p.get('complete') and p.get('notBefore', 0) <= time.time()
+              and p.get('endedAt', 0) >= time.time() - 600):
+              subprocess.run(['gh', 'workflow', 'run', 'collect-full.yml', '--repo',
+                              os.environ['GITHUB_REPOSITORY'], '--ref', 'main',
+                              '-f', 'mode=resume'], check=True)
+          PY
       - name: Generate recovery integrity manifests
         if: failure() || cancelled()
         run: |
