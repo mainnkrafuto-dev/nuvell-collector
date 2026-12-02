@@ -1,9 +1,16 @@
 import subprocess
 import time
+import os
 
 def checkpoint(paths, message):
     def run(args, check=True):
         return subprocess.run(['git', *args], check=check, timeout=120)
+    # Never continue collecting after a code-changing rebase.
+    if os.environ.get('GITHUB_ACTIONS') == 'true':
+        run(['fetch','origin','main'])
+        changed = subprocess.check_output(['git','diff','--name-only','HEAD','origin/main','--','scripts','.github/workflows'],text=True,timeout=120).strip()
+        if changed:
+            raise RuntimeError('Collector code changed; restart with latest checkout')
     run(['add','--',*paths])
     diff = run(['diff','--cached','--quiet'],False).returncode
     if diff == 1:
@@ -19,5 +26,8 @@ def checkpoint(paths, message):
         if run(['rebase','origin/main'],False).returncode != 0:
             run(['rebase','--abort'],False)
             raise RuntimeError('Checkpoint conflict; recovery artifact required')
+        if os.environ.get('GITHUB_ACTIONS') == 'true':
+            # A running Python process cannot reload a rebased implementation.
+            raise RuntimeError('Remote changed during checkpoint; restart required')
         time.sleep(2**attempt)
     raise RuntimeError('Checkpoint push failed; recovery artifact required')
