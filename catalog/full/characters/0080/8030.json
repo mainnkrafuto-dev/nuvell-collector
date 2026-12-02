@@ -1,0 +1,165 @@
+{
+  "dexNo": 8030,
+  "heading": "進化：鉄仮面＆ラフレシア",
+  "formation": "進化",
+  "name": "鉄仮面＆ラフレシア",
+  "element": "火",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8029/#f8030",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8030.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,629",
+          "17,738",
+          "256.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,050",
+          "90.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM アンチ転送壁"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵をテンタクラーロッドで攻撃 10ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライデントチップソー （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21629",
+      "attack": "17738",
+      "speed": "256.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6050",
+      "speed": "90.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM アンチ転送壁",
+        "abilities": [
+          "マインスイーパーM",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターンチャージ",
+        "abilities": [
+          "アンチブロック",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵をテンタクラーロッドで攻撃 10ターン",
+        "abilities": [],
+        "subtexts": [
+          "10ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライデントチップソー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライデントチップソー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25529",
+      "attack": "23788",
+      "speed": "347.68"
+    }
+  },
+  "observedAt": 1796238283
+}
