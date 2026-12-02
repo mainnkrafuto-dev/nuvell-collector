@@ -1,0 +1,166 @@
+{
+  "dexNo": 7809,
+  "heading": "進化：キノコの怪獣 ミクソガステロ",
+  "formation": "進化",
+  "name": "キノコの怪獣 ミクソガステロ",
+  "element": "木",
+  "race": "怪獣",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7808/#f7809",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7809.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "怪獣8号コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,405",
+          "17,935",
+          "260.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,125",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチ転送壁 無属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック シールドブレイカー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に無数の余獣で攻撃 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "ラウンドスパーク （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20405",
+      "attack": "17935",
+      "speed": "260.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6125",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチ転送壁 無属性耐性",
+        "abilities": [
+          "マインスイーパー",
+          "アンチ転送壁",
+          "無属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック シールドブレイカー",
+        "abilities": [
+          "アンチブロック",
+          "シールドブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に無数の余獣で攻撃 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ラウンドスパーク （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ラウンドスパーク （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24305",
+      "attack": "24060",
+      "speed": "352.47"
+    }
+  },
+  "observedAt": 1796249945
+}
