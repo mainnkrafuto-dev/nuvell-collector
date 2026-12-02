@@ -1,0 +1,165 @@
+{
+  "dexNo": 8308,
+  "heading": "進化：死霊の王 アダルマン",
+  "formation": "進化",
+  "name": "死霊の王 アダルマン",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8307/#f8308",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8308.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "転スラコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,006",
+          "17,624",
+          "244.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,000",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ減速壁 アンチ転送壁 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵を霊子崩壊で攻撃 11ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶拡大貫通ロックオン衝撃波 （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20006",
+      "attack": "17624",
+      "speed": "244.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6000",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ減速壁 アンチ転送壁 友情ブースト",
+        "abilities": [
+          "アンチ減速壁",
+          "アンチ転送壁",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵を霊子崩壊で攻撃 11ターン",
+        "abilities": [],
+        "subtexts": [
+          "11ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶拡大貫通ロックオン衝撃波 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶拡大貫通ロックオン衝撃波 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23906",
+      "attack": "23624",
+      "speed": "331.3"
+    }
+  },
+  "observedAt": 1796227424
+}
