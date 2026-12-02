@@ -1,0 +1,151 @@
+{
+  "dexNo": 7932,
+  "heading": "進化：快泳する水遊の魔法少女 美樹さやか",
+  "formation": "進化",
+  "name": "快泳する水遊の魔法少女 美樹さやか",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7931/#f7932",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7932.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "まどマギコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,618",
+          "21,403",
+          "281.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,300",
+          "99.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパー アンチブロック リジェネM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた敵の防御力を一定期間ダウン 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "ユナイトブリッツ （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18618",
+      "attack": "21403",
+      "speed": "281.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7300",
+      "speed": "99.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパー アンチブロック リジェネM",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパー",
+          "アンチブロック",
+          "リジェネM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた敵の防御力を一定期間ダウン 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ユナイトブリッツ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ユナイトブリッツ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22518",
+      "attack": "28703",
+      "speed": "380.68"
+    }
+  },
+  "observedAt": 1796241726
+}
