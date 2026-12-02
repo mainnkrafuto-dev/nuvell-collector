@@ -61,9 +61,11 @@ class Network:
         self.checkpoint()
         self.count += 1
         try:
-            response = self.session.get(url, timeout=(10,30), allow_redirects=False)
+            response = self.session.get(url, timeout=(10,30), allow_redirects=False, stream=True)
         except requests.RequestException as exc:
             self.stop(type(exc).__name__,3600)
+        if response.status_code != 200:
+            response.close()
         if response.status_code == 429:
             self.state['rateLimitStreak'] = self.state.get('rateLimitStreak',0)+1
             if self.state['rateLimitStreak'] >= 3:
@@ -77,6 +79,21 @@ class Network:
         if 300 <= response.status_code < 400:
             self.state['enabled'] = False
             self.stop('unexpected redirect; manual review required',86400)
+        if response.status_code == 200:
+            limit = 2_000_000 if '/icon/' in parts.path else 8_000_000
+            chunks = bytearray()
+            try:
+                for chunk in response.iter_content(65536):
+                    chunks.extend(chunk)
+                    if len(chunks) > limit or time.time() >= self.deadline:
+                        self.state['enabled'] = False
+                        self.stop('response size or time limit exceeded', 0)
+                response._content = bytes(chunks)
+                response._content_consumed = True
+            except requests.RequestException as exc:
+                self.stop(type(exc).__name__,3600)
+            finally:
+                response.close()
         if response.status_code == 200 and url != BASE+'/robots.txt':
             self.state['rateLimitStreak'] = 0
         return response
