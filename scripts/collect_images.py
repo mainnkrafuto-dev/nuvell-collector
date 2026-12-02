@@ -90,7 +90,7 @@ def main():
         net.state.update(status='review' if plan['counts'].get('review_url') else 'complete', enabled=False)
     except StopCollection as exc:
         if net.state.get('status') == 'running':
-            net.state.update(status='stopped', endReason=str(exc))
+            net.state.update(status='waiting' if str(exc)=='time budget exhausted' else 'stopped', endReason=str(exc))
         if str(exc) == 'HTTP 429':
             net.state['imageInterval'] = min(300, max(10, net.base_interval) * 2)
             net.state['consecutive429'] = net.state.get('consecutive429', 0) + 1
@@ -103,7 +103,7 @@ def main():
         net.state.update(status='error', endReason=type(exc).__name__, manualReview=True)
         raise
     finally:
-        net.state.update(enabled=False, endedAt=time.time(), requestCount=net.count)
+        net.state.update(enabled=not net.state.get('manualReview') and net.state.get('status') in ('waiting','cooldown'), endedAt=time.time(), requestCount=net.count)
         STATE.save_state(net.state)
         checkpoint()
 
