@@ -1,0 +1,167 @@
+{
+  "dexNo": 8701,
+  "heading": "進化：式神童女 斧乃木余接",
+  "formation": "進化",
+  "name": "式神童女 斧乃木余接",
+  "element": "木",
+  "race": "怪異",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8700/#f8701",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8701.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "物語シリーズコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,698",
+          "17,717",
+          "295.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,050",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチワープ アンチウィンド 友情ブーストM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にアンリミテッド・ルールブックで攻撃 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "6方向爆撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17698",
+      "attack": "17717",
+      "speed": "295.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6050",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチワープ アンチウィンド 友情ブーストM",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチワープ",
+          "アンチウィンド",
+          "友情ブーストM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターンチャージ",
+        "abilities": [
+          "アンチブロック",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にアンリミテッド・ルールブックで攻撃 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "6方向爆撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "6方向爆撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21598",
+      "attack": "23767",
+      "speed": "400.08"
+    }
+  },
+  "observedAt": 1796205912
+}
