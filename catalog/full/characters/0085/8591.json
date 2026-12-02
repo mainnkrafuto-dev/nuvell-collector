@@ -1,0 +1,153 @@
+{
+  "dexNo": 8591,
+  "heading": "進化：エグザベ・オリベ＆エグザベ専用ギャン(ハクジ装備)",
+  "formation": "進化",
+  "name": "エグザベ・オリベ＆エグザベ専用ギャン(ハクジ装備)",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/8590/#f8591",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8591.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムジークアクスコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,124",
+          "15,197",
+          "429.23"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,500",
+          "42.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチ減速床 リジェネM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ウォールブースト"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵をハクジで攻撃 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "クイックチャージショット （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15124",
+      "attack": "15197",
+      "speed": "429.23"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1500",
+      "speed": "42.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチ減速床 リジェネM",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチ減速床",
+          "リジェネM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ウォールブースト",
+        "abilities": [
+          "アンチブロック",
+          "ウォールブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵をハクジで攻撃 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クイックチャージショット （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クイックチャージショット （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17584",
+      "attack": "16697",
+      "speed": "471.73"
+    }
+  },
+  "observedAt": 1796211620
+}
