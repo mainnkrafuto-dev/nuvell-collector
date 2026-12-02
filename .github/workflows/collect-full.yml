@@ -1,0 +1,80 @@
+name: Collect full character data
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Operation
+        type: choice
+        options: [validate, start, stop, resume]
+        default: validate
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: catalog-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: mainnkrafuto-dev/nuvell
+          ref: e4f6ed68ad74457556293a49074f07a369ff2ebd
+          path: fixtures
+          sparse-checkout: catalog/branches
+          persist-credentials: false
+      - run: |
+          mkdir -p catalog/branches
+          cp fixtures/catalog/branches/8680.html catalog/branches/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - name: Validate
+        run: |
+          python -m compileall -q scripts/full_parser.py scripts/full_storage.py scripts/full_network.py scripts/collect_full.py
+          python -m unittest discover -s scripts -p 'test_full*.py'
+      - name: Configure
+        env:
+          MODE: ${{ inputs.mode || 'scheduled' }}
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          PYTHONPATH=scripts python - <<'PY'
+          import os
+          from full_storage import Storage
+          s=Storage('catalog/full')
+          state=s.state()
+          mode=os.environ['MODE']
+          if mode in ('start','resume','stop'):
+              state['enabled']=mode!='stop'
+              if mode=='stop':
+                  import time
+                  state.update(status='stopped', endReason='manual stop', endedAt=time.time())
+              s.save_state(state)
+          PY
+      - name: Collect or validate
+        env:
+          MODE: ${{ inputs.mode || 'scheduled' }}
+        run: |
+          if [ "$MODE" = validate ]; then
+            python scripts/collect_full.py --offline
+          elif [ "$MODE" = stop ]; then
+            git add catalog/full
+            git diff --cached --quiet || (git commit -m 'Stop full collection' && git push)
+          else
+            python -u scripts/collect_full.py
+          fi
+      - name: Preserve results on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: full-catalog-recovery
+          path: catalog/full/
+          retention-days: 7
