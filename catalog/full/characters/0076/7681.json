@@ -1,0 +1,151 @@
+{
+  "dexNo": 7681,
+  "heading": "進化：花壇を守りしモン学の園芸係 多良城くるる",
+  "formation": "進化",
+  "name": "花壇を守りしモン学の園芸係 多良城くるる",
+  "element": "光",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7680/#f7681",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7681.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "私立モンスト学院4"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,696",
+          "28,382",
+          "208.87"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "9,700",
+          "73.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 魔法陣ブースト アンチ転送壁 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "パワーがアップ＆ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ランページウォールボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19696",
+      "attack": "28382",
+      "speed": "208.87"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "9700",
+      "speed": "73.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 魔法陣ブースト アンチ転送壁 SSターン短縮",
+        "abilities": [
+          "アンチワープ",
+          "魔法陣ブースト",
+          "アンチ転送壁",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "パワーがアップ＆ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ランページウォールボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ランページウォールボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23596",
+      "attack": "38082",
+      "speed": "282.82"
+    }
+  },
+  "observedAt": 1796255119
+}
