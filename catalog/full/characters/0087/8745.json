@@ -1,0 +1,154 @@
+{
+  "dexNo": 8745,
+  "heading": "進化：金太＆グレートキンタ菩薩ゼータバージョン",
+  "formation": "進化",
+  "name": "金太＆グレートキンタ菩薩ゼータバージョン",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/8744/#f8745",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8745.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ダンダダンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,743",
+          "14,359",
+          "338.97"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,400",
+          "34"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ アンチ減速床 魔封じM 機鉱封じM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック 攻撃力チャージ"
+        ],
+        [
+          "ストライクショット",
+          "グレートキンタに乗って、スピードとパワーがアップ 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強グリッターボール （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14743",
+      "attack": "14359",
+      "speed": "338.97"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1400",
+      "speed": "34"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ アンチ減速床 魔封じM 機鉱封じM",
+        "abilities": [
+          "超アンチワープ",
+          "アンチ減速床",
+          "魔封じM",
+          "機鉱封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック 攻撃力チャージ",
+        "abilities": [
+          "アンチブロック",
+          "攻撃力チャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "グレートキンタに乗って、スピードとパワーがアップ 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強グリッターボール （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強グリッターボール （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17203",
+      "attack": "15759",
+      "speed": "372.97"
+    }
+  },
+  "observedAt": 1796204559
+}
