@@ -1,0 +1,152 @@
+{
+  "dexNo": 8597,
+  "heading": "進化：アラガ＆ラゴウチ＆軍警ザク",
+  "formation": "進化",
+  "name": "アラガ＆ラゴウチ＆軍警ザク",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/8597/#f8597",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8597.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムジークアクスコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,163",
+          "11,630",
+          "247.23"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,950",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 機鉱封じM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆最初にふれた壁に一定期間、加速壁を張る 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "ユナイトブリッツ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12163",
+      "attack": "11630",
+      "speed": "247.23"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3950",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 機鉱封じM",
+        "abilities": [
+          "アンチ重力バリア",
+          "機鉱封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ アンチ減速壁",
+        "abilities": [
+          "アンチワープ",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆最初にふれた壁に一定期間、加速壁を張る 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ユナイトブリッツ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ユナイトブリッツ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14623",
+      "attack": "15580",
+      "speed": "333.93"
+    }
+  },
+  "observedAt": 1796211110
+}
