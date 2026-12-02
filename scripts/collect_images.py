@@ -5,6 +5,7 @@ import os
 import tempfile
 import shutil
 import subprocess
+from git_checkpoint import checkpoint as git_checkpoint
 import time
 from pathlib import Path
 from PIL import Image
@@ -68,20 +69,10 @@ def main():
     state['enabled'] = True
     STATE.save_state(state)
     def checkpoint():
-        subprocess.run(['git', 'add', 'catalog/image-state'], check=True)
+        paths = ['catalog/image-state']
         if IMAGES.exists():
-            subprocess.run(['git', 'add', str(IMAGES)], check=True)
-        if subprocess.run(['git', 'diff', '--cached', '--quiet']).returncode == 1:
-            subprocess.run(['git', 'commit', '-m', 'Checkpoint image collection'], check=True)
-        for attempt in range(3):
-            if subprocess.run(['git', 'push', 'origin', 'HEAD:main']).returncode == 0:
-                return
-            subprocess.run(['git', 'fetch', 'origin', 'main'], check=True)
-            if subprocess.run(['git', 'rebase', 'origin/main']).returncode != 0:
-                subprocess.run(['git', 'rebase', '--abort'], check=False)
-                raise RuntimeError('Image checkpoint conflict')
-            time.sleep(2 ** attempt)
-        raise RuntimeError('Image checkpoint push failed')
+            paths.append(str(IMAGES))
+        git_checkpoint(paths, 'Checkpoint image collection')
     net = Network(STATE, checkpoint, time.time() + 350*60, base_interval=max(10, state.get('imageInterval', 10)), jitter=0)
     try:
         pending = [r for r in plan['records'] if r['status'] == 'candidate']
