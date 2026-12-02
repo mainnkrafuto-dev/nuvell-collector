@@ -1,0 +1,165 @@
+{
+  "dexNo": 7782,
+  "heading": "進化：拝金主義の辣腕花嫁 ダルーズ",
+  "formation": "進化",
+  "name": "拝金主義の辣腕花嫁 ダルーズ",
+  "element": "火",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7781/#f7782",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7782.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストブライダル4"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,369",
+          "17,470",
+          "349.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,975",
+          "123.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 状態異常底力"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶ソリッドバレット （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19369",
+      "attack": "17470",
+      "speed": "349.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5975",
+      "speed": "123.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチワープ",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 状態異常底力",
+        "abilities": [
+          "アンチ減速壁",
+          "状態異常底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶ソリッドバレット （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶ソリッドバレット （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23269",
+      "attack": "23445",
+      "speed": "472.52"
+    }
+  },
+  "observedAt": 1796251016
+}
