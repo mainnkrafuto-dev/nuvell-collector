@@ -1,0 +1,138 @@
+{
+  "dexNo": 7711,
+  "heading": "進化：CCG上等捜査官 真戸呉緒",
+  "formation": "進化",
+  "name": "CCG上等捜査官 真戸呉緒",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7710/#f7711",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7711.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "東京喰種コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,777",
+          "14,237",
+          "252.5"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,850",
+          "89.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ減速壁 アンチ転送壁 弱点キラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵をクインケ「フエグチ壱」で攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強スナイプマシンガン （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11777",
+      "attack": "14237",
+      "speed": "252.5"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4850",
+      "speed": "89.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ減速壁 アンチ転送壁 弱点キラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ減速壁",
+          "アンチ転送壁",
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵をクインケ「フエグチ壱」で攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強スナイプマシンガン （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強スナイプマシンガン （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14237",
+      "attack": "19087",
+      "speed": "341.75"
+    }
+  },
+  "observedAt": 1796254062
+}
