@@ -1,0 +1,165 @@
+{
+  "dexNo": 7750,
+  "heading": "進化：歌烈なる美の使徒 藤原定家",
+  "formation": "進化",
+  "name": "歌烈なる美の使徒 藤原定家",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7749/#f7750",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7750.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,200",
+          "17,961",
+          "297.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,175",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ減速壁"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーが一定期間アップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "鋭角3方向追従型貫通弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20200",
+      "attack": "17961",
+      "speed": "297.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6175",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ減速壁",
+        "abilities": [
+          "アンチワープ",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アンチ転送壁",
+        "abilities": [
+          "アンチブロック",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーが一定期間アップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "鋭角3方向追従型貫通弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "鋭角3方向追従型貫通弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24100",
+      "attack": "24136",
+      "speed": "402.87"
+    }
+  },
+  "observedAt": 1796252473
+}
