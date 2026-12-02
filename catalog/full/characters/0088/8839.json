@@ -1,0 +1,148 @@
+{
+  "dexNo": 8839,
+  "heading": "獣神化前：遊戯＆闇遊戯＆バスター・ブレイダー",
+  "formation": "獣神化前",
+  "name": "遊戯＆闇遊戯＆バスター・ブレイダー",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8839/#f8839",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8839.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "遊戯王コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,889",
+          "24,004",
+          "394.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,325",
+          "39.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "オートジャベリンバースト （光）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16889",
+      "attack": "24004",
+      "speed": "394.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2325",
+      "speed": "39.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "オートジャベリンバースト （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "オートジャベリンバースト （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20789",
+      "attack": "26329",
+      "speed": "434.75"
+    }
+  },
+  "observedAt": 1796200158
+}
