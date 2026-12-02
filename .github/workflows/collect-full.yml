@@ -73,6 +73,10 @@ jobs:
           else
             python -u scripts/collect_full.py
           fi
+      - name: Generate recovery integrity manifests
+        if: failure() || cancelled()
+        run: |
+          if test -d catalog/full; then python scripts/recovery_manifest.py catalog/full; fi
       - name: Preserve results on failure
         if: failure() || cancelled()
         uses: actions/upload-artifact@v4
