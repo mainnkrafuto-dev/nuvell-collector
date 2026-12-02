@@ -1,0 +1,166 @@
+{
+  "dexNo": 7733,
+  "heading": "進化：使命を貫く創造神 スプンタ・マンユ",
+  "formation": "進化",
+  "name": "使命を貫く創造神 スプンタ・マンユ",
+  "element": "光",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7732/#f7733",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7733.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "善壊のゾロアスター戦記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,074",
+          "17,529",
+          "353"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,975",
+          "125.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ減速壁 SSターンアクセル"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック レフトポジションキラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた味方のスピードを一定期間アップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強クロス炸裂弾 （光）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19074",
+      "attack": "17529",
+      "speed": "353"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5975",
+      "speed": "125.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ減速壁 SSターンアクセル",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速壁",
+          "SSターンアクセル"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック レフトポジションキラーM",
+        "abilities": [
+          "アンチブロック",
+          "レフトポジションキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた味方のスピードを一定期間アップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強クロス炸裂弾 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強クロス炸裂弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22974",
+      "attack": "23504",
+      "speed": "478.8"
+    }
+  },
+  "observedAt": 1796253071
+}
