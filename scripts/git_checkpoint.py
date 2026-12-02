@@ -23,11 +23,12 @@ def checkpoint(paths, message):
         if attempt == 2:
             break
         run(['fetch','origin','main'])
+        if os.environ.get('GITHUB_ACTIONS') == 'true':
+            changed = subprocess.check_output(['git','diff','--name-only','HEAD','origin/main','--','scripts','.github/workflows'],text=True,timeout=120).strip()
+            if changed:
+                raise RuntimeError('Collector code changed during checkpoint; restart required')
         if run(['rebase','origin/main'],False).returncode != 0:
             run(['rebase','--abort'],False)
             raise RuntimeError('Checkpoint conflict; recovery artifact required')
-        if os.environ.get('GITHUB_ACTIONS') == 'true':
-            # A running Python process cannot reload a rebased implementation.
-            raise RuntimeError('Remote changed during checkpoint; restart required')
         time.sleep(2**attempt)
     raise RuntimeError('Checkpoint push failed; recovery artifact required')
