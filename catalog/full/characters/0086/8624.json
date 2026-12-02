@@ -1,0 +1,167 @@
+{
+  "dexNo": 8624,
+  "heading": "進化：宵に涼みし者 ボンデラックス",
+  "formation": "進化",
+  "name": "宵に涼みし者 ボンデラックス",
+  "element": "光",
+  "race": "幻妖",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8623/#f8624",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8624.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンスト夏休み2025"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,517",
+          "17,501",
+          "358.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,975",
+          "127.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーL 闇属性耐性 SSターン短縮 攻撃力チャージ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック 超アンチ減速壁（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一定期間、友情ビットを展開 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ウォールボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17517",
+      "attack": "17501",
+      "speed": "358.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5975",
+      "speed": "127.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーL 闇属性耐性 SSターン短縮 攻撃力チャージ",
+        "abilities": [
+          "マインスイーパーL",
+          "闇属性耐性",
+          "SSターン短縮",
+          "攻撃力チャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック 超アンチ減速壁（ラック）",
+        "abilities": [
+          "アンチブロック",
+          "超アンチ減速壁（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一定期間、友情ビットを展開 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ウォールボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ウォールボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21417",
+      "attack": "23476",
+      "speed": "485.77"
+    }
+  },
+  "observedAt": 1796209583
+}
