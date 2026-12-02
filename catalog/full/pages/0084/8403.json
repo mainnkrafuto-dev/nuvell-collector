@@ -1,0 +1,12 @@
+{
+  "url": "https://game.technophere.com/monst/char/8403/",
+  "expected": [
+    8403
+  ],
+  "observed": [
+    8403
+  ],
+  "missing": [],
+  "errors": [],
+  "complete": true
+}
