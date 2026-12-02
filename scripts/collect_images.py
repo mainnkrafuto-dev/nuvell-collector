@@ -87,16 +87,18 @@ def main():
             net.state['consecutive429'] = 0
             STATE.save_state(net.state)
             checkpoint()
-        net.state.update(status='review' if plan['counts'].get('review_url') else 'complete', enabled=False)
+        final = inventory(ROOT, [IMAGES, *args.existing])
+        unresolved = final['counts'].get('review_url',0) + final['counts'].get('candidate',0)
+        net.state.update(status='review' if unresolved else 'complete', enabled=False, manualReview=bool(unresolved))
     except StopCollection as exc:
-        if net.state.get('status') == 'running':
+        if str(exc) == 'time budget exhausted' or net.state.get('status') == 'running':
             net.state.update(status='waiting' if str(exc)=='time budget exhausted' else 'stopped', endReason=str(exc))
         if str(exc) == 'HTTP 429':
             net.state['imageInterval'] = min(300, max(10, net.base_interval) * 2)
             net.state['consecutive429'] = net.state.get('consecutive429', 0) + 1
             if net.state['consecutive429'] >= 3:
                 net.state.update(manualReview=True, status='review')
-        elif str(exc) not in ('time budget exhausted', 'server error', 'ConnectionError', 'Timeout', 'ReadTimeout', 'ConnectTimeout'):
+        elif str(exc) not in ('time budget exhausted', 'server error', 'ConnectionError', 'Timeout', 'ReadTimeout', 'ConnectTimeout', 'ChunkedEncodingError', 'robots unavailable'):
             net.state['manualReview'] = True
         print(str(exc), flush=True)
     except Exception as exc:
