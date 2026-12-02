@@ -1,0 +1,167 @@
+{
+  "dexNo": 8129,
+  "heading": "進化：歴史の陰を蠢く化物 皮下真",
+  "formation": "進化",
+  "name": "歴史の陰を蠢く化物 皮下真",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8129/#f8129",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8129.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "夜桜さんちの大作戦コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "24,496",
+          "19,128",
+          "265"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,550",
+          "94.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール リジェネM（ラック） パワーオーラ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "HPを全回復し、仲間の細胞と共に駆け回る 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強パワードライブ （木）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "24496",
+      "attack": "19128",
+      "speed": "265"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6550",
+      "speed": "94.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール リジェネM（ラック） パワーオーラ",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "リジェネM（ラック）",
+          "パワーオーラ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アンチ転送壁",
+        "abilities": [
+          "アンチブロック",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "HPを全回復し、仲間の細胞と共に駆け回る 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強パワードライブ （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強パワードライブ （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "28396",
+      "attack": "25678",
+      "speed": "359.35"
+    }
+  },
+  "observedAt": 1796234100
+}
