@@ -1,0 +1,167 @@
+{
+  "dexNo": 8450,
+  "heading": "進化：蹴撃の貴公子 京極真",
+  "formation": "進化",
+  "name": "蹴撃の貴公子 京極真",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8450/#f8450",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8450.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "コナンコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,528",
+          "19,915",
+          "236.07"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,800",
+          "83.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチ転送壁 アンチ減速床"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ダッシュM SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に敵を正拳突きで攻撃 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "コーナーボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20528",
+      "attack": "19915",
+      "speed": "236.07"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6800",
+      "speed": "83.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチ転送壁 アンチ減速床",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチ転送壁",
+          "アンチ減速床"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ダッシュM SSターン短縮",
+        "abilities": [
+          "アンチブロック",
+          "ダッシュM",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に敵を正拳突きで攻撃 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コーナーボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コーナーボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24428",
+      "attack": "26715",
+      "speed": "319.37"
+    }
+  },
+  "observedAt": 1796216769
+}
