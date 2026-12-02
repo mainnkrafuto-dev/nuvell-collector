@@ -2,7 +2,7 @@
   "enabled": false,
   "notBefore": 1796141308.5673041,
   "failures": 0,
-  "nextRequestAt": 1796181978.2663367,
+  "nextRequestAt": 1796182076.2665725,
   "lastError": null,
   "retryAfter": null,
   "stoppedAt": null,
@@ -12,5 +12,12 @@
   "startedAt": 1796177796.4108644,
   "heartbeatAt": 1796181868.9060006,
   "endReason": "migration; collection disabled",
-  "endedAt": null
+  "endedAt": null,
+  "lastRun": {
+    "status": "error",
+    "endReason": "CalledProcessError",
+    "endedAt": 1796181978.8001664,
+    "elapsed": 4182.389311790466,
+    "requestCount": 44
+  }
 }
