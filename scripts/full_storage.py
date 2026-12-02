@@ -2,6 +2,7 @@
 import json
 import os
 import tempfile
+import shutil
 from pathlib import Path
 
 MAX_BYTES = 64000
@@ -16,6 +17,8 @@ def write(path, value):
     if len(data) > MAX_BYTES:
         raise ValueError(f'shard exceeds limit: {path}: {len(data)}')
     path.parent.mkdir(parents=True, exist_ok=True)
+    if shutil.disk_usage(path.parent).free < max(64*1024*1024, len(data)*4):
+        raise OSError('Insufficient disk space for safe checkpoint')
     fd, tmp = tempfile.mkstemp(dir=path.parent, prefix='.tmp-')
     try:
         with os.fdopen(fd, 'wb') as f:
@@ -23,6 +26,12 @@ def write(path, value):
             f.flush()
             os.fsync(f.fileno())
         os.replace(tmp, path)
+        if os.name == 'posix':
+            dirfd = os.open(path.parent, os.O_RDONLY)
+            try:
+                os.fsync(dirfd)
+            finally:
+                os.close(dirfd)
     finally:
         if os.path.exists(tmp):
             os.unlink(tmp)
