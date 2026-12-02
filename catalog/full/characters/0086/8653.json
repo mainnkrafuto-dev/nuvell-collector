@@ -1,0 +1,165 @@
+{
+  "dexNo": 8653,
+  "heading": "進化：ヴァイオレット 芳澤かすみ",
+  "formation": "進化",
+  "name": "ヴァイオレット 芳澤かすみ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8652/#f8653",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8653.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ペルソナコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,218",
+          "18,554",
+          "265.9"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,325",
+          "94.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM アンチ魔法陣 レフトポジションキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆最初にふれた敵に対してクリティカルの発動確率がアップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ラウンドバースト （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20218",
+      "attack": "18554",
+      "speed": "265.9"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6325",
+      "speed": "94.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM アンチ魔法陣 レフトポジションキラー",
+        "abilities": [
+          "マインスイーパーM",
+          "アンチ魔法陣",
+          "レフトポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁",
+        "abilities": [
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆最初にふれた敵に対してクリティカルの発動確率がアップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ラウンドバースト （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ラウンドバースト （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24118",
+      "attack": "24879",
+      "speed": "360.25"
+    }
+  },
+  "observedAt": 1796207976
+}
