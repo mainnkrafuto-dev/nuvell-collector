@@ -53,6 +53,8 @@ jobs:
           state=s.state()
           mode=os.environ['MODE']
           if mode in ('start','resume','stop'):
+              if mode != 'stop' and state.get('manualReview'):
+                  raise SystemExit('Manual review required before resuming')
               state['enabled']=mode!='stop'
               if mode=='stop':
                   import time
@@ -72,7 +74,7 @@ jobs:
             python -u scripts/collect_full.py
           fi
       - name: Preserve results on failure
-        if: failure()
+        if: failure() || cancelled()
         uses: actions/upload-artifact@v4
         with:
           name: full-catalog-recovery
