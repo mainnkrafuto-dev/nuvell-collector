@@ -1,0 +1,138 @@
+{
+  "dexNo": 7969,
+  "heading": "進化：ラビッツの案内兎 エムル",
+  "formation": "進化",
+  "name": "ラビッツの案内兎 エムル",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7968/#f7969",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7969.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "シャングリラフロンティアコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,549",
+          "16,533",
+          "310.63"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,625",
+          "30.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ魔法陣 超アンチ減速壁 リジェネM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵に出力加算 マジックエッジを放つ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強全敵貫通ロックオン衝撃波3 （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15549",
+      "attack": "16533",
+      "speed": "310.63"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1625",
+      "speed": "30.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ魔法陣 超アンチ減速壁 リジェネM",
+        "abilities": [
+          "アンチワープ",
+          "アンチ魔法陣",
+          "超アンチ減速壁",
+          "リジェネM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵に出力加算 マジックエッジを放つ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強全敵貫通ロックオン衝撃波3 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強全敵貫通ロックオン衝撃波3 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18009",
+      "attack": "18158",
+      "speed": "341.23"
+    }
+  },
+  "observedAt": 1796240178
+}
