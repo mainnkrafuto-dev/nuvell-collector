@@ -1,0 +1,166 @@
+{
+  "dexNo": 8544,
+  "heading": "進化：深海の近衛騎士団長 アーモンナイト",
+  "formation": "進化",
+  "name": "深海の近衛騎士団長 アーモンナイト",
+  "element": "光",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8543/#f8544",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8544.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "モンストウォーズ3"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "22,336",
+          "24,141",
+          "196.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,225",
+          "68.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 弱点キラー シールドモード"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵を回転する連なった属性弾で攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶斬撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "22336",
+      "attack": "24141",
+      "speed": "196.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8225",
+      "speed": "68.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 弱点キラー シールドモード",
+        "abilities": [
+          "アンチ重力バリア",
+          "弱点キラー",
+          "シールドモード"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 アンチ転送壁",
+        "abilities": [
+          "アンチ減速壁",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵を回転する連なった属性弾で攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶斬撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶斬撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "26236",
+      "attack": "32366",
+      "speed": "265.05"
+    }
+  },
+  "observedAt": 1796212682
+}
