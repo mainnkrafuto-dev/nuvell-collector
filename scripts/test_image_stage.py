@@ -1,6 +1,7 @@
 import io
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from PIL import Image
 from full_storage import write
@@ -38,6 +39,15 @@ class ImageStageTests(unittest.TestCase):
             with self.assertRaises(Exception):
                 save_image(b'not an image',p)
             self.assertEqual(p.read_bytes(),buf.getvalue())
+            with patch('collect_images.shutil.disk_usage') as usage:
+                usage.return_value.free = 0
+                with self.assertRaises(OSError):
+                    save_image(buf.getvalue(),p)
+            with patch('collect_images.os.replace', side_effect=OSError('simulated failure')):
+                with self.assertRaises(OSError):
+                    save_image(buf.getvalue(),p)
+            self.assertEqual(p.read_bytes(),buf.getvalue())
+            self.assertEqual(list(images.iterdir()),[p])
             p.write_bytes(buf.getvalue()[:-1])
             self.assertEqual(inventory(root,[images])['counts'],{'candidate':1})
 
