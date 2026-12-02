@@ -65,7 +65,10 @@ class Network:
         except requests.RequestException as exc:
             self.stop(type(exc).__name__,3600)
         if response.status_code == 429:
-            self.stop('HTTP 429',retry_delay(response.headers.get('Retry-After')),response.headers.get('Retry-After'))
+            self.state['rateLimitStreak'] = self.state.get('rateLimitStreak',0)+1
+            if self.state['rateLimitStreak'] >= 3:
+                self.state.update(enabled=False, manualReview=True)
+            self.stop('HTTP 429',retry_delay(response.headers.get('Retry-After'), minimum=min(86400,3600*2**min(5,self.state['rateLimitStreak']-1))),response.headers.get('Retry-After'))
         if response.status_code in (401,403):
             self.state['enabled'] = False
             self.stop('access denied; manual review required',86400)
@@ -74,6 +77,8 @@ class Network:
         if 300 <= response.status_code < 400:
             self.state['enabled'] = False
             self.stop('unexpected redirect; manual review required',86400)
+        if response.status_code == 200 and url != BASE+'/robots.txt':
+            self.state['rateLimitStreak'] = 0
         return response
 
     def load_policy(self):
