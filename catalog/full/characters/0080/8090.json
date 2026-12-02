@@ -1,0 +1,166 @@
+{
+  "dexNo": 8090,
+  "heading": "進化：炸裂せし発破紳士 ダンディマット",
+  "formation": "進化",
+  "name": "炸裂せし発破紳士 ダンディマット",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8089/#f8090",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8090.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "花撃ツ西ノ荒野譚"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,658",
+          "17,878",
+          "279.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,100",
+          "99.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ魔法陣 ドラゴンキラーM 獣キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆アンチブロックになり、壁に触れるとアンチブロックを無効化 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強バウンドボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19658",
+      "attack": "17878",
+      "speed": "279.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6100",
+      "speed": "99.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ魔法陣 ドラゴンキラーM 獣キラーM",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ魔法陣",
+          "ドラゴンキラーM",
+          "獣キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆アンチブロックになり、壁に触れるとアンチブロックを無効化 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強バウンドボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強バウンドボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23558",
+      "attack": "23978",
+      "speed": "378.82"
+    }
+  },
+  "observedAt": 1796235836
+}
