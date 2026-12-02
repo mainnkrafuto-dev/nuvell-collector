@@ -1,0 +1,165 @@
+{
+  "dexNo": 8118,
+  "heading": "進化：タンポポ幹部｢虹花｣ アオヌマ",
+  "formation": "進化",
+  "name": "タンポポ幹部｢虹花｣ アオヌマ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8117/#f8118",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8118.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "夜桜さんちの大作戦コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,466",
+          "18,353",
+          "280.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,250",
+          "99.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ減速壁 友情ブーストM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にふれた敵を冷却ガスで攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "剛氷塊 （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19466",
+      "attack": "18353",
+      "speed": "280.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6250",
+      "speed": "99.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ減速壁 友情ブーストM",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速壁",
+          "友情ブーストM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にふれた敵を冷却ガスで攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "剛氷塊 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "剛氷塊 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23366",
+      "attack": "24603",
+      "speed": "380.18"
+    }
+  },
+  "observedAt": 1796234647
+}
