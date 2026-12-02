@@ -9,12 +9,22 @@ permissions:
 jobs:
   inventory:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: mainnkrafuto-dev/nuvell
+          ref: e4f6ed68ad74457556293a49074f07a369ff2ebd
+          path: existing-images
+          sparse-checkout: |
+            catalog/icons
+            catalog/branches
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/plan_images.py
+      - run: python scripts/plan_images.py --existing existing-images/catalog/icons existing-images/catalog/branches catalog/images
       - uses: actions/upload-artifact@v4
         with:
           name: image-plan
