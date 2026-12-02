@@ -1,0 +1,166 @@
+{
+  "dexNo": 8699,
+  "heading": "進化：何でも知ってるお姉さん 臥煙伊豆湖",
+  "formation": "進化",
+  "name": "何でも知ってるお姉さん 臥煙伊豆湖",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8698/#f8699",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8699.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "物語シリーズコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,589",
+          "17,350",
+          "307.9"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,925",
+          "109.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ減速床"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ライトポジションキラーM SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "臥煙家の力で味方のみを動かし敵へ撃ちこむ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "ユナイトブリッツ （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18589",
+      "attack": "17350",
+      "speed": "307.9"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5925",
+      "speed": "109.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ減速床",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速床"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ライトポジションキラーM SSターン短縮",
+        "abilities": [
+          "アンチブロック",
+          "ライトポジションキラーM",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "臥煙家の力で味方のみを動かし敵へ撃ちこむ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ユナイトブリッツ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ユナイトブリッツ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22489",
+      "attack": "23275",
+      "speed": "417.55"
+    }
+  },
+  "observedAt": 1796206020
+}
