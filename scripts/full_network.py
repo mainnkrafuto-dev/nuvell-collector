@@ -59,6 +59,8 @@ class Network:
         self.state['nextRequestAt'] = time.time()+self.interval+random.uniform(0,self.jitter)
         self.storage.save_state(self.state)
         self.checkpoint()
+        if time.time()+60 >= self.deadline:
+            raise StopCollection('time budget exhausted')
         self.count += 1
         try:
             response = self.session.get(url, timeout=(10,30), allow_redirects=False, stream=True)
@@ -72,12 +74,12 @@ class Network:
                 self.state.update(enabled=False, manualReview=True)
             self.stop('HTTP 429',retry_delay(response.headers.get('Retry-After'), minimum=min(86400,3600*2**min(5,self.state['rateLimitStreak']-1))),response.headers.get('Retry-After'))
         if response.status_code in (401,403):
-            self.state['enabled'] = False
+            self.state.update(enabled=False, manualReview=True)
             self.stop('access denied; manual review required',86400)
         if response.status_code >= 500:
             self.stop('server error',retry_delay(response.headers.get('Retry-After')))
         if 300 <= response.status_code < 400:
-            self.state['enabled'] = False
+            self.state.update(enabled=False, manualReview=True)
             self.stop('unexpected redirect; manual review required',86400)
         if response.status_code == 200:
             limit = 2_000_000 if '/icon/' in parts.path else 8_000_000
@@ -94,6 +96,8 @@ class Network:
                 self.stop(type(exc).__name__,3600)
             finally:
                 response.close()
+        self.state['nextRequestAt'] = max(self.state.get('nextRequestAt',0), time.time()+self.interval+random.uniform(0,self.jitter))
+        self.storage.save_state(self.state)
         if response.status_code == 200 and url != BASE+'/robots.txt':
             self.state['rateLimitStreak'] = 0
         return response
