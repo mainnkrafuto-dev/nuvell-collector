@@ -1,0 +1,138 @@
+{
+  "dexNo": 7811,
+  "heading": "進化：蜘蛛の怪獣 トリコネフィラ",
+  "formation": "進化",
+  "name": "蜘蛛の怪獣 トリコネフィラ",
+  "element": "光",
+  "race": "怪獣",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7810/#f7811",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7811.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "怪獣8号コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,972",
+          "13,497",
+          "276.13"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,600",
+          "96.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチブロック アンチ魔法陣 弱点キラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵を噛みつき攻撃 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶バラージショットガン （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13972",
+      "attack": "13497",
+      "speed": "276.13"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4600",
+      "speed": "96.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチブロック アンチ魔法陣 弱点キラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチブロック",
+          "アンチ魔法陣",
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵を噛みつき攻撃 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶バラージショットガン （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶バラージショットガン （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16432",
+      "attack": "18097",
+      "speed": "373.03"
+    }
+  },
+  "observedAt": 1796249843
+}
