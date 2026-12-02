@@ -91,7 +91,7 @@ def main():
         missing = []
         for n in target:
             record = read(STORE.character_path(n))
-            if not record or record.get('issues'):
+            if not record or record.get('dexNo') != n or not record.get('stats') or record.get('issues'):
                 missing.append(n)
         for bucket in sorted({n//100 for n in target}):
             write(STORE.root/'audit'/f'{bucket:04d}.json',{'missing':[n for n in missing if n//100==bucket],
@@ -104,7 +104,7 @@ def main():
     if not state.get('enabled') or time.time()<state.get('notBefore',0):
         return
     net = Network(STORE,checkpoint,time.time()+350*60)
-    net.state.update(status='running', startedAt=time.time(), heartbeatAt=time.time(), requestCount=0, elapsed=0, lastError=None, endReason=None, endedAt=None, stoppedAt=None, retryAfter=None)
+    net.state.update(complete=False, reviewRequired=False, status='running', startedAt=time.time(), heartbeatAt=time.time(), requestCount=0, elapsed=0, lastError=None, endReason=None, endedAt=None, stoppedAt=None, retryAfter=None)
     STORE.save_state(net.state)
     checkpoint()
     try:
@@ -128,8 +128,10 @@ def main():
                 net.stop('systemic parse review required: '+url,0)
         missing = audit()
         net.state['enabled'] = False
-        net.state['complete'] = not missing
-        net.state['reviewRequired'] = bool(missing)
+        summary = read(STORE.root/'audit.json')
+        clean = bool(target) and all(summary[k] == 0 for k in ('missing','invalidSource','pendingPages','reviewPages'))
+        net.state['complete'] = clean
+        net.state['reviewRequired'] = not clean
         STORE.save_state(net.state)
     except StopCollection as exc:
         if net.state.get('status') == 'running':
@@ -138,7 +140,7 @@ def main():
                 net.state['enabled']=False
         print(str(exc),flush=True)
     except Exception as exc:
-        net.state.update(status='error', endReason=type(exc).__name__, endedAt=time.time())
+        net.state.update(enabled=False, status='error', endReason=type(exc).__name__, endedAt=time.time())
         raise
     finally:
         if net.state.get('complete') or net.state.get('reviewRequired') and not net.state.get('enabled') and net.state.get('status')=='running':
