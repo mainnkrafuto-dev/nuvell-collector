@@ -1,0 +1,151 @@
+{
+  "dexNo": 8404,
+  "heading": "進化：衛生小隊 リリエル＆ミリエラ/リリサ＆美花莉",
+  "formation": "進化",
+  "name": "衛生小隊 リリエル＆ミリエラ/リリサ＆美花莉",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8404/#f8404",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8404.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "2.5次元の誘惑コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,827",
+          "21,379",
+          "256.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,300",
+          "90.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ転送壁 アンチ減速床 状態異常回復"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方のHPを回復する 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "回復拡大爆破弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20827",
+      "attack": "21379",
+      "speed": "256.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7300",
+      "speed": "90.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ転送壁 アンチ減速床 状態異常回復",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ転送壁",
+          "アンチ減速床",
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方のHPを回復する 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "回復拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "回復拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24727",
+      "attack": "28679",
+      "speed": "347.65"
+    }
+  },
+  "observedAt": 1796218833
+}
