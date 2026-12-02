@@ -1,0 +1,153 @@
+{
+  "dexNo": 8345,
+  "heading": "進化：黒の騎士団 藤堂鏡志朗",
+  "formation": "進化",
+  "name": "黒の騎士団 藤堂鏡志朗",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/8344/#f8345",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8345.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "コードギアスコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,757",
+          "15,068",
+          "328.87"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,475",
+          "32.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア 超アンチダメージウォール ダウンポジションキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ ウォールブースト"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を陰の太刀で攻撃 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "攻撃ダウンボムスロー （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14757",
+      "attack": "15068",
+      "speed": "328.87"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1475",
+      "speed": "32.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア 超アンチダメージウォール ダウンポジションキラー",
+        "abilities": [
+          "超アンチ重力バリア",
+          "超アンチダメージウォール",
+          "ダウンポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ ウォールブースト",
+        "abilities": [
+          "アンチワープ",
+          "ウォールブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を陰の太刀で攻撃 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "攻撃ダウンボムスロー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "攻撃ダウンボムスロー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17217",
+      "attack": "16543",
+      "speed": "361.17"
+    }
+  },
+  "observedAt": 1796226048
+}
