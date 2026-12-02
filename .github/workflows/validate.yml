@@ -20,8 +20,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests beautifulsoup4
+      - run: pip install requests beautifulsoup4 pillow
       - run: python -m compileall -q scripts
-      - run: python -m unittest discover -s scripts -p 'test_full*.py'
+      - run: python -m unittest discover -s scripts -p 'test_*.py' -v
       - run: python scripts/collect_full.py --offline
       - run: cat catalog/full/audit.json
+      - run: python scripts/plan_images.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: offline-validation-audit
+          path: |
+            catalog/full/audit.json
+            image-plan.json
+          retention-days: 7
