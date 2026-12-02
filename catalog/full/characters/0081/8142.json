@@ -1,0 +1,156 @@
+{
+  "dexNo": 8142,
+  "heading": "神化：聖夜のロマンチックガール 赤馬乃もみ",
+  "formation": "神化",
+  "name": "聖夜のロマンチックガール 赤馬乃もみ",
+  "element": "火",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8140/#f8142",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8142.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストクリスマス2024"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,144",
+          "17,631",
+          "343.07"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,025",
+          "121.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチブロック アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆最初にふれた敵に、ふれると友情コンボが発動する分身をセットする 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強リバースダンクレーザーEL （火） 副友情 全敵超強落雷 （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19144",
+      "attack": "17631",
+      "speed": "343.07"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6025",
+      "speed": "121.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチブロック アンチ魔法陣",
+        "abilities": [
+          "アンチブロック",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆最初にふれた敵に、ふれると友情コンボが発動する分身をセットする 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強リバースダンクレーザーEL （火） 副友情 全敵超強落雷 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強リバースダンクレーザーEL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 全敵超強落雷 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23344",
+      "attack": "23656",
+      "speed": "464.62"
+    }
+  },
+  "observedAt": 1796233659
+}
