@@ -1,0 +1,165 @@
+{
+  "dexNo": 8821,
+  "heading": "進化：欲深き風水師 ユエ・ビン",
+  "formation": "進化",
+  "name": "欲深き風水師 ユエ・ビン",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8820/#f8821",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8821.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "ブレイブガールズ2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,805",
+          "17,536",
+          "334.57"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,000",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM ダウンポジションキラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆シールドンとビットンに大ダメージ 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "剛毒メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19805",
+      "attack": "17536",
+      "speed": "334.57"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6000",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM ダウンポジションキラーM",
+        "abilities": [
+          "マインスイーパーM",
+          "ダウンポジションキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ アンチ減速壁",
+        "abilities": [
+          "アンチワープ",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆シールドンとビットンに大ダメージ 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "剛毒メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "剛毒メテオ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23705",
+      "attack": "23536",
+      "speed": "453.57"
+    }
+  },
+  "observedAt": 1796200888
+}
