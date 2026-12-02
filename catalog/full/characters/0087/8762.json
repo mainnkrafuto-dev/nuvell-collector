@@ -1,0 +1,165 @@
+{
+  "dexNo": 8762,
+  "heading": "進化：謎の巨大透明怪獣",
+  "formation": "進化",
+  "name": "謎の巨大透明怪獣",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8762/#f8762",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8762.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "報酬（期間限定）"
+    ],
+    "登場": [
+      "ダンダダンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,505",
+          "18,316",
+          "259.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,250",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ減速床 カウンターキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆一定期間、無敵状態になる 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19505",
+      "attack": "18316",
+      "speed": "259.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6250",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ減速床 カウンターキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速床",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆一定期間、無敵状態になる 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23405",
+      "attack": "24566",
+      "speed": "351.47"
+    }
+  },
+  "observedAt": 1796203446
+}
