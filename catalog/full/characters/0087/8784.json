@@ -1,0 +1,163 @@
+{
+  "dexNo": 8784,
+  "heading": "進化：モンストアニメを楽しむ二人 ヤクモ＆オラゴン",
+  "formation": "進化",
+  "name": "モンストアニメを楽しむ二人 ヤクモ＆オラゴン",
+  "element": "火",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8784/#f8784",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8784.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特典入手（期間限定）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,173",
+          "17,468",
+          "342.57"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,975",
+          "120.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ魔法陣 アンチ減速床"
+        ],
+        [
+          "ゲージショット",
+          "弱点キラー（ラック） SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "モンストアニメの興奮を届けて味方を率いて敵へ撃ちこむ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ハイプラズマ （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19173",
+      "attack": "17468",
+      "speed": "342.57"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5975",
+      "speed": "120.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ魔法陣 アンチ減速床",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ魔法陣",
+          "アンチ減速床"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "弱点キラー（ラック） SSターン短縮",
+        "abilities": [
+          "弱点キラー（ラック）",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "モンストアニメの興奮を届けて味方を率いて敵へ撃ちこむ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ハイプラズマ （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ハイプラズマ （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23073",
+      "attack": "23443",
+      "speed": "463.27"
+    }
+  },
+  "observedAt": 1796202516
+}
