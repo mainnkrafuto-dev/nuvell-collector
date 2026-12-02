@@ -1,0 +1,166 @@
+{
+  "dexNo": 8750,
+  "heading": "進化：大蛇伝説の正体 モンゴリアンデスワーム",
+  "formation": "進化",
+  "name": "大蛇伝説の正体 モンゴリアンデスワーム",
+  "element": "火",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8749/#f8750",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8750.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ダンダダンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,142",
+          "24,757",
+          "198.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,450",
+          "68.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチワープ アンチ減速壁"
+        ],
+        [
+          "ゲージショット",
+          "亜侍封じ 神王封じ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にすべての敵を攻撃し、一定期間、毒状態にする 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発EL （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20142",
+      "attack": "24757",
+      "speed": "198.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8450",
+      "speed": "68.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチワープ アンチ減速壁",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチワープ",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "亜侍封じ 神王封じ",
+        "abilities": [
+          "亜侍封じ",
+          "神王封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にすべての敵を攻撃し、一定期間、毒状態にする 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発EL （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発EL （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24042",
+      "attack": "33207",
+      "speed": "267.35"
+    }
+  },
+  "observedAt": 1796204256
+}
