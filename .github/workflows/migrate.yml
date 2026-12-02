@@ -1,0 +1,47 @@
+name: Import existing catalog (offline)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collector-migration
+  cancel-in-progress: false
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: mainnkrafuto-dev/nuvell
+          ref: e4f6ed68ad74457556293a49074f07a369ff2ebd
+          path: source
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            catalog/full
+            catalog/rebuilt-listing.json
+            catalog/branch-additions.json
+          sparse-checkout-cone-mode: false
+      - name: Import frozen snapshot
+        run: |
+          set -eu
+          test ! -e catalog/full/progress.json
+          mkdir -p catalog scripts
+          cp -a source/catalog/full catalog/
+          cp source/catalog/rebuilt-listing.json source/catalog/branch-additions.json catalog/
+          cp source/scripts/full_*.py source/scripts/collect_full.py source/scripts/test_full*.py scripts/
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('catalog/full/progress.json')
+          s=json.loads(p.read_text())
+          s.update(enabled=False,status='stopped',endReason='migration; collection disabled')
+          p.write_text(json.dumps(s,ensure_ascii=False,indent=2)+'\n')
+          print(Path('catalog/full/audit.json').read_text())
+          PY
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add catalog scripts
+          git commit -m 'Import frozen catalog and collector scripts'
+          git push
