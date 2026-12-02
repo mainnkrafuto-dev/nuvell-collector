@@ -5,7 +5,7 @@ on:
       mode:
         description: Operation
         type: choice
-        options: [validate, start, stop, resume]
+        options: [validate, start, stop, resume, continue]
         default: validate
   schedule:
     - cron: '*/10 * * * *'
@@ -94,7 +94,7 @@ jobs:
               and p.get('endedAt', 0) >= time.time() - 600):
               subprocess.run(['gh', 'workflow', 'run', 'collect-full.yml', '--repo',
                               os.environ['GITHUB_REPOSITORY'], '--ref', 'main',
-                              '-f', 'mode=resume'], check=True)
+                              '-f', 'mode=continue'], check=True)
           PY
       - name: Generate recovery integrity manifests
         if: failure() || cancelled()
