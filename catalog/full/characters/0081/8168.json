@@ -1,0 +1,151 @@
+{
+  "dexNo": 8168,
+  "heading": "進化：暗部「アイテム」 フレンダ=セイヴェルン",
+  "formation": "進化",
+  "name": "暗部「アイテム」 フレンダ=セイヴェルン",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8167/#f8168",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8168.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "とある科学の超電磁砲コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,091",
+          "21,018",
+          "245.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,175",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール マインスイーパー 亜人キラーM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた敵に最大10個まで人形爆弾を設置する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強バウンドボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19091",
+      "attack": "21018",
+      "speed": "245.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7175",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール マインスイーパー 亜人キラーM",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "マインスイーパー",
+          "亜人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた敵に最大10個まで人形爆弾を設置する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強バウンドボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強バウンドボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22991",
+      "attack": "28193",
+      "speed": "332.3"
+    }
+  },
+  "observedAt": 1796232766
+}
