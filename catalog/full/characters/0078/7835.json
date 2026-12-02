@@ -1,0 +1,151 @@
+{
+  "dexNo": 7835,
+  "heading": "進化：電突海獣 カジキラス",
+  "formation": "進化",
+  "name": "電突海獣 カジキラス",
+  "element": "闇",
+  "race": "ユニバース",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7834/#f7835",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7835.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超新星エンタメディア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,417",
+          "25,880",
+          "221.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,900",
+          "78.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ マインスイーパーM アンチブロック 友情コンボ×2"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強長薙ぎ払い （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20417",
+      "attack": "25880",
+      "speed": "221.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8900",
+      "speed": "78.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ マインスイーパーM アンチブロック 友情コンボ×2",
+        "abilities": [
+          "アンチワープ",
+          "マインスイーパーM",
+          "アンチブロック",
+          "友情コンボ×2"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強長薙ぎ払い （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強長薙ぎ払い （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24317",
+      "attack": "34780",
+      "speed": "299.47"
+    }
+  },
+  "observedAt": 1796244911
+}
