@@ -1,0 +1,138 @@
+{
+  "dexNo": 8634,
+  "heading": "進化：スカル 坂本竜司",
+  "formation": "進化",
+  "name": "スカル 坂本竜司",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/8633/#f8634",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8634.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ペルソナコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,766",
+          "16,475",
+          "337.37"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,625",
+          "33.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア 超マインスイーパーM アンチブロック 重力バリアキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵をゴッドハンドで攻撃 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強シャイニングピラー （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15766",
+      "attack": "16475",
+      "speed": "337.37"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1625",
+      "speed": "33.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア 超マインスイーパーM アンチブロック 重力バリアキラー",
+        "abilities": [
+          "超アンチ重力バリア",
+          "超マインスイーパーM",
+          "アンチブロック",
+          "重力バリアキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵をゴッドハンドで攻撃 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強シャイニングピラー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強シャイニングピラー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18226",
+      "attack": "18100",
+      "speed": "370.52"
+    }
+  },
+  "observedAt": 1796209166
+}
