@@ -4,11 +4,21 @@ import json
 from pathlib import Path
 from urllib.parse import urlsplit
 from collections import Counter
+from PIL import Image
 
 def valid_webp(path):
     with path.open('rb') as f:
         header = f.read(12)
-    return len(header) == 12 and header[:4] == b'RIFF' and header[8:] == b'WEBP' and int.from_bytes(header[4:8], 'little') + 8 == path.stat().st_size
+    if not (len(header) == 12 and header[:4] == b'RIFF' and header[8:] == b'WEBP' and int.from_bytes(header[4:8], 'little') + 8 == path.stat().st_size):
+        return False
+    try:
+        with Image.open(path) as im:
+            if im.format != 'WEBP' or not (0 < im.width <= 2048 and 0 < im.height <= 2048):
+                return False
+            im.load()
+        return True
+    except (OSError, ValueError, Image.DecompressionBombError):
+        return False
 
 def inventory(root, folders):
     existing = set()
