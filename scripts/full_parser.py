@@ -48,7 +48,12 @@ def parse(html, url):
                     vals = tr.find_all('td')
                     if len(vals) == 3:
                         try:
-                            nums = [str(Decimal(v.get_text(strip=True).replace(',', ''))) for v in vals]
+                            parsed = [Decimal(v.get_text(strip=True).replace(',', '')) for v in vals]
+                            if any(not v.is_finite() or v < 0 or v > 100000000 for v in parsed):
+                                raise InvalidOperation('out of range')
+                            if label in record['stats']:
+                                record['issues'].append('duplicate stat: '+label)
+                            nums = [str(v) for v in parsed]
                             record['stats'][label] = dict(zip(('hp','attack','speed'), nums))
                         except InvalidOperation:
                             record['issues'].append('invalid stat: '+label)
@@ -59,6 +64,8 @@ def parse(html, url):
                              'lines': [{'text': x.get_text(' ', strip=True), 'annotations': [y.get_text(strip=True) for y in x.select('small')]} for x in td.select('.msl-line')]}
                     record['abilityRows'].setdefault(label, []).append(entry)
             record['tables'].append({'classes': table.get('class', []), 'rows': raw})
+        if not record['name'].strip() or not record['race'].strip() or not record['formation']:
+            record['issues'].append('missing identity field')
         required = ('Lv120','タス最大値') if formation == '真獣神化' else ('Lv極',) if formation in ('進化前','真獣神化前') else ('Lv極','タス最大値')
         for label in required:
             if label not in record['stats']:
