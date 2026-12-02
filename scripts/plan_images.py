@@ -1,27 +1,42 @@
-"""Read-only image inventory. No network requests or catalog changes."""
+"""Offline image inventory. No network requests or catalog changes."""
+import argparse
 import json
 from pathlib import Path
 from urllib.parse import urlsplit
 from collections import Counter
 
+def valid_webp(path):
+    with path.open('rb') as f:
+        header = f.read(12)
+    return len(header) == 12 and header[:4] == b'RIFF' and header[8:] == b'WEBP' and int.from_bytes(header[4:8], 'little') + 8 == path.stat().st_size
+
+def inventory(root, folders):
+    existing = set()
+    for folder in folders:
+        for p in folder.rglob('*.webp'):
+            if p.stem.isdecimal() and valid_webp(p):
+                existing.add(int(p.stem))
+    rows = []
+    for path in sorted((root/'characters').glob('*/*.json')):
+        c = json.loads(path.read_text(encoding='utf-8'))
+        n = int(c['dexNo'])
+        url = c.get('image_source') or ''
+        u = urlsplit(url)
+        expected = f'/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
+        valid = (u.scheme, u.netloc, u.path, u.query, u.fragment) == ('https', 'game.technophere.com', expected, '', '')
+        status = 'review_url' if not valid else 'present' if n in existing else 'candidate'
+        rows.append({'dexNo': n, 'name': c.get('name'), 'formation': c.get('formation'), 'url': url, 'status': status})
+    return {'counts': dict(Counter(r['status'] for r in rows)), 'records': rows}
+
 def main():
-    root=Path('catalog')
-    existing={}
-    for name in ('rebuilt-listing.json','branch-additions.json'):
-        data=json.loads((root/name).read_text(encoding='utf-8'))
-        for c in data['characters'] if isinstance(data,dict) else data:
-            existing[int(c['dexNo'])]=c
-    rows=[]
-    for path in sorted((root/'full/characters').glob('*/*.json')):
-        c=json.loads(path.read_text(encoding='utf-8'))
-        n=int(c['dexNo'])
-        url=c.get('image_source') or ''
-        u=urlsplit(url)
-        status='candidate' if u.scheme=='https' and u.hostname=='game.technophere.com' and u.path.startswith('/monst/wp-content/uploads/monst-lab/icon/') and not u.username and not u.password else 'review_url'
-        if n in existing:
-            status='existing_catalog_reference'
-        rows.append({'dexNo':n,'name':c.get('name'),'formation':c.get('formation'),'url':url,'status':status})
-    result={'counts':dict(Counter(r['status'] for r in rows)),'records':rows}
-    Path('image-plan.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
-    print(json.dumps(result['counts'],ensure_ascii=False))
-if __name__=='__main__': main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--root', type=Path, default=Path('catalog/full'))
+    parser.add_argument('--existing', type=Path, nargs='*', default=[Path('catalog/images')])
+    parser.add_argument('--output', type=Path, default=Path('image-plan.json'))
+    args = parser.parse_args()
+    result = inventory(args.root, args.existing)
+    args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
+    print(json.dumps(result['counts'], ensure_ascii=False))
+
+if __name__ == '__main__':
+    main()
