@@ -1,0 +1,152 @@
+{
+  "dexNo": 8641,
+  "heading": "進化：マダラメ・アザゼル・イチリュウサイ",
+  "formation": "進化",
+  "name": "マダラメ・アザゼル・イチリュウサイ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/8641/#f8641",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8641.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ペルソナコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,551",
+          "10,506",
+          "203.03"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,575",
+          "71.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ減速床 毒キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "5人に分身＆味方を率いて敵へ撃ちこむ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶全属性ホーミング15 （全）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10551",
+      "attack": "10506",
+      "speed": "203.03"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3575",
+      "speed": "71.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ減速床 毒キラー",
+        "abilities": [
+          "アンチ減速床",
+          "毒キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アンチ魔法陣",
+        "abilities": [
+          "アンチブロック",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "5人に分身＆味方を率いて敵へ撃ちこむ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶全属性ホーミング15 （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶全属性ホーミング15 （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13011",
+      "attack": "14081",
+      "speed": "274.43"
+    }
+  },
+  "observedAt": 1796208669
+}
