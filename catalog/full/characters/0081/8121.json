@@ -1,0 +1,135 @@
+{
+  "dexNo": 8121,
+  "heading": "進化前：アイ",
+  "formation": "進化前",
+  "name": "アイ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/8121/#f8121",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8121.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "夜桜さんちの大作戦コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "8,567",
+          "17,055",
+          "180.07"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,650",
+          "17.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "毒キラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶斬撃 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "8567",
+      "attack": "17055",
+      "speed": "180.07"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1650",
+      "speed": "17.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "毒キラー",
+        "abilities": [
+          "毒キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶斬撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶斬撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9967",
+      "attack": "18705",
+      "speed": "197.92"
+    }
+  },
+  "observedAt": 1796234475
+}
