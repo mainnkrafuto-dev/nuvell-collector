@@ -1,0 +1,166 @@
+{
+  "dexNo": 7709,
+  "heading": "進化：半赫者 ヤモリ",
+  "formation": "進化",
+  "name": "半赫者 ヤモリ",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7708/#f7709",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7709.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "東京喰種コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,862",
+          "23,052",
+          "218.1"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,875",
+          "77.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア マインスイーパー 亜人キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ドレイン"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵を鱗赫で攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶拡大貫通ロックオン衝撃波 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20862",
+      "attack": "23052",
+      "speed": "218.1"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7875",
+      "speed": "77.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア マインスイーパー 亜人キラーM",
+        "abilities": [
+          "アンチ重力バリア",
+          "マインスイーパー",
+          "亜人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ドレイン",
+        "abilities": [
+          "アンチ減速壁",
+          "ドレイン"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵を鱗赫で攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶拡大貫通ロックオン衝撃波 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶拡大貫通ロックオン衝撃波 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24762",
+      "attack": "30927",
+      "speed": "295.45"
+    }
+  },
+  "observedAt": 1796254150
+}
