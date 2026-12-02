@@ -1,0 +1,173 @@
+{
+  "dexNo": 7679,
+  "heading": "神化：モン学の霊媒体質少女 井戸内キョーコ",
+  "formation": "神化",
+  "name": "モン学の霊媒体質少女 井戸内キョーコ",
+  "element": "火",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7677/#f7679",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7679.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "私立モンスト学院4"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,438",
+          "17,478",
+          "284.4"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,975",
+          "101.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣 アンチ減速壁 亜侍封じ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーが一定期間アップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "チャージショット （火） 副友情 超絶十字ウェーブ （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18438",
+      "attack": "17478",
+      "speed": "284.4"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5975",
+      "speed": "101.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣 アンチ減速壁 亜侍封じ",
+        "abilities": [
+          "アンチ魔法陣",
+          "アンチ減速壁",
+          "亜侍封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 SSターンチャージ",
+        "abilities": [
+          "アンチ転送壁",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーが一定期間アップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "チャージショット （火） 副友情 超絶十字ウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "チャージショット （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 超絶十字ウェーブ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22638",
+      "attack": "23453",
+      "speed": "385.55"
+    }
+  },
+  "observedAt": 1796255211
+}
