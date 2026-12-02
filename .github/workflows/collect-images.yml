@@ -1,0 +1,90 @@
+name: Collect evolution images
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [validate, start, stop]
+        default: validate
+  schedule:
+    - cron: '47 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: catalog-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Determine eligibility
+        id: gate
+        env:
+          MODE: ${{ inputs.mode || 'resume' }}
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          python - <<'PY'
+          import os, sys, time
+          sys.path.insert(0, 'scripts')
+          from pathlib import Path
+          from full_storage import read, write
+          from image_stage_gate import ready
+          p = Path('catalog/image-state/control.json')
+          c = read(p, {'autoResume': False})
+          s = read(p.parent/'progress.json', {})
+          mode = os.environ['MODE']
+          if mode == 'stop':
+              c['autoResume'] = False
+              write(p,c)
+          elif mode == 'start':
+              if not ready(Path('catalog/full')) or s.get('manualReview'):
+                  raise SystemExit('Detail stage incomplete or manual review required')
+              c['autoResume'] = True
+              write(p,c)
+          run = mode in ('start','resume') and c['autoResume'] and ready(Path('catalog/full')) and not s.get('manualReview') and s.get('status') not in ('complete','review') and time.time() >= s.get('notBefore',0)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              print('run='+str(run).lower(),file=f)
+          PY
+          if test -f catalog/image-state/control.json; then
+            git add catalog/image-state/control.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Update image collection control'
+              git push origin HEAD:main
+            fi
+          fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true' || inputs.mode == 'validate'
+        with:
+          repository: mainnkrafuto-dev/nuvell
+          ref: e4f6ed68ad74457556293a49074f07a369ff2ebd
+          path: existing-images
+          sparse-checkout: |
+            catalog/icons
+            catalog/branches
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true' || inputs.mode == 'validate'
+        with:
+          python-version: '3.12'
+      - if: steps.gate.outputs.run == 'true' || inputs.mode == 'validate'
+        run: pip install requests pillow
+      - if: inputs.mode == 'validate'
+        run: |
+          python -m compileall -q scripts
+          python scripts/collect_images.py --existing existing-images/catalog/icons existing-images/catalog/branches
+      - if: steps.gate.outputs.run == 'true'
+        run: python -u scripts/collect_images.py --execute --existing existing-images/catalog/icons existing-images/catalog/branches
+      - uses: actions/upload-artifact@v4
+        if: failure() || cancelled()
+        with:
+          name: image-recovery-${{ github.run_id }}
+          path: |
+            catalog/images
+            catalog/image-state
+          retention-days: 7
+          if-no-files-found: ignore
