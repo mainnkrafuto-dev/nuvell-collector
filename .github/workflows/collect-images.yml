@@ -76,6 +76,7 @@ jobs:
       - if: inputs.mode == 'validate'
         run: |
           python -m compileall -q scripts
+          python -m unittest discover -s scripts -p test_image_stage.py -v
           python scripts/collect_images.py --existing existing-images/catalog/icons existing-images/catalog/branches
       - if: steps.gate.outputs.run == 'true'
         run: python -u scripts/collect_images.py --execute --existing existing-images/catalog/icons existing-images/catalog/branches
