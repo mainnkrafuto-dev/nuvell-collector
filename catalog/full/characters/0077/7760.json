@@ -1,0 +1,165 @@
+{
+  "dexNo": 7760,
+  "heading": "進化：昏き異界を彷徨う者 エウリュアレ",
+  "formation": "進化",
+  "name": "昏き異界を彷徨う者 エウリュアレ",
+  "element": "闇",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7759/#f7760",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7760.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,524",
+          "18,094",
+          "345.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,175",
+          "122.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ減速壁 光属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆ふれた壁すべてに加速壁を張る 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強毒フレア （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20524",
+      "attack": "18094",
+      "speed": "345.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6175",
+      "speed": "122.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ減速壁 光属性耐性",
+        "abilities": [
+          "アンチワープ",
+          "アンチ減速壁",
+          "光属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆ふれた壁すべてに加速壁を張る 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強毒フレア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強毒フレア （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24424",
+      "attack": "24269",
+      "speed": "467.67"
+    }
+  },
+  "observedAt": 1796252010
+}
