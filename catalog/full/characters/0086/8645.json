@@ -1,0 +1,165 @@
+{
+  "dexNo": 8645,
+  "heading": "進化：モナ モルガナ",
+  "formation": "進化",
+  "name": "モナ モルガナ",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8645/#f8645",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8645.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ログイン（期間限定）"
+    ],
+    "登場": [
+      "ペルソナコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,349",
+          "17,918",
+          "336.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,125",
+          "119.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 重力バリアキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アンチ減速床"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方のHPと状態異常を回復 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "ヘキサゴンボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19349",
+      "attack": "17918",
+      "speed": "336.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6125",
+      "speed": "119.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 重力バリアキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "重力バリアキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アンチ減速床",
+        "abilities": [
+          "アンチブロック",
+          "アンチ減速床"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方のHPと状態異常を回復 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ヘキサゴンボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ヘキサゴンボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23249",
+      "attack": "24043",
+      "speed": "455.98"
+    }
+  },
+  "observedAt": 1796208282
+}
