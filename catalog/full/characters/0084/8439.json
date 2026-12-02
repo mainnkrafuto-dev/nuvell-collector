@@ -1,0 +1,151 @@
+{
+  "dexNo": 8439,
+  "heading": "進化：黒ずくめの組織 バーボン＆ベルモット",
+  "formation": "進化",
+  "name": "黒ずくめの組織 バーボン＆ベルモット",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/8438/#f8439",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8439.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "コナンコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,061",
+          "21,193",
+          "307.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,250",
+          "108.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパー アンチブロック 弱点キラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた壁すべてに一定期間、加速壁を張る 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶四反射分裂弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19061",
+      "attack": "21193",
+      "speed": "307.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7250",
+      "speed": "108.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパー アンチブロック 弱点キラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパー",
+          "アンチブロック",
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた壁すべてに一定期間、加速壁を張る 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶四反射分裂弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶四反射分裂弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22961",
+      "attack": "28443",
+      "speed": "416.17"
+    }
+  },
+  "observedAt": 1796217488
+}
