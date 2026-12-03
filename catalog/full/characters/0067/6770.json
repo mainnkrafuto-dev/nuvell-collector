@@ -1,0 +1,138 @@
+{
+  "dexNo": 6770,
+  "heading": "進化：刹那・F・セイエイ＆ダブルオーライザー",
+  "formation": "進化",
+  "name": "刹那・F・セイエイ＆ダブルオーライザー",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6769/#f6770",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6770.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,850",
+          "16,031",
+          "355.9"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,575",
+          "35.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール 超アンチワープ アンチブロック カウンターキラーM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一番遠くにいる敵にライザーソードで攻撃 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライデントチップソー （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12850",
+      "attack": "16031",
+      "speed": "355.9"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1575",
+      "speed": "35.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール 超アンチワープ アンチブロック カウンターキラーM",
+        "abilities": [
+          "超アンチダメージウォール",
+          "超アンチワープ",
+          "アンチブロック",
+          "カウンターキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一番遠くにいる敵にライザーソードで攻撃 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライデントチップソー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライデントチップソー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15310",
+      "attack": "17606",
+      "speed": "391.6"
+    }
+  },
+  "observedAt": 1796289842
+}
