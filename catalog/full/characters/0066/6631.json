@@ -1,0 +1,165 @@
+{
+  "dexNo": 6631,
+  "heading": "進化：呪われし祈念の魔槍 ロンギヌス",
+  "formation": "進化",
+  "name": "呪われし祈念の魔槍 ロンギヌス",
+  "element": "光",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6630/#f6631",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6631.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超究極"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,415",
+          "16,963",
+          "333.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,800",
+          "118.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール 重力バリアキラーM（ラック）"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にHPを範囲回復 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強四反射分裂弾 （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17415",
+      "attack": "16963",
+      "speed": "333.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5800",
+      "speed": "118.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール 重力バリアキラーM（ラック）",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "重力バリアキラーM（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にHPを範囲回復 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強四反射分裂弾 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強四反射分裂弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21315",
+      "attack": "22763",
+      "speed": "451.35"
+    }
+  },
+  "observedAt": 1796295009
+}
