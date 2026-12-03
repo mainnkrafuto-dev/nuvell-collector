@@ -1,0 +1,151 @@
+{
+  "dexNo": 6782,
+  "heading": "進化：マスター・アジア＆マスターガンダム",
+  "formation": "進化",
+  "name": "マスター・アジア＆マスターガンダム",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6781/#f6782",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6782.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,739",
+          "20,420",
+          "268.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,975",
+          "95.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチブロック アンチ転送壁 連撃キラーM ロボットキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵に石破天驚拳を放つ 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶気弾 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16739",
+      "attack": "20420",
+      "speed": "268.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6975",
+      "speed": "95.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチブロック アンチ転送壁 連撃キラーM ロボットキラー",
+        "abilities": [
+          "アンチブロック",
+          "アンチ転送壁",
+          "連撃キラーM",
+          "ロボットキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵に石破天驚拳を放つ 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶気弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶気弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20639",
+      "attack": "27395",
+      "speed": "363.47"
+    }
+  },
+  "observedAt": 1796289191
+}
