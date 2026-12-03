@@ -1,0 +1,165 @@
+{
+  "dexNo": 5971,
+  "heading": "進化：聖夜に潜む雪玉珍獣 ユキダルミャ",
+  "formation": "進化",
+  "name": "聖夜に潜む雪玉珍獣 ユキダルミャ",
+  "element": "水",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5970/#f5971",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5971.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "クリスマス2021"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,416",
+          "23,189",
+          "219.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,925",
+          "78.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラーM 魔王キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードで敵を幻惑し、敵の弾を無効化する 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ソリッドバレット （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19416",
+      "attack": "23189",
+      "speed": "219.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7925",
+      "speed": "78.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラーM 魔王キラーM",
+        "abilities": [
+          "ロボットキラーM",
+          "魔王キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア アンチ魔法陣",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードで敵を幻惑し、敵の弾を無効化する 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ソリッドバレット （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ソリッドバレット （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23316",
+      "attack": "31114",
+      "speed": "297.93"
+    }
+  },
+  "observedAt": 1796319552
+}
