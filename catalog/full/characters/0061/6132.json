@@ -1,0 +1,164 @@
+{
+  "dexNo": 6132,
+  "heading": "進化：冥界の渡し守 カロン",
+  "formation": "進化",
+  "name": "冥界の渡し守 カロン",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6131/#f6132",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6132.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "試練の門"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,123",
+          "16,412",
+          "118.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,625",
+          "41.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ダッシュL"
+        ],
+        [
+          "ストライクショット",
+          "敵にふれる毎にトライブパルスを放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ボムスロー （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20123",
+      "attack": "16412",
+      "speed": "118.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5625",
+      "speed": "41.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM",
+        "abilities": [
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ダッシュL",
+        "abilities": [
+          "アンチ減速壁",
+          "ダッシュL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にふれる毎にトライブパルスを放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ボムスロー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ボムスロー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24023",
+      "attack": "22037",
+      "speed": "160.08"
+    }
+  },
+  "observedAt": 1796313563
+}
