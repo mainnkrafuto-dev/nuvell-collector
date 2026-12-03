@@ -1,0 +1,166 @@
+{
+  "dexNo": 6785,
+  "heading": "進化：アスラン・ザラ＆ジャスティスガンダム",
+  "formation": "進化",
+  "name": "アスラン・ザラ＆ジャスティスガンダム",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6785/#f6785",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6785.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "ガンダムコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,286",
+          "17,298",
+          "302.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,900",
+          "107.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチブロック アンチ減速壁"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア バイタルキラー SSターンブースト"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵にアンビデクストラス・ハルバードで攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "グロウスフィア （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17286",
+      "attack": "17298",
+      "speed": "302.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5900",
+      "speed": "107.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチブロック アンチ減速壁",
+        "abilities": [
+          "アンチブロック",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア バイタルキラー SSターンブースト",
+        "abilities": [
+          "アンチ重力バリア",
+          "バイタルキラー",
+          "SSターンブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵にアンビデクストラス・ハルバードで攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "グロウスフィア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "グロウスフィア （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21186",
+      "attack": "23198",
+      "speed": "409.93"
+    }
+  },
+  "observedAt": 1796288922
+}
