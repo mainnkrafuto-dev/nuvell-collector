@@ -1,0 +1,165 @@
+{
+  "dexNo": 7031,
+  "heading": "進化：暗躍せし異界の智将 ミツヒデ",
+  "formation": "進化",
+  "name": "暗躍せし異界の智将 ミツヒデ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7030/#f7031",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7031.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,964",
+          "17,186",
+          "294.93"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,875",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆HIT数で防御力ダウンの効果が変わる爆弾を、最初にふれた敵にセットし爆発 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶バラージショットガン （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18964",
+      "attack": "17186",
+      "speed": "294.93"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5875",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ マインスイーパーM",
+        "abilities": [
+          "アンチワープ",
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターン短縮",
+        "abilities": [
+          "アンチブロック",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆HIT数で防御力ダウンの効果が変わる爆弾を、最初にふれた敵にセットし爆発 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶バラージショットガン （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶バラージショットガン （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22864",
+      "attack": "23061",
+      "speed": "399.48"
+    }
+  },
+  "observedAt": 1796279685
+}
