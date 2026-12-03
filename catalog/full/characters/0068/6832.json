@@ -1,0 +1,166 @@
+{
+  "dexNo": 6832,
+  "heading": "進化：紅蓮の錬金術師 ゾルフ・J・キンブリー",
+  "formation": "進化",
+  "name": "紅蓮の錬金術師 ゾルフ・J・キンブリー",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6831/#f6832",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6832.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "鋼の錬金術師コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,048",
+          "17,338",
+          "312.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,925",
+          "111.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 亜人キラー 魔族キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ビットンブレイカー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にふれた敵に紅蓮の錬金術で攻撃 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "アタッチボム6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20048",
+      "attack": "17338",
+      "speed": "312.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5925",
+      "speed": "111.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 亜人キラー 魔族キラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "亜人キラー",
+          "魔族キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ビットンブレイカー",
+        "abilities": [
+          "アンチ減速壁",
+          "ビットンブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にふれた敵に紅蓮の錬金術で攻撃 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "アタッチボム6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "アタッチボム6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23948",
+      "attack": "23263",
+      "speed": "423.98"
+    }
+  },
+  "observedAt": 1796287272
+}
