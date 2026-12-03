@@ -1,0 +1,164 @@
+{
+  "dexNo": 6371,
+  "heading": "進化：霧を纏いし護衛魚人 ダゴン",
+  "formation": "進化",
+  "name": "霧を纏いし護衛魚人 ダゴン",
+  "element": "火",
+  "race": "幻妖",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6370/#f6371",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6371.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "掟と抗争のカルコサ2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,314",
+          "22,259",
+          "182.9"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,600",
+          "64.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア ドラゴンキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強十字ウェーブ （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20314",
+      "attack": "22259",
+      "speed": "182.9"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7600",
+      "speed": "64.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア ドラゴンキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "ドラゴンキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強十字ウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強十字ウェーブ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24214",
+      "attack": "29859",
+      "speed": "247.5"
+    }
+  },
+  "observedAt": 1796304249
+}
