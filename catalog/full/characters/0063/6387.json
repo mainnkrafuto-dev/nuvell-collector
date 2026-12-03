@@ -1,0 +1,133 @@
+{
+  "dexNo": 6387,
+  "heading": "獣神化前：ムラクシャ",
+  "formation": "獣神化前",
+  "name": "ムラクシャ",
+  "element": "闇",
+  "race": "幻妖",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6387/#f6387",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6387.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "轟絶 〜異形なる停滞者〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,910",
+          "16,985",
+          "217.37"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にいる敵に、状態異常弾で攻撃 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵貫通ロックオン衝撃波3 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17910",
+      "attack": "16985",
+      "speed": "217.37"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にいる敵に、状態異常弾で攻撃 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵貫通ロックオン衝撃波3 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵貫通ロックオン衝撃波3 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [
+    "missing stat: タス最大値"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "required_missing"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796303863
+}
