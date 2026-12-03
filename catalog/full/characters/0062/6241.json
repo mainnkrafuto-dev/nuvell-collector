@@ -1,0 +1,138 @@
+{
+  "dexNo": 6241,
+  "heading": "進化：黒ずくめの組織 ウォッカ",
+  "formation": "進化",
+  "name": "黒ずくめの組織 ウォッカ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6240/#f6241",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6241.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "コナンコラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,967",
+          "18,542",
+          "176.03"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "6,325",
+          "62.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ マインスイーパー アンチ減速壁 毒キラー"
+        ],
+        [
+          "ストライクショット",
+          "ヒットした敵の弱点をすべて出現させる＆弱点の効果をアップさせる 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ブーメラン （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13967",
+      "attack": "18542",
+      "speed": "176.03"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "6325",
+      "speed": "62.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ マインスイーパー アンチ減速壁 毒キラー",
+        "abilities": [
+          "アンチワープ",
+          "マインスイーパー",
+          "アンチ減速壁",
+          "毒キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ヒットした敵の弱点をすべて出現させる＆弱点の効果をアップさせる 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ブーメラン （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ブーメラン （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16427",
+      "attack": "24867",
+      "speed": "238.08"
+    }
+  },
+  "observedAt": 1796309345
+}
