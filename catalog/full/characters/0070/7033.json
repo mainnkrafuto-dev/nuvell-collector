@@ -1,0 +1,164 @@
+{
+  "dexNo": 7033,
+  "heading": "進化：荒涼の地のラクダロイド ダクラマ",
+  "formation": "進化",
+  "name": "荒涼の地のラクダロイド ダクラマ",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7032/#f7033",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7033.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,376",
+          "17,090",
+          "306.03"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,850",
+          "108.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 全属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆一定期間、敵の弾を無効化する 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ヨーヨー弾 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21376",
+      "attack": "17090",
+      "speed": "306.03"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5850",
+      "speed": "108.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 全属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "全属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁",
+        "abilities": [
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆一定期間、敵の弾を無効化する 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ヨーヨー弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ヨーヨー弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25276",
+      "attack": "22940",
+      "speed": "414.83"
+    }
+  },
+  "observedAt": 1796279598
+}
