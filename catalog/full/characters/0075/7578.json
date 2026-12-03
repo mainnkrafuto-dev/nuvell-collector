@@ -1,0 +1,138 @@
+{
+  "dexNo": 7578,
+  "heading": "進化：リデラード＆ルドラ",
+  "formation": "進化",
+  "name": "リデラード＆ルドラ",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7578/#f7578",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7578.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムSEEDフリーダムコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,583",
+          "13,485",
+          "245.7"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,600",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ マインスイーパーM アンチウィンド シールドブレイカー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一番遠くにいる敵にビームライフルを放つ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "鋭角3方向追従型貫通弾 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13583",
+      "attack": "13485",
+      "speed": "245.7"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4600",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ マインスイーパーM アンチウィンド シールドブレイカー",
+        "abilities": [
+          "アンチワープ",
+          "マインスイーパーM",
+          "アンチウィンド",
+          "シールドブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一番遠くにいる敵にビームライフルを放つ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "鋭角3方向追従型貫通弾 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "鋭角3方向追従型貫通弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16043",
+      "attack": "18085",
+      "speed": "332.4"
+    }
+  },
+  "observedAt": 1796259484
+}
