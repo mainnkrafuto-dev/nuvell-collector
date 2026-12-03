@@ -1,0 +1,165 @@
+{
+  "dexNo": 6804,
+  "heading": "進化：乙姫の側近たる人魚兵 竜宮ノツカ",
+  "formation": "進化",
+  "name": "乙姫の側近たる人魚兵 竜宮ノツカ",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6803/#f6804",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6804.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "パンテオンの隆盛"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,738",
+          "23,180",
+          "197.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,925",
+          "69.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラーL 妖精キラーL"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ウォールスルーバレット （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19738",
+      "attack": "23180",
+      "speed": "197.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7925",
+      "speed": "69.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラーL 妖精キラーL",
+        "abilities": [
+          "ロボットキラーL",
+          "妖精キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ アンチ魔法陣",
+        "abilities": [
+          "アンチワープ",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ウォールスルーバレット （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ウォールスルーバレット （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23638",
+      "attack": "31105",
+      "speed": "267.4"
+    }
+  },
+  "observedAt": 1796288293
+}
