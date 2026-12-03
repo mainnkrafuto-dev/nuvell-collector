@@ -1,0 +1,166 @@
+{
+  "dexNo": 7328,
+  "heading": "進化：明暗の女神 クララミス",
+  "formation": "進化",
+  "name": "明暗の女神 クララミス",
+  "element": "闇",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7327/#f7328",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7328.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "未開の大地（恒常）"
+    ],
+    "登場": [
+      "未開の大地"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,556",
+          "18,572",
+          "295.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,325",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア（ラック） アンチダメージウォール SSターン短縮"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック 回復"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆自身とふれた味方を一定期間バブリー状態にする 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "マーキングミサイル （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19556",
+      "attack": "18572",
+      "speed": "295.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6325",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア（ラック） アンチダメージウォール SSターン短縮",
+        "abilities": [
+          "アンチ重力バリア（ラック）",
+          "アンチダメージウォール",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック 回復",
+        "abilities": [
+          "アンチブロック",
+          "回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆自身とふれた味方を一定期間バブリー状態にする 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "マーキングミサイル （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "マーキングミサイル （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23456",
+      "attack": "24897",
+      "speed": "401.23"
+    }
+  },
+  "observedAt": 1796269026
+}
