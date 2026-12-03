@@ -1,0 +1,152 @@
+{
+  "dexNo": 5410,
+  "heading": "進化：仮面ライダーオーマジオウ",
+  "formation": "進化",
+  "name": "仮面ライダーオーマジオウ",
+  "element": "光",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5409/#f5410",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5410.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "仮面ライダーシリーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,609",
+          "10,764",
+          "246.1"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,675",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー SSターンアクセル"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵に逢魔時王必殺撃を放ち、画面上の敵を攻撃 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "ラウンドフラッシュ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10609",
+      "attack": "10764",
+      "speed": "246.1"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3675",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー SSターンアクセル",
+        "abilities": [
+          "マインスイーパー",
+          "SSターンアクセル"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 SSターン短縮",
+        "abilities": [
+          "アンチ魔法陣",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵に逢魔時王必殺撃を放ち、画面上の敵を攻撃 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ラウンドフラッシュ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ラウンドフラッシュ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13069",
+      "attack": "14439",
+      "speed": "332.8"
+    }
+  },
+  "observedAt": 1796340774
+}
