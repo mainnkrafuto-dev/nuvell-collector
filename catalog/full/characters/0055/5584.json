@@ -1,0 +1,149 @@
+{
+  "dexNo": 5584,
+  "heading": "獣神化前：ガリーナ",
+  "formation": "獣神化前",
+  "name": "ガリーナ",
+  "element": "光",
+  "race": "鳥",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5584/#f5584",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5584.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "勇者レイデルの伝説"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,170",
+          "20,876",
+          "388.57"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,025",
+          "67.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 闇属性耐性"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶貫通拡散弾EL3 （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18170",
+      "attack": "20876",
+      "speed": "388.57"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3025",
+      "speed": "67.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 闇属性耐性",
+        "abilities": [
+          "飛行",
+          "闇属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶貫通拡散弾EL3 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶貫通拡散弾EL3 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22070",
+      "attack": "23901",
+      "speed": "455.72"
+    }
+  },
+  "observedAt": 1796334178
+}
