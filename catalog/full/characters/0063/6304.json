@@ -1,0 +1,166 @@
+{
+  "dexNo": 6304,
+  "heading": "進化：魔力みなぎる竜少女 ドラン・フルッツ",
+  "formation": "進化",
+  "name": "魔力みなぎる竜少女 ドラン・フルッツ",
+  "element": "光",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6304/#f6304",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6304.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "花香ル島ノ常夏譚"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,162",
+          "17,459",
+          "262.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,950",
+          "92.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ魔法陣 ゲージ倍率保持"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "パワーがアップ＆重力バリアにふれる毎にパワーがアップ 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18162",
+      "attack": "17459",
+      "speed": "262.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5950",
+      "speed": "92.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ魔法陣 ゲージ倍率保持",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ魔法陣",
+          "ゲージ倍率保持"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターン短縮",
+        "abilities": [
+          "アンチブロック",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "パワーがアップ＆重力バリアにふれる毎にパワーがアップ 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22062",
+      "attack": "23409",
+      "speed": "354.78"
+    }
+  },
+  "observedAt": 1796306646
+}
