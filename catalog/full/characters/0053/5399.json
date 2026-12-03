@@ -1,0 +1,152 @@
+{
+  "dexNo": 5399,
+  "heading": "進化：仮面ライダーゼロツー",
+  "formation": "進化",
+  "name": "仮面ライダーゼロツー",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5398/#f5399",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5399.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "仮面ライダーシリーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,381",
+          "13,273",
+          "390.17"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,300",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ 連撃キラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵にゼロツービッグバンで攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "衛星弾8 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13381",
+      "attack": "13273",
+      "speed": "390.17"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1300",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチ魔法陣",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ 連撃キラーM",
+        "abilities": [
+          "アンチワープ",
+          "連撃キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵にゼロツービッグバンで攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "衛星弾8 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "衛星弾8 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15841",
+      "attack": "14573",
+      "speed": "429.27"
+    }
+  },
+  "observedAt": 1796341206
+}
