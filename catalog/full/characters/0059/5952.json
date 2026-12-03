@@ -1,0 +1,164 @@
+{
+  "dexNo": 5952,
+  "heading": "進化：黒道会の用心棒 ゼルコバ",
+  "formation": "進化",
+  "name": "黒道会の用心棒 ゼルコバ",
+  "element": "木",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5951/#f5952",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5952.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "心獣烈伝2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,156",
+          "22,216",
+          "202.17"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,650",
+          "71.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 亜侍封じ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、壁にふれると反射タイプに戻る 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "長薙ぎ払い （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18156",
+      "attack": "22216",
+      "speed": "202.17"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7650",
+      "speed": "71.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 亜侍封じ",
+        "abilities": [
+          "アンチワープ",
+          "亜侍封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、壁にふれると反射タイプに戻る 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "長薙ぎ払い （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "長薙ぎ払い （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22056",
+      "attack": "29866",
+      "speed": "273.57"
+    }
+  },
+  "observedAt": 1796320193
+}
