@@ -1,0 +1,174 @@
+{
+  "dexNo": 7475,
+  "heading": "神化：恋に恋する盤遊の乙女 ラブ",
+  "formation": "神化",
+  "name": "恋に恋する盤遊の乙女 ラブ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7474/#f7475",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7475.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爆絶 〜盤遊の高校生〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,854",
+          "15,337",
+          "320.6"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,475",
+          "162.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ転送壁 カウンターキラー SSターン短縮"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 状態異常底力"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶乱気弾 （光） 副友情 乱回復弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18854",
+      "attack": "15337",
+      "speed": "320.6"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7475",
+      "speed": "162.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ転送壁 カウンターキラー SSターン短縮",
+        "abilities": [
+          "アンチワープ",
+          "アンチ転送壁",
+          "カウンターキラー",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 状態異常底力",
+        "abilities": [
+          "アンチ減速壁",
+          "状態異常底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶乱気弾 （光） 副友情 乱回復弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶乱気弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 乱回復弾 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23054",
+      "attack": "22812",
+      "speed": "482.95"
+    }
+  },
+  "observedAt": 1796263766
+}
