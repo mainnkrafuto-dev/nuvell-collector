@@ -1,0 +1,165 @@
+{
+  "dexNo": 6865,
+  "heading": "進化：運動侵略エイリアン タイックィー",
+  "formation": "進化",
+  "name": "運動侵略エイリアン タイックィー",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6864/#f6865",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6865.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "コードビブリア2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,922",
+          "17,093",
+          "273.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,850",
+          "96.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふれた味方が多いほど威力が上がるレーザーで追い討ち 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライデントレーザーEL （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18922",
+      "attack": "17093",
+      "speed": "273.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5850",
+      "speed": "96.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ魔法陣",
+        "abilities": [
+          "アンチワープ",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 SSターン短縮",
+        "abilities": [
+          "アンチ転送壁",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふれた味方が多いほど威力が上がるレーザーで追い討ち 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライデントレーザーEL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライデントレーザーEL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22822",
+      "attack": "22943",
+      "speed": "370.27"
+    }
+  },
+  "observedAt": 1796286018
+}
