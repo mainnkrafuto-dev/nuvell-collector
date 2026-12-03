@@ -1,0 +1,165 @@
+{
+  "dexNo": 6577,
+  "heading": "進化：不信の化身 薔薇園の魔女",
+  "formation": "進化",
+  "name": "不信の化身 薔薇園の魔女",
+  "element": "木",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6576/#f6577",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6577.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "まどマギコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,636",
+          "17,194",
+          "299.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,875",
+          "106.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチワープ レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵に椅子を投げつける 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶全属性ホーミング15 （全）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17636",
+      "attack": "17194",
+      "speed": "299.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5875",
+      "speed": "106.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチワープ レーザーストップ",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチワープ",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵に椅子を投げつける 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶全属性ホーミング15 （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶全属性ホーミング15 （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21536",
+      "attack": "23069",
+      "speed": "405.38"
+    }
+  },
+  "observedAt": 1796296668
+}
