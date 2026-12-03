@@ -1,0 +1,164 @@
+{
+  "dexNo": 7015,
+  "heading": "進化：荒涼の地の人造商人 ラガリ",
+  "formation": "進化",
+  "name": "荒涼の地の人造商人 ラガリ",
+  "element": "水",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7014/#f7015",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7015.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,705",
+          "17,676",
+          "215.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,050",
+          "76.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 魔封じL"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強分裂貫通衝撃波3 （水）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17705",
+      "attack": "17676",
+      "speed": "215.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6050",
+      "speed": "76.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 魔封じL",
+        "abilities": [
+          "アンチダメージウォール",
+          "魔封じL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強分裂貫通衝撃波3 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強分裂貫通衝撃波3 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21605",
+      "attack": "23726",
+      "speed": "292.23"
+    }
+  },
+  "observedAt": 1796280430
+}
