@@ -1,0 +1,172 @@
+{
+  "dexNo": 5462,
+  "heading": "神化：禁忌ノ邪鬼 阿頼耶",
+  "formation": "神化",
+  "name": "禁忌ノ邪鬼 阿頼耶",
+  "element": "水",
+  "race": "魔王",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5462/#f5462",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5462.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "禁忌の獄"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,147",
+          "27,990",
+          "109.8"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "9,625",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆ふれた仲間の減速率を一定期間緩和する 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無） 副友情 チェイススフィア （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15147",
+      "attack": "27990",
+      "speed": "109.8"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "9625",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア 友情ブースト",
+        "abilities": [
+          "超アンチ重力バリア",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アンチ魔法陣",
+        "abilities": [
+          "アンチブロック",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆ふれた仲間の減速率を一定期間緩和する 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無） 副友情 チェイススフィア （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 チェイススフィア （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19347",
+      "attack": "37615",
+      "speed": "148.9"
+    }
+  },
+  "observedAt": 1796338695
+}
