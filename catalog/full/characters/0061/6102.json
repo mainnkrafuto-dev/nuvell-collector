@@ -1,0 +1,165 @@
+{
+  "dexNo": 6102,
+  "heading": "進化：A級7位 三輪隊",
+  "formation": "進化",
+  "name": "A級7位 三輪隊",
+  "element": "闇",
+  "race": "ボーダー隊員",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6102/#f6102",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6102.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "ワールドトリガーコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,995",
+          "16,956",
+          "335.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,800",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー SSターン短縮"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 シールドブレイカー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵に「鉛弾」を放ち、敵の攻撃ターンを増加させる 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強跳弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18995",
+      "attack": "16956",
+      "speed": "335.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5800",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー SSターン短縮",
+        "abilities": [
+          "マインスイーパー",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 シールドブレイカー",
+        "abilities": [
+          "アンチ減速壁",
+          "シールドブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵に「鉛弾」を放ち、敵の攻撃ターンを増加させる 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強跳弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強跳弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22895",
+      "attack": "22756",
+      "speed": "454.53"
+    }
+  },
+  "observedAt": 1796314596
+}
