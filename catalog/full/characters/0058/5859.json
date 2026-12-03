@@ -1,0 +1,164 @@
+{
+  "dexNo": 5859,
+  "heading": "進化：ミイラナース仮装 ラビフィーヌ",
+  "formation": "進化",
+  "name": "ミイラナース仮装 ラビフィーヌ",
+  "element": "火",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5859/#f5859",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5859.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特別報酬（期間限定）"
+    ],
+    "登場": [
+      "ターゲットストライク"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,179",
+          "16,170",
+          "319.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,525",
+          "112.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 飛行"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "仲間たちを率いて敵へ撃ちこむ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強全属性ホーミング25 （全）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19179",
+      "attack": "16170",
+      "speed": "319.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5525",
+      "speed": "112.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 飛行",
+        "abilities": [
+          "アンチダメージウォール",
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間たちを率いて敵へ撃ちこむ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強全属性ホーミング25 （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強全属性ホーミング25 （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23079",
+      "attack": "21695",
+      "speed": "431.8"
+    }
+  },
+  "observedAt": 1796323880
+}
