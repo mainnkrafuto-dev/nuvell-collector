@@ -1,0 +1,160 @@
+{
+  "dexNo": 6571,
+  "heading": "獣神化：最高の理解者 さやか＆杏子",
+  "formation": "獣神化",
+  "name": "最高の理解者 さやか＆杏子",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6571/#f6571",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6571.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "パック（期間限定）"
+    ],
+    "登場": [
+      "まどマギコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,427",
+          "24,981",
+          "373.13"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "2,425",
+          "37.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア 超アンチワープ アンチ減速壁 魔封じM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に剣を投げてマヒさせる 18+4ターン"
+        ],
+        [
+          "友情コンボ",
+          "ハイクロススティンガー （水） 副友情 乱回復弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16427",
+      "attack": "24981",
+      "speed": "373.13"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "2425",
+      "speed": "37.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア 超アンチワープ アンチ減速壁 魔封じM",
+        "abilities": [
+          "超アンチ重力バリア",
+          "超アンチワープ",
+          "アンチ減速壁",
+          "魔封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に剣を投げてマヒさせる 18+4ターン",
+        "abilities": [],
+        "subtexts": [
+          "18+4ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ハイクロススティンガー （水） 副友情 乱回復弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ハイクロススティンガー （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 乱回復弾 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [
+    "missing Lv120"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "required_missing",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21327",
+      "attack": "27406",
+      "speed": "410.53"
+    }
+  },
+  "observedAt": 1796296930
+}
