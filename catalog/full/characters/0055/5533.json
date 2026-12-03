@@ -1,0 +1,188 @@
+{
+  "dexNo": 5533,
+  "heading": "獣神化：飛躍せし妖精姫 ベネット",
+  "formation": "獣神化",
+  "name": "飛躍せし妖精姫 ベネット",
+  "element": "木",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5532/#f5533",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5533.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "悠久のエルフヘイム2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,179",
+          "19,731",
+          "294.33"
+        ],
+        [
+          "Lv120",
+          "19,544",
+          "20,524",
+          "312.77"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "2,900",
+          "44.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア SSターンチャージM"
+        ],
+        [
+          "ストライクショット",
+          "ヒットした弱点を全て出現させる 16+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインワンウェイレーザーEL （木） 副友情 トライデントレーザーEL （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18179",
+      "attack": "19731",
+      "speed": "294.33"
+    },
+    "Lv120": {
+      "hp": "19544",
+      "attack": "20524",
+      "speed": "312.77"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "2900",
+      "speed": "44.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 友情ブースト",
+        "abilities": [
+          "マインスイーパーM",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア SSターンチャージM",
+        "abilities": [
+          "アンチ重力バリア",
+          "SSターンチャージM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ヒットした弱点を全て出現させる 16+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "16+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインワンウェイレーザーEL （木） 副友情 トライデントレーザーEL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインワンウェイレーザーEL （木）",
+            "annotations": [
+              "（木）"
+            ]
+          },
+          {
+            "text": "副友情 トライデントレーザーEL （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23079",
+      "attack": "22631",
+      "speed": "338.53"
+    },
+    "Lv120": {
+      "hp": "24444",
+      "attack": "23424",
+      "speed": "356.97"
+    }
+  },
+  "observedAt": 1796335992
+}
