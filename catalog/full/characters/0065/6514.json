@@ -1,0 +1,152 @@
+{
+  "dexNo": 6514,
+  "heading": "進化：戦闘用アンドロイド H-01",
+  "formation": "進化",
+  "name": "戦闘用アンドロイド H-01",
+  "element": "火",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6513/#f6514",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6514.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "タイガー＆バニーコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,494",
+          "11,324",
+          "259.27"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,850",
+          "90.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アップポジションキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にレーザーガンを放つ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーM （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13494",
+      "attack": "11324",
+      "speed": "259.27"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3850",
+      "speed": "90.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アップポジションキラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "アップポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 SSターンチャージ",
+        "abilities": [
+          "アンチ減速壁",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にレーザーガンを放つ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーM （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーM （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15954",
+      "attack": "15174",
+      "speed": "350.22"
+    }
+  },
+  "observedAt": 1796299047
+}
