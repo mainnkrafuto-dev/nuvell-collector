@@ -1,0 +1,164 @@
+{
+  "dexNo": 6421,
+  "heading": "進化：無重力空間の支配者 ラング・ラングラー",
+  "formation": "進化",
+  "name": "無重力空間の支配者 ラング・ラングラー",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6420/#f6421",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6421.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ジョジョコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,213",
+          "16,371",
+          "319.93"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,600",
+          "113.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 重力バリアキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆最初にふれた敵を中心に無重力空間を展開し、停止後に金属片を飛ばす 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "チップソー （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19213",
+      "attack": "16371",
+      "speed": "319.93"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5600",
+      "speed": "113.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 重力バリアキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "重力バリアキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆最初にふれた敵を中心に無重力空間を展開し、停止後に金属片を飛ばす 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "チップソー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "チップソー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23113",
+      "attack": "21971",
+      "speed": "432.98"
+    }
+  },
+  "observedAt": 1796303122
+}
