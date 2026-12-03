@@ -1,0 +1,166 @@
+{
+  "dexNo": 7576,
+  "heading": "進化：ダニエル＆ルドラ",
+  "formation": "進化",
+  "name": "ダニエル＆ルドラ",
+  "element": "水",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7576/#f7576",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7576.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムSEEDフリーダムコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,440",
+          "17,988",
+          "252"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,150",
+          "89.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア アンチ減速壁 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップし、敵にふれる毎に剣で攻撃 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ヨーヨー弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18440",
+      "attack": "17988",
+      "speed": "252"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6150",
+      "speed": "89.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール レーザーストップ",
+        "abilities": [
+          "アンチダメージウォール",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア アンチ減速壁 SSターン短縮",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速壁",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップし、敵にふれる毎に剣で攻撃 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ヨーヨー弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ヨーヨー弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22340",
+      "attack": "24138",
+      "speed": "341.25"
+    }
+  },
+  "observedAt": 1796259669
+}
