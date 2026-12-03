@@ -1,0 +1,165 @@
+{
+  "dexNo": 6545,
+  "heading": "進化：災食の怪物 アバドン",
+  "formation": "進化",
+  "name": "災食の怪物 アバドン",
+  "element": "闇",
+  "race": "魔王",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6544/#f6545",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6545.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "悠久のエルフへイム3"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,777",
+          "16,719",
+          "327.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,750",
+          "116.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア マインスイーパーM アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "状態異常底力"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆ふれた壁すべてに、加速壁を張る 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ランページブレス （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18777",
+      "attack": "16719",
+      "speed": "327.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5750",
+      "speed": "116.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア マインスイーパーM アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "マインスイーパーM",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "状態異常底力",
+        "abilities": [
+          "状態異常底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆ふれた壁すべてに、加速壁を張る 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ランページブレス （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ランページブレス （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22677",
+      "attack": "22469",
+      "speed": "444.12"
+    }
+  },
+  "observedAt": 1796297789
+}
