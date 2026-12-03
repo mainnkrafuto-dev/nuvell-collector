@@ -1,0 +1,151 @@
+{
+  "dexNo": 7209,
+  "heading": "進化：夜夏を照らす祭りの妖精 ユウキ",
+  "formation": "進化",
+  "name": "夜夏を照らす祭りの妖精 ユウキ",
+  "element": "水",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7208/#f7209",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7209.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "SAOコラボ第3弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,778",
+          "21,594",
+          "279.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,375",
+          "99.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ マインスイーパーM アンチ減速壁 SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵にマザーズ・ロザリオ・サマーナイトを放つ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "オートジャベリン （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14778",
+      "attack": "21594",
+      "speed": "279.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7375",
+      "speed": "99.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ マインスイーパーM アンチ減速壁 SSターンチャージ",
+        "abilities": [
+          "アンチワープ",
+          "マインスイーパーM",
+          "アンチ減速壁",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵にマザーズ・ロザリオ・サマーナイトを放つ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "オートジャベリン （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "オートジャベリン （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18678",
+      "attack": "28969",
+      "speed": "378.85"
+    }
+  },
+  "observedAt": 1796273559
+}
