@@ -1,0 +1,165 @@
+{
+  "dexNo": 7011,
+  "heading": "進化：勝利に燃ゆる異界の神将 本多忠勝",
+  "formation": "進化",
+  "name": "勝利に燃ゆる異界の神将 本多忠勝",
+  "element": "火",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7010/#f7011",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7011.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,608",
+          "17,325",
+          "342.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,925",
+          "120.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 木属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆周囲の敵を斬りつける 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶反射拡散弾EL5 （火）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18608",
+      "attack": "17325",
+      "speed": "342.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5925",
+      "speed": "120.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 木属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "木属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 アンチ減速壁",
+        "abilities": [
+          "アンチ魔法陣",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆周囲の敵を斬りつける 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶反射拡散弾EL5 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶反射拡散弾EL5 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22508",
+      "attack": "23250",
+      "speed": "463.37"
+    }
+  },
+  "observedAt": 1796280627
+}
