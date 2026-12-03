@@ -1,0 +1,165 @@
+{
+  "dexNo": 5691,
+  "heading": "進化：囚われし凶炎の看守 アルウェル",
+  "formation": "進化",
+  "name": "囚われし凶炎の看守 アルウェル",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5690/#f5691",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5691.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,210",
+          "16,817",
+          "259.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,775",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 状態異常回復"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "サイドダブルエナジーサークルL （火）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17210",
+      "attack": "16817",
+      "speed": "259.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5775",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 状態異常回復",
+        "abilities": [
+          "アンチダメージウォール",
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アンチ魔法陣",
+        "abilities": [
+          "アンチブロック",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "サイドダブルエナジーサークルL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "サイドダブルエナジーサークルL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21110",
+      "attack": "22592",
+      "speed": "351.1"
+    }
+  },
+  "observedAt": 1796330026
+}
