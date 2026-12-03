@@ -1,0 +1,165 @@
+{
+  "dexNo": 7083,
+  "heading": "進化：神聖なる敬虔の神 スプンタ・アールマティ",
+  "formation": "進化",
+  "name": "神聖なる敬虔の神 スプンタ・アールマティ",
+  "element": "水",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7082/#f7083",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7083.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "善滅のゾロアスター戦記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,928",
+          "17,726",
+          "268.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,050",
+          "95.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM アンチ転送壁 友情底力M"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆敵に触ふれる毎に固定砲台から攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインワンウェイレーザーEL （水）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18928",
+      "attack": "17726",
+      "speed": "268.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6050",
+      "speed": "95.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM アンチ転送壁 友情底力M",
+        "abilities": [
+          "マインスイーパーM",
+          "アンチ転送壁",
+          "友情底力M"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆敵に触ふれる毎に固定砲台から攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインワンウェイレーザーEL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインワンウェイレーザーEL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22828",
+      "attack": "23776",
+      "speed": "363.97"
+    }
+  },
+  "observedAt": 1796277849
+}
