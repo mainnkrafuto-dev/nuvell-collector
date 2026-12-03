@@ -1,0 +1,174 @@
+{
+  "dexNo": 7539,
+  "heading": "獣神化：天魔に憑かれし頂きの女神 コルティーナ",
+  "formation": "獣神化",
+  "name": "天魔に憑かれし頂きの女神 コルティーナ",
+  "element": "闇",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7539/#f7539",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7539.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "天魔の孤城（恒常）"
+    ],
+    "登場": [
+      "天魔の孤城"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "4,077",
+          "6,385",
+          "56.8"
+        ],
+        [
+          "Lv120",
+          "5,159",
+          "7,022",
+          "73.53"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "3,100",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチブロック 魔法陣ブーストM 全属性キラー バリア"
+        ],
+        [
+          "ストライクショット",
+          "停止後にふれた敵に白爆発で追い討ち 8+20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ディバインピラー （無） 副友情 超強放電 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "4077",
+      "attack": "6385",
+      "speed": "56.8"
+    },
+    "Lv120": {
+      "hp": "5159",
+      "attack": "7022",
+      "speed": "73.53"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "3100",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチブロック 魔法陣ブーストM 全属性キラー バリア",
+        "abilities": [
+          "アンチブロック",
+          "魔法陣ブーストM",
+          "全属性キラー",
+          "バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "停止後にふれた敵に白爆発で追い討ち 8+20ターン",
+        "abilities": [],
+        "subtexts": [
+          "8+20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ディバインピラー （無） 副友情 超強放電 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ディバインピラー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 超強放電 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8977",
+      "attack": "9485",
+      "speed": "85.7"
+    },
+    "Lv120": {
+      "hp": "10059",
+      "attack": "10122",
+      "speed": "102.43"
+    }
+  },
+  "observedAt": 1796261245
+}
