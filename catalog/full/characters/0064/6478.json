@@ -1,0 +1,153 @@
+{
+  "dexNo": 6478,
+  "heading": "進化：鉄人 フランキー",
+  "formation": "進化",
+  "name": "鉄人 フランキー",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6477/#f6478",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6478.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ワンピースコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,877",
+          "20,143",
+          "270.83"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,975",
+          "27.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ アンチ転送壁 スピードモード"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に将軍砲を放つ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "チェイススフィア （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17877",
+      "attack": "20143",
+      "speed": "270.83"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1975",
+      "speed": "27.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ アンチ転送壁 スピードモード",
+        "abilities": [
+          "超アンチワープ",
+          "アンチ転送壁",
+          "スピードモード"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ダッシュ",
+        "abilities": [
+          "アンチブロック",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に将軍砲を放つ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "チェイススフィア （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "チェイススフィア （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20337",
+      "attack": "22118",
+      "speed": "298.03"
+    }
+  },
+  "observedAt": 1796300962
+}
