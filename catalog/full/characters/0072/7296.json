@@ -1,0 +1,165 @@
+{
+  "dexNo": 7296,
+  "heading": "進化：芭流覇羅副総長 半間修二",
+  "formation": "進化",
+  "name": "芭流覇羅副総長 半間修二",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7295/#f7296",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7296.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "東京リベンジャーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,552",
+          "17,596",
+          "298.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,000",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 毒キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ヒットした敵の弱点を全て出現させる 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ヨーヨー弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19552",
+      "attack": "17596",
+      "speed": "298.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6000",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 毒キラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "毒キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール アンチブロック",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ヒットした敵の弱点を全て出現させる 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ヨーヨー弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ヨーヨー弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23452",
+      "attack": "23596",
+      "speed": "403.83"
+    }
+  },
+  "observedAt": 1796269866
+}
