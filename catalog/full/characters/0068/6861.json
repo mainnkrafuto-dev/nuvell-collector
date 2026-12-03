@@ -1,0 +1,157 @@
+{
+  "dexNo": 6861,
+  "heading": "神化：ゴーカイ助っ人美少女 エイラ",
+  "formation": "神化",
+  "name": "ゴーカイ助っ人美少女 エイラ",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6859/#f6861",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6861.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "コードビブリア2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,930",
+          "21,058",
+          "276"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,200",
+          "96.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM アンチウィンド アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーが一定期間アップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強拡大爆破弾 （無） 副友情 乱回復弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18930",
+      "attack": "21058",
+      "speed": "276"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7200",
+      "speed": "96.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM アンチウィンド アンチ魔法陣",
+        "abilities": [
+          "マインスイーパーM",
+          "アンチウィンド",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーが一定期間アップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強拡大爆破弾 （無） 副友情 乱回復弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 乱回復弾 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23130",
+      "attack": "28258",
+      "speed": "372.9"
+    }
+  },
+  "observedAt": 1796286193
+}
