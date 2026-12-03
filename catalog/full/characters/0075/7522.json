@@ -1,0 +1,151 @@
+{
+  "dexNo": 7522,
+  "heading": "進化：呪胎九相図長男 脹相",
+  "formation": "進化",
+  "name": "呪胎九相図長男 脹相",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7521/#f7522",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7522.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "呪術廻戦コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,756",
+          "21,516",
+          "294.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,350",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール アンチ減速壁 友情ブースト"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に「百斂」「穿血」で攻撃 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "3方向追従型貫通弾 （火）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18756",
+      "attack": "21516",
+      "speed": "294.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7350",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール アンチ減速壁 友情ブースト",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "アンチ減速壁",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に「百斂」「穿血」で攻撃 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "3方向追従型貫通弾 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "3方向追従型貫通弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22656",
+      "attack": "28866",
+      "speed": "399.32"
+    }
+  },
+  "observedAt": 1796262045
+}
