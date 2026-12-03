@@ -1,0 +1,166 @@
+{
+  "dexNo": 6891,
+  "heading": "進化：猪人王 ゲルド",
+  "formation": "進化",
+  "name": "猪人王 ゲルド",
+  "element": "木",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6890/#f6891",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6891.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "転スラコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,415",
+          "24,348",
+          "197.9"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,300",
+          "70.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 魔封じ 機鉱封じ 水属性耐性M"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に範囲内の敵に烈震脚で攻撃 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵超強毒メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20415",
+      "attack": "24348",
+      "speed": "197.9"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8300",
+      "speed": "70.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 魔封じ 機鉱封じ 水属性耐性M",
+        "abilities": [
+          "アンチダメージウォール",
+          "魔封じ",
+          "機鉱封じ",
+          "水属性耐性M"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁",
+        "abilities": [
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に範囲内の敵に烈震脚で攻撃 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵超強毒メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵超強毒メテオ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24315",
+      "attack": "32648",
+      "speed": "268.45"
+    }
+  },
+  "observedAt": 1796285048
+}
