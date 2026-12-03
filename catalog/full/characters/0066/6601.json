@@ -1,0 +1,150 @@
+{
+  "dexNo": 6601,
+  "heading": "進化：ナイトメア ヤギノコノユメ",
+  "formation": "進化",
+  "name": "ナイトメア ヤギノコノユメ",
+  "element": "水",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6601/#f6601",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6601.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "引き換え（期間限定）"
+    ],
+    "登場": [
+      "まどマギコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "22,236",
+          "19,724",
+          "242.07"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,750",
+          "85.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチブロック アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、子ヤギミサイルを飛ばし攻撃 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "ダブルエナジーサークルL （水）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "22236",
+      "attack": "19724",
+      "speed": "242.07"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6750",
+      "speed": "85.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチブロック アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチブロック",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、子ヤギミサイルを飛ばし攻撃 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ダブルエナジーサークルL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ダブルエナジーサークルL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "26136",
+      "attack": "26474",
+      "speed": "327.92"
+    }
+  },
+  "observedAt": 1796296206
+}
