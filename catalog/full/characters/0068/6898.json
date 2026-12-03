@@ -1,0 +1,166 @@
+{
+  "dexNo": 6898,
+  "heading": "進化：暴風竜 ヴェルドラ=テンペスト",
+  "formation": "進化",
+  "name": "暴風竜 ヴェルドラ=テンペスト",
+  "element": "闇",
+  "race": "ドラゴン",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6898/#f6898",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6898.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "転スラコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,612",
+          "18,159",
+          "242.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,175",
+          "85.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチ転送壁 カウンターキラー"
+        ],
+        [
+          "ゲージショット",
+          "シールドブレイカー SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ダメージウォール、重力バリア、ワープ、地雷を無効化する 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強エナジーバースト6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18612",
+      "attack": "18159",
+      "speed": "242.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6175",
+      "speed": "85.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチ転送壁 カウンターキラー",
+        "abilities": [
+          "マインスイーパー",
+          "アンチ転送壁",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "シールドブレイカー SSターン短縮",
+        "abilities": [
+          "シールドブレイカー",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ダメージウォール、重力バリア、ワープ、地雷を無効化する 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強エナジーバースト6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強エナジーバースト6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22512",
+      "attack": "24334",
+      "speed": "328.55"
+    }
+  },
+  "observedAt": 1796284674
+}
