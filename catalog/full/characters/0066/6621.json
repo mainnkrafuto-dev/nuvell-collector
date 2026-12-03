@@ -1,0 +1,164 @@
+{
+  "dexNo": 6621,
+  "heading": "進化：ミイラフランケン仮装 アングー",
+  "formation": "進化",
+  "name": "ミイラフランケン仮装 アングー",
+  "element": "水",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6621/#f6621",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6621.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特別報酬（期間限定）"
+    ],
+    "登場": [
+      "ワンショットストライク"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,174",
+          "23,116",
+          "193.07"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,900",
+          "68"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 幻竜封じM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "ふれた味方の友情コンボ威力を一定期間アップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウォールボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19174",
+      "attack": "23116",
+      "speed": "193.07"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7900",
+      "speed": "68"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 幻竜封じM",
+        "abilities": [
+          "アンチダメージウォール",
+          "幻竜封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた味方の友情コンボ威力を一定期間アップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウォールボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウォールボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23074",
+      "attack": "31016",
+      "speed": "261.07"
+    }
+  },
+  "observedAt": 1796295394
+}
