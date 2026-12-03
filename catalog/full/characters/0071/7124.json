@@ -1,0 +1,151 @@
+{
+  "dexNo": 7124,
+  "heading": "進化：願いの星の魔女 ドリスタァル",
+  "formation": "進化",
+  "name": "願いの星の魔女 ドリスタァル",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7123/#f7124",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7124.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンドリ限定"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,177",
+          "19,474",
+          "283.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,650",
+          "101.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 飛行 アンチ魔法陣 状態異常回復"
+        ],
+        [
+          "ストライクショット",
+          "停止後にふれた敵に雷メテオで追い討ち 10ターン"
+        ],
+        [
+          "友情コンボ",
+          "インボリュートスフィア・ナロー （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19177",
+      "attack": "19474",
+      "speed": "283.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6650",
+      "speed": "101.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 飛行 アンチ魔法陣 状態異常回復",
+        "abilities": [
+          "アンチダメージウォール",
+          "飛行",
+          "アンチ魔法陣",
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "停止後にふれた敵に雷メテオで追い討ち 10ターン",
+        "abilities": [],
+        "subtexts": [
+          "10ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "インボリュートスフィア・ナロー （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "インボリュートスフィア・ナロー （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23077",
+      "attack": "26124",
+      "speed": "384.85"
+    }
+  },
+  "observedAt": 1796276391
+}
