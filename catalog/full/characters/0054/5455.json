@@ -1,0 +1,164 @@
+{
+  "dexNo": 5455,
+  "heading": "進化：森羅万象流を外れし武闘家 ウェットランド",
+  "formation": "進化",
+  "name": "森羅万象流を外れし武闘家 ウェットランド",
+  "element": "木",
+  "race": "獣",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5454/#f5455",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5455.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "心獣烈伝〜列なる力の継承者〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,009",
+          "21,738",
+          "193.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,525",
+          "68"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチブロック"
+        ],
+        [
+          "ゲージショット",
+          "幻獣キラーM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆鉱物に大ダメージ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通毒ロックオン衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17009",
+      "attack": "21738",
+      "speed": "193.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7525",
+      "speed": "68"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチブロック",
+        "abilities": [
+          "マインスイーパー",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "幻獣キラーM",
+        "abilities": [
+          "幻獣キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆鉱物に大ダメージ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通毒ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通毒ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20909",
+      "attack": "29263",
+      "speed": "261.37"
+    }
+  },
+  "observedAt": 1796338967
+}
