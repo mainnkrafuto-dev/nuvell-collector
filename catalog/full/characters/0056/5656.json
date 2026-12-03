@@ -1,0 +1,128 @@
+{
+  "dexNo": 5656,
+  "heading": "進化：はぐれメタル",
+  "formation": "進化",
+  "name": "はぐれメタル",
+  "element": "光",
+  "race": "鉱物",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5656/#f5656",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5656.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ソウル交換（期間限定）"
+    ],
+    "登場": [
+      "ダイの大冒険コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "5",
+          "928",
+          "545.27"
+        ],
+        [
+          "タス最大値",
+          "−",
+          "75",
+          "55.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "全属性耐性M 無属性耐性M"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "5",
+      "attack": "928",
+      "speed": "545.27"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "全属性耐性M 無属性耐性M",
+        "abilities": [
+          "全属性耐性M",
+          "無属性耐性M"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "invalid stat: タス最大値",
+    "missing stat: タス最大値"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "required_missing"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796331672
+}
