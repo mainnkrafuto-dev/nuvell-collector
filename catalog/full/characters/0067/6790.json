@@ -1,0 +1,151 @@
+{
+  "dexNo": 6790,
+  "heading": "進化：第Iの人造臣機 アインス",
+  "formation": "進化",
+  "name": "第Iの人造臣機 アインス",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6789/#f6790",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6790.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜約定の人造臣機〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,211",
+          "18,836",
+          "253.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "9,275",
+          "127.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール アンチ魔法陣 光属性耐性"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆ヒットした敵の弱点の効果をアップさせる 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強シャイニングピラー （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19211",
+      "attack": "18836",
+      "speed": "253.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "9275",
+      "speed": "127.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール アンチ魔法陣 光属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "アンチ魔法陣",
+          "光属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆ヒットした敵の弱点の効果をアップさせる 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強シャイニングピラー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強シャイニングピラー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23111",
+      "attack": "28111",
+      "speed": "381.1"
+    }
+  },
+  "observedAt": 1796288843
+}
