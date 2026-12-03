@@ -1,0 +1,164 @@
+{
+  "dexNo": 5709,
+  "heading": "進化：囚われし狂気の外科医 サージョン・キリー",
+  "formation": "進化",
+  "name": "囚われし狂気の外科医 サージョン・キリー",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5708/#f5709",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5709.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,347",
+          "16,230",
+          "319.9"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,550",
+          "113.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 回復"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーが一定期間アップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶ホーミング12 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17347",
+      "attack": "16230",
+      "speed": "319.9"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5550",
+      "speed": "113.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 回復",
+        "abilities": [
+          "アンチワープ",
+          "回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーが一定期間アップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶ホーミング12 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶ホーミング12 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21247",
+      "attack": "21780",
+      "speed": "432.95"
+    }
+  },
+  "observedAt": 1796329172
+}
