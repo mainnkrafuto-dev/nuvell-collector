@@ -1,0 +1,148 @@
+{
+  "dexNo": 6661,
+  "heading": "獣神化前：ヨルズ",
+  "formation": "獣神化前",
+  "name": "ヨルズ",
+  "element": "火",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6661/#f6661",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6661.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "厳戒のラグナロク"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,742",
+          "28,207",
+          "229.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,250",
+          "38.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロス分身弾 （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17742",
+      "attack": "28207",
+      "speed": "229.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4250",
+      "speed": "38.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロス分身弾 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロス分身弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21642",
+      "attack": "32457",
+      "speed": "267.88"
+    }
+  },
+  "observedAt": 1796293743
+}
