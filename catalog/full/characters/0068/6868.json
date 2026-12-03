@@ -1,0 +1,165 @@
+{
+  "dexNo": 6868,
+  "heading": "進化：八雷神 ホノイカヅチ",
+  "formation": "進化",
+  "name": "八雷神 ホノイカヅチ",
+  "element": "木",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6867/#f6868",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6868.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜生出の大和神話〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,300",
+          "15,821",
+          "253.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,775",
+          "129.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 超アンチダメージウォール（ラック） 水属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた壁すべてに加速壁を張る 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "剛落雷 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18300",
+      "attack": "15821",
+      "speed": "253.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7775",
+      "speed": "129.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 超アンチダメージウォール（ラック） 水属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "超アンチダメージウォール（ラック）",
+          "水属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁",
+        "abilities": [
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた壁すべてに加速壁を張る 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "剛落雷 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "剛落雷 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22200",
+      "attack": "23596",
+      "speed": "382.97"
+    }
+  },
+  "observedAt": 1796285926
+}
