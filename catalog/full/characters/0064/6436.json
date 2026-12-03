@@ -1,0 +1,164 @@
+{
+  "dexNo": 6436,
+  "heading": "進化：第Ⅷの人造臣機 アハト",
+  "formation": "進化",
+  "name": "第Ⅷの人造臣機 アハト",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6435/#f6436",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6436.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜約定の人造臣機〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,988",
+          "17,949",
+          "324.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,125",
+          "114.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア（ラック） マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆周囲の敵を斬りつける 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "衛星弾8 （木）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18988",
+      "attack": "17949",
+      "speed": "324.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6125",
+      "speed": "114.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア（ラック） マインスイーパーM",
+        "abilities": [
+          "アンチ重力バリア（ラック）",
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆周囲の敵を斬りつける 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "衛星弾8 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "衛星弾8 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22888",
+      "attack": "24074",
+      "speed": "438.88"
+    }
+  },
+  "observedAt": 1796302422
+}
