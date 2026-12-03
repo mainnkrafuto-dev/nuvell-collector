@@ -1,0 +1,165 @@
+{
+  "dexNo": 6220,
+  "heading": "進化：呪われし禍龍の魔刀 祢々切丸",
+  "formation": "進化",
+  "name": "呪われし禍龍の魔刀 祢々切丸",
+  "element": "水",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6219/#f6220",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6220.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超究極 〜山河を護りし禍龍の魔刃〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,770",
+          "24,854",
+          "239.1"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,500",
+          "85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ 連撃キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打＆ふれた味方が多いほど大ダメージ、3体の味方にふれた場合、ふっとばす＆HPを回復 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射増殖弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17770",
+      "attack": "24854",
+      "speed": "239.1"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8500",
+      "speed": "85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチ魔法陣",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ 連撃キラー",
+        "abilities": [
+          "アンチワープ",
+          "連撃キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打＆ふれた味方が多いほど大ダメージ、3体の味方にふれた場合、ふっとばす＆HPを回復 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射増殖弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射増殖弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21670",
+      "attack": "33354",
+      "speed": "324.1"
+    }
+  },
+  "observedAt": 1796310100
+}
