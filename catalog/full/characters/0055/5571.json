@@ -1,0 +1,148 @@
+{
+  "dexNo": 5571,
+  "heading": "獣神化前：黒澤ルビィ＆津島善子＆国木田花丸",
+  "formation": "獣神化前",
+  "name": "黒澤ルビィ＆津島善子＆国木田花丸",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5571/#f5571",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5571.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ラブライブ！サンシャイン！！コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,096",
+          "20,633",
+          "335.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,025",
+          "62.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "アタッチボム6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13096",
+      "attack": "20633",
+      "speed": "335.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3025",
+      "speed": "62.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM",
+        "abilities": [
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "アタッチボム6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "アタッチボム6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16996",
+      "attack": "23658",
+      "speed": "398.53"
+    }
+  },
+  "observedAt": 1796334637
+}
