@@ -1,0 +1,164 @@
+{
+  "dexNo": 6695,
+  "heading": "進化：蛾翼の毒竜 トクモスドラゴン",
+  "formation": "進化",
+  "name": "蛾翼の毒竜 トクモスドラゴン",
+  "element": "闇",
+  "race": "ドラゴン",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6694/#f6695",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6695.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "宿命の討魔録2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,340",
+          "16,822",
+          "324.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,775",
+          "115.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 飛行"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に範囲内の敵を毒状態にする 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ウォールムービングバレット （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19340",
+      "attack": "16822",
+      "speed": "324.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5775",
+      "speed": "115.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 飛行",
+        "abilities": [
+          "アンチダメージウォール",
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に範囲内の敵を毒状態にする 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ウォールムービングバレット （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ウォールムービングバレット （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23240",
+      "attack": "22597",
+      "speed": "439.97"
+    }
+  },
+  "observedAt": 1796292460
+}
