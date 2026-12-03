@@ -1,0 +1,174 @@
+{
+  "dexNo": 7182,
+  "heading": "獣神化：溌剌なる半獣少女 モスコミュール",
+  "formation": "獣神化",
+  "name": "溌剌なる半獣少女 モスコミュール",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7181/#f7182",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7182.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "悠久のエルフヘイム4"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,374",
+          "24,841",
+          "390.1"
+        ],
+        [
+          "Lv120",
+          "18,829",
+          "25,893",
+          "409.1"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "2,175",
+          "38.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチブロック 超アンチ減速壁 アンチ転送壁 神王封じEL"
+        ],
+        [
+          "ストライクショット",
+          "射出した方向に巨大なミサイルを投下し、着弾点で爆発する 8+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発EL （無） 副友情 防友アップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17374",
+      "attack": "24841",
+      "speed": "390.1"
+    },
+    "Lv120": {
+      "hp": "18829",
+      "attack": "25893",
+      "speed": "409.1"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "2175",
+      "speed": "38.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチブロック 超アンチ減速壁 アンチ転送壁 神王封じEL",
+        "abilities": [
+          "アンチブロック",
+          "超アンチ減速壁",
+          "アンチ転送壁",
+          "神王封じEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "射出した方向に巨大なミサイルを投下し、着弾点で爆発する 8+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発EL （無） 副友情 防友アップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発EL （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 防友アップ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22274",
+      "attack": "27016",
+      "speed": "428.35"
+    },
+    "Lv120": {
+      "hp": "23729",
+      "attack": "28068",
+      "speed": "447.35"
+    }
+  },
+  "observedAt": 1796274637
+}
