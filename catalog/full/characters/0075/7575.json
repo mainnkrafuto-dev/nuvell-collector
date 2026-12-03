@@ -1,0 +1,165 @@
+{
+  "dexNo": 7575,
+  "heading": "進化：シュラ＆アグネス＆シヴァ＆ギャンシュトローム",
+  "formation": "進化",
+  "name": "シュラ＆アグネス＆シヴァ＆ギャンシュトローム",
+  "element": "火",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7575/#f7575",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7575.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムSEEDフリーダムコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,575",
+          "17,578",
+          "304.33"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,000",
+          "107.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ魔法陣 レフトポジションキラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵をヒート剣で攻撃 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射増殖弾 （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18575",
+      "attack": "17578",
+      "speed": "304.33"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6000",
+      "speed": "107.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ魔法陣 レフトポジションキラーM",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ魔法陣",
+          "レフトポジションキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵をヒート剣で攻撃 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射増殖弾 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射増殖弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22475",
+      "attack": "23578",
+      "speed": "412.28"
+    }
+  },
+  "observedAt": 1796259763
+}
