@@ -1,0 +1,152 @@
+{
+  "dexNo": 5652,
+  "heading": "進化：ヒドラ",
+  "formation": "進化",
+  "name": "ヒドラ",
+  "element": "火",
+  "race": "ドラゴン",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5652/#f5652",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5652.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ソウル交換（期間限定）"
+    ],
+    "登場": [
+      "ダイの大冒険コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,967",
+          "11,998",
+          "210.2"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,075",
+          "73.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチウィンド 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "亜人キラーM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆近くの敵に接近し、フレイムで攻撃 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーM （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13967",
+      "attack": "11998",
+      "speed": "210.2"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4075",
+      "speed": "73.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチウィンド 友情ブースト",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチウィンド",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "亜人キラーM",
+        "abilities": [
+          "亜人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆近くの敵に接近し、フレイムで攻撃 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーM （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーM （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16427",
+      "attack": "16073",
+      "speed": "284.15"
+    }
+  },
+  "observedAt": 1796332027
+}
