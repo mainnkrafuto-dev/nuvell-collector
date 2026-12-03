@@ -1,0 +1,166 @@
+{
+  "dexNo": 7534,
+  "heading": "進化：呪いの本能 真人",
+  "formation": "進化",
+  "name": "呪いの本能 真人",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5490/#f7534",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7534.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "呪術廻戦コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,613",
+          "18,653",
+          "359.17"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,875",
+          "102.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチワープ 超マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "亜人キラーM SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "真人と幾魂異性体で駆け回る 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発EL （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19613",
+      "attack": "18653",
+      "speed": "359.17"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5875",
+      "speed": "102.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチワープ 超マインスイーパーM",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチワープ",
+          "超マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "亜人キラーM SSターン短縮",
+        "abilities": [
+          "亜人キラーM",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "真人と幾魂異性体で駆け回る 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発EL （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発EL （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23513",
+      "attack": "24528",
+      "speed": "462.02"
+    }
+  },
+  "observedAt": 1796337659
+}
