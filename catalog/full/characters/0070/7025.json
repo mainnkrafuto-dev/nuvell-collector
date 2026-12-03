@@ -1,0 +1,165 @@
+{
+  "dexNo": 7025,
+  "heading": "進化：光鈴を鳴らす異界の武者 仙石秀久",
+  "formation": "進化",
+  "name": "光鈴を鳴らす異界の武者 仙石秀久",
+  "element": "光",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7024/#f7025",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7025.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,625",
+          "24,410",
+          "154.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,325",
+          "54.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール ロボットキラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた壁面数に応じて威力が増す弾を放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライアングルボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20625",
+      "attack": "24410",
+      "speed": "154.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8325",
+      "speed": "54.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール ロボットキラーM",
+        "abilities": [
+          "アンチダメージウォール",
+          "ロボットキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 ダッシュ",
+        "abilities": [
+          "アンチ魔法陣",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた壁面数に応じて威力が増す弾を放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライアングルボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライアングルボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24525",
+      "attack": "32735",
+      "speed": "208.87"
+    }
+  },
+  "observedAt": 1796279968
+}
