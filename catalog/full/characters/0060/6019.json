@@ -1,0 +1,148 @@
+{
+  "dexNo": 6019,
+  "heading": "獣神化前：ベネットα",
+  "formation": "獣神化前",
+  "name": "ベネットα",
+  "element": "水",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6019/#f6019",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6019.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ニューイヤー2022"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,769",
+          "23,039",
+          "428.17"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,525",
+          "66.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発EL （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17769",
+      "attack": "23039",
+      "speed": "428.17"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3525",
+      "speed": "66.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発EL （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発EL （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21669",
+      "attack": "26564",
+      "speed": "494.47"
+    }
+  },
+  "observedAt": 1796317733
+}
