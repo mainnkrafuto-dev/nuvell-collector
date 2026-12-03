@@ -1,0 +1,135 @@
+{
+  "dexNo": 6637,
+  "heading": "進化前：東山コベニ",
+  "formation": "進化前",
+  "name": "東山コベニ",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/6637/#f6637",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6637.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "チェンソーマンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,877",
+          "10,130",
+          "301.67"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "475",
+          "14.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵超強毒メテオ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6877",
+      "attack": "10130",
+      "speed": "301.67"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "475",
+      "speed": "14.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵超強毒メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵超強毒メテオ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8277",
+      "attack": "10605",
+      "speed": "316.12"
+    }
+  },
+  "observedAt": 1796294742
+}

@@ -1,0 +1,138 @@
+{
+  "dexNo": 6638,
+  "heading": "進化：公安対魔特異4課 東山コベニ",
+  "formation": "進化",
+  "name": "公安対魔特異4課 東山コベニ",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6637/#f6638",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6638.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "チェンソーマンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,922",
+          "17,518",
+          "353.83"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,725",
+          "34.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超マインスイーパーL アンチブロック 超アンチ減速壁 アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵を包丁で攻撃 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵超強毒メテオ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11922",
+      "attack": "17518",
+      "speed": "353.83"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1725",
+      "speed": "34.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超マインスイーパーL アンチブロック 超アンチ減速壁 アンチ転送壁",
+        "abilities": [
+          "超マインスイーパーL",
+          "アンチブロック",
+          "超アンチ減速壁",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵を包丁で攻撃 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵超強毒メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵超強毒メテオ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14382",
+      "attack": "19243",
+      "speed": "388.68"
+    }
+  },
+  "observedAt": 1796294742
+}
