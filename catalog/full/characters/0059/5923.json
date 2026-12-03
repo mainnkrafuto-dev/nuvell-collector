@@ -1,0 +1,137 @@
+{
+  "dexNo": 5923,
+  "heading": "進化：X-LAWS天使隊隊長 マルコ",
+  "formation": "進化",
+  "name": "X-LAWS天使隊隊長 マルコ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5922/#f5923",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5923.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "シャーマンキングコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,467",
+          "12,805",
+          "246.2"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,350",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパー 魔王キラーM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にミカエルを召喚し、最初にふれた敵にホーリーソードで攻撃 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ソリッドバレット （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12467",
+      "attack": "12805",
+      "speed": "246.2"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4350",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパー 魔王キラーM",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパー",
+          "魔王キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にミカエルを召喚し、最初にふれた敵にホーリーソードで攻撃 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ソリッドバレット （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ソリッドバレット （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14927",
+      "attack": "17155",
+      "speed": "332.9"
+    }
+  },
+  "observedAt": 1796321446
+}
