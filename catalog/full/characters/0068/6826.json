@@ -1,0 +1,138 @@
+{
+  "dexNo": 6826,
+  "heading": "進化：ナンバー66 バリー・ザ・チョッパー",
+  "formation": "進化",
+  "name": "ナンバー66 バリー・ザ・チョッパー",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6825/#f6826",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6826.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "鋼の錬金術師コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,598",
+          "13,406",
+          "294.83"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,575",
+          "103.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチブロック 弱点キラーM リジェネ"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、スピードとパワーがアップ＆周囲の敵を斬りつける 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強長薙ぎ払い （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13598",
+      "attack": "13406",
+      "speed": "294.83"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4575",
+      "speed": "103.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチブロック 弱点キラーM リジェネ",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチブロック",
+          "弱点キラーM",
+          "リジェネ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、スピードとパワーがアップ＆周囲の敵を斬りつける 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強長薙ぎ払い （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強長薙ぎ払い （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16058",
+      "attack": "17981",
+      "speed": "398.53"
+    }
+  },
+  "observedAt": 1796287544
+}
