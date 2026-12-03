@@ -1,0 +1,166 @@
+{
+  "dexNo": 7041,
+  "heading": "進化：超常なる秘海石の精霊 サーラサ",
+  "formation": "進化",
+  "name": "超常なる秘海石の精霊 サーラサ",
+  "element": "光",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7041/#f7041",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7041.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,560",
+          "25,680",
+          "219.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,775",
+          "78.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ マインスイーパーM 全属性耐性 状態異常回復"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "ふれた味方のパワーとスピードを一定期間アップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "タッチ貫通弾 （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20560",
+      "attack": "25680",
+      "speed": "219.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8775",
+      "speed": "78.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ マインスイーパーM 全属性耐性 状態異常回復",
+        "abilities": [
+          "超アンチワープ",
+          "マインスイーパーM",
+          "全属性耐性",
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた味方のパワーとスピードを一定期間アップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "タッチ貫通弾 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "タッチ貫通弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24460",
+      "attack": "34455",
+      "speed": "297.67"
+    }
+  },
+  "observedAt": 1796279051
+}
