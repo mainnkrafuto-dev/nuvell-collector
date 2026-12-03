@@ -1,0 +1,165 @@
+{
+  "dexNo": 6838,
+  "heading": "進化：ヤオ家の忠臣 フー＆ランファン",
+  "formation": "進化",
+  "name": "ヤオ家の忠臣 フー＆ランファン",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6838/#f6838",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6838.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "鋼の錬金術師コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,185",
+          "17,224",
+          "337.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,875",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵に爆弾で攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "クナイ （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20185",
+      "attack": "17224",
+      "speed": "337.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5875",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM レーザーストップ",
+        "abilities": [
+          "マインスイーパーM",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 アンチ減速壁",
+        "abilities": [
+          "アンチ魔法陣",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵に爆弾で攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クナイ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クナイ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24085",
+      "attack": "23099",
+      "speed": "456.43"
+    }
+  },
+  "observedAt": 1796286918
+}
