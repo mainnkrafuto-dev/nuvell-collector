@@ -1,0 +1,164 @@
+{
+  "dexNo": 6331,
+  "heading": "進化：怪華の鮫人 酸牙",
+  "formation": "進化",
+  "name": "怪華の鮫人 酸牙",
+  "element": "闇",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6330/#f6331",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6331.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,170",
+          "24,227",
+          "219.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,250",
+          "78.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 無属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードで敵を幻惑し、一定期間、敵の弾を無効化する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強拡大爆破弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19170",
+      "attack": "24227",
+      "speed": "219.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8250",
+      "speed": "78.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 無属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "無属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードで敵を幻惑し、一定期間、敵の弾を無効化する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23070",
+      "attack": "32477",
+      "speed": "297.87"
+    }
+  },
+  "observedAt": 1796305660
+}
