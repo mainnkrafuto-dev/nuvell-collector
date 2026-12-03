@@ -1,0 +1,157 @@
+{
+  "dexNo": 5562,
+  "heading": "神化：可憐なる花嫁女王 マリー・アンジュ",
+  "formation": "神化",
+  "name": "可憐なる花嫁女王 マリー・アンジュ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5560/#f5562",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5562.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストブライタル"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,954",
+          "18,102",
+          "245.63"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,175",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ減速壁 リジェネ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆味方を集める 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "四反射分裂弾 （闇） 副友情 白爆発S （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15954",
+      "attack": "18102",
+      "speed": "245.63"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6175",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ減速壁 リジェネ",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速壁",
+          "リジェネ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆味方を集める 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "四反射分裂弾 （闇） 副友情 白爆発S （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "四反射分裂弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 白爆発S （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20154",
+      "attack": "24277",
+      "speed": "332.33"
+    }
+  },
+  "observedAt": 1796334923
+}
