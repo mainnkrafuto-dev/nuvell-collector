@@ -1,0 +1,166 @@
+{
+  "dexNo": 5493,
+  "heading": "進化：不義遊戯の使い手 東堂葵",
+  "formation": "進化",
+  "name": "不義遊戯の使い手 東堂葵",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5492/#f5493",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5493.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "呪術廻戦コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,737",
+          "21,643",
+          "169.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,400",
+          "60.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超マインスイーパー アンチ重力バリア 全属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "底力 ダッシュM（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "一番遠くにいる味方と入れ替わり、スピードとパワーがアップ 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強乱気弾 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20737",
+      "attack": "21643",
+      "speed": "169.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7400",
+      "speed": "60.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超マインスイーパー アンチ重力バリア 全属性耐性",
+        "abilities": [
+          "超マインスイーパー",
+          "アンチ重力バリア",
+          "全属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "底力 ダッシュM（ラック）",
+        "abilities": [
+          "底力",
+          "ダッシュM（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "一番遠くにいる味方と入れ替わり、スピードとパワーがアップ 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強乱気弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強乱気弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24637",
+      "attack": "29043",
+      "speed": "229.65"
+    }
+  },
+  "observedAt": 1796337577
+}
