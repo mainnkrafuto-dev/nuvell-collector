@@ -1,0 +1,152 @@
+{
+  "dexNo": 6500,
+  "heading": "進化：放たれし清魂の魔剣 ティルヴィング",
+  "formation": "進化",
+  "name": "放たれし清魂の魔剣 ティルヴィング",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6498/#f6500",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6500.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超究極 〜野望を叶えし奪魂の魔刃〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,433",
+          "17,728",
+          "277.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,050",
+          "98.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 毒キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、ふれた敵に毒メテオで追い討ち 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "3方向追従型貫通弾 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19433",
+      "attack": "17728",
+      "speed": "277.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6050",
+      "speed": "98.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 毒キラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "毒キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 SSターン短縮",
+        "abilities": [
+          "アンチ転送壁",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、ふれた敵に毒メテオで追い討ち 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "3方向追従型貫通弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "3方向追従型貫通弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23333",
+      "attack": "23778",
+      "speed": "376.33"
+    }
+  },
+  "observedAt": 1796299655
+}
