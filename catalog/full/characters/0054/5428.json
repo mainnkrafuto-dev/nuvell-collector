@@ -1,0 +1,165 @@
+{
+  "dexNo": 5428,
+  "heading": "進化：懸命なるモンスト学院校長 ギザーニャ",
+  "formation": "進化",
+  "name": "懸命なるモンスト学院校長 ギザーニャ",
+  "element": "火",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5427/#f5428",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5428.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "私立モンスト学院"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,247",
+          "15,073",
+          "141.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,175",
+          "50.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア ロボットキラーL 魔封じL"
+        ],
+        [
+          "ゲージショット",
+          "ダッシュM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆反撃モードになる 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "ラウンドフラッシュ （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18247",
+      "attack": "15073",
+      "speed": "141.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5175",
+      "speed": "50.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア ロボットキラーL 魔封じL",
+        "abilities": [
+          "アンチ重力バリア",
+          "ロボットキラーL",
+          "魔封じL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ダッシュM",
+        "abilities": [
+          "ダッシュM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆反撃モードになる 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ラウンドフラッシュ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ラウンドフラッシュ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22147",
+      "attack": "20248",
+      "speed": "191.58"
+    }
+  },
+  "observedAt": 1796340103
+}
