@@ -1,0 +1,164 @@
+{
+  "dexNo": 6031,
+  "heading": "進化：激写の門松魔獣 カドマティ",
+  "formation": "進化",
+  "name": "激写の門松魔獣 カドマティ",
+  "element": "闇",
+  "race": "獣",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6030/#f6031",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6031.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ニューイヤー2022"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,236",
+          "16,935",
+          "268.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,775",
+          "94.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 状態異常回復"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "自身の状態異常を回復し、スピードとパワーがアップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強クロスウェーブ （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18236",
+      "attack": "16935",
+      "speed": "268.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5775",
+      "speed": "94.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 状態異常回復",
+        "abilities": [
+          "アンチワープ",
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身の状態異常を回復し、スピードとパワーがアップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強クロスウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強クロスウェーブ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22136",
+      "attack": "22710",
+      "speed": "362.48"
+    }
+  },
+  "observedAt": 1796317242
+}
