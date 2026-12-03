@@ -1,0 +1,165 @@
+{
+  "dexNo": 6925,
+  "heading": "進化：霊魂の案内人 センポクカンポク",
+  "formation": "進化",
+  "name": "霊魂の案内人 センポクカンポク",
+  "element": "光",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6924/#f6925",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6925.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "戦国風雲絵巻9"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,474",
+          "17,331",
+          "326.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,950",
+          "116.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 機鉱封じM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 ソウルスティール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵に貫通弾を放つ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶ホーミング12 （光）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16474",
+      "attack": "17331",
+      "speed": "326.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5950",
+      "speed": "116.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 機鉱封じM",
+        "abilities": [
+          "アンチ重力バリア",
+          "機鉱封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 ソウルスティール",
+        "abilities": [
+          "アンチ魔法陣",
+          "ソウルスティール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵に貫通弾を放つ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶ホーミング12 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶ホーミング12 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20374",
+      "attack": "23281",
+      "speed": "443.05"
+    }
+  },
+  "observedAt": 1796283795
+}
