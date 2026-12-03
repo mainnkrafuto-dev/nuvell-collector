@@ -1,0 +1,165 @@
+{
+  "dexNo": 6216,
+  "heading": "進化：厳烈なるモン学体育教師 伊波美代",
+  "formation": "進化",
+  "name": "厳烈なるモン学体育教師 伊波美代",
+  "element": "光",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6215/#f6216",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6216.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "私立モンスト学院2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,477",
+          "17,318",
+          "266.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,925",
+          "80.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "壁をすり抜け、生徒を導く力でふれた敵の数に応じて威力が増すメテオで追い討ち 30ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツイン反射レーザーEL4 （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19477",
+      "attack": "17318",
+      "speed": "266.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5925",
+      "speed": "80.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ SSターン短縮",
+        "abilities": [
+          "アンチワープ",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁をすり抜け、生徒を導く力でふれた敵の数に応じて威力が増すメテオで追い討ち 30ターン",
+        "abilities": [],
+        "subtexts": [
+          "30ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツイン反射レーザーEL4 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツイン反射レーザーEL4 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23377",
+      "attack": "23243",
+      "speed": "347.38"
+    }
+  },
+  "observedAt": 1796310195
+}
