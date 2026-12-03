@@ -1,0 +1,151 @@
+{
+  "dexNo": 6015,
+  "heading": "進化：師匠 吉田松陽",
+  "formation": "進化",
+  "name": "師匠 吉田松陽",
+  "element": "水",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6014/#f6015",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6015.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "銀魂コラボ第3弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,177",
+          "21,547",
+          "264.07"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,375",
+          "93.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 超アンチウィンド アンチ魔法陣 弱点キラー（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "松下村塾の教えで味方を動かし敵へ撃ち込む 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロススティンガー （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18177",
+      "attack": "21547",
+      "speed": "264.07"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7375",
+      "speed": "93.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 超アンチウィンド アンチ魔法陣 弱点キラー（ラック）",
+        "abilities": [
+          "アンチワープ",
+          "超アンチウィンド",
+          "アンチ魔法陣",
+          "弱点キラー（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "松下村塾の教えで味方を動かし敵へ撃ち込む 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロススティンガー （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロススティンガー （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22077",
+      "attack": "28922",
+      "speed": "357.57"
+    }
+  },
+  "observedAt": 1796317826
+}
