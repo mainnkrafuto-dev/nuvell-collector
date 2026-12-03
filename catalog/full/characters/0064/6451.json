@@ -1,0 +1,172 @@
+{
+  "dexNo": 6451,
+  "heading": "神化：増殖理科学防衛隊 リカバスターズ",
+  "formation": "神化",
+  "name": "増殖理科学防衛隊 リカバスターズ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6449/#f6451",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6451.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "コードビブリア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,194",
+          "17,095",
+          "324.5"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,850",
+          "113.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆最初にふれた壁にマシンガンを設置して攻撃 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ワンウェイレーザーEL （光） 副友情 爆撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18194",
+      "attack": "17095",
+      "speed": "324.5"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5850",
+      "speed": "113.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパーM",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ アンチ減速壁",
+        "abilities": [
+          "アンチワープ",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆最初にふれた壁にマシンガンを設置して攻撃 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ワンウェイレーザーEL （光） 副友情 爆撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ワンウェイレーザーEL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 爆撃 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22394",
+      "attack": "22945",
+      "speed": "438.4"
+    }
+  },
+  "observedAt": 1796301876
+}
