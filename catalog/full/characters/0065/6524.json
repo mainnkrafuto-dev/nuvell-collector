@@ -1,0 +1,166 @@
+{
+  "dexNo": 6524,
+  "heading": "進化：2つの能力 ジェイク",
+  "formation": "進化",
+  "name": "2つの能力 ジェイク",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6523/#f6524",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6524.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "タイガー＆バニーコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,137",
+          "15,610",
+          "250.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,325",
+          "89.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 光属性耐性 プロテクション レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれて敵をNEXT能力で攻撃し、ふっとばす 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強拡大貫通ロックオン衝撃波 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21137",
+      "attack": "15610",
+      "speed": "250.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5325",
+      "speed": "89.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 光属性耐性 プロテクション レーザーストップ",
+        "abilities": [
+          "アンチダメージウォール",
+          "光属性耐性",
+          "プロテクション",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれて敵をNEXT能力で攻撃し、ふっとばす 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強拡大貫通ロックオン衝撃波 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強拡大貫通ロックオン衝撃波 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25037",
+      "attack": "20935",
+      "speed": "339.75"
+    }
+  },
+  "observedAt": 1796298602
+}
