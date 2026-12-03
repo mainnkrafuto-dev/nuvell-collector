@@ -1,0 +1,166 @@
+{
+  "dexNo": 7584,
+  "heading": "進化：アウラ＆グルヴェイグ＆レクイエム",
+  "formation": "進化",
+  "name": "アウラ＆グルヴェイグ＆レクイエム",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7584/#f7584",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7584.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,241",
+          "17,862",
+          "237.97"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,100",
+          "84.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 超マインスイーパー バイタルキラー スピードモード"
+        ],
+        [
+          "ゲージショット",
+          "超アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にすべての敵をレクイエムで攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字爆撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19241",
+      "attack": "17862",
+      "speed": "237.97"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6100",
+      "speed": "84.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 超マインスイーパー バイタルキラー スピードモード",
+        "abilities": [
+          "アンチワープ",
+          "超マインスイーパー",
+          "バイタルキラー",
+          "スピードモード"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチ減速壁",
+        "abilities": [
+          "超アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にすべての敵をレクイエムで攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字爆撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字爆撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23141",
+      "attack": "23962",
+      "speed": "322.12"
+    }
+  },
+  "observedAt": 1796259040
+}
