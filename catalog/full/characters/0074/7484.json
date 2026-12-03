@@ -1,0 +1,150 @@
+{
+  "dexNo": 7484,
+  "heading": "進化：ドラゴンガール 甲辰りゅうこ",
+  "formation": "進化",
+  "name": "ドラゴンガール 甲辰りゅうこ",
+  "element": "闇",
+  "race": "ドラゴン",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7483/#f7484",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7484.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "オラコイン（期間限定）"
+    ],
+    "登場": [
+      "オラコイン第7弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,124",
+          "20,124",
+          "348.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,900",
+          "124.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチブロック アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた味方に巨大バリアを付与 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18124",
+      "attack": "20124",
+      "speed": "348.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6900",
+      "speed": "124.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチブロック アンチ転送壁",
+        "abilities": [
+          "アンチワープ",
+          "アンチブロック",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた味方に巨大バリアを付与 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22024",
+      "attack": "27024",
+      "speed": "472.4"
+    }
+  },
+  "observedAt": 1796263477
+}
