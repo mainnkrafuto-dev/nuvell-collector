@@ -1,0 +1,135 @@
+{
+  "dexNo": 6483,
+  "heading": "進化前：ブルック",
+  "formation": "進化前",
+  "name": "ブルック",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/6483/#f6483",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6483.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ワンピースコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "9,590",
+          "11,595",
+          "333.7"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "550",
+          "16.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵超強氷塊 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "9590",
+      "attack": "11595",
+      "speed": "333.7"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "550",
+      "speed": "16.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵超強氷塊 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵超強氷塊 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "10990",
+      "attack": "12145",
+      "speed": "349.85"
+    }
+  },
+  "observedAt": 1796300673
+}
