@@ -1,0 +1,166 @@
+{
+  "dexNo": 7457,
+  "heading": "進化：パーティへの列席 フィオナ・フロスト",
+  "formation": "進化",
+  "name": "パーティへの列席 フィオナ・フロスト",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7456/#f7457",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7457.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "スパイファミリーコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,619",
+          "24,456",
+          "206.97"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,350",
+          "73.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア マインスイーパーM アンチ魔法陣 ビットンブレイカー"
+        ],
+        [
+          "ゲージショット",
+          "ダッシュM（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた敵をアクセラレータ状態にする 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウォールボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20619",
+      "attack": "24456",
+      "speed": "206.97"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8350",
+      "speed": "73.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア マインスイーパーM アンチ魔法陣 ビットンブレイカー",
+        "abilities": [
+          "アンチ重力バリア",
+          "マインスイーパーM",
+          "アンチ魔法陣",
+          "ビットンブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ダッシュM（ラック）",
+        "abilities": [
+          "ダッシュM（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた敵をアクセラレータ状態にする 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウォールボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウォールボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24519",
+      "attack": "32806",
+      "speed": "280.07"
+    }
+  },
+  "observedAt": 1796264173
+}
