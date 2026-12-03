@@ -1,0 +1,135 @@
+{
+  "dexNo": 7626,
+  "heading": "進化前：アロー",
+  "formation": "進化前",
+  "name": "アロー",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/7626/#f7626",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7626.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "炎炎ノ消防隊コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "5,619",
+          "10,873",
+          "257.93"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,050",
+          "25.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アップポジションキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウォールボム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "5619",
+      "attack": "10873",
+      "speed": "257.93"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1050",
+      "speed": "25.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アップポジションキラー",
+        "abilities": [
+          "アップポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウォールボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウォールボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "7019",
+      "attack": "11923",
+      "speed": "283.43"
+    }
+  },
+  "observedAt": 1796257527
+}

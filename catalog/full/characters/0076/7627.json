@@ -1,0 +1,152 @@
+{
+  "dexNo": 7627,
+  "heading": "進化：灰焰騎士団筆頭副団長 アロー",
+  "formation": "進化",
+  "name": "灰焰騎士団筆頭副団長 アロー",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7626/#f7627",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7627.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "炎炎ノ消防隊コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "9,740",
+          "11,530",
+          "257.83"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,925",
+          "90.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール アップポジションキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、炎の矢を放つ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウォールボム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "9740",
+      "attack": "11530",
+      "speed": "257.83"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3925",
+      "speed": "90.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール アップポジションキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "アップポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、炎の矢を放つ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウォールボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウォールボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "12200",
+      "attack": "15455",
+      "speed": "348.78"
+    }
+  },
+  "observedAt": 1796257527
+}
