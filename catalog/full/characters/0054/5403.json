@@ -1,0 +1,152 @@
+{
+  "dexNo": 5403,
+  "heading": "進化：仮面ライダー龍騎サバイブ",
+  "formation": "進化",
+  "name": "仮面ライダー龍騎サバイブ",
+  "element": "火",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5402/#f5403",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5403.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "仮面ライダーシリーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,816",
+          "10,450",
+          "292.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,575",
+          "102.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆最初にふれた敵にドラゴンファイヤーストームで攻撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11816",
+      "attack": "10450",
+      "speed": "292.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3575",
+      "speed": "102.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ レーザーストップ",
+        "abilities": [
+          "アンチワープ",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ダッシュ",
+        "abilities": [
+          "アンチブロック",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆最初にふれた敵にドラゴンファイヤーストームで攻撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14276",
+      "attack": "14025",
+      "speed": "394.92"
+    }
+  },
+  "observedAt": 1796341015
+}
