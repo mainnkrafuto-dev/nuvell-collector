@@ -1,0 +1,174 @@
+{
+  "dexNo": 5728,
+  "heading": "獣神化：幸福を綴る「聖皇女」アナスタシア",
+  "formation": "獣神化",
+  "name": "幸福を綴る「聖皇女」アナスタシア",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5727/#f5728",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5728.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "水限定"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "23,206",
+          "24,489",
+          "350.27"
+        ],
+        [
+          "Lv120",
+          "24,672",
+          "25,513",
+          "367.37"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "3,575",
+          "52.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチブロック アンチ魔法陣 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間の友情コンボ威力を一定期間アップ 12+4ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーEL （水） 副友情 白爆発EL （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "23206",
+      "attack": "24489",
+      "speed": "350.27"
+    },
+    "Lv120": {
+      "hp": "24672",
+      "attack": "25513",
+      "speed": "367.37"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "3575",
+      "speed": "52.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチブロック アンチ魔法陣 SSターン短縮",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチブロック",
+          "アンチ魔法陣",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間の友情コンボ威力を一定期間アップ 12+4ターン",
+        "abilities": [],
+        "subtexts": [
+          "12+4ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーEL （水） 副友情 白爆発EL （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーEL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 白爆発EL （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "28106",
+      "attack": "28064",
+      "speed": "402.97"
+    },
+    "Lv120": {
+      "hp": "29572",
+      "attack": "29088",
+      "speed": "420.07"
+    }
+  },
+  "observedAt": 1796328071
+}
