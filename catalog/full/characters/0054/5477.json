@@ -1,0 +1,152 @@
+{
+  "dexNo": 5477,
+  "heading": "進化：芻霊呪法の使い手 釘崎野薔薇",
+  "formation": "進化",
+  "name": "芻霊呪法の使い手 釘崎野薔薇",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5476/#f5477",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5477.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "呪術廻戦コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,654",
+          "14,143",
+          "286.73"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,375",
+          "28.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超マインスイーパーM 超アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 底力M"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆最初にふれた敵に「共鳴り」で攻撃し、敵の防御力を一定ターンダウン 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロススティンガー （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15654",
+      "attack": "14143",
+      "speed": "286.73"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1375",
+      "speed": "28.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超マインスイーパーM 超アンチワープ",
+        "abilities": [
+          "超マインスイーパーM",
+          "超アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 底力M",
+        "abilities": [
+          "アンチ減速壁",
+          "底力M"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆最初にふれた敵に「共鳴り」で攻撃し、敵の防御力を一定ターンダウン 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロススティンガー （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロススティンガー （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18114",
+      "attack": "15518",
+      "speed": "314.78"
+    }
+  },
+  "observedAt": 1796338304
+}
