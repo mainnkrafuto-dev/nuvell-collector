@@ -1,0 +1,138 @@
+{
+  "dexNo": 7519,
+  "heading": "進化：来訪瑞獣の使い手 猪野琢真",
+  "formation": "進化",
+  "name": "来訪瑞獣の使い手 猪野琢真",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7518/#f7519",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7519.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "呪術廻戦コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,100",
+          "17,216",
+          "309.27"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,700",
+          "30.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ 超マインスイーパーM アンチ減速壁 弱点キラーM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に「獬豸」で攻撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "フェロー拡大爆破弾 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13100",
+      "attack": "17216",
+      "speed": "309.27"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1700",
+      "speed": "30.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ 超マインスイーパーM アンチ減速壁 弱点キラーM",
+        "abilities": [
+          "超アンチワープ",
+          "超マインスイーパーM",
+          "アンチ減速壁",
+          "弱点キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に「獬豸」で攻撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "フェロー拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "フェロー拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15560",
+      "attack": "18916",
+      "speed": "339.87"
+    }
+  },
+  "observedAt": 1796262244
+}
