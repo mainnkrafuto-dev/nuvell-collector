@@ -1,0 +1,166 @@
+{
+  "dexNo": 7184,
+  "heading": "進化：暴走綿あめロボ ワッタァ・メーカー",
+  "formation": "進化",
+  "name": "暴走綿あめロボ ワッタァ・メーカー",
+  "element": "水",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7183/#f7184",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7184.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "悠久のエルフヘイム4"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,597",
+          "23,432",
+          "207.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,025",
+          "73.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ転送壁 無属性耐性 レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に弾を放ち、敵を伝う無属性の電気攻撃で追い討ち 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "ランページ反射レーザーEL1 （水）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19597",
+      "attack": "23432",
+      "speed": "207.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8025",
+      "speed": "73.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ転送壁 無属性耐性 レーザーストップ",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ転送壁",
+          "無属性耐性",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に弾を放ち、敵を伝う無属性の電気攻撃で追い討ち 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ランページ反射レーザーEL1 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ランページ反射レーザーEL1 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23497",
+      "attack": "31457",
+      "speed": "281.75"
+    }
+  },
+  "observedAt": 1796274548
+}
