@@ -1,0 +1,165 @@
+{
+  "dexNo": 6243,
+  "heading": "進化：黒ずくめの組織 バーボン",
+  "formation": "進化",
+  "name": "黒ずくめの組織 バーボン",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6242/#f6243",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6243.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "コナンコラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,474",
+          "16,845",
+          "296"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,725",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣 カウンターキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップし、ヒットした敵の弱点の効果をアップ＆弱点ヒット時に大ダメージを与える 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶貫通ロックオン衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17474",
+      "attack": "16845",
+      "speed": "296"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5725",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣 カウンターキラー",
+        "abilities": [
+          "アンチ魔法陣",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ SSターンチャージ",
+        "abilities": [
+          "アンチワープ",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップし、ヒットした敵の弱点の効果をアップ＆弱点ヒット時に大ダメージを与える 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶貫通ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶貫通ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21374",
+      "attack": "22570",
+      "speed": "400.55"
+    }
+  },
+  "observedAt": 1796309264
+}
