@@ -1,0 +1,151 @@
+{
+  "dexNo": 7100,
+  "heading": "進化：山田浅ェ門 桐馬",
+  "formation": "進化",
+  "name": "山田浅ェ門 桐馬",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7100/#f7100",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7100.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "配布（期間限定）"
+    ],
+    "登場": [
+      "地獄楽コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,792",
+          "20,785",
+          "258.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,100",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチウィンド アンチ転送壁 SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆アイテムが1段階成長 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強長薙ぎ払い （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17792",
+      "attack": "20785",
+      "speed": "258.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7100",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチウィンド アンチ転送壁 SSターンチャージ",
+        "abilities": [
+          "アンチワープ",
+          "アンチウィンド",
+          "アンチ転送壁",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆アイテムが1段階成長 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強長薙ぎ払い （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強長薙ぎ払い （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21692",
+      "attack": "27885",
+      "speed": "350.47"
+    }
+  },
+  "observedAt": 1796277035
+}
