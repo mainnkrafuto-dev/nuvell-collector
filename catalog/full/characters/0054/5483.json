@@ -1,0 +1,165 @@
+{
+  "dexNo": 5483,
+  "heading": "進化：大地への恐れから生まれし呪い 漏瑚",
+  "formation": "進化",
+  "name": "大地への恐れから生まれし呪い 漏瑚",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5482/#f5483",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5483.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "呪術廻戦コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,105",
+          "20,268",
+          "218.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,950",
+          "75.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ減速壁 木属性キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆領域展開し、すべての敵に攻撃 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ブレス （火）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19105",
+      "attack": "20268",
+      "speed": "218.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6950",
+      "speed": "75.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ減速壁 木属性キラー",
+        "abilities": [
+          "アンチ減速壁",
+          "木属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターン短縮",
+        "abilities": [
+          "アンチブロック",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆領域展開し、すべての敵に攻撃 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ブレス （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ブレス （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23005",
+      "attack": "27218",
+      "speed": "293.92"
+    }
+  },
+  "observedAt": 1796338023
+}
