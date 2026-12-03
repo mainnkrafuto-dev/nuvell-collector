@@ -1,0 +1,151 @@
+{
+  "dexNo": 7419,
+  "heading": "進化：災厄の魔女 アウロラ",
+  "formation": "進化",
+  "name": "災厄の魔女 アウロラ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7419/#f7419",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7419.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "陰の実力者コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,517",
+          "21,842",
+          "244"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,450",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超マインスイーパー アンチブロック アンチ減速壁 聖精封じM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に全ての敵に攻撃 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字爆撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19517",
+      "attack": "21842",
+      "speed": "244"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7450",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超マインスイーパー アンチブロック アンチ減速壁 聖精封じM",
+        "abilities": [
+          "超マインスイーパー",
+          "アンチブロック",
+          "アンチ減速壁",
+          "聖精封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に全ての敵に攻撃 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字爆撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字爆撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23417",
+      "attack": "29292",
+      "speed": "330.7"
+    }
+  },
+  "observedAt": 1796265456
+}
