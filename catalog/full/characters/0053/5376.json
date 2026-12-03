@@ -1,0 +1,165 @@
+{
+  "dexNo": 5376,
+  "heading": "進化：一刻館の管理人 音無響子",
+  "formation": "進化",
+  "name": "一刻館の管理人 音無響子",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5376/#f5376",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5376.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "るーみっくわーるどコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,271",
+          "15,031",
+          "296.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,125",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド ハートバリア"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック バリア付与"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆周りに回復フィールドを展開する 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "状態異常回復ブラスト （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15271",
+      "attack": "15031",
+      "speed": "296.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5125",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド ハートバリア",
+        "abilities": [
+          "アンチウィンド",
+          "ハートバリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック バリア付与",
+        "abilities": [
+          "アンチブロック",
+          "バリア付与"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆周りに回復フィールドを展開する 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "状態異常回復ブラスト （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "状態異常回復ブラスト （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19171",
+      "attack": "20156",
+      "speed": "401.83"
+    }
+  },
+  "observedAt": 1796342214
+}
