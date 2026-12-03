@@ -1,0 +1,164 @@
+{
+  "dexNo": 6755,
+  "heading": "進化：ぐうたら系寝正月男子 月根正",
+  "formation": "進化",
+  "name": "ぐうたら系寝正月男子 月根正",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6754/#f6755",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6755.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具8"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,725",
+          "17,167",
+          "259.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,875",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ転送壁"
+        ],
+        [
+          "ゲージショット",
+          "状態異常底力"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆敵にふれる毎に電撃を放つ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵分裂弾 （木）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18725",
+      "attack": "17167",
+      "speed": "259.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5875",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ転送壁",
+        "abilities": [
+          "アンチワープ",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "状態異常底力",
+        "abilities": [
+          "状態異常底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆敵にふれる毎に電撃を放つ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵分裂弾 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵分裂弾 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22625",
+      "attack": "23042",
+      "speed": "351.43"
+    }
+  },
+  "observedAt": 1796290413
+}
