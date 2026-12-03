@@ -1,0 +1,151 @@
+{
+  "dexNo": 5843,
+  "heading": "進化：ただそれだけの物語 エミリア＆スバル",
+  "formation": "進化",
+  "name": "ただそれだけの物語 エミリア＆スバル",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5839/#f5843",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5843.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "リゼロコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,074",
+          "16,713",
+          "281.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,700",
+          "100.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "底力M"
+        ],
+        [
+          "友情コンボ",
+          "超強全属性エナジーサークル （全）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19074",
+      "attack": "16713",
+      "speed": "281.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5700",
+      "speed": "100.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "底力M",
+        "abilities": [
+          "底力M"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強全属性エナジーサークル （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強全属性エナジーサークル （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [
+    "missing row: ストライクショット"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22974",
+      "attack": "22413",
+      "speed": "381.83"
+    }
+  },
+  "observedAt": 1796324245
+}
