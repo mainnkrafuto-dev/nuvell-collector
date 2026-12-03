@@ -1,0 +1,165 @@
+{
+  "dexNo": 7654,
+  "heading": "進化：江戸を騒がす浮世草子作家 井原西鶴",
+  "formation": "進化",
+  "name": "江戸を騒がす浮世草子作家 井原西鶴",
+  "element": "闇",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7653/#f7654",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7654.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "剣豪烈風伝3"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "22,279",
+          "24,384",
+          "217.03"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,325",
+          "75.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アップポジションキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "ふれた味方のパワーとスピードを一定期間アップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ヒーリングボムスロー （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "22279",
+      "attack": "24384",
+      "speed": "217.03"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8325",
+      "speed": "75.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アップポジションキラー",
+        "abilities": [
+          "マインスイーパー",
+          "アップポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア アンチブロック",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた味方のパワーとスピードを一定期間アップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ヒーリングボムスロー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ヒーリングボムスロー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "26179",
+      "attack": "32709",
+      "speed": "292.68"
+    }
+  },
+  "observedAt": 1796256215
+}
