@@ -1,0 +1,165 @@
+{
+  "dexNo": 6522,
+  "heading": "進化：双子の弟 ムガン",
+  "formation": "進化",
+  "name": "双子の弟 ムガン",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6521/#f6522",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6522.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "タイガー＆バニーコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,303",
+          "17,280",
+          "192.1"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,000",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "ダッシュ SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にふれた味方を集める 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライデントダンクレーザーEL （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18303",
+      "attack": "17280",
+      "speed": "192.1"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6000",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ魔法陣",
+        "abilities": [
+          "アンチワープ",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ダッシュ SSターンチャージ",
+        "abilities": [
+          "ダッシュ",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にふれた味方を集める 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライデントダンクレーザーEL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライデントダンクレーザーEL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22203",
+      "attack": "23280",
+      "speed": "311.1"
+    }
+  },
+  "observedAt": 1796298691
+}
