@@ -1,0 +1,165 @@
+{
+  "dexNo": 6011,
+  "heading": "進化：高速コマ回士 コマンダー・T",
+  "formation": "進化",
+  "name": "高速コマ回士 コマンダー・T",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6010/#f6011",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6011.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具7"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,427",
+          "16,265",
+          "264.1"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,600",
+          "93.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 回復S"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ソウルスティール"
+        ],
+        [
+          "ストライクショット",
+          "残りHPの51％を消費し、それに応じたダメージを与える 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "バウンドボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20427",
+      "attack": "16265",
+      "speed": "264.1"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5600",
+      "speed": "93.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 回復S",
+        "abilities": [
+          "アンチワープ",
+          "回復S"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ソウルスティール",
+        "abilities": [
+          "アンチ減速壁",
+          "ソウルスティール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "残りHPの51％を消費し、それに応じたダメージを与える 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バウンドボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バウンドボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24327",
+      "attack": "21865",
+      "speed": "357.6"
+    }
+  },
+  "observedAt": 1796318026
+}
