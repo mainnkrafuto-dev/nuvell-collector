@@ -1,0 +1,164 @@
+{
+  "dexNo": 5693,
+  "heading": "進化：凍てつく異界の狂刃 かまいたち",
+  "formation": "進化",
+  "name": "凍てつく異界の狂刃 かまいたち",
+  "element": "水",
+  "race": "獣",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5692/#f5693",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5693.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,736",
+          "22,772",
+          "209.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,850",
+          "73.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "ソウルスティール"
+        ],
+        [
+          "ストライクショット",
+          "反射タイプになり、縦横無尽に駆け回る 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強扇形拡散弾10 （水）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19736",
+      "attack": "22772",
+      "speed": "209.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7850",
+      "speed": "73.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM アンチウィンド",
+        "abilities": [
+          "マインスイーパーM",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ソウルスティール",
+        "abilities": [
+          "ソウルスティール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "反射タイプになり、縦横無尽に駆け回る 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強扇形拡散弾10 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強扇形拡散弾10 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23636",
+      "attack": "30622",
+      "speed": "283.22"
+    }
+  },
+  "observedAt": 1796329930
+}
