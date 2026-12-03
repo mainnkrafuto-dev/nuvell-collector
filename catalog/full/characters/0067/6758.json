@@ -1,0 +1,171 @@
+{
+  "dexNo": 6758,
+  "heading": "神化：勝利の双六少女 盤上ススム",
+  "formation": "神化",
+  "name": "勝利の双六少女 盤上ススム",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6756/#f6758",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6758.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具8"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,356",
+          "17,372",
+          "336.6"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,925",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM アンチ転送壁"
+        ],
+        [
+          "ゲージショット",
+          "ソウルスティール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆周りにパワーフィールドを展開する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強スパークバレット （光） 副友情 全敵超毒メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19356",
+      "attack": "17372",
+      "speed": "336.6"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5925",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM アンチ転送壁",
+        "abilities": [
+          "マインスイーパーM",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ソウルスティール",
+        "abilities": [
+          "ソウルスティール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆周りにパワーフィールドを展開する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強スパークバレット （光） 副友情 全敵超毒メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強スパークバレット （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 全敵超毒メテオ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23556",
+      "attack": "23297",
+      "speed": "455.6"
+    }
+  },
+  "observedAt": 1796290323
+}
