@@ -1,0 +1,166 @@
+{
+  "dexNo": 5711,
+  "heading": "進化：「アポストロス」の修道者 ベリンダ",
+  "formation": "進化",
+  "name": "「アポストロス」の修道者 ベリンダ",
+  "element": "光",
+  "race": "魔王",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5711/#f5711",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5711.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,110",
+          "24,817",
+          "154.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,525",
+          "54.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 友情コンボ×2 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "美しき支配の力でスピードとパワーがアップ 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウォールボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19110",
+      "attack": "24817",
+      "speed": "154.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8525",
+      "speed": "54.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 友情コンボ×2 友情ブースト",
+        "abilities": [
+          "アンチ重力バリア",
+          "友情コンボ×2",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ アンチ減速壁",
+        "abilities": [
+          "アンチワープ",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "美しき支配の力でスピードとパワーがアップ 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウォールボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウォールボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23010",
+      "attack": "33342",
+      "speed": "209.1"
+    }
+  },
+  "observedAt": 1796328998
+}
