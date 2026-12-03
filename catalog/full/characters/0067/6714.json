@@ -1,0 +1,166 @@
+{
+  "dexNo": 6714,
+  "heading": "進化：恍惚なる聖夜の暗殺者 エルザ",
+  "formation": "進化",
+  "name": "恍惚なる聖夜の暗殺者 エルザ",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6713/#f6714",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6714.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "リゼロコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,714",
+          "17,352",
+          "282.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,925",
+          "99.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 亜人キラーM リジェネ（ラック）"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵にククリナイフで攻撃 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強拡大貫通ロックオン衝撃波 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18714",
+      "attack": "17352",
+      "speed": "282.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5925",
+      "speed": "99.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 亜人キラーM リジェネ（ラック）",
+        "abilities": [
+          "アンチワープ",
+          "亜人キラーM",
+          "リジェネ（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 SSターン短縮",
+        "abilities": [
+          "アンチ転送壁",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵にククリナイフで攻撃 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強拡大貫通ロックオン衝撃波 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強拡大貫通ロックオン衝撃波 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22614",
+      "attack": "23277",
+      "speed": "381.85"
+    }
+  },
+  "observedAt": 1796291828
+}
