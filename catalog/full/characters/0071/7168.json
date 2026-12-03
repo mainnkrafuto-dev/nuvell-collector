@@ -1,0 +1,166 @@
+{
+  "dexNo": 7168,
+  "heading": "進化：刀鍛冶 鋼鐵塚蛍",
+  "formation": "進化",
+  "name": "刀鍛冶 鋼鐵塚蛍",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7168/#f7168",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7168.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "鬼滅の刃コラボ第3弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,191",
+          "17,454",
+          "252.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,950",
+          "88.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ魔法陣 全属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた味方の友情コンボ威力を一定期間アップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "パワーフィールド （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18191",
+      "attack": "17454",
+      "speed": "252.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5950",
+      "speed": "88.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ魔法陣 全属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ魔法陣",
+          "全属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターンチャージ",
+        "abilities": [
+          "アンチブロック",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた味方の友情コンボ威力を一定期間アップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "パワーフィールド （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "パワーフィールド （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22091",
+      "attack": "23404",
+      "speed": "340.53"
+    }
+  },
+  "observedAt": 1796275079
+}
