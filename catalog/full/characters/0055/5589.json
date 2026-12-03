@@ -1,0 +1,165 @@
+{
+  "dexNo": 5589,
+  "heading": "進化：陰謀の枢機卿 ティップ・チャーパス",
+  "formation": "進化",
+  "name": "陰謀の枢機卿 ティップ・チャーパス",
+  "element": "火",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5588/#f5589",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5589.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "勇者レイデルの伝説"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,727",
+          "16,762",
+          "316.33"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,725",
+          "112.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 ドレインS"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆停止後に範囲内の敵を毒状態にする 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "8方向レーザーEL （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18727",
+      "attack": "16762",
+      "speed": "316.33"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5725",
+      "speed": "112.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチウィンド",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 ドレインS",
+        "abilities": [
+          "アンチ魔法陣",
+          "ドレインS"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆停止後に範囲内の敵を毒状態にする 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "8方向レーザーEL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "8方向レーザーEL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22627",
+      "attack": "22487",
+      "speed": "428.53"
+    }
+  },
+  "observedAt": 1796334003
+}
