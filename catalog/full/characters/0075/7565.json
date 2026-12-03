@@ -1,0 +1,153 @@
+{
+  "dexNo": 7565,
+  "heading": "進化：ルナマリア＆フォースインパルスガンダムSpecII",
+  "formation": "進化",
+  "name": "ルナマリア＆フォースインパルスガンダムSpecII",
+  "element": "火",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7564/#f7565",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7565.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムSEEDフリーダムコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,661",
+          "14,280",
+          "380.33"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,075",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ アンチ魔法陣 友情ブーストL"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ウォールブースト"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆最初にふれた敵をビームライフルで攻撃 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶貫通ホーミング6 （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14661",
+      "attack": "14280",
+      "speed": "380.33"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1075",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ アンチ魔法陣 友情ブーストL",
+        "abilities": [
+          "超アンチワープ",
+          "アンチ魔法陣",
+          "友情ブーストL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ウォールブースト",
+        "abilities": [
+          "アンチブロック",
+          "ウォールブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆最初にふれた敵をビームライフルで攻撃 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶貫通ホーミング6 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶貫通ホーミング6 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17121",
+      "attack": "15355",
+      "speed": "409.23"
+    }
+  },
+  "observedAt": 1796260309
+}
