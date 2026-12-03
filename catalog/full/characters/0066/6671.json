@@ -1,0 +1,164 @@
+{
+  "dexNo": 6671,
+  "heading": "進化：世界樹に棲まういたずらリス ラタトスク",
+  "formation": "進化",
+  "name": "世界樹に棲まういたずらリス ラタトスク",
+  "element": "木",
+  "race": "獣",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6670/#f6671",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6671.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "厳戒のラグナロク"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,601",
+          "17,744",
+          "247.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,075",
+          "87.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール サムライキラーL"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆ふれた敵の防御力を一定期間ダウン 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ダブルエナジーサークルL （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20601",
+      "attack": "17744",
+      "speed": "247.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6075",
+      "speed": "87.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール サムライキラーL",
+        "abilities": [
+          "アンチダメージウォール",
+          "サムライキラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆ふれた敵の防御力を一定期間ダウン 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ダブルエナジーサークルL （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ダブルエナジーサークルL （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24501",
+      "attack": "23819",
+      "speed": "335.28"
+    }
+  },
+  "observedAt": 1796293379
+}
