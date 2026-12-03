@@ -1,0 +1,165 @@
+{
+  "dexNo": 7306,
+  "heading": "神化：泣き虫のヒーロー 花垣武道",
+  "formation": "神化",
+  "name": "泣き虫のヒーロー 花垣武道",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7304/#f7306",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7306.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "東京リベンジャーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,596",
+          "15,448",
+          "244.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,275",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア 底力L"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に味方のパワーをアップ＆HPを回復 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21596",
+      "attack": "15448",
+      "speed": "244.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5275",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ魔法陣",
+        "abilities": [
+          "アンチワープ",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア 底力L",
+        "abilities": [
+          "アンチ重力バリア",
+          "底力L"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に味方のパワーをアップ＆HPを回復 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25496",
+      "attack": "20723",
+      "speed": "331.3"
+    }
+  },
+  "observedAt": 1796269417
+}
