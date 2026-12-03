@@ -1,0 +1,152 @@
+{
+  "dexNo": 7351,
+  "heading": "進化：人々を操る刀 アヌビス神",
+  "formation": "進化",
+  "name": "人々を操る刀 アヌビス神",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7350/#f7351",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7351.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ジョジョコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,555",
+          "12,494",
+          "358.4"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,825",
+          "54.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 友情コンボ×2 ゲージ倍率保持"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵を攻撃 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強長薙ぎ払い （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14555",
+      "attack": "12494",
+      "speed": "358.4"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1825",
+      "speed": "54.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 友情コンボ×2 ゲージ倍率保持",
+        "abilities": [
+          "アンチワープ",
+          "友情コンボ×2",
+          "ゲージ倍率保持"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵を攻撃 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強長薙ぎ払い （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強長薙ぎ払い （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17015",
+      "attack": "14319",
+      "speed": "412.8"
+    }
+  },
+  "observedAt": 1796268051
+}
