@@ -1,0 +1,164 @@
+{
+  "dexNo": 6008,
+  "heading": "進化：門前の守手 御門シメナ",
+  "formation": "進化",
+  "name": "門前の守手 御門シメナ",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6007/#f6008",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6008.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具7"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,165",
+          "15,856",
+          "246.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,425",
+          "87.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 水属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーEL （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18165",
+      "attack": "15856",
+      "speed": "246.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5425",
+      "speed": "87.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 水属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "水属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーEL （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーEL （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22065",
+      "attack": "21281",
+      "speed": "334.28"
+    }
+  },
+  "observedAt": 1796318118
+}
