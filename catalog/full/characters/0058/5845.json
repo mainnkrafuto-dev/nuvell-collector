@@ -1,0 +1,166 @@
+{
+  "dexNo": 5845,
+  "heading": "進化：「鉄の牙」団長 リカード",
+  "formation": "進化",
+  "name": "「鉄の牙」団長 リカード",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5845/#f5845",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5845.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "白鯨コイン（期間限定）"
+    ],
+    "登場": [
+      "リゼロコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,886",
+          "20,969",
+          "151.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,200",
+          "53.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 魔族キラーM サムライキラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 ダッシュM（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆周囲の敵を斬りつける 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18886",
+      "attack": "20969",
+      "speed": "151.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7200",
+      "speed": "53.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 魔族キラーM サムライキラーM",
+        "abilities": [
+          "アンチウィンド",
+          "魔族キラーM",
+          "サムライキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 ダッシュM（ラック）",
+        "abilities": [
+          "アンチ魔法陣",
+          "ダッシュM（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆周囲の敵を斬りつける 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22786",
+      "attack": "28169",
+      "speed": "205.28"
+    }
+  },
+  "observedAt": 1796324144
+}
