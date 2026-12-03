@@ -1,0 +1,165 @@
+{
+  "dexNo": 5925,
+  "heading": "進化：修験者 麻倉幹久",
+  "formation": "進化",
+  "name": "修験者 麻倉幹久",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5924/#f5925",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5925.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "シャーマンキングコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,870",
+          "17,250",
+          "311.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,900",
+          "109.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 全属性耐性 超レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "超アンチワープ（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆近くの敵にイマリとシガラキが突撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロス分身弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18870",
+      "attack": "17250",
+      "speed": "311.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5900",
+      "speed": "109.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 全属性耐性 超レーザーストップ",
+        "abilities": [
+          "アンチ重力バリア",
+          "全属性耐性",
+          "超レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチワープ（ラック）",
+        "abilities": [
+          "超アンチワープ（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆近くの敵にイマリとシガラキが突撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロス分身弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロス分身弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22770",
+      "attack": "23150",
+      "speed": "420.95"
+    }
+  },
+  "observedAt": 1796321348
+}
