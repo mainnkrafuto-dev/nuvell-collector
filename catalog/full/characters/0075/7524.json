@@ -1,0 +1,151 @@
+{
+  "dexNo": 7524,
+  "heading": "進化：水を起源とする呪い 陀艮",
+  "formation": "進化",
+  "name": "水を起源とする呪い 陀艮",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7523/#f7524",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7524.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "呪術廻戦コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "22,150",
+          "25,621",
+          "213.9"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,725",
+          "75.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチウィンド アンチ魔法陣 火属性耐性"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に領域展開し、すべての敵を攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強十字レーザーEL （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "22150",
+      "attack": "25621",
+      "speed": "213.9"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8725",
+      "speed": "75.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチウィンド アンチ魔法陣 火属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチウィンド",
+          "アンチ魔法陣",
+          "火属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に領域展開し、すべての敵を攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強十字レーザーEL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強十字レーザーEL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "26050",
+      "attack": "34346",
+      "speed": "289.55"
+    }
+  },
+  "observedAt": 1796261948
+}
