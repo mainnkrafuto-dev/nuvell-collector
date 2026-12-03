@@ -1,0 +1,153 @@
+{
+  "dexNo": 6642,
+  "heading": "進化：公安対魔特異4課 姫野",
+  "formation": "進化",
+  "name": "公安対魔特異4課 姫野",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6641/#f6642",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6642.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "チェンソーマンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,018",
+          "13,797",
+          "295.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,350",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ マインスイーパーM 魔封じ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ソウルスティール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵を幽霊の悪魔で落下させ攻撃 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "ラウンドバースト （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13018",
+      "attack": "13797",
+      "speed": "295.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1350",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ マインスイーパーM 魔封じ",
+        "abilities": [
+          "超アンチワープ",
+          "マインスイーパーM",
+          "魔封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ソウルスティール",
+        "abilities": [
+          "アンチブロック",
+          "ソウルスティール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵を幽霊の悪魔で落下させ攻撃 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ラウンドバースト （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ラウンドバースト （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15478",
+      "attack": "15147",
+      "speed": "323.97"
+    }
+  },
+  "observedAt": 1796294550
+}
