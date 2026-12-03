@@ -1,0 +1,165 @@
+{
+  "dexNo": 6668,
+  "heading": "進化：巨人を育てし原初の牛人 アウズンブラ",
+  "formation": "進化",
+  "name": "巨人を育てし原初の牛人 アウズンブラ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6667/#f6668",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6668.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "厳戒のラグナロク"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,994",
+          "16,950",
+          "335.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,825",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ 魔族キラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた味方のスピードを一定期間アップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶反射拡散弾EL5 （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19994",
+      "attack": "16950",
+      "speed": "335.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5825",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパー",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ 魔族キラーM",
+        "abilities": [
+          "アンチワープ",
+          "魔族キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた味方のスピードを一定期間アップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶反射拡散弾EL5 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶反射拡散弾EL5 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23894",
+      "attack": "22775",
+      "speed": "454.23"
+    }
+  },
+  "observedAt": 1796293477
+}
