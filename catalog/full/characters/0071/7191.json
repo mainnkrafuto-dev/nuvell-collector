@@ -1,0 +1,165 @@
+{
+  "dexNo": 7191,
+  "heading": "進化：友を欲する金魚妖怪 藻之花",
+  "formation": "進化",
+  "name": "友を欲する金魚妖怪 藻之花",
+  "element": "水",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7191/#f7191",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7191.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "暴獣の研究所（期間限定）"
+    ],
+    "登場": [
+      "暴獣の研究所"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,989",
+          "17,316",
+          "296.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,925",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "パワーがアップ＆停止後にふれた敵に白爆発で追い討ち 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶フレア （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19989",
+      "attack": "17316",
+      "speed": "296.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5925",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ マインスイーパーM",
+        "abilities": [
+          "アンチワープ",
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 SSターン短縮",
+        "abilities": [
+          "アンチ魔法陣",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "パワーがアップ＆停止後にふれた敵に白爆発で追い討ち 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶フレア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶フレア （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23889",
+      "attack": "23241",
+      "speed": "401.02"
+    }
+  },
+  "observedAt": 1796274200
+}
