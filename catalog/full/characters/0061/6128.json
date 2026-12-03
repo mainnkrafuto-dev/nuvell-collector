@@ -1,0 +1,172 @@
+{
+  "dexNo": 6128,
+  "heading": "神化：昏冥の暗夜神 ニュクス",
+  "formation": "神化",
+  "name": "昏冥の暗夜神 ニュクス",
+  "element": "水",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6126/#f6128",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6128.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "試練の門"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,123",
+          "25,558",
+          "185.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,850",
+          "115.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ ダウンポジションキラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、壁にふれると反射タイプに戻る 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "インボリュートスフィア （水） 副友情 超強毒拡散16 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16123",
+      "attack": "25558",
+      "speed": "185.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5850",
+      "speed": "115.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ ダウンポジションキラーM",
+        "abilities": [
+          "アンチワープ",
+          "ダウンポジションキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 アンチ減速壁",
+        "abilities": [
+          "アンチ魔法陣",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、壁にふれると反射タイプに戻る 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "インボリュートスフィア （水） 副友情 超強毒拡散16 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "インボリュートスフィア （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 超強毒拡散16 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20023",
+      "attack": "31408",
+      "speed": "301.07"
+    }
+  },
+  "observedAt": 1796313731
+}
