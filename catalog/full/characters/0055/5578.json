@@ -1,0 +1,164 @@
+{
+  "dexNo": 5578,
+  "heading": "進化：スクールアイドル Angely Diva × MIRAI TICKET",
+  "formation": "進化",
+  "name": "スクールアイドル Angely Diva × MIRAI TICKET",
+  "element": "火",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5577/#f5578",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5578.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ラブライブ！サンシャイン！！コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,014",
+          "16,847",
+          "326.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,750",
+          "114.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "サイドダブルエナジーサークルL （火）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18014",
+      "attack": "16847",
+      "speed": "326.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5750",
+      "speed": "114.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチ魔法陣",
+        "abilities": [
+          "アンチワープ",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "サイドダブルエナジーサークルL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "サイドダブルエナジーサークルL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21914",
+      "attack": "22597",
+      "speed": "441.12"
+    }
+  },
+  "observedAt": 1796334448
+}
