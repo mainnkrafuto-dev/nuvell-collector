@@ -1,0 +1,153 @@
+{
+  "dexNo": 6079,
+  "heading": "進化：A級6位加古隊アタッカー 黒江双葉",
+  "formation": "進化",
+  "name": "A級6位加古隊アタッカー 黒江双葉",
+  "element": "水",
+  "race": "ボーダー隊員",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6078/#f6079",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6079.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ワールドトリガーコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,305",
+          "13,987",
+          "363.97"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,350",
+          "36.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 超アンチ減速壁 ファーストキラー"
+        ],
+        [
+          "ゲージショット",
+          "超アンチワープ ダウンポジションキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に「韋駄天」で攻撃 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強乱気弾 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14305",
+      "attack": "13987",
+      "speed": "363.97"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1350",
+      "speed": "36.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 超アンチ減速壁 ファーストキラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "超アンチ減速壁",
+          "ファーストキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチワープ ダウンポジションキラー",
+        "abilities": [
+          "超アンチワープ",
+          "ダウンポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に「韋駄天」で攻撃 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強乱気弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強乱気弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16765",
+      "attack": "15337",
+      "speed": "400.52"
+    }
+  },
+  "observedAt": 1796315785
+}
