@@ -1,0 +1,150 @@
+{
+  "dexNo": 5896,
+  "heading": "進化：自我を失いし鱗花竜 リンドヴルム",
+  "formation": "進化",
+  "name": "自我を失いし鱗花竜 リンドヴルム",
+  "element": "火",
+  "race": "ドラゴン",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5895/#f5896",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5896.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "デモンズオペラ2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,801",
+          "20,941",
+          "301.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,150",
+          "107.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア マインスイーパーM 木属性耐性"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間のスピードを一定期間アップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強オールレンジバレット （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18801",
+      "attack": "20941",
+      "speed": "301.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7150",
+      "speed": "107.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア マインスイーパーM 木属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "マインスイーパーM",
+          "木属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間のスピードを一定期間アップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強オールレンジバレット （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強オールレンジバレット （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22701",
+      "attack": "28091",
+      "speed": "408.93"
+    }
+  },
+  "observedAt": 1796322571
+}
