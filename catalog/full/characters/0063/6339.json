@@ -1,0 +1,148 @@
+{
+  "dexNo": 6339,
+  "heading": "獣神化前：オニャンコポンα",
+  "formation": "獣神化前",
+  "name": "オニャンコポンα",
+  "element": "火",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6339/#f6339",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6339.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "モンストブライダル2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,156",
+          "24,009",
+          "273.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,525",
+          "66.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ストライクショット",
+          "残りHPの99%を消費し、それに応じたダメージを与える 30ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵貫通ロックオン衝撃波3 （火）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18156",
+      "attack": "24009",
+      "speed": "273.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3525",
+      "speed": "66.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "残りHPの99%を消費し、それに応じたダメージを与える 30ターン",
+        "abilities": [],
+        "subtexts": [
+          "30ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵貫通ロックオン衝撃波3 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵貫通ロックオン衝撃波3 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22056",
+      "attack": "27534",
+      "speed": "339.93"
+    }
+  },
+  "observedAt": 1796305227
+}
