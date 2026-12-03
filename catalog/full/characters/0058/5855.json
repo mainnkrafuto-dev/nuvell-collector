@@ -1,0 +1,165 @@
+{
+  "dexNo": 5855,
+  "heading": "進化：メイザース家当主 ロズワール",
+  "formation": "進化",
+  "name": "メイザース家当主 ロズワール",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5854/#f5855",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5855.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "リゼロコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,286",
+          "16,772",
+          "275.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,750",
+          "97.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 飛行"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック カウンターキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にウル・ゴーアを放つ 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "グリッターボール （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19286",
+      "attack": "16772",
+      "speed": "275.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5750",
+      "speed": "97.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 飛行",
+        "abilities": [
+          "アンチダメージウォール",
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック カウンターキラー",
+        "abilities": [
+          "アンチブロック",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にウル・ゴーアを放つ 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "グリッターボール （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "グリッターボール （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23186",
+      "attack": "22522",
+      "speed": "373.55"
+    }
+  },
+  "observedAt": 1796323967
+}
