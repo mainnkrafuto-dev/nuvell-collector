@@ -1,0 +1,165 @@
+{
+  "dexNo": 5810,
+  "heading": "進化：天使に魅入られし者 フェルシア",
+  "formation": "進化",
+  "name": "天使に魅入られし者 フェルシア",
+  "element": "水",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5809/#f5810",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5810.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "超究極 〜至高なる天使創造の研究〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,933",
+          "24,033",
+          "201.57"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,225",
+          "71.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア カウンターキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "歪なる天使の力でスピードとパワーがアップ 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "ダブルエナジーサークルL （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16933",
+      "attack": "24033",
+      "speed": "201.57"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8225",
+      "speed": "71.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア カウンターキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ダッシュ",
+        "abilities": [
+          "アンチ減速壁",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "歪なる天使の力でスピードとパワーがアップ 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ダブルエナジーサークルL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ダブルエナジーサークルL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20833",
+      "attack": "32258",
+      "speed": "272.97"
+    }
+  },
+  "observedAt": 1796325408
+}
