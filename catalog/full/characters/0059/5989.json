@@ -1,0 +1,148 @@
+{
+  "dexNo": 5989,
+  "heading": "獣神化前：ネオ",
+  "formation": "獣神化前",
+  "name": "ネオ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5989/#f5989",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5989.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンコレDX"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,890",
+          "43,258",
+          "314.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,225",
+          "35.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "マーキングミサイル （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11890",
+      "attack": "43258",
+      "speed": "314.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3225",
+      "speed": "35.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "マーキングミサイル （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "マーキングミサイル （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15790",
+      "attack": "46483",
+      "speed": "350.37"
+    }
+  },
+  "observedAt": 1796319013
+}
