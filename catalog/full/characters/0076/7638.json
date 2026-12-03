@@ -1,0 +1,166 @@
+{
+  "dexNo": 7638,
+  "heading": "進化：灰焰騎士団団長 象 日下部",
+  "formation": "進化",
+  "name": "灰焰騎士団団長 象 日下部",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7638/#f7638",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7638.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "炎炎ノ消防隊コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,325",
+          "18,625",
+          "345.33"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,375",
+          "122.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチダメージウォール ウォールブーストM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵を切リ離シタ宇宙で攻撃 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵貫通分裂弾 （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17325",
+      "attack": "18625",
+      "speed": "345.33"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6375",
+      "speed": "122.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチダメージウォール ウォールブーストM",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチダメージウォール",
+          "ウォールブーストM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 SSターン短縮",
+        "abilities": [
+          "アンチ転送壁",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵を切リ離シタ宇宙で攻撃 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵貫通分裂弾 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵貫通分裂弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21225",
+      "attack": "25000",
+      "speed": "467.73"
+    }
+  },
+  "observedAt": 1796256866
+}
