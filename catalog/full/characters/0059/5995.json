@@ -1,0 +1,165 @@
+{
+  "dexNo": 5995,
+  "heading": "進化：冬満喫のわんぱく少女 モモン",
+  "formation": "進化",
+  "name": "冬満喫のわんぱく少女 モモン",
+  "element": "木",
+  "race": "獣",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5995/#f5995",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5995.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "オラコイン（期間限定）"
+    ],
+    "登場": [
+      "オラコイン第6弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,861",
+          "23,425",
+          "216.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,975",
+          "76.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔王キラーM ユニバキラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "壁にふれると反射タイプに変化する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強拡大貫通ロックオン衝撃波 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20861",
+      "attack": "23425",
+      "speed": "216.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7975",
+      "speed": "76.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔王キラーM ユニバキラーM",
+        "abilities": [
+          "魔王キラーM",
+          "ユニバキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール アンチ魔法陣",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁にふれると反射タイプに変化する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強拡大貫通ロックオン衝撃波 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強拡大貫通ロックオン衝撃波 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24761",
+      "attack": "31400",
+      "speed": "292.97"
+    }
+  },
+  "observedAt": 1796318749
+}
