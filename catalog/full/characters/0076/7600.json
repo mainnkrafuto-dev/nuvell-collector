@@ -1,0 +1,165 @@
+{
+  "dexNo": 7600,
+  "heading": "進化：森を騒がす鍵盤鳥 オウンギャック",
+  "formation": "進化",
+  "name": "森を騒がす鍵盤鳥 オウンギャック",
+  "element": "木",
+  "race": "鳥",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7599/#f7600",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7600.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "コードビブリア12"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,578",
+          "18,631",
+          "274.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,400",
+          "97.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチワープ 飛行"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ヒーリングボムスロー （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18578",
+      "attack": "18631",
+      "speed": "274.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6400",
+      "speed": "97.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチワープ 飛行",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチワープ",
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ヒーリングボムスロー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ヒーリングボムスロー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22478",
+      "attack": "25031",
+      "speed": "372.55"
+    }
+  },
+  "observedAt": 1796258417
+}
