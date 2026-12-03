@@ -1,0 +1,150 @@
+{
+  "dexNo": 6773,
+  "heading": "進化：シャア・アズナブル＆ジオング",
+  "formation": "進化",
+  "name": "シャア・アズナブル＆ジオング",
+  "element": "火",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6772/#f6773",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6773.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,472",
+          "20,276",
+          "299.87"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,925",
+          "106.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ転送壁 ダウンポジションキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一番遠くにいる敵にメガ粒子砲で攻撃 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶ホーミング12 （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17472",
+      "attack": "20276",
+      "speed": "299.87"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6925",
+      "speed": "106.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ転送壁 ダウンポジションキラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ転送壁",
+          "ダウンポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一番遠くにいる敵にメガ粒子砲で攻撃 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶ホーミング12 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶ホーミング12 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21372",
+      "attack": "27201",
+      "speed": "406.12"
+    }
+  },
+  "observedAt": 1796289655
+}
