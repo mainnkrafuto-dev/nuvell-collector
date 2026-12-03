@@ -1,0 +1,151 @@
+{
+  "dexNo": 7023,
+  "heading": "進化：鉄壁なる盤上の戦車 ロシラタ",
+  "formation": "進化",
+  "name": "鉄壁なる盤上の戦車 ロシラタ",
+  "element": "木",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7022/#f7023",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7023.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,696",
+          "28,382",
+          "208.87"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "9,700",
+          "73.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール マインスイーパーM レフトポジションキラー"
+        ],
+        [
+          "ストライクショット",
+          "射出した方向に巨大なミサイルを投下し、着弾点で爆発する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶十字ウェーブ （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19696",
+      "attack": "28382",
+      "speed": "208.87"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "9700",
+      "speed": "73.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール マインスイーパーM レフトポジションキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール",
+          "マインスイーパーM",
+          "レフトポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "射出した方向に巨大なミサイルを投下し、着弾点で爆発する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶十字ウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶十字ウェーブ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23596",
+      "attack": "38082",
+      "speed": "282.82"
+    }
+  },
+  "observedAt": 1796280054
+}
