@@ -1,0 +1,153 @@
+{
+  "dexNo": 6410,
+  "heading": "進化：徐倫の親友 エルメェス・コステロ",
+  "formation": "進化",
+  "name": "徐倫の親友 エルメェス・コステロ",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6409/#f6410",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6410.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ジョジョコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,986",
+          "15,235",
+          "302.57"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,500",
+          "29.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチダメージウォール リジェネ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 バイタルキラーM"
+        ],
+        [
+          "ストライクショット",
+          "自身にシールを貼り分裂し駆け回る＆停止後、戻る際にダメージを受ける 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強SS短縮弾 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14986",
+      "attack": "15235",
+      "speed": "302.57"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1500",
+      "speed": "29.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチダメージウォール リジェネ",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチダメージウォール",
+          "リジェネ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 バイタルキラーM",
+        "abilities": [
+          "アンチ転送壁",
+          "バイタルキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身にシールを貼り分裂し駆け回る＆停止後、戻る際にダメージを受ける 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強SS短縮弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強SS短縮弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17446",
+      "attack": "16735",
+      "speed": "332.32"
+    }
+  },
+  "observedAt": 1796303686
+}
