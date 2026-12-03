@@ -1,0 +1,165 @@
+{
+  "dexNo": 5975,
+  "heading": "進化：クリスマスの料理番 ブシェルノ",
+  "formation": "進化",
+  "name": "クリスマスの料理番 ブシェルノ",
+  "element": "光",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5974/#f5975",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5975.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "クリスマス2021"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,642",
+          "17,886",
+          "336.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,100",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー ドラゴンキラー 獣キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "スナイプバレット （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17642",
+      "attack": "17886",
+      "speed": "336.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6100",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー ドラゴンキラー 獣キラー",
+        "abilities": [
+          "マインスイーパー",
+          "ドラゴンキラー",
+          "獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方にガイドを付与する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スナイプバレット （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スナイプバレット （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21542",
+      "attack": "23986",
+      "speed": "455.37"
+    }
+  },
+  "observedAt": 1796319381
+}
