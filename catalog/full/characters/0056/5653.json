@@ -1,0 +1,151 @@
+{
+  "dexNo": 5653,
+  "heading": "進化：ライオンヘッド",
+  "formation": "進化",
+  "name": "ライオンヘッド",
+  "element": "火",
+  "race": "獣",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5653/#f5653",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5653.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ソウル交換（期間限定）"
+    ],
+    "登場": [
+      "ダイの大冒険コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,842",
+          "10,460",
+          "303.1"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,550",
+          "107.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 木属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強気弾 （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11842",
+      "attack": "10460",
+      "speed": "303.1"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3550",
+      "speed": "107.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 木属性耐性",
+        "abilities": [
+          "飛行",
+          "木属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強気弾 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強気弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14302",
+      "attack": "14010",
+      "speed": "410.2"
+    }
+  },
+  "observedAt": 1796331947
+}
