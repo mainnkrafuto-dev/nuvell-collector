@@ -1,0 +1,151 @@
+{
+  "dexNo": 6893,
+  "heading": "進化：迷宮妖精 ラミリス",
+  "formation": "進化",
+  "name": "迷宮妖精 ラミリス",
+  "element": "光",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6892/#f6893",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6893.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "転スラコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,422",
+          "20,181",
+          "371.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,875",
+          "131.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 飛行 アンチブロック リジェネ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆近くの敵に聖魔人形ベレッタが突撃 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強四反射分裂弾 （光）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18422",
+      "attack": "20181",
+      "speed": "371.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6875",
+      "speed": "131.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 飛行 アンチブロック リジェネ",
+        "abilities": [
+          "アンチ重力バリア",
+          "飛行",
+          "アンチブロック",
+          "リジェネ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆近くの敵に聖魔人形ベレッタが突撃 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強四反射分裂弾 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強四反射分裂弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22322",
+      "attack": "27056",
+      "speed": "503.05"
+    }
+  },
+  "observedAt": 1796284945
+}
