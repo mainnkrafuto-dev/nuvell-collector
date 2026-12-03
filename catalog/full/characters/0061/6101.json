@@ -1,0 +1,165 @@
+{
+  "dexNo": 6101,
+  "heading": "進化：玉狛第2 三雲修＆雨取千佳",
+  "formation": "進化",
+  "name": "玉狛第2 三雲修＆雨取千佳",
+  "element": "木",
+  "race": "ボーダー隊員",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6101/#f6101",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6101.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "ワールドトリガーコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,285",
+          "15,223",
+          "248.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,225",
+          "88.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 バリア付与"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に近くの敵に「ハウンド」を放つ 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインワンウェイレーザーEL （木）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17285",
+      "attack": "15223",
+      "speed": "248.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5225",
+      "speed": "88.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチウィンド",
+        "abilities": [
+          "マインスイーパー",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 バリア付与",
+        "abilities": [
+          "アンチ魔法陣",
+          "バリア付与"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に近くの敵に「ハウンド」を放つ 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインワンウェイレーザーEL （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインワンウェイレーザーEL （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21185",
+      "attack": "20448",
+      "speed": "337.23"
+    }
+  },
+  "observedAt": 1796314679
+}
