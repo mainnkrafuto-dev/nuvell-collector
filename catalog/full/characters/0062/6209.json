@@ -1,0 +1,148 @@
+{
+  "dexNo": 6209,
+  "heading": "獣神化前：エルマ・ルー＆コニィ・ルーα",
+  "formation": "獣神化前",
+  "name": "エルマ・ルー＆コニィ・ルーα",
+  "element": "光",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6209/#f6209",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6209.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "私立モンスト学院2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "23,885",
+          "19,891",
+          "136.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,925",
+          "66.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "ふれた壁面数に応じて威力が増す弾を放つ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶ホーミング12 （光）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "23885",
+      "attack": "19891",
+      "speed": "136.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2925",
+      "speed": "66.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド",
+        "abilities": [
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた壁面数に応じて威力が増す弾を放つ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶ホーミング12 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶ホーミング12 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "27785",
+      "attack": "22816",
+      "speed": "202.73"
+    }
+  },
+  "observedAt": 1796310463
+}
