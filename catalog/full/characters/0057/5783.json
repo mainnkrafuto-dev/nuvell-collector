@@ -1,0 +1,172 @@
+{
+  "dexNo": 5783,
+  "heading": "神化：大地を熱す命火の女神 フレアミス",
+  "formation": "神化",
+  "name": "大地を熱す命火の女神 フレアミス",
+  "element": "火",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5438/#f5783",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5783.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "未開の大地（恒常）"
+    ],
+    "登場": [
+      "未開の大地"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,410",
+          "17,531",
+          "358.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,925",
+          "63.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア リジェネ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "壁に設置した3点のマーカーに囲まれた仲間のスピードとパワーを一定期間アップ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発EL （無） 副友情 スピードアップS （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19410",
+      "attack": "17531",
+      "speed": "358.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5925",
+      "speed": "63.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア リジェネ",
+        "abilities": [
+          "アンチ重力バリア",
+          "リジェネ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ダッシュ",
+        "abilities": [
+          "アンチ減速壁",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁に設置した3点のマーカーに囲まれた仲間のスピードとパワーを一定期間アップ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発EL （無） 副友情 スピードアップS （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発EL （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 スピードアップS （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23310",
+      "attack": "23456",
+      "speed": "422.42"
+    }
+  },
+  "observedAt": 1796339822
+}
