@@ -1,0 +1,147 @@
+{
+  "dexNo": 6620,
+  "heading": "進化：無法猫のバディガール ドラーニア",
+  "formation": "進化",
+  "name": "無法猫のバディガール ドラーニア",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6619/#f6620",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6620.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,571",
+          "18,224",
+          "308.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,950",
+          "156.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア（ラック） アンチワープ アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ヒーリングボムスロー （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19571",
+      "attack": "18224",
+      "speed": "308.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8950",
+      "speed": "156.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア（ラック） アンチワープ アンチ転送壁",
+        "abilities": [
+          "アンチ重力バリア（ラック）",
+          "アンチワープ",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ヒーリングボムスロー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ヒーリングボムスロー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23471",
+      "attack": "27174",
+      "speed": "464.83"
+    }
+  },
+  "observedAt": 1796295492
+}
