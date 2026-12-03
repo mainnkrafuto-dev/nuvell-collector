@@ -1,0 +1,136 @@
+{
+  "dexNo": 5661,
+  "heading": "進化：ガーゴイル",
+  "formation": "進化",
+  "name": "ガーゴイル",
+  "element": "木",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★2",
+  "source_url": "https://game.technophere.com/monst/char/5661/#f5661",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5661.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ソウル交換（期間限定）"
+    ],
+    "登場": [
+      "ダイの大冒険コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "5,252",
+          "2,131",
+          "227.03"
+        ],
+        [
+          "タス最大値",
+          "480",
+          "200",
+          "22.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "斬撃 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "5252",
+      "attack": "2131",
+      "speed": "227.03"
+    },
+    "タス最大値": {
+      "hp": "480",
+      "attack": "200",
+      "speed": "22.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ魔法陣",
+        "abilities": [
+          "飛行",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "斬撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "斬撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "5732",
+      "attack": "2331",
+      "speed": "249.13"
+    }
+  },
+  "observedAt": 1796331225
+}
