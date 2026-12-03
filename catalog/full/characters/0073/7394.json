@@ -1,0 +1,153 @@
+{
+  "dexNo": 7394,
+  "heading": "進化：「七陰」第四席 デルタ",
+  "formation": "進化",
+  "name": "「七陰」第四席 デルタ",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7393/#f7394",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7394.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "陰の実力者コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,698",
+          "21,658",
+          "203.27"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,125",
+          "20.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 超マインスイーパーM ダウンポジションキラー 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "ダッシュM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵を鉄塊で攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強シャイニングピラー （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15698",
+      "attack": "21658",
+      "speed": "203.27"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2125",
+      "speed": "20.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 超マインスイーパーM ダウンポジションキラー 友情ブースト",
+        "abilities": [
+          "アンチダメージウォール",
+          "超マインスイーパーM",
+          "ダウンポジションキラー",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ダッシュM",
+        "abilities": [
+          "ダッシュM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵を鉄塊で攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強シャイニングピラー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強シャイニングピラー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18158",
+      "attack": "23783",
+      "speed": "223.67"
+    }
+  },
+  "observedAt": 1796266719
+}
