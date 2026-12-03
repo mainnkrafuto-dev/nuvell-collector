@@ -1,0 +1,166 @@
+{
+  "dexNo": 7549,
+  "heading": "進化：美髯公のじゃじゃ馬 赤兎馬",
+  "formation": "進化",
+  "name": "美髯公のじゃじゃ馬 赤兎馬",
+  "element": "木",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7548/#f7549",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7549.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具9"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,144",
+          "17,631",
+          "343.07"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,025",
+          "121.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア マインスイーパーM アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "幻竜封じM ダッシュM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に周りに回復フィールドを展開する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射増殖弾 （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19144",
+      "attack": "17631",
+      "speed": "343.07"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6025",
+      "speed": "121.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア マインスイーパーM アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "マインスイーパーM",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "幻竜封じM ダッシュM",
+        "abilities": [
+          "幻竜封じM",
+          "ダッシュM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に周りに回復フィールドを展開する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射増殖弾 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射増殖弾 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23044",
+      "attack": "23656",
+      "speed": "464.62"
+    }
+  },
+  "observedAt": 1796260761
+}
