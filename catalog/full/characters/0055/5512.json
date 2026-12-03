@@ -1,0 +1,172 @@
+{
+  "dexNo": 5512,
+  "heading": "神化：妖艶吸血ナース チュパカブラ",
+  "formation": "神化",
+  "name": "妖艶吸血ナース チュパカブラ",
+  "element": "木",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5510/#f5512",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5512.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "スターダスト・エージェント3"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,862",
+          "22,631",
+          "166.47"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,750",
+          "58.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー サムライキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール 亜人キラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーが一定期間アップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強扇形拡散弾10 （木） 副友情 反射衝撃波6 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18862",
+      "attack": "22631",
+      "speed": "166.47"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7750",
+      "speed": "58.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー サムライキラー",
+        "abilities": [
+          "マインスイーパー",
+          "サムライキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール 亜人キラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "亜人キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーが一定期間アップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強扇形拡散弾10 （木） 副友情 反射衝撃波6 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強扇形拡散弾10 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          },
+          {
+            "text": "副友情 反射衝撃波6 （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23062",
+      "attack": "30381",
+      "speed": "225.12"
+    }
+  },
+  "observedAt": 1796336703
+}
