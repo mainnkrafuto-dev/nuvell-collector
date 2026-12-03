@@ -1,0 +1,158 @@
+{
+  "dexNo": 6347,
+  "heading": "神化：幸せを繋げし婚礼の竜少女 フラーラ",
+  "formation": "神化",
+  "name": "幸せを繋げし婚礼の竜少女 フラーラ",
+  "element": "水",
+  "race": "ドラゴン",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6345/#f6347",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6347.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストブライダル2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,093",
+          "19,790",
+          "242.67"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,800",
+          "85.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチウィンド アップポジションキラー レーザーストップ"
+        ],
+        [
+          "ストライクショット",
+          "パワーがアップ＆友情ビットを展開 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインバーティカルレーザーEL （水） 副友情 超強トライブパルス （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19093",
+      "attack": "19790",
+      "speed": "242.67"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6800",
+      "speed": "85.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチウィンド アップポジションキラー レーザーストップ",
+        "abilities": [
+          "アンチワープ",
+          "アンチウィンド",
+          "アップポジションキラー",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "パワーがアップ＆友情ビットを展開 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインバーティカルレーザーEL （水） 副友情 超強トライブパルス （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインバーティカルレーザーEL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 超強トライブパルス （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23293",
+      "attack": "26590",
+      "speed": "328.52"
+    }
+  },
+  "observedAt": 1796304957
+}

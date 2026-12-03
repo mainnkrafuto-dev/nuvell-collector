@@ -1,0 +1,164 @@
+{
+  "dexNo": 6346,
+  "heading": "進化：福鐘を鳴らす婚礼の竜少女 フラーラ",
+  "formation": "進化",
+  "name": "福鐘を鳴らす婚礼の竜少女 フラーラ",
+  "element": "水",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6345/#f6346",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6346.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストブライダル2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,506",
+          "17,630",
+          "248.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,050",
+          "88.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "敵にふれる毎に貫通弾を周囲に放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "インボリュートスフィア （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18506",
+      "attack": "17630",
+      "speed": "248.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6050",
+      "speed": "88.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア マインスイーパー",
+        "abilities": [
+          "アンチ重力バリア",
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にふれる毎に貫通弾を周囲に放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "インボリュートスフィア （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "インボリュートスフィア （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22406",
+      "attack": "23680",
+      "speed": "336.67"
+    }
+  },
+  "observedAt": 1796304957
+}
