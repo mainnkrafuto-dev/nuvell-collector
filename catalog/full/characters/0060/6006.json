@@ -1,0 +1,164 @@
+{
+  "dexNo": 6006,
+  "heading": "進化：最強カリスマ店員 大瀬エル",
+  "formation": "進化",
+  "name": "最強カリスマ店員 大瀬エル",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6005/#f6006",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6006.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具7"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,423",
+          "16,907",
+          "338.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,775",
+          "119.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆アイテムが1段階成長 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強扇形拡散弾10 （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19423",
+      "attack": "16907",
+      "speed": "338.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5775",
+      "speed": "119.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド アンチ魔法陣",
+        "abilities": [
+          "アンチウィンド",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆アイテムが1段階成長 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強扇形拡散弾10 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強扇形拡散弾10 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23323",
+      "attack": "22682",
+      "speed": "458.12"
+    }
+  },
+  "observedAt": 1796318220
+}
