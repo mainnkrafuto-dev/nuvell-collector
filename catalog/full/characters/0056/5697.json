@@ -1,0 +1,165 @@
+{
+  "dexNo": 5697,
+  "heading": "進化：囚われし剛力の用心棒 ローウェン",
+  "formation": "進化",
+  "name": "囚われし剛力の用心棒 ローウェン",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5696/#f5697",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5697.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,924",
+          "24,618",
+          "195.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,400",
+          "68.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 魔族キラー 超レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップし、自身の防御力をダウン＆超反撃モードになる 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強乱気弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17924",
+      "attack": "24618",
+      "speed": "195.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8400",
+      "speed": "68.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 魔族キラー 超レーザーストップ",
+        "abilities": [
+          "アンチワープ",
+          "魔族キラー",
+          "超レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップし、自身の防御力をダウン＆超反撃モードになる 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強乱気弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強乱気弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21824",
+      "attack": "33018",
+      "speed": "264.55"
+    }
+  },
+  "observedAt": 1796329743
+}
