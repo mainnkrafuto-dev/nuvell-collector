@@ -1,0 +1,153 @@
+{
+  "dexNo": 6779,
+  "heading": "進化：パプテマス・シロッコ＆ジ・O",
+  "formation": "進化",
+  "name": "パプテマス・シロッコ＆ジ・O",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/6778/#f6779",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6779.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ガンダムコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,995",
+          "11,531",
+          "298.7"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,925",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "弱点キラー ファーストキラー アップポジションキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵をビーム・サーベルで攻撃し、隠し腕で追撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "中距離貫通毒拡散弾9 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13995",
+      "attack": "11531",
+      "speed": "298.7"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3925",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "弱点キラー ファーストキラー アップポジションキラー",
+        "abilities": [
+          "弱点キラー",
+          "ファーストキラー",
+          "アップポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア アンチ転送壁",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵をビーム・サーベルで攻撃し、隠し腕で追撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "中距離貫通毒拡散弾9 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "中距離貫通毒拡散弾9 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16455",
+      "attack": "15456",
+      "speed": "404.1"
+    }
+  },
+  "observedAt": 1796289378
+}
