@@ -1,0 +1,165 @@
+{
+  "dexNo": 6706,
+  "heading": "進化：陽光の女神 テラスミス",
+  "formation": "進化",
+  "name": "陽光の女神 テラスミス",
+  "element": "光",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6705/#f6706",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6706.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "未開の大地（恒常）"
+    ],
+    "登場": [
+      "未開の大地"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,556",
+          "17,069",
+          "319.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,825",
+          "113.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ（ラック） SSターンチャージ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた味方のスピードを一定期間アップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19556",
+      "attack": "17069",
+      "speed": "319.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5825",
+      "speed": "113.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ（ラック） SSターンチャージ",
+        "abilities": [
+          "超アンチワープ（ラック）",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁 SSターン短縮",
+        "abilities": [
+          "アンチ転送壁",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた味方のスピードを一定期間アップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23456",
+      "attack": "22894",
+      "speed": "432.32"
+    }
+  },
+  "observedAt": 1796292200
+}
