@@ -1,0 +1,173 @@
+{
+  "dexNo": 6357,
+  "heading": "神化：激烈なる旋律に燃える者 アジタート",
+  "formation": "神化",
+  "name": "激烈なる旋律に燃える者 アジタート",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6356/#f6357",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6357.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爆絶 〜旋律の転調者〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,316",
+          "15,583",
+          "313.17"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,575",
+          "158.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ ドレインS SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ワープの数に応じてパワーがアップする 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ランページブレス （火） 副友情 攻防アップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16316",
+      "attack": "15583",
+      "speed": "313.17"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7575",
+      "speed": "158.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパーM",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ ドレインS SSターン短縮",
+        "abilities": [
+          "アンチワープ",
+          "ドレインS",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ワープの数に応じてパワーがアップする 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ランページブレス （火） 副友情 攻防アップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ランページブレス （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 攻防アップ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20516",
+      "attack": "23158",
+      "speed": "471.27"
+    }
+  },
+  "observedAt": 1796304587
+}
