@@ -1,0 +1,153 @@
+{
+  "dexNo": 7618,
+  "heading": "進化：炎猫 環 古達",
+  "formation": "進化",
+  "name": "炎猫 環 古達",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/7617/#f7618",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7618.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "炎炎ノ消防隊コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,181",
+          "14,537",
+          "410.4"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,425",
+          "40.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 超マインスイーパー アンチ転送壁 状態異常回復"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "一定期間、スピードとパワーがアップし、ダメージウォール/重力バリア/ワープ/地雷を無効化 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強アタッチボム6 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15181",
+      "attack": "14537",
+      "speed": "410.4"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1425",
+      "speed": "40.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 超マインスイーパー アンチ転送壁 状態異常回復",
+        "abilities": [
+          "アンチダメージウォール",
+          "超マインスイーパー",
+          "アンチ転送壁",
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "一定期間、スピードとパワーがアップし、ダメージウォール/重力バリア/ワープ/地雷を無効化 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強アタッチボム6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強アタッチボム6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17641",
+      "attack": "15962",
+      "speed": "451.2"
+    }
+  },
+  "observedAt": 1796257975
+}
