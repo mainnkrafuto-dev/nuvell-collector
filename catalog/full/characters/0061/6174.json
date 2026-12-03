@@ -1,0 +1,165 @@
+{
+  "dexNo": 6174,
+  "heading": "進化：上弦の陸 妓夫太郎＆堕姫",
+  "formation": "進化",
+  "name": "上弦の陸 妓夫太郎＆堕姫",
+  "element": "水",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/6161/#f6174",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6174.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "鬼滅の刃コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,126",
+          "17,176",
+          "340.1"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,625",
+          "102.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 毒キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップし、八重帯斬りで周囲の敵を攻撃＆停止後にふれた敵に飛び血鎌を放ち、毒状態にする 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ウォールスルーバレット （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20126",
+      "attack": "17176",
+      "speed": "340.1"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5625",
+      "speed": "102.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 毒キラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "毒キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 SSターンチャージ",
+        "abilities": [
+          "アンチ魔法陣",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップし、八重帯斬りで周囲の敵を攻撃＆停止後にふれた敵に飛び血鎌を放ち、毒状態にする 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ウォールスルーバレット （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ウォールスルーバレット （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24026",
+      "attack": "22801",
+      "speed": "442.95"
+    }
+  },
+  "observedAt": 1796312632
+}
