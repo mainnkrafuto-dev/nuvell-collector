@@ -1,0 +1,165 @@
+{
+  "dexNo": 7302,
+  "heading": "進化：暗躍する影 稀咲鉄太",
+  "formation": "進化",
+  "name": "暗躍する影 稀咲鉄太",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/7301/#f7302",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7302.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "東京リベンジャーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,671",
+          "17,245",
+          "225.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,900",
+          "79.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー 亜人キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "影から組織を操り味方のみを動かし敵へ撃ちこむ 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵超強毒メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21671",
+      "attack": "17245",
+      "speed": "225.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5900",
+      "speed": "79.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー 亜人キラーM",
+        "abilities": [
+          "マインスイーパー",
+          "亜人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ アンチブロック",
+        "abilities": [
+          "アンチワープ",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "影から組織を操り味方のみを動かし敵へ撃ちこむ 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵超強毒メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵超強毒メテオ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25571",
+      "attack": "23145",
+      "speed": "305.43"
+    }
+  },
+  "observedAt": 1796269588
+}
