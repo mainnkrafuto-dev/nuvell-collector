@@ -1,0 +1,165 @@
+{
+  "dexNo": 5751,
+  "heading": "進化：ケーキプリンセス ロベリス",
+  "formation": "進化",
+  "name": "ケーキプリンセス ロベリス",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5750/#f5751",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5751.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "メダル（期間限定）"
+    ],
+    "登場": [
+      "メダル引き換え"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,815",
+          "17,163",
+          "179.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,850",
+          "63.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM ハートバリア"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ダッシュM（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "壁をすり抜け反対側から出現する＆仲間たちを率いて敵へ撃ちこむ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強扇形拡散弾10 （火）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19815",
+      "attack": "17163",
+      "speed": "179.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5850",
+      "speed": "63.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM ハートバリア",
+        "abilities": [
+          "マインスイーパーM",
+          "ハートバリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ダッシュM（ラック）",
+        "abilities": [
+          "アンチ減速壁",
+          "ダッシュM（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁をすり抜け反対側から出現する＆仲間たちを率いて敵へ撃ちこむ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強扇形拡散弾10 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強扇形拡散弾10 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23715",
+      "attack": "23013",
+      "speed": "243.15"
+    }
+  },
+  "observedAt": 1796327248
+}
