@@ -1,0 +1,172 @@
+{
+  "dexNo": 3726,
+  "heading": "神化：月の王女 プリンセス・セレニティ",
+  "formation": "神化",
+  "name": "月の王女 プリンセス・セレニティ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3724/#f3726",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3726.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "セーラームーンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,630",
+          "18,990",
+          "278.03"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "1,850",
+          "28.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "状態異常回復 カウンターキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆聖なる月のパワーで攻撃 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "衛星弾4 （闇） 副友情 ラウンドフラッシュ （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16630",
+      "attack": "18990",
+      "speed": "278.03"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "1850",
+      "speed": "28.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ レーザーストップ",
+        "abilities": [
+          "超アンチワープ",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "状態異常回復 カウンターキラー",
+        "abilities": [
+          "状態異常回復",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆聖なる月のパワーで攻撃 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "衛星弾4 （闇） 副友情 ラウンドフラッシュ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "衛星弾4 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 ラウンドフラッシュ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20830",
+      "attack": "20840",
+      "speed": "306.08"
+    }
+  },
+  "observedAt": 1796400391
+}
