@@ -1,0 +1,148 @@
+{
+  "dexNo": 5015,
+  "heading": "獣神化前：ジャスミン",
+  "formation": "獣神化前",
+  "name": "ジャスミン",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5015/#f5015",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5015.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "花開ク心ノ魔法譚"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,764",
+          "27,462",
+          "227.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,125",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "幻獣キラー"
+        ],
+        [
+          "ストライクショット",
+          "反射タイプになり、縦横無尽に駆けまわる 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通弱点ロックオン衝撃波5 （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19764",
+      "attack": "27462",
+      "speed": "227.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4125",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "幻獣キラー",
+        "abilities": [
+          "幻獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "反射タイプになり、縦横無尽に駆けまわる 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通弱点ロックオン衝撃波5 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通弱点ロックオン衝撃波5 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23664",
+      "attack": "31587",
+      "speed": "266.77"
+    }
+  },
+  "observedAt": 1796358677
+}
