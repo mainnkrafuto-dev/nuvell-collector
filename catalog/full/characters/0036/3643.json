@@ -1,0 +1,151 @@
+{
+  "dexNo": 3643,
+  "heading": "進化：屍獣 ネクロハウンド",
+  "formation": "進化",
+  "name": "屍獣 ネクロハウンド",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3642/#f3643",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3643.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "ソラノカナタ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,089",
+          "7,731",
+          "271.07"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "750",
+          "27.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "4匹に分身して、駆け回る 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "ワンウェイレーザーL （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6089",
+      "attack": "7731",
+      "speed": "271.07"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "750",
+      "speed": "27.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ ダッシュ",
+        "abilities": [
+          "アンチワープ",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "4匹に分身して、駆け回る 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ワンウェイレーザーL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ワンウェイレーザーL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "7489",
+      "attack": "8481",
+      "speed": "298.27"
+    }
+  },
+  "observedAt": 1796402888
+}
