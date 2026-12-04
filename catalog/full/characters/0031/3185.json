@@ -1,0 +1,164 @@
+{
+  "dexNo": 3185,
+  "heading": "進化：優雅なる茶会の主 レディ・ドルチェ",
+  "formation": "進化",
+  "name": "優雅なる茶会の主 レディ・ドルチェ",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3184/#f3185",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3185.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "バレンタイン2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,214",
+          "14,963",
+          "325.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,100",
+          "114.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "回復S"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ＆反撃モードになる 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射クロスレーザーL （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18214",
+      "attack": "14963",
+      "speed": "325.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5100",
+      "speed": "114.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "回復S",
+        "abilities": [
+          "回復S"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア SSターン短縮",
+        "abilities": [
+          "アンチ重力バリア",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ＆反撃モードになる 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射クロスレーザーL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射クロスレーザーL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22114",
+      "attack": "20063",
+      "speed": "440.22"
+    }
+  },
+  "observedAt": 1796416870
+}
