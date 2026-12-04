@@ -37,9 +37,18 @@ def ingest(html,url,expected):
     return {'url':url,'expected':sorted(expected),'observed':sorted(r['dexNo'] for r in records),
             'missing':missing,'errors':errors,'complete':not missing and not errors and bool(records)}
 
+def retry_candidates(pages, store, target):
+    from review_report import build
+    approved = {929,1288,1683,1742,2401,3086,3645,3646,3647,3814,3975,
+                7366,7480,7770,7991,8196,8529,8657,8886,8927,8931,8932,9202}
+    return [(r['page'], pages[r['page']]) for r in build(store, target)['pages']
+            if r['page'] in approved and r['page'] in pages
+            and r['category'] == 'legacy_super_type_missing']
+
 def main():
     cli = argparse.ArgumentParser()
     cli.add_argument('--offline',action='store_true')
+    cli.add_argument('--retry-legacy-super', action='store_true', help='Only retry reviewed legacy super-type failures from approved pages')
     args = cli.parse_args()
     target = targets()
     pages = {}
@@ -83,6 +92,9 @@ def main():
         write(STORE.root/'audit.json',{'total':len(target),'missing':len(missing),'invalidSource':len(invalid),'pages':len(pages),'pendingPages':sum(not STORE.page_path(n).exists() for n in pages),'reviewPages':sum(1 for n in pages if STORE.page_path(n).exists() and not (read(STORE.page_path(n)) or {}).get('complete'))})
         return missing
     audit()
+    if args.retry_legacy_super:
+        selected = retry_candidates(pages, STORE, target)
+        print('Approved legacy retry pages:', [n for n, _ in selected], flush=True)
     if args.offline:
         return
     if not state.get('enabled') or time.time()<state.get('notBefore',0):
@@ -92,7 +104,7 @@ def main():
     STORE.save_state(net.state)
     checkpoint()
     try:
-        pending = [(n,ns) for n,ns in pages.items() if not STORE.page_path(n).exists()]
+        pending = selected if args.retry_legacy_super else [(n,ns) for n,ns in pages.items() if not STORE.page_path(n).exists()]
         if pending:
             net.load_policy()
         consecutive = 0
@@ -102,6 +114,15 @@ def main():
             if response.status_code != 200:
                 net.state['enabled'] = False
                 net.stop(f'HTTP {response.status_code}: {url}',86400)
+            if args.retry_legacy_super:
+                # A successful retry must provide every expected missing form before replacing the report.
+                parsed, errors = parse(response.text, url)
+                prior = read(STORE.page_path(n))
+                needed = set(prior.get('missing', []))
+                clean = {r['dexNo'] for r in parsed if not r.get('issues')}
+                if errors or not needed.issubset(clean):
+                    net.state['enabled'] = False
+                    net.stop('legacy retry still requires review: '+url, 0)
             report = ingest(response.text,url,ns)
             write(STORE.page_path(n),report)
             audit()
