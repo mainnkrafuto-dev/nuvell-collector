@@ -7,7 +7,7 @@
   "retryAfter": null,
   "stoppedAt": 1796428476.4004042,
   "requestCount": 203,
-  "elapsed": 16442.76322555542,
+  "elapsed": 16444.241030931473,
   "status": "cooldown",
   "startedAt": 1796412033.6371841,
   "heartbeatAt": 1796428474.1086736,
