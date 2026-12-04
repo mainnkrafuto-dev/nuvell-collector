@@ -1,0 +1,136 @@
+{
+  "dexNo": 3114,
+  "heading": "進化：オトメ系暖房機 須東ブル美",
+  "formation": "進化",
+  "name": "オトメ系暖房機 須東ブル美",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3113/#f3114",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3114.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "昔話英雄録"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,555",
+          "14,173",
+          "208.3"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,825",
+          "73.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーL レーザーストップ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、拡散弾で追い討ち 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "大々爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13555",
+      "attack": "14173",
+      "speed": "208.3"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4825",
+      "speed": "73.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーL レーザーストップ",
+        "abilities": [
+          "マインスイーパーL",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、拡散弾で追い討ち 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大々爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大々爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16015",
+      "attack": "18998",
+      "speed": "281.4"
+    }
+  },
+  "observedAt": 1796419215
+}
