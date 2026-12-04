@@ -23,7 +23,7 @@ def retry_delay(value, minimum=3600):
             return minimum
 
 class Network:
-    def __init__(self, storage, checkpoint, deadline, base_interval=70, jitter=30):
+    def __init__(self, storage, checkpoint, deadline, base_interval=60, jitter=30):
         self.storage = storage
         self.checkpoint = checkpoint
         self.deadline = deadline
