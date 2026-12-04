@@ -1,0 +1,165 @@
+{
+  "dexNo": 4951,
+  "heading": "進化：拒絶の邪鉱神 ヒヒイロカネ",
+  "formation": "進化",
+  "name": "拒絶の邪鉱神 ヒヒイロカネ",
+  "element": "闇",
+  "race": "鉱物",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4950/#f4951",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4951.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜硬結の邪鉱神・廻〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,310",
+          "22,536",
+          "165.1"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,700",
+          "57.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 回復S"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆敵を倒せば倒すほど、パワーがアップする 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強リワインドブラスター （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18310",
+      "attack": "22536",
+      "speed": "165.1"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7700",
+      "speed": "57.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 回復S",
+        "abilities": [
+          "マインスイーパーM",
+          "回復S"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール ダッシュ",
+        "abilities": [
+          "アンチダメージウォール",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆敵を倒せば倒すほど、パワーがアップする 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強リワインドブラスター （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強リワインドブラスター （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22210",
+      "attack": "30236",
+      "speed": "222.9"
+    }
+  },
+  "observedAt": 1796360887
+}
