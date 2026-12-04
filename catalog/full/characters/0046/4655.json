@@ -1,0 +1,187 @@
+{
+  "dexNo": 4655,
+  "heading": "獣神化：安息を与えしもの レクイエム",
+  "formation": "獣神化",
+  "name": "安息を与えしもの レクイエム",
+  "element": "火",
+  "race": "幻妖",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4654/#f4655",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4655.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "轟絶 〜異形なる音色〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,463",
+          "14,563",
+          "299.93"
+        ],
+        [
+          "Lv120",
+          "16,774",
+          "15,375",
+          "316.97"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "7,125",
+          "152.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "回復 アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "超アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵をHP吸収状態にする 24+6ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通拡散弾EL5 （火） 副友情 SS短縮弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15463",
+      "attack": "14563",
+      "speed": "299.93"
+    },
+    "Lv120": {
+      "hp": "16774",
+      "attack": "15375",
+      "speed": "316.97"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "7125",
+      "speed": "152.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "回復 アンチ重力バリア",
+        "abilities": [
+          "回復",
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチダメージウォール",
+        "abilities": [
+          "超アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵をHP吸収状態にする 24+6ターン",
+        "abilities": [],
+        "subtexts": [
+          "24+6ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通拡散弾EL5 （火） 副友情 SS短縮弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通拡散弾EL5 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 SS短縮弾 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20363",
+      "attack": "21688",
+      "speed": "452.08"
+    },
+    "Lv120": {
+      "hp": "21674",
+      "attack": "22500",
+      "speed": "469.12"
+    }
+  },
+  "observedAt": 1796370316
+}
