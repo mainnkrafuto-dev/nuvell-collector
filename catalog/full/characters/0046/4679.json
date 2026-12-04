@@ -1,0 +1,165 @@
+{
+  "dexNo": 4679,
+  "heading": "進化：黒魔導士 ゼレフ・ドラグニル",
+  "formation": "進化",
+  "name": "黒魔導士 ゼレフ・ドラグニル",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4678/#f4679",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4679.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "フェアリーテイルコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,305",
+          "16,598",
+          "214.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,675",
+          "75.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ 妖精キラーM"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、黒魔術を放つ 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射増殖弾 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18305",
+      "attack": "16598",
+      "speed": "214.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5675",
+      "speed": "75.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー レーザーストップ",
+        "abilities": [
+          "マインスイーパー",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ 妖精キラーM",
+        "abilities": [
+          "アンチワープ",
+          "妖精キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、黒魔術を放つ 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射増殖弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射増殖弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22205",
+      "attack": "22273",
+      "speed": "290.02"
+    }
+  },
+  "observedAt": 1796369306
+}
