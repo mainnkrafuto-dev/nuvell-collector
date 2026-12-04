@@ -1,0 +1,163 @@
+{
+  "dexNo": 4376,
+  "heading": "進化：ドジっ娘ナース キャンディ",
+  "formation": "進化",
+  "name": "ドジっ娘ナース キャンディ",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4375/#f4376",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4376.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ハロウィン2019"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,931",
+          "16,291",
+          "250.9"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,600",
+          "89.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ブロックを無効化する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーサークルM （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18931",
+      "attack": "16291",
+      "speed": "250.9"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5600",
+      "speed": "89.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ブロックを無効化する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーサークルM （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーサークルM （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22831",
+      "attack": "21891",
+      "speed": "340.15"
+    }
+  },
+  "observedAt": 1796379102
+}
