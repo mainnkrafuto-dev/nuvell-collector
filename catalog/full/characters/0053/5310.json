@@ -1,0 +1,152 @@
+{
+  "dexNo": 5310,
+  "heading": "進化：決意を固めた隊長 三雲修",
+  "formation": "進化",
+  "name": "決意を固めた隊長 三雲修",
+  "element": "木",
+  "race": "ボーダー隊員",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5309/#f5310",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5310.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ワールドトリガーコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,393",
+          "14,036",
+          "319.27"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,375",
+          "31.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ シールドブレイカー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間のパワーとスピードを一定期間アップさせ、敵へ撃ちこむ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15393",
+      "attack": "14036",
+      "speed": "319.27"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1375",
+      "speed": "31.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール アンチ魔法陣",
+        "abilities": [
+          "超アンチダメージウォール",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ シールドブレイカー",
+        "abilities": [
+          "アンチワープ",
+          "シールドブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間のパワーとスピードを一定期間アップさせ、敵へ撃ちこむ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17853",
+      "attack": "15411",
+      "speed": "350.72"
+    }
+  },
+  "observedAt": 1796344878
+}

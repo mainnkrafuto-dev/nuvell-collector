@@ -1,0 +1,135 @@
+{
+  "dexNo": 5309,
+  "heading": "進化前：三雲修",
+  "formation": "進化前",
+  "name": "三雲修",
+  "element": "木",
+  "race": "ボーダー隊員",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/5309/#f5309",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5309.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ワールドトリガーコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,418",
+          "13,619",
+          "167.57"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "650",
+          "7.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップS （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10418",
+      "attack": "13619",
+      "speed": "167.57"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "650",
+      "speed": "7.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップS （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップS （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "11818",
+      "attack": "14269",
+      "speed": "175.22"
+    }
+  },
+  "observedAt": 1796344878
+}
