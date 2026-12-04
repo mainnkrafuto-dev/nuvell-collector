@@ -1,0 +1,164 @@
+{
+  "dexNo": 4018,
+  "heading": "進化：壮気の戦少女 ランスイ",
+  "formation": "進化",
+  "name": "壮気の戦少女 ランスイ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4018/#f4018",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4018.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "オラコイン（期間限定）"
+    ],
+    "登場": [
+      "オラコイン第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,630",
+          "20,656",
+          "179.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,050",
+          "62.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 弱点キラー"
+        ],
+        [
+          "ゲージショット",
+          "ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡大爆破弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18630",
+      "attack": "20656",
+      "speed": "179.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7050",
+      "speed": "62.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 弱点キラー",
+        "abilities": [
+          "マインスイーパーM",
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ダッシュ",
+        "abilities": [
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22530",
+      "attack": "27706",
+      "speed": "242.4"
+    }
+  },
+  "observedAt": 1796390828
+}
