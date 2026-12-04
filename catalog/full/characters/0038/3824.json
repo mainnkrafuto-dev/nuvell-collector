@@ -1,0 +1,165 @@
+{
+  "dexNo": 3824,
+  "heading": "進化：張遼 文遠",
+  "formation": "進化",
+  "name": "張遼 文遠",
+  "element": "火",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3823/#f3824",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3824.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "三国志Ⅳ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,792",
+          "20,883",
+          "392.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,075",
+          "59.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "カウンターキラー SSターンアクセル"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた壁すべてに、ヒーリングウォールを張る 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15792",
+      "attack": "20883",
+      "speed": "392.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3075",
+      "speed": "59.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "カウンターキラー SSターンアクセル",
+        "abilities": [
+          "カウンターキラー",
+          "SSターンアクセル"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターン短縮",
+        "abilities": [
+          "アンチブロック",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた壁すべてに、ヒーリングウォールを張る 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強メテオ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19692",
+      "attack": "23958",
+      "speed": "451.93"
+    }
+  },
+  "observedAt": 1796397314
+}
