@@ -1,0 +1,135 @@
+{
+  "dexNo": 4602,
+  "heading": "進化前：沼の鬼",
+  "formation": "進化前",
+  "name": "沼の鬼",
+  "element": "水",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/4602/#f4602",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4602.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "鬼滅の刃コラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,331",
+          "8,923",
+          "284.77"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "850",
+          "28.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔人キラーM"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ウェーブ （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7331",
+      "attack": "8923",
+      "speed": "284.77"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "850",
+      "speed": "28.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔人キラーM",
+        "abilities": [
+          "魔人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ウェーブ （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ウェーブ （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8731",
+      "attack": "9773",
+      "speed": "312.82"
+    }
+  },
+  "observedAt": 1796371892
+}

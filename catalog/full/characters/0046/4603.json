@@ -1,0 +1,151 @@
+{
+  "dexNo": 4603,
+  "heading": "進化：少女攫い 沼の鬼",
+  "formation": "進化",
+  "name": "少女攫い 沼の鬼",
+  "element": "水",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4602/#f4603",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4603.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "鬼滅の刃コラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,707",
+          "11,005",
+          "284.63"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,750",
+          "100.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣 魔人キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "ダメージウォール、バリア、ワープ、地雷を無効化する 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ウェーブ （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12707",
+      "attack": "11005",
+      "speed": "284.63"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3750",
+      "speed": "100.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣 魔人キラーM",
+        "abilities": [
+          "アンチ魔法陣",
+          "魔人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ダメージウォール、バリア、ワープ、地雷を無効化する 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ウェーブ （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ウェーブ （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15167",
+      "attack": "14755",
+      "speed": "384.93"
+    }
+  },
+  "observedAt": 1796371892
+}
