@@ -1,0 +1,164 @@
+{
+  "dexNo": 3533,
+  "heading": "進化：海の家のドドッカリー",
+  "formation": "進化",
+  "name": "海の家のドドッカリー",
+  "element": "木",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3532/#f3533",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3533.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "光と風のケルト叙事詩"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,160",
+          "15,390",
+          "257.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,275",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー 亜人キラー"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵にどんぐりメテオで追い討ち 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーバースト4 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17160",
+      "attack": "15390",
+      "speed": "257.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5275",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー 亜人キラー",
+        "abilities": [
+          "マインスイーパー",
+          "亜人キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵にどんぐりメテオで追い討ち 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーバースト4 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーバースト4 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21060",
+      "attack": "20665",
+      "speed": "349.6"
+    }
+  },
+  "observedAt": 1796406412
+}
