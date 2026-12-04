@@ -1,0 +1,164 @@
+{
+  "dexNo": 4786,
+  "heading": "進化：モンゴルの英雄 フビライ・ハン",
+  "formation": "進化",
+  "name": "モンゴルの英雄 フビライ・ハン",
+  "element": "闇",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4785/#f4786",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4786.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "オリエンタルトラベラーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,128",
+          "21,117",
+          "299.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,200",
+          "36.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "弱点キラー SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライデントレーザーL （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21128",
+      "attack": "21117",
+      "speed": "299.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4200",
+      "speed": "36.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "弱点キラー SSターン短縮",
+        "abilities": [
+          "弱点キラー",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆弱点ヒットで敵がマヒ 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライデントレーザーL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライデントレーザーL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25028",
+      "attack": "25317",
+      "speed": "335.75"
+    }
+  },
+  "observedAt": 1796366136
+}
