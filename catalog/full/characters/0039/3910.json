@@ -1,0 +1,156 @@
+{
+  "dexNo": 3910,
+  "heading": "神化：闇マリク＆ラーの翼神竜-不死鳥",
+  "formation": "神化",
+  "name": "闇マリク＆ラーの翼神竜-不死鳥",
+  "element": "光",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3908/#f3910",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3910.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "遊戯王コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,232",
+          "22,570",
+          "260.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,500",
+          "81.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 超アンチワープ（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆すべての敵にゴッド・フェニックスで攻撃 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "ワンウェイレーザーEL （光） 副友情 スピードアップS （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17232",
+      "attack": "22570",
+      "speed": "260.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5500",
+      "speed": "81.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 超アンチワープ（ラック）",
+        "abilities": [
+          "飛行",
+          "超アンチワープ（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆すべての敵にゴッド・フェニックスで攻撃 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ワンウェイレーザーEL （光） 副友情 スピードアップS （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ワンウェイレーザーEL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 スピードアップS （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21132",
+      "attack": "28070",
+      "speed": "342.0"
+    }
+  },
+  "observedAt": 1796394631
+}
