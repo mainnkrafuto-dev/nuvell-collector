@@ -1,0 +1,172 @@
+{
+  "dexNo": 3296,
+  "heading": "神化：契約の天使 メタトロン",
+  "formation": "神化",
+  "name": "契約の天使 メタトロン",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3294/#f3296",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3296.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "26,960",
+          "29,311",
+          "261.63"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "4,325",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "リジェネ 全属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "超アンチ重力バリア SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "残りHPの99％を消費し、それに応じたダメージを与える 30ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通毒ロックオン衝撃波6 （無） 副友情 大爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "26960",
+      "attack": "29311",
+      "speed": "261.63"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "4325",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "リジェネ 全属性耐性",
+        "abilities": [
+          "リジェネ",
+          "全属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチ重力バリア SSターン短縮",
+        "abilities": [
+          "超アンチ重力バリア",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "残りHPの99％を消費し、それに応じたダメージを与える 30ターン",
+        "abilities": [],
+        "subtexts": [
+          "30ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通毒ロックオン衝撃波6 （無） 副友情 大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通毒ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 大爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "31160",
+      "attack": "33636",
+      "speed": "300.73"
+    }
+  },
+  "observedAt": 1796413667
+}

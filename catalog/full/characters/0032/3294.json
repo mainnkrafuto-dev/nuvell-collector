@@ -1,0 +1,152 @@
+{
+  "dexNo": 3294,
+  "heading": "進化前：メタトロン",
+  "formation": "進化前",
+  "name": "メタトロン",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3294/#f3294",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3294.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,721",
+          "12,549",
+          "380.03"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,200",
+          "38.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーL 光属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "バウンドボム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12721",
+      "attack": "12549",
+      "speed": "380.03"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1200",
+      "speed": "38.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーL 光属性耐性",
+        "abilities": [
+          "マインスイーパーL",
+          "光属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターン短縮",
+        "abilities": [
+          "アンチブロック",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バウンドボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バウンドボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15181",
+      "attack": "13749",
+      "speed": "418.28"
+    }
+  },
+  "observedAt": 1796413667
+}
