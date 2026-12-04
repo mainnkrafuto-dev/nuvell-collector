@@ -5,24 +5,11 @@
   ],
   "observed": [
     2401,
-    4186
-  ],
-  "missing": [
+    4186,
     7311
   ],
-  "errors": [
-    {
-      "dexNo": 7311,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7311",
-        "木",
-        "妖精",
-        "反射",
-        "超砲撃",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
