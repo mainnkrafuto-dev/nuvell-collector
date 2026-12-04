@@ -25,6 +25,7 @@ jobs:
       - run: python -m unittest discover -s scripts -p 'test_*.py' -v
       - run: python scripts/collect_full.py --offline
       - run: cat catalog/full/audit.json
+      - run: python scripts/review_report.py | tee review-report.json
       - run: python scripts/plan_images.py
       - uses: actions/upload-artifact@v4
         if: always()
@@ -33,4 +34,5 @@ jobs:
           path: |
             catalog/full/audit.json
             image-plan.json
+            review-report.json
           retention-days: 7
