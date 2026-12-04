@@ -1,0 +1,165 @@
+{
+  "dexNo": 3667,
+  "heading": "進化：剛撃の騎士 ベディヴィア",
+  "formation": "進化",
+  "name": "剛撃の騎士 ベディヴィア",
+  "element": "木",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3666/#f3667",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3667.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "聖杯伝説Ⅲ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,669",
+          "33,521",
+          "193.97"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,900",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "亜人キラー ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、壁に触れると反射タイプになる 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20669",
+      "attack": "33521",
+      "speed": "193.97"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4900",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチウィンド",
+        "abilities": [
+          "アンチワープ",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "亜人キラー ダッシュ",
+        "abilities": [
+          "亜人キラー",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、壁に触れると反射タイプになる 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24569",
+      "attack": "38421",
+      "speed": "222.87"
+    }
+  },
+  "observedAt": 1796402401
+}
