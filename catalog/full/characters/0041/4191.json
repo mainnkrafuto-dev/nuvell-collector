@@ -1,0 +1,187 @@
+{
+  "dexNo": 4191,
+  "heading": "獣神化：半冷半燃 轟焦凍",
+  "formation": "獣神化",
+  "name": "半冷半燃 轟焦凍",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4190/#f4191",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4191.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ヒロアカコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,416",
+          "21,164",
+          "317.6"
+        ],
+        [
+          "Lv120",
+          "17,746",
+          "21,978",
+          "336.17"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "2,125",
+          "29.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 魔法陣ブースト"
+        ],
+        [
+          "ゲージショット",
+          "状態異常回復"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆近くの敵に穿天氷壁で攻撃 12+12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ブレス （水） 副友情 超強氷塊 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16416",
+      "attack": "21164",
+      "speed": "317.6"
+    },
+    "Lv120": {
+      "hp": "17746",
+      "attack": "21978",
+      "speed": "336.17"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "2125",
+      "speed": "29.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 魔法陣ブースト",
+        "abilities": [
+          "マインスイーパーM",
+          "魔法陣ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "状態異常回復",
+        "abilities": [
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆近くの敵に穿天氷壁で攻撃 12+12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12+12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ブレス （水） 副友情 超強氷塊 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ブレス （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 超強氷塊 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21316",
+      "attack": "23289",
+      "speed": "347.35"
+    },
+    "Lv120": {
+      "hp": "22646",
+      "attack": "24103",
+      "speed": "365.92"
+    }
+  },
+  "observedAt": 1796385215
+}
