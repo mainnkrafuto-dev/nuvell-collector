@@ -5,37 +5,12 @@
     8531
   ],
   "observed": [
-    8529
+    8529,
+    8530,
+    8531
   ],
-  "missing": [
-    8531,
-    8530
-  ],
-  "errors": [
-    {
-      "dexNo": 8530,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.8530",
-        "火",
-        "亜人",
-        "反射",
-        "超スピード",
-        "★6"
-      ]
-    },
-    {
-      "dexNo": 8531,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.8531",
-        "火",
-        "亜人",
-        "貫通",
-        "超砲撃",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
