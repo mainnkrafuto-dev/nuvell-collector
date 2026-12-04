@@ -1,0 +1,165 @@
+{
+  "dexNo": 5121,
+  "heading": "進化：悟りの賢狼者 イクシャーベ",
+  "formation": "進化",
+  "name": "悟りの賢狼者 イクシャーベ",
+  "element": "水",
+  "race": "獣",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5120/#f5121",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5121.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,316",
+          "16,794",
+          "327.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,725",
+          "115.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーが一定期間アップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "追従型貫通弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18316",
+      "attack": "16794",
+      "speed": "327.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5725",
+      "speed": "115.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー レーザーストップ",
+        "abilities": [
+          "マインスイーパー",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 SSターン短縮",
+        "abilities": [
+          "アンチ魔法陣",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーが一定期間アップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "追従型貫通弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "追従型貫通弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22216",
+      "attack": "22519",
+      "speed": "443.1"
+    }
+  },
+  "observedAt": 1796355702
+}
