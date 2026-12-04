@@ -1,0 +1,171 @@
+{
+  "dexNo": 3285,
+  "heading": "神化：貪欲なる凶魔 アマイモン",
+  "formation": "神化",
+  "name": "貪欲なる凶魔 アマイモン",
+  "element": "火",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3283/#f3285",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3285.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "shall we モンス？前半"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,908",
+          "19,932",
+          "199.57"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,850",
+          "70.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 魔族耐性"
+        ],
+        [
+          "ゲージショット",
+          "魔族キラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射衝撃波12 （火） 副友情 グロウスフィア （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18908",
+      "attack": "19932",
+      "speed": "199.57"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6850",
+      "speed": "70.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 魔族耐性",
+        "abilities": [
+          "アンチダメージウォール",
+          "魔族耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "魔族キラーM",
+        "abilities": [
+          "魔族キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射衝撃波12 （火） 副友情 グロウスフィア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射衝撃波12 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 グロウスフィア （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23108",
+      "attack": "26782",
+      "speed": "270.12"
+    }
+  },
+  "observedAt": 1796413996
+}
