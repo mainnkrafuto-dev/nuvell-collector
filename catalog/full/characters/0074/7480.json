@@ -120,9 +120,12 @@
       }
     ]
   },
-  "issues": [
-    "missing stat: タス最大値"
-  ],
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
   "statsWithTasu": {},
-  "observedAt": 1796083730
+  "observedAt": 1796349972
 }
