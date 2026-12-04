@@ -100,6 +100,10 @@ def main():
     if not state.get('enabled') or time.time()<state.get('notBefore',0):
         return
     net = Network(STORE,checkpoint,time.time()+350*60)
+    # Snapshot the immediately preceding collection before resetting current counters.
+    if net.state.get('startedAt') and net.state.get('endedAt') and net.state['endedAt'] >= net.state['startedAt']:
+        net.state['lastRun'] = {k: net.state.get(k) for k in
+                                ('startedAt','endedAt','status','endReason','elapsed','requestCount')}
     net.state.update(complete=False, reviewRequired=False, status='running', startedAt=time.time(), heartbeatAt=time.time(), requestCount=0, elapsed=0, lastError=None, endReason=None, endedAt=None, stoppedAt=None, retryAfter=None)
     STORE.save_state(net.state)
     checkpoint()
