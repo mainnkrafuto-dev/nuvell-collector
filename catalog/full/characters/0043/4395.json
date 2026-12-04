@@ -1,0 +1,173 @@
+{
+  "dexNo": 4395,
+  "heading": "獣神化：逃奔自在の長州藩士 桂小五郎",
+  "formation": "獣神化",
+  "name": "逃奔自在の長州藩士 桂小五郎",
+  "element": "水",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4394/#f4395",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4395.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝 参之章"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "23,538",
+          "27,199",
+          "410.67"
+        ],
+        [
+          "Lv120",
+          "20,013",
+          "24,747",
+          "373.37"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "3,475",
+          "54.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチダメージウォール 超アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間のパワーを一定期間アップ 12+4ターン"
+        ],
+        [
+          "友情コンボ",
+          "電撃弾 （無） 副友情 全敵毒メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "23538",
+      "attack": "27199",
+      "speed": "410.67"
+    },
+    "Lv120": {
+      "hp": "20013",
+      "attack": "24747",
+      "speed": "373.37"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "3475",
+      "speed": "54.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチダメージウォール 超アンチウィンド",
+        "abilities": [
+          "飛行",
+          "アンチダメージウォール",
+          "超アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間のパワーを一定期間アップ 12+4ターン",
+        "abilities": [],
+        "subtexts": [
+          "12+4ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "電撃弾 （無） 副友情 全敵毒メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "電撃弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 全敵毒メテオ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "28438",
+      "attack": "30674",
+      "speed": "465.07"
+    },
+    "Lv120": {
+      "hp": "24913",
+      "attack": "28222",
+      "speed": "427.77"
+    }
+  },
+  "observedAt": 1796378598
+}
