@@ -1,0 +1,136 @@
+{
+  "dexNo": 3342,
+  "heading": "進化前：桂小太郎",
+  "formation": "進化前",
+  "name": "桂小太郎",
+  "element": "光",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3342/#f3342",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3342.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "銀魂コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,446",
+          "16,195",
+          "308.7"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "775",
+          "15.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "リジェネ アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡大爆破弾 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13446",
+      "attack": "16195",
+      "speed": "308.7"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "775",
+      "speed": "15.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "リジェネ アンチダメージウォール",
+        "abilities": [
+          "リジェネ",
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15906",
+      "attack": "16970",
+      "speed": "324.0"
+    }
+  },
+  "observedAt": 1796412174
+}
