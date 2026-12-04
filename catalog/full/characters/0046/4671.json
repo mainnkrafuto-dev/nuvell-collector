@@ -1,0 +1,152 @@
+{
+  "dexNo": 4671,
+  "heading": "進化：戦乙女 ディマリア・イエスタ",
+  "formation": "進化",
+  "name": "戦乙女 ディマリア・イエスタ",
+  "element": "水",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4670/#f4671",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4671.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "フェアリーテイルコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,019",
+          "9,817",
+          "287.67"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,350",
+          "101.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチブロック 弱点キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆最初にふれた敵に指先からビームを放ち攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12019",
+      "attack": "9817",
+      "speed": "287.67"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3350",
+      "speed": "101.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチブロック 弱点キラーM",
+        "abilities": [
+          "アンチブロック",
+          "弱点キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア アンチ減速壁",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆最初にふれた敵に指先からビームを放ち攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14479",
+      "attack": "13167",
+      "speed": "388.82"
+    }
+  },
+  "observedAt": 1796369626
+}
