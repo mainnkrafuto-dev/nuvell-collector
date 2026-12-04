@@ -1,0 +1,167 @@
+{
+  "dexNo": 3324,
+  "heading": "進化：切り裂きメイド シャイターン",
+  "formation": "進化",
+  "name": "切り裂きメイド シャイターン",
+  "element": "光",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3323/#f3324",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3324.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "shall we モンス？後半"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,480",
+          "16,928",
+          "313.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,800",
+          "111.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ減速壁 アンチ転送壁 ドラゴンキラー ダブルブレイカー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向へ複数の貫通衝撃波を放つ 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶次元斬 （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13480",
+      "attack": "16928",
+      "speed": "313.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5800",
+      "speed": "111.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ減速壁 アンチ転送壁 ドラゴンキラー ダブルブレイカー",
+        "abilities": [
+          "アンチ減速壁",
+          "アンチ転送壁",
+          "ドラゴンキラー",
+          "ダブルブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール アンチブロック",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向へ複数の貫通衝撃波を放つ 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶次元斬 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶次元斬 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17380",
+      "attack": "22728",
+      "speed": "424.78"
+    }
+  },
+  "observedAt": 1796412657
+}
