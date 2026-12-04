@@ -5,37 +5,12 @@
     8198
   ],
   "observed": [
-    8196
+    8196,
+    8197,
+    8198
   ],
-  "missing": [
-    8198,
-    8197
-  ],
-  "errors": [
-    {
-      "dexNo": 8197,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.8197",
-        "光",
-        "亜人",
-        "反射",
-        "超スピード",
-        "★6"
-      ]
-    },
-    {
-      "dexNo": 8198,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.8198",
-        "光",
-        "亜人",
-        "貫通",
-        "超砲撃",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
