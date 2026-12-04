@@ -1,0 +1,188 @@
+{
+  "dexNo": 4463,
+  "heading": "獣神化：療治と魔術の女神 ミネルヴァ",
+  "formation": "獣神化",
+  "name": "療治と魔術の女神 ミネルヴァ",
+  "element": "闇",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4462/#f4463",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4463.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "パンテオンの威光"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,803",
+          "21,324",
+          "297.43"
+        ],
+        [
+          "Lv120",
+          "18,141",
+          "22,281",
+          "314.47"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "3,125",
+          "45.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ 鳥獣封じM 回復M"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "敵にふれる毎に雷がランダムで敵を攻撃 16+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強中距離拡散弾9 （闇） 副友情 超強気弾 （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16803",
+      "attack": "21324",
+      "speed": "297.43"
+    },
+    "Lv120": {
+      "hp": "18141",
+      "attack": "22281",
+      "speed": "314.47"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "3125",
+      "speed": "45.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ 鳥獣封じM 回復M",
+        "abilities": [
+          "超アンチワープ",
+          "鳥獣封じM",
+          "回復M"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にふれる毎に雷がランダムで敵を攻撃 16+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "16+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強中距離拡散弾9 （闇） 副友情 超強気弾 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強中距離拡散弾9 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 超強気弾 （木）",
+            "annotations": [
+              "副友情",
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21703",
+      "attack": "24449",
+      "speed": "342.48"
+    },
+    "Lv120": {
+      "hp": "23041",
+      "attack": "25406",
+      "speed": "359.52"
+    }
+  },
+  "observedAt": 1796376348
+}
