@@ -1,0 +1,152 @@
+{
+  "dexNo": 3149,
+  "heading": "進化：トランス・ジタン",
+  "formation": "進化",
+  "name": "トランス・ジタン",
+  "element": "木",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3148/#f3149",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3149.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "FFコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,169",
+          "11,883",
+          "362.3"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,150",
+          "35.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 魔封じM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にグランドリーサルを放ち敵を攻撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "追従型貫通弾 （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13169",
+      "attack": "11883",
+      "speed": "362.3"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1150",
+      "speed": "35.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 魔封じM",
+        "abilities": [
+          "アンチワープ",
+          "魔封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ダッシュ",
+        "abilities": [
+          "アンチブロック",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にグランドリーサルを放ち敵を攻撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "追従型貫通弾 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "追従型貫通弾 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15629",
+      "attack": "13033",
+      "speed": "398.0"
+    }
+  },
+  "observedAt": 1796418344
+}
