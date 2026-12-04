@@ -1,0 +1,163 @@
+{
+  "dexNo": 4162,
+  "heading": "進化：冷徹なるCEO ロコモコ",
+  "formation": "進化",
+  "name": "冷徹なるCEO ロコモコ",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4161/#f4162",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4162.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "花照ル島ノ常夏譚"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,335",
+          "16,981",
+          "240.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,825",
+          "85.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "壁に設置した3点のマーカーに囲まれた敵に大ダメージ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字レーザーEL （闇）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19335",
+      "attack": "16981",
+      "speed": "240.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5825",
+      "speed": "85.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁に設置した3点のマーカーに囲まれた敵に大ダメージ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字レーザーEL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字レーザーEL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23235",
+      "attack": "22806",
+      "speed": "326.65"
+    }
+  },
+  "observedAt": 1796385859
+}
