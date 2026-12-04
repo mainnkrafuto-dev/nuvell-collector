@@ -1,0 +1,118 @@
+{
+  "dexNo": 4254,
+  "heading": "進化前：シブキ",
+  "formation": "進化前",
+  "name": "シブキ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4254/#f4254",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4254.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "夏休み2019"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,219",
+          "14,212",
+          "301.83"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ドラゴンキラー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーハート （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14219",
+      "attack": "14212",
+      "speed": "301.83"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ドラゴンキラー",
+        "abilities": [
+          "ドラゴンキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーハート （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーハート （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796383082
+}
