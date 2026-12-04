@@ -1,0 +1,151 @@
+{
+  "dexNo": 4434,
+  "heading": "進化：念の取立屋 ナックル",
+  "formation": "進化",
+  "name": "念の取立屋 ナックル",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4433/#f4434",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4434.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ハンターハンターコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,108",
+          "19,523",
+          "191.97"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,925",
+          "18.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "水属性キラーM サムライキラーM"
+        ],
+        [
+          "ゲージショット",
+          "超アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "最初にふれた敵にポットクリンをセットし、1ターン後に敵を弱体化させる 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライブパルス （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15108",
+      "attack": "19523",
+      "speed": "191.97"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1925",
+      "speed": "18.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "水属性キラーM サムライキラーM",
+        "abilities": [
+          "水属性キラーM",
+          "サムライキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチダメージウォール",
+        "abilities": [
+          "超アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "最初にふれた敵にポットクリンをセットし、1ターン後に敵を弱体化させる 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライブパルス （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライブパルス （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17568",
+      "attack": "21448",
+      "speed": "210.67"
+    }
+  },
+  "observedAt": 1796377294
+}
