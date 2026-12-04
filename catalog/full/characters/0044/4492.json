@@ -1,0 +1,171 @@
+{
+  "dexNo": 4492,
+  "heading": "神化：聖夜鐘久老須一二二五",
+  "formation": "神化",
+  "name": "聖夜鐘久老須一二二五",
+  "element": "水",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4490/#f4492",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4492.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "クリスマス2019"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,340",
+          "16,063",
+          "229.73"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,475",
+          "80.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 ドラゴンキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "壁に設置した3点のマーカーに囲まれた敵に大ダメージ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーサークルM （水） 副友情 超強フレア （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18340",
+      "attack": "16063",
+      "speed": "229.73"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5475",
+      "speed": "80.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 ドラゴンキラー",
+        "abilities": [
+          "飛行",
+          "ドラゴンキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁に設置した3点のマーカーに囲まれた敵に大ダメージ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーサークルM （水） 副友情 超強フレア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーサークルM （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 超強フレア （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22540",
+      "attack": "21538",
+      "speed": "310.48"
+    }
+  },
+  "observedAt": 1796375431
+}
