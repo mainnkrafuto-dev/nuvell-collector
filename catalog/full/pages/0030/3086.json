@@ -9,37 +9,12 @@
     3087,
     3088,
     5057,
-    5058
+    5058,
+    7860,
+    7861
   ],
-  "missing": [
-    7861,
-    7860
-  ],
-  "errors": [
-    {
-      "dexNo": 7860,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7860",
-        "火",
-        "聖騎士",
-        "反射",
-        "超砲撃",
-        "★6"
-      ]
-    },
-    {
-      "dexNo": 7861,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7861",
-        "火",
-        "聖騎士",
-        "貫通",
-        "超バランス",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
