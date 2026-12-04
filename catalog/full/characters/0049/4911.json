@@ -1,0 +1,151 @@
+{
+  "dexNo": 4911,
+  "heading": "進化：《元老院の長》チュデルキン",
+  "formation": "進化",
+  "name": "《元老院の長》チュデルキン",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4910/#f4911",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4911.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "SAOコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,873",
+          "10,210",
+          "299.17"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,475",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 亜人キラーL"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "X字4方向に炎を放ち、狙った方向に炎を噴いて攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強フレイム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11873",
+      "attack": "10210",
+      "speed": "299.17"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3475",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 亜人キラーL",
+        "abilities": [
+          "アンチウィンド",
+          "亜人キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "X字4方向に炎を放ち、狙った方向に炎を噴いて攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強フレイム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強フレイム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14333",
+      "attack": "13685",
+      "speed": "404.57"
+    }
+  },
+  "observedAt": 1796362285
+}
