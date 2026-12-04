@@ -1,0 +1,163 @@
+{
+  "dexNo": 5213,
+  "heading": "進化：骸炭の呪具使い コクスティア",
+  "formation": "進化",
+  "name": "骸炭の呪具使い コクスティア",
+  "element": "火",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5212/#f5213",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5213.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "魔法学園ジュエルズ6"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,630",
+          "17,253",
+          "225.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,900",
+          "79.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "聖精封じM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウォールムービングバレット （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19630",
+      "attack": "17253",
+      "speed": "225.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5900",
+      "speed": "79.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "聖精封じM",
+        "abilities": [
+          "聖精封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ダメージウォール、バリア、ワープ、地雷を無効化する 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウォールムービングバレット （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウォールムービングバレット （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23530",
+      "attack": "23153",
+      "speed": "305.37"
+    }
+  },
+  "observedAt": 1796352069
+}
