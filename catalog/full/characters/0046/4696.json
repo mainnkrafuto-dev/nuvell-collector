@@ -1,0 +1,149 @@
+{
+  "dexNo": 4696,
+  "heading": "獣神化前：ゼフォン",
+  "formation": "獣神化前",
+  "name": "ゼフォン",
+  "element": "火",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4696/#f4696",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4696.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "ストライクパートナーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,053",
+          "17,831",
+          "322.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,775",
+          "53.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 弱点キラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "気弾 （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19053",
+      "attack": "17831",
+      "speed": "322.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2775",
+      "speed": "53.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 弱点キラー",
+        "abilities": [
+          "アンチウィンド",
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "気弾 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "気弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22953",
+      "attack": "20606",
+      "speed": "375.78"
+    }
+  },
+  "observedAt": 1796368755
+}
