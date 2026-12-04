@@ -1,0 +1,164 @@
+{
+  "dexNo": 3759,
+  "heading": "進化：最強姉妹 ザ・ビューティフルベアーズ",
+  "formation": "進化",
+  "name": "最強姉妹 ザ・ビューティフルベアーズ",
+  "element": "水",
+  "race": "獣",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3758/#f3759",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3759.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "魔法学園ジュエルズ4"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,227",
+          "21,335",
+          "193.9"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,275",
+          "68"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "底力 ダッシュM"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "扇形拡散弾10 （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20227",
+      "attack": "21335",
+      "speed": "193.9"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7275",
+      "speed": "68"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "底力 ダッシュM",
+        "abilities": [
+          "底力",
+          "ダッシュM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "扇形拡散弾10 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "扇形拡散弾10 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24127",
+      "attack": "28610",
+      "speed": "261.9"
+    }
+  },
+  "observedAt": 1796399534
+}
