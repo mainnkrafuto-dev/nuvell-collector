@@ -1,0 +1,136 @@
+{
+  "dexNo": 3718,
+  "heading": "進化前：水野亜美",
+  "formation": "進化前",
+  "name": "水野亜美",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3718/#f3718",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3718.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "セーラームーンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,450",
+          "13,955",
+          "251"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "675",
+          "11.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "リジェネ マインスイーパーM"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "パワーフィールド （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12450",
+      "attack": "13955",
+      "speed": "251"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "675",
+      "speed": "11.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "リジェネ マインスイーパーM",
+        "abilities": [
+          "リジェネ",
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "パワーフィールド （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "パワーフィールド （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14910",
+      "attack": "14630",
+      "speed": "262.9"
+    }
+  },
+  "observedAt": 1796400649
+}
