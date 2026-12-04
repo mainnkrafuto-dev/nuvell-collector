@@ -1,0 +1,156 @@
+{
+  "dexNo": 3521,
+  "heading": "神化：高貴なる者 ブリギッド",
+  "formation": "神化",
+  "name": "高貴なる者 ブリギッド",
+  "element": "水",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3519/#f3521",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3521.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "光と風のケルト叙事詩"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,856",
+          "24,849",
+          "287.27"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,625",
+          "43.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア サムライキラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵にメテオで追い討ち 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "リワインドブラスター （水） 副友情 短距離毒拡散弾9 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19856",
+      "attack": "24849",
+      "speed": "287.27"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3625",
+      "speed": "43.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア サムライキラーM",
+        "abilities": [
+          "アンチ重力バリア",
+          "サムライキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵にメテオで追い討ち 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "リワインドブラスター （水） 副友情 短距離毒拡散弾9 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "リワインドブラスター （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 短距離毒拡散弾9 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24056",
+      "attack": "28474",
+      "speed": "330.62"
+    }
+  },
+  "observedAt": 1796406789
+}
