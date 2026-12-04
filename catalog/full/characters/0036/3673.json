@@ -1,0 +1,165 @@
+{
+  "dexNo": 3673,
+  "heading": "進化：忌まわしきベイドン山の怪物",
+  "formation": "進化",
+  "name": "忌まわしきベイドン山の怪物",
+  "element": "火",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3672/#f3673",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3673.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "聖杯伝説Ⅲ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,225",
+          "21,328",
+          "166.93"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,325",
+          "59.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "木属性耐性 無属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "ロボットキラーM 神キラーM"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーがアップ＆ブロックを無効 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21225",
+      "attack": "21328",
+      "speed": "166.93"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7325",
+      "speed": "59.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "木属性耐性 無属性耐性",
+        "abilities": [
+          "木属性耐性",
+          "無属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ロボットキラーM 神キラーM",
+        "abilities": [
+          "ロボットキラーM",
+          "神キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーがアップ＆ブロックを無効 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25125",
+      "attack": "28653",
+      "speed": "226.43"
+    }
+  },
+  "observedAt": 1796402231
+}
