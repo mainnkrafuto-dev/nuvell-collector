@@ -1,0 +1,165 @@
+{
+  "dexNo": 3208,
+  "heading": "進化：プリティーアプリコット",
+  "formation": "進化",
+  "name": "プリティーアプリコット",
+  "element": "光",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3207/#f3208",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3208.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "メダル（期間限定）"
+    ],
+    "登場": [
+      "メダル引き換え"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,508",
+          "17,791",
+          "264.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,000",
+          "93.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーL 超レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮 バイタルキラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵に氷メテオで追い討ち 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19508",
+      "attack": "17791",
+      "speed": "264.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5000",
+      "speed": "93.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーL 超レーザーストップ",
+        "abilities": [
+          "マインスイーパーL",
+          "超レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮 バイタルキラー",
+        "abilities": [
+          "SSターン短縮",
+          "バイタルキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵に氷メテオで追い討ち 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23408",
+      "attack": "22791",
+      "speed": "358.1"
+    }
+  },
+  "observedAt": 1796416212
+}
