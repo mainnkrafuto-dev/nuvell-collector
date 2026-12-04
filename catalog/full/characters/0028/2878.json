@@ -1,0 +1,149 @@
+{
+  "dexNo": 2878,
+  "heading": "進化：蛇神 ナーガ",
+  "formation": "進化",
+  "name": "蛇神 ナーガ",
+  "element": "光",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2877/#f2878",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2878.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "大地と命のヴェーダ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,563",
+          "19,057",
+          "223.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,500",
+          "79.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵すべてを、ふっとばす 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "中距離毒拡散弾9 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19563",
+      "attack": "19057",
+      "speed": "223.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6500",
+      "speed": "79.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア SSターン短縮",
+        "abilities": [
+          "アンチ重力バリア",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵すべてを、ふっとばす 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "中距離毒拡散弾9 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "中距離毒拡散弾9 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23463",
+      "attack": "25557",
+      "speed": "302.48"
+    }
+  },
+  "observedAt": 1796426727
+}
