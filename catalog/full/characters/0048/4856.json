@@ -1,0 +1,165 @@
+{
+  "dexNo": 4856,
+  "heading": "進化：「栄光」の天聖 ホド",
+  "formation": "進化",
+  "name": "「栄光」の天聖 ホド",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4855/#f4856",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4856.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ルシファー 絶望の夜明け"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,150",
+          "15,732",
+          "318.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,375",
+          "112.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆ふれた味方との間にプラズマを出す 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18150",
+      "attack": "15732",
+      "speed": "318.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5375",
+      "speed": "112.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターン短縮",
+        "abilities": [
+          "アンチブロック",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆ふれた味方との間にプラズマを出す 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22050",
+      "attack": "21107",
+      "speed": "430.6"
+    }
+  },
+  "observedAt": 1796363780
+}
