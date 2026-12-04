@@ -1,0 +1,189 @@
+{
+  "dexNo": 5152,
+  "heading": "獣神化：無慈悲なる魔物殲滅の英雄 ペルセウス",
+  "formation": "獣神化",
+  "name": "無慈悲なる魔物殲滅の英雄 ペルセウス",
+  "element": "火",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5151/#f5152",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5152.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "宿命の討魔録"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,251",
+          "19,746",
+          "398.23"
+        ],
+        [
+          "Lv120",
+          "21,658",
+          "20,681",
+          "415.4"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "2,875",
+          "60.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 超アンチワープ アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮 SSターンチャージM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間のパワーを一定期間アップ 12+4ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発EL （無） 副友情 友情アップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20251",
+      "attack": "19746",
+      "speed": "398.23"
+    },
+    "Lv120": {
+      "hp": "21658",
+      "attack": "20681",
+      "speed": "415.4"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "2875",
+      "speed": "60.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 超アンチワープ アンチ魔法陣",
+        "abilities": [
+          "飛行",
+          "超アンチワープ",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮 SSターンチャージM",
+        "abilities": [
+          "SSターン短縮",
+          "SSターンチャージM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間のパワーを一定期間アップ 12+4ターン",
+        "abilities": [],
+        "subtexts": [
+          "12+4ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発EL （無） 副友情 友情アップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発EL （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 友情アップ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25151",
+      "attack": "22621",
+      "speed": "458.58"
+    },
+    "Lv120": {
+      "hp": "26558",
+      "attack": "23556",
+      "speed": "475.75"
+    }
+  },
+  "observedAt": 1796354433
+}
