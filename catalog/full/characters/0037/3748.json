@@ -1,0 +1,164 @@
+{
+  "dexNo": 3748,
+  "heading": "進化：宝石カーバンクル少女 ガーネット",
+  "formation": "進化",
+  "name": "宝石カーバンクル少女 ガーネット",
+  "element": "火",
+  "race": "幻獣",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3747/#f3748",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3748.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "魔法学園ジュエルズ4"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,552",
+          "26,353",
+          "212.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,875",
+          "32.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "状態異常回復 妖精キラーEL"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "反射タイプになり、縦横無尽に駆け回る 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆破拡散弾 （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20552",
+      "attack": "26353",
+      "speed": "212.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3875",
+      "speed": "32.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "状態異常回復 妖精キラーEL",
+        "abilities": [
+          "状態異常回復",
+          "妖精キラーEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "反射タイプになり、縦横無尽に駆け回る 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆破拡散弾 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆破拡散弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24452",
+      "attack": "30228",
+      "speed": "244.73"
+    }
+  },
+  "observedAt": 1796399829
+}
