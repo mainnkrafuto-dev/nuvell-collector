@@ -1,0 +1,164 @@
+{
+  "dexNo": 5002,
+  "heading": "進化：雄英ビッグ3 波動ねじれ",
+  "formation": "進化",
+  "name": "雄英ビッグ3 波動ねじれ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5002/#f5002",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5002.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "雄英コイン（期間限定）"
+    ],
+    "登場": [
+      "ヒロアカコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,577",
+          "16,084",
+          "243.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,500",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、グリングウェイブを放つ 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーサークルL （水）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16577",
+      "attack": "16084",
+      "speed": "243.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5500",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ重力バリア",
+        "abilities": [
+          "飛行",
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、グリングウェイブを放つ 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーサークルL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーサークルL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20477",
+      "attack": "21584",
+      "speed": "329.9"
+    }
+  },
+  "observedAt": 1796359161
+}
