@@ -1,0 +1,163 @@
+{
+  "dexNo": 4710,
+  "heading": "進化：スイーツ帝国姫 マカロン",
+  "formation": "進化",
+  "name": "スイーツ帝国姫 マカロン",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4709/#f4710",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4710.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "ストライクパートナーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,351",
+          "16,069",
+          "216.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,525",
+          "76.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵に貫通弾で追い討ち 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強全属性ホーミング15 （全）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19351",
+      "attack": "16069",
+      "speed": "216.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5525",
+      "speed": "76.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵に貫通弾で追い討ち 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強全属性ホーミング15 （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強全属性ホーミング15 （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23251",
+      "attack": "21594",
+      "speed": "292.9"
+    }
+  },
+  "observedAt": 1796368256
+}
