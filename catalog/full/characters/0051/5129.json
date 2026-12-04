@@ -1,0 +1,165 @@
+{
+  "dexNo": 5129,
+  "heading": "進化：72柱の悪魔を統べる異界の総帥 バアル",
+  "formation": "進化",
+  "name": "72柱の悪魔を統べる異界の総帥 バアル",
+  "element": "光",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5128/#f5129",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5129.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,708",
+          "21,008",
+          "177.97"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,150",
+          "62.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "底力 ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆敵にふれる毎に溜めたパワーを放出する 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強クロスウェーブ （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20708",
+      "attack": "21008",
+      "speed": "177.97"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7150",
+      "speed": "62.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチウィンド",
+        "abilities": [
+          "マインスイーパー",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "底力 ダッシュ",
+        "abilities": [
+          "底力",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆敵にふれる毎に溜めたパワーを放出する 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強クロスウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強クロスウェーブ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24608",
+      "attack": "28158",
+      "speed": "240.87"
+    }
+  },
+  "observedAt": 1796355375
+}
