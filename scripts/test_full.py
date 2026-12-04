@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from full_parser import parse
+from full_parser import parse, required_stats, revalidate_saved_stats
 from full_storage import Storage, read, write
 from full_network import retry_delay
 
@@ -32,6 +32,23 @@ class FullTests(unittest.TestCase):
         self.assertFalse(records[0]['issues'])
         self.assertEqual(records[0]['statAvailability']['Lv極'],'not_listed')
         self.assertEqual(records[0]['statsWithTasu']['Lv120']['attack'],'25317')
+    def test_kai_saved_revalidation(self):
+        r = {'formation':'獣神化・改', 'stats':{k:{'hp':'1','attack':'2','speed':'3.1'} for k in ('Lv120','タス最大値')}, 'issues':['missing stat: Lv極','missing row: 友情コンボ'], 'statAvailability':{'Lv極':'required_missing'}}
+        self.assertTrue(revalidate_saved_stats(r))
+        self.assertEqual(r['issues'], ['missing row: 友情コンボ'])
+        self.assertEqual(r['statAvailability']['Lv極'], 'not_listed')
+        self.assertFalse(revalidate_saved_stats(r))
+        r['issues'] = ['missing stat: Lv極']
+        del r['stats']['Lv120']['attack']
+        self.assertFalse(revalidate_saved_stats(r))
+        self.assertEqual(r['issues'], ['missing stat: Lv極'])
+
+    def test_required_stats_by_formation(self):
+        for form in ('獣神化・改','真獣神化'):
+            self.assertEqual(required_stats(form), ('Lv120','タス最大値'))
+        self.assertEqual(required_stats('獣神化'), ('Lv極','Lv120','タス最大値'))
+        self.assertEqual(required_stats('進化前'), ('Lv極',))
+
     def test_bad_html(self):
         records,errors=parse('<html>error</html>','https://example.com/')
         self.assertFalse(records)
