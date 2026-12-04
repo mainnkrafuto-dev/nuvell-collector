@@ -1,0 +1,164 @@
+{
+  "dexNo": 3542,
+  "heading": "進化：流浪人 緋村剣心",
+  "formation": "進化",
+  "name": "流浪人 緋村剣心",
+  "element": "火",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3541/#f3542",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3542.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "るろうに剣心コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,144",
+          "22,414",
+          "309.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,175",
+          "31.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵に、龍槌閃で攻撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "分裂貫通衝撃波3 （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20144",
+      "attack": "22414",
+      "speed": "309.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2175",
+      "speed": "31.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチワープ",
+        "abilities": [
+          "マインスイーパー",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵に、龍槌閃で攻撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "分裂貫通衝撃波3 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "分裂貫通衝撃波3 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24044",
+      "attack": "24589",
+      "speed": "341.05"
+    }
+  },
+  "observedAt": 1796406182
+}
