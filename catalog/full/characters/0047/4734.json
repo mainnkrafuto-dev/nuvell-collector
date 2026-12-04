@@ -1,0 +1,149 @@
+{
+  "dexNo": 4734,
+  "heading": "進化：スーパースラッシュレディ",
+  "formation": "進化",
+  "name": "スーパースラッシュレディ",
+  "element": "光",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4733/#f4734",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4734.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "IFストーリーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,040",
+          "25,578",
+          "164.97"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,750",
+          "58.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 魔封じM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、レーザーで追い討ち 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーL （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19040",
+      "attack": "25578",
+      "speed": "164.97"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8750",
+      "speed": "58.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 魔封じM",
+        "abilities": [
+          "飛行",
+          "魔封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、レーザーで追い討ち 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22940",
+      "attack": "34328",
+      "speed": "223.62"
+    }
+  },
+  "observedAt": 1796367560
+}
