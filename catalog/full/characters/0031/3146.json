@@ -1,0 +1,149 @@
+{
+  "dexNo": 3146,
+  "heading": "進化：ザナルカンド・エイブスのエース ティーダ",
+  "formation": "進化",
+  "name": "ザナルカンド・エイブスのエース ティーダ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3145/#f3146",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3146.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "FFコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,783",
+          "23,385",
+          "276.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,275",
+          "28.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー 超アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く＆最初にふれた敵にブリッツボールで追撃 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射レーザーEL4 （水）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18783",
+      "attack": "23385",
+      "speed": "276.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2275",
+      "speed": "28.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー 超アンチワープ",
+        "abilities": [
+          "マインスイーパー",
+          "超アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く＆最初にふれた敵にブリッツボールで追撃 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射レーザーEL4 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射レーザーEL4 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22683",
+      "attack": "25660",
+      "speed": "304.72"
+    }
+  },
+  "observedAt": 1796418425
+}
