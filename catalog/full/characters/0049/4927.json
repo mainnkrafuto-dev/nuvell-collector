@@ -1,0 +1,173 @@
+{
+  "dexNo": 4927,
+  "heading": "獣神化：インカ帝国を守護する者 マチュ・ピチュ",
+  "formation": "獣神化",
+  "name": "インカ帝国を守護する者 マチュ・ピチュ",
+  "element": "火",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4926/#f4927",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4927.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "栄枯の遺跡物語"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,490",
+          "20,389",
+          "387.47"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "2,975",
+          "58.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 超アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆味方がふれるとスピードがアップする状態になる 12+12ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通弱点ロックオン衝撃波5 （火） 副友情 超強爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19490",
+      "attack": "20389",
+      "speed": "387.47"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "2975",
+      "speed": "58.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 超アンチダメージウォール",
+        "abilities": [
+          "飛行",
+          "超アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆味方がふれるとスピードがアップする状態になる 12+12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12+12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通弱点ロックオン衝撃波5 （火） 副友情 超強爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通弱点ロックオン衝撃波5 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 超強爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [
+    "missing stat: Lv120"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "required_missing",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24390",
+      "attack": "23364",
+      "speed": "446.12"
+    }
+  },
+  "observedAt": 1796361730
+}
