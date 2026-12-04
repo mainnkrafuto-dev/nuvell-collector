@@ -1,0 +1,165 @@
+{
+  "dexNo": 2977,
+  "heading": "進化：天命のエルフ剣士 セイミー",
+  "formation": "進化",
+  "name": "天命のエルフ剣士 セイミー",
+  "element": "火",
+  "race": "聖域の狩人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2976/#f2977",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2977.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "神獣の聖域"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,279",
+          "17,251",
+          "312.07"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,275",
+          "98.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "神獣スレイヤー アンチワープ 回復S"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡大貫通ロックオン衝撃波 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18279",
+      "attack": "17251",
+      "speed": "312.07"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4275",
+      "speed": "98.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "神獣スレイヤー アンチワープ 回復S",
+        "abilities": [
+          "神獣スレイヤー",
+          "アンチワープ",
+          "回復S"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡大貫通ロックオン衝撃波 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡大貫通ロックオン衝撃波 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22179",
+      "attack": "21526",
+      "speed": "410.67"
+    }
+  },
+  "observedAt": 1796423752
+}
