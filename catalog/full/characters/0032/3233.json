@@ -1,0 +1,149 @@
+{
+  "dexNo": 3233,
+  "heading": "進化：サメライダー スネ夫",
+  "formation": "進化",
+  "name": "サメライダー スネ夫",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3232/#f3233",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3233.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "ドラえもんコラボ2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,687",
+          "18,853",
+          "338.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,700",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーバースト5 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17687",
+      "attack": "18853",
+      "speed": "338.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5700",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーバースト5 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーバースト5 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21587",
+      "attack": "24553",
+      "speed": "457.3"
+    }
+  },
+  "observedAt": 1796415500
+}
