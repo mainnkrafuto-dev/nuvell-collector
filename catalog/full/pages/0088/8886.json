@@ -3,26 +3,11 @@
   "expected": [
     8886
   ],
-  "observed": [],
-  "missing": [
+  "observed": [
     8886
   ],
-  "errors": [
-    {
-      "dexNo": 8886,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.8886",
-        "火",
-        "サムライ",
-        "貫通",
-        "超砲撃",
-        "★6"
-      ]
-    },
-    {
-      "reason": "no valid forms"
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
