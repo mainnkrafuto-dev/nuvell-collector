@@ -1,0 +1,164 @@
+{
+  "dexNo": 5037,
+  "heading": "進化：世界の調和を願う者 紅蓮",
+  "formation": "進化",
+  "name": "世界の調和を願う者 紅蓮",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5036/#f5037",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5037.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "超究極 〜変革の狂熱〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,452",
+          "16,659",
+          "353.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,700",
+          "125.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ソウルスティール"
+        ],
+        [
+          "ストライクショット",
+          "仲間たちを率いて敵へ撃ちこむ 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツイン反射レーザーEL4 （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19452",
+      "attack": "16659",
+      "speed": "353.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5700",
+      "speed": "125.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ソウルスティール",
+        "abilities": [
+          "アンチブロック",
+          "ソウルスティール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間たちを率いて敵へ撃ちこむ 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツイン反射レーザーEL4 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツイン反射レーザーEL4 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23352",
+      "attack": "22359",
+      "speed": "479.17"
+    }
+  },
+  "observedAt": 1796358006
+}
