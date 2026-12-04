@@ -1,0 +1,164 @@
+{
+  "dexNo": 4688,
+  "heading": "進化：宿運の蠍精霊 ロシーダ",
+  "formation": "進化",
+  "name": "宿運の蠍精霊 ロシーダ",
+  "element": "火",
+  "race": "聖域の狩人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4687/#f4688",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4688.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "神獣の聖域"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,721",
+          "23,633",
+          "183.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,075",
+          "65.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 神獣スレイヤー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインホライゾンレーザーEL （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20721",
+      "attack": "23633",
+      "speed": "183.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8075",
+      "speed": "65.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 神獣スレイヤー",
+        "abilities": [
+          "アンチワープ",
+          "神獣スレイヤー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインホライゾンレーザーEL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインホライゾンレーザーEL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24621",
+      "attack": "31708",
+      "speed": "249.05"
+    }
+  },
+  "observedAt": 1796369078
+}
