@@ -1,0 +1,164 @@
+{
+  "dexNo": 4209,
+  "heading": "進化：平和の象徴 オールマイト",
+  "formation": "進化",
+  "name": "平和の象徴 オールマイト",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4209/#f4209",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4209.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "雄英コイン（期間限定）"
+    ],
+    "登場": [
+      "ヒロアカコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,064",
+          "24,802",
+          "151.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,550",
+          "53.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 ダッシュM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵にスマッシュを放ち、爆風を起こす 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強フレア （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19064",
+      "attack": "24802",
+      "speed": "151.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8550",
+      "speed": "53.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 ダッシュM",
+        "abilities": [
+          "アンチ魔法陣",
+          "ダッシュM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵にスマッシュを放ち、爆風を起こす 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強フレア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強フレア （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22964",
+      "attack": "33352",
+      "speed": "205.08"
+    }
+  },
+  "observedAt": 1796384411
+}
