@@ -1,0 +1,149 @@
+{
+  "dexNo": 3264,
+  "heading": "進化：光圧電竜 スタンガンナードラゴン",
+  "formation": "進化",
+  "name": "光圧電竜 スタンガンナードラゴン",
+  "element": "光",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3263/#f3264",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3264.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具Ⅲ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,353",
+          "24,736",
+          "200.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,500",
+          "70.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "獣キラーM 鉱物キラーM"
+        ],
+        [
+          "ストライクショット",
+          "前方の広範囲に無数の雷を落とす 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "電撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20353",
+      "attack": "24736",
+      "speed": "200.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8500",
+      "speed": "70.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "獣キラーM 鉱物キラーM",
+        "abilities": [
+          "獣キラーM",
+          "鉱物キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "前方の広範囲に無数の雷を落とす 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "電撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "電撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24253",
+      "attack": "33236",
+      "speed": "270.68"
+    }
+  },
+  "observedAt": 1796414588
+}
