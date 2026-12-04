@@ -1,0 +1,137 @@
+{
+  "dexNo": 3528,
+  "heading": "進化前：ストロング志賀井",
+  "formation": "進化前",
+  "name": "ストロング志賀井",
+  "element": "火",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/3528/#f3528",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3528.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "光と風のケルト叙事詩"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,767",
+          "6,805",
+          "165.47"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "650",
+          "16.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "ゲージショット",
+          "飛行"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、波動砲を放つ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "スクランブルレーザーM （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7767",
+      "attack": "6805",
+      "speed": "165.47"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "650",
+      "speed": "16.15"
+    }
+  },
+  "abilityRows": {
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "飛行",
+        "abilities": [
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、波動砲を放つ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スクランブルレーザーM （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スクランブルレーザーM （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "missing row: アビリティ"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9167",
+      "attack": "7455",
+      "speed": "181.62"
+    }
+  },
+  "observedAt": 1796406545
+}

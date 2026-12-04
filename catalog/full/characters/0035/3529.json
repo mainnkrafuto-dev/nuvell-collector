@@ -1,0 +1,151 @@
+{
+  "dexNo": 3529,
+  "heading": "進化：究極の肉体美 ストロング志賀井",
+  "formation": "進化",
+  "name": "究極の肉体美 ストロング志賀井",
+  "element": "火",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3528/#f3529",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3529.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "光と風のケルト叙事詩"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,595",
+          "10,241",
+          "193.37"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,475",
+          "68"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔族キラーM 妖精キラーM"
+        ],
+        [
+          "ゲージショット",
+          "飛行"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、十字砲を放つ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "スクランブルレーザーM （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13595",
+      "attack": "10241",
+      "speed": "193.37"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3475",
+      "speed": "68"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔族キラーM 妖精キラーM",
+        "abilities": [
+          "魔族キラーM",
+          "妖精キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "飛行",
+        "abilities": [
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、十字砲を放つ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スクランブルレーザーM （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スクランブルレーザーM （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16055",
+      "attack": "13716",
+      "speed": "261.37"
+    }
+  },
+  "observedAt": 1796406545
+}
