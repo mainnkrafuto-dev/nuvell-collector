@@ -1,0 +1,165 @@
+{
+  "dexNo": 4566,
+  "heading": "進化：無情なる断罪者 武則天",
+  "formation": "進化",
+  "name": "無情なる断罪者 武則天",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4565/#f4566",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4566.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "オリエンタルトラベラーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,766",
+          "22,641",
+          "365.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,025",
+          "31.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチウィンド アンチブロック"
+        ],
+        [
+          "ゲージショット",
+          "連撃キラーEL ドレイン"
+        ],
+        [
+          "ストライクショット",
+          "スピードで敵を幻惑し、一定期間、敵の弾を無効化する 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "パワーフィールド （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16766",
+      "attack": "22641",
+      "speed": "365.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3025",
+      "speed": "31.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチウィンド アンチブロック",
+        "abilities": [
+          "超アンチウィンド",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "連撃キラーEL ドレイン",
+        "abilities": [
+          "連撃キラーEL",
+          "ドレイン"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードで敵を幻惑し、一定期間、敵の弾を無効化する 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "パワーフィールド （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "パワーフィールド （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20666",
+      "attack": "25666",
+      "speed": "396.65"
+    }
+  },
+  "observedAt": 1796373032
+}
