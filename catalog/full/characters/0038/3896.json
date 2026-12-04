@@ -1,0 +1,151 @@
+{
+  "dexNo": 3896,
+  "heading": "進化：孔雀舞＆ハーピィ・レディ三姉妹",
+  "formation": "進化",
+  "name": "孔雀舞＆ハーピィ・レディ三姉妹",
+  "element": "木",
+  "race": "鳥",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3895/#f3896",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3896.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "遊戯王コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,551",
+          "12,569",
+          "392.63"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,225",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 魔封じM"
+        ],
+        [
+          "ゲージショット",
+          "超アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "三姉妹で駆け回り、近くの敵にトライアングル・X・スパークを放つ 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "分裂貫通衝撃波3 （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13551",
+      "attack": "12569",
+      "speed": "392.63"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1225",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 魔封じM",
+        "abilities": [
+          "飛行",
+          "魔封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチダメージウォール",
+        "abilities": [
+          "超アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "三姉妹で駆け回り、近くの敵にトライアングル・X・スパークを放つ 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "分裂貫通衝撃波3 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "分裂貫通衝撃波3 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16011",
+      "attack": "13794",
+      "speed": "431.73"
+    }
+  },
+  "observedAt": 1796395112
+}
