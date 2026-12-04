@@ -1,0 +1,165 @@
+{
+  "dexNo": 4131,
+  "heading": "進化：頑強なる女神 イワナガヒメ",
+  "formation": "進化",
+  "name": "頑強なる女神 イワナガヒメ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4130/#f4131",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4131.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "大和の神唄2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,757",
+          "20,514",
+          "181.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,050",
+          "63.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 神キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打＆敵の数が多いほど大ダメージ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "気弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18757",
+      "attack": "20514",
+      "speed": "181.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7050",
+      "speed": "63.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 神キラー",
+        "abilities": [
+          "アンチワープ",
+          "神キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ダッシュ",
+        "abilities": [
+          "アンチブロック",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打＆敵の数が多いほど大ダメージ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "気弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "気弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22657",
+      "attack": "27564",
+      "speed": "244.88"
+    }
+  },
+  "observedAt": 1796386833
+}
