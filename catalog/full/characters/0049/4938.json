@@ -1,0 +1,167 @@
+{
+  "dexNo": 4938,
+  "heading": "進化：強欲のトカゲ少女 トレザード",
+  "formation": "進化",
+  "name": "強欲のトカゲ少女 トレザード",
+  "element": "闇",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4937/#f4938",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4938.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "栄枯の遺跡物語"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,100",
+          "16,094",
+          "310.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,500",
+          "109.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ転送壁 光属性耐性 ダブルブレイカー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた味方をリジェネ状態にする 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆絶次元斬 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19100",
+      "attack": "16094",
+      "speed": "310.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5500",
+      "speed": "109.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ転送壁 光属性耐性 ダブルブレイカー",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ転送壁",
+          "光属性耐性",
+          "ダブルブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アンチ減速壁",
+        "abilities": [
+          "アンチブロック",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた味方をリジェネ状態にする 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆絶次元斬 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆絶次元斬 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23000",
+      "attack": "21594",
+      "speed": "420.38"
+    }
+  },
+  "observedAt": 1796361292
+}
