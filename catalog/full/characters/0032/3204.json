@@ -1,0 +1,164 @@
+{
+  "dexNo": 3204,
+  "heading": "進化：暗黒サイエンティスト Dr・マター",
+  "formation": "進化",
+  "name": "暗黒サイエンティスト Dr・マター",
+  "element": "闇",
+  "race": "ユニバース",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3203/#f3204",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3204.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "輝け！ステラポリス"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,353",
+          "15,797",
+          "207.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,425",
+          "73.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーがアップ＆味方を集める 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "毒拡散16 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20353",
+      "attack": "15797",
+      "speed": "207.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5425",
+      "speed": "73.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ レーザーストップ",
+        "abilities": [
+          "アンチワープ",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーがアップ＆味方を集める 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "毒拡散16 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "毒拡散16 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24253",
+      "attack": "21222",
+      "speed": "281.55"
+    }
+  },
+  "observedAt": 1796416293
+}
