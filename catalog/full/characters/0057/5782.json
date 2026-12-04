@@ -1,0 +1,165 @@
+{
+  "dexNo": 5782,
+  "heading": "進化：崩玉との融合 藍染惣右介",
+  "formation": "進化",
+  "name": "崩玉との融合 藍染惣右介",
+  "element": "闇",
+  "race": "死神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4064/#f5782",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5782.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ブリーチコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,246",
+          "19,252",
+          "312.1"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,200",
+          "79.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア（ラック） 超レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 カウンターキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に最初にふれた敵に黒棺で攻撃 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵貫通ロックオン衝撃波3 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19246",
+      "attack": "19252",
+      "speed": "312.1"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5200",
+      "speed": "79.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア（ラック） 超レーザーストップ",
+        "abilities": [
+          "アンチ重力バリア（ラック）",
+          "超レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 カウンターキラー",
+        "abilities": [
+          "アンチ魔法陣",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に最初にふれた敵に黒棺で攻撃 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵貫通ロックオン衝撃波3 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵貫通ロックオン衝撃波3 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23146",
+      "attack": "24452",
+      "speed": "392.0"
+    }
+  },
+  "observedAt": 1796389108
+}
