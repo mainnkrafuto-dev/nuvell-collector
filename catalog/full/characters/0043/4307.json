@@ -1,0 +1,149 @@
+{
+  "dexNo": 4307,
+  "heading": "進化：怒れる上王 ケアブリ",
+  "formation": "進化",
+  "name": "怒れる上王 ケアブリ",
+  "element": "木",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4306/#f4307",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4307.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "フィアナ騎士団"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,219",
+          "15,228",
+          "232.97"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,200",
+          "82.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "無属性耐性 カウンターキラー"
+        ],
+        [
+          "ストライクショット",
+          "ダメージウォール、バリア、ワープ、地雷を無効化する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "分裂貫通衝撃波3 （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20219",
+      "attack": "15228",
+      "speed": "232.97"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5200",
+      "speed": "82.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "無属性耐性 カウンターキラー",
+        "abilities": [
+          "無属性耐性",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ダメージウォール、バリア、ワープ、地雷を無効化する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "分裂貫通衝撃波3 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "分裂貫通衝撃波3 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24119",
+      "attack": "20428",
+      "speed": "315.42"
+    }
+  },
+  "observedAt": 1796381321
+}
