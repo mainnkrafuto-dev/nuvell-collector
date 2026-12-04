@@ -1,0 +1,163 @@
+{
+  "dexNo": 4823,
+  "heading": "進化：復讐に燃えし令嬢 クトゥグア",
+  "formation": "進化",
+  "name": "復讐に燃えし令嬢 クトゥグア",
+  "element": "水",
+  "race": "幻妖",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4822/#f4823",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4823.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "掟と抗争のカルコサ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,187",
+          "15,564",
+          "309.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,325",
+          "109.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた敵のレーザーバリアを一定期間消滅させる 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "マーキングレーザー （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18187",
+      "attack": "15564",
+      "speed": "309.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5325",
+      "speed": "109.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた敵のレーザーバリアを一定期間消滅させる 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "マーキングレーザー （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "マーキングレーザー （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22087",
+      "attack": "20889",
+      "speed": "418.95"
+    }
+  },
+  "observedAt": 1796364905
+}
