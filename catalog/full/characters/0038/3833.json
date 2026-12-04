@@ -1,0 +1,163 @@
+{
+  "dexNo": 3833,
+  "heading": "進化：陸遜 伯言",
+  "formation": "進化",
+  "name": "陸遜 伯言",
+  "element": "水",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3832/#f3833",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3833.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "三国志Ⅳ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,812",
+          "22,504",
+          "149.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,725",
+          "52.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔封じM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "フレイムを前方の広範囲に放出 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ブレス （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21812",
+      "attack": "22504",
+      "speed": "149.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7725",
+      "speed": "52.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔封じM",
+        "abilities": [
+          "魔封じM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "フレイムを前方の広範囲に放出 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ブレス （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ブレス （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25712",
+      "attack": "30229",
+      "speed": "202.4"
+    }
+  },
+  "observedAt": 1796397058
+}
