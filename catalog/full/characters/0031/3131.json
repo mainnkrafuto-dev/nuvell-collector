@@ -1,0 +1,151 @@
+{
+  "dexNo": 3131,
+  "heading": "進化：森の番人 フンババ",
+  "formation": "進化",
+  "name": "森の番人 フンババ",
+  "element": "水",
+  "race": "獣",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3130/#f3131",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3131.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "星天のメソポタミア神記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,854",
+          "9,437",
+          "288.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,200",
+          "101.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチブロック 魔族キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射拡散弾EL3 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11854",
+      "attack": "9437",
+      "speed": "288.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3200",
+      "speed": "101.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチブロック 魔族キラーM",
+        "abilities": [
+          "アンチブロック",
+          "魔族キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射拡散弾EL3 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射拡散弾EL3 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14314",
+      "attack": "12637",
+      "speed": "389.22"
+    }
+  },
+  "observedAt": 1796418734
+}
