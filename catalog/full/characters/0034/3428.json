@@ -1,0 +1,164 @@
+{
+  "dexNo": 3428,
+  "heading": "進化：戦姫たる楽劇王 ワーグナー",
+  "formation": "進化",
+  "name": "戦姫たる楽劇王 ワーグナー",
+  "element": "木",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3427/#f3428",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3428.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "悠大なる交響曲"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,140",
+          "20,178",
+          "287.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,950",
+          "43.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "弱点キラー レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "薙ぎ払い （木）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19140",
+      "attack": "20178",
+      "speed": "287.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2950",
+      "speed": "43.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "弱点キラー レーザーストップ",
+        "abilities": [
+          "弱点キラー",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打＆ふれた仲間が多いほど大ダメージ 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "薙ぎ払い （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "薙ぎ払い （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23040",
+      "attack": "23128",
+      "speed": "330.82"
+    }
+  },
+  "observedAt": 1796409478
+}
