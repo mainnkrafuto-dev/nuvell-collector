@@ -1,0 +1,163 @@
+{
+  "dexNo": 3019,
+  "heading": "進化：王直属護衛軍 ネフェルピトー",
+  "formation": "進化",
+  "name": "王直属護衛軍 ネフェルピトー",
+  "element": "水",
+  "race": "キメラアント",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3018/#f3019",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3019.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ハンターハンターコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,609",
+          "16,234",
+          "322.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,475",
+          "113.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆一定範囲の仲間と自分のHPと状態異常を回復 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "リワインドブラスター （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17609",
+      "attack": "16234",
+      "speed": "322.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4475",
+      "speed": "113.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM",
+        "abilities": [
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆一定範囲の仲間と自分のHPと状態異常を回復 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "リワインドブラスター （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "リワインドブラスター （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21509",
+      "attack": "20709",
+      "speed": "436.53"
+    }
+  },
+  "observedAt": 1796422253
+}
