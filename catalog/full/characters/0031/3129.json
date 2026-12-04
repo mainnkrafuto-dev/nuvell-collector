@@ -1,0 +1,149 @@
+{
+  "dexNo": 3129,
+  "heading": "進化：病魔ナース アサグ",
+  "formation": "進化",
+  "name": "病魔ナース アサグ",
+  "element": "火",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3128/#f3129",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3129.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "星天のメソポタミア神記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,123",
+          "17,380",
+          "220.1"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,975",
+          "78.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 鳥キラーL"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、毒の波動砲を放つ 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強毒拡散16 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19123",
+      "attack": "17380",
+      "speed": "220.1"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5975",
+      "speed": "78.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 鳥キラーL",
+        "abilities": [
+          "アンチウィンド",
+          "鳥キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、毒の波動砲を放つ 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強毒拡散16 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強毒拡散16 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23023",
+      "attack": "23355",
+      "speed": "298.3"
+    }
+  },
+  "observedAt": 1796418809
+}
