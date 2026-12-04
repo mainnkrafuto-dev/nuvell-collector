@@ -1,0 +1,163 @@
+{
+  "dexNo": 5108,
+  "heading": "進化：非道なる天才科学者 ドクトゥール・フォリー",
+  "formation": "進化",
+  "name": "非道なる天才科学者 ドクトゥール・フォリー",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5107/#f5108",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5108.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "鋼鉄の誓い2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,200",
+          "16,513",
+          "337.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,650",
+          "119"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "魔法陣ブースト"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "衛星弾4 （光）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18200",
+      "attack": "16513",
+      "speed": "337.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5650",
+      "speed": "119"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "魔法陣ブースト",
+        "abilities": [
+          "魔法陣ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "衛星弾4 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "衛星弾4 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22100",
+      "attack": "22163",
+      "speed": "456.53"
+    }
+  },
+  "observedAt": 1796356102
+}

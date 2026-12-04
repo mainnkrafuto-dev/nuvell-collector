@@ -1,0 +1,156 @@
+{
+  "dexNo": 5109,
+  "heading": "神化：禁忌なる機械生命体 フォリー・ソレイユ",
+  "formation": "神化",
+  "name": "禁忌なる機械生命体 フォリー・ソレイユ",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5107/#f5109",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5109.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "鋼鉄の誓い2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,160",
+          "17,231",
+          "227.73"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,875",
+          "79.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール SSターンアクセル"
+        ],
+        [
+          "ストライクショット",
+          "仲間たちを率いて敵へ撃ちこむ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーL （光） 副友情 気弾 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14160",
+      "attack": "17231",
+      "speed": "227.73"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5875",
+      "speed": "79.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール SSターンアクセル",
+        "abilities": [
+          "アンチダメージウォール",
+          "SSターンアクセル"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間たちを率いて敵へ撃ちこむ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーL （光） 副友情 気弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 気弾 （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18360",
+      "attack": "23106",
+      "speed": "307.63"
+    }
+  },
+  "observedAt": 1796356102
+}
