@@ -1,0 +1,172 @@
+{
+  "dexNo": 3926,
+  "heading": "神化：黄昏の乙女 タージ・マハル",
+  "formation": "神化",
+  "name": "黄昏の乙女 タージ・マハル",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3924/#f3926",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3926.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "キャッスル・サーガⅡ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,672",
+          "19,007",
+          "341.07"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "2,775",
+          "51"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 闇属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵すべてを、ふっとばす 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "乱気弾 （光） 副友情 トライブパルス （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18672",
+      "attack": "19007",
+      "speed": "341.07"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "2775",
+      "speed": "51"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 闇属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "闇属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ SSターン短縮",
+        "abilities": [
+          "アンチワープ",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵すべてを、ふっとばす 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "乱気弾 （光） 副友情 トライブパルス （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "乱気弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 トライブパルス （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22872",
+      "attack": "21782",
+      "speed": "392.07"
+    }
+  },
+  "observedAt": 1796394234
+}
