@@ -1,0 +1,164 @@
+{
+  "dexNo": 3683,
+  "heading": "進化：体現の魔術師 バーディ",
+  "formation": "進化",
+  "name": "体現の魔術師 バーディ",
+  "element": "闇",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3683/#f3683",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3683.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "オラコイン（期間限定）"
+    ],
+    "登場": [
+      "オラコイン第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,233",
+          "20,937",
+          "181.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,150",
+          "63.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "妖精キラー 幻獣キラー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーがアップ＆停止時にHPを範囲回復 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡大爆破弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18233",
+      "attack": "20937",
+      "speed": "181.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7150",
+      "speed": "63.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM",
+        "abilities": [
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "妖精キラー 幻獣キラー",
+        "abilities": [
+          "妖精キラー",
+          "幻獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーがアップ＆停止時にHPを範囲回復 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22133",
+      "attack": "28087",
+      "speed": "244.95"
+    }
+  },
+  "observedAt": 1796401757
+}
