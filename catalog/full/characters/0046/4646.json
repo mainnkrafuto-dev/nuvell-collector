@@ -1,0 +1,163 @@
+{
+  "dexNo": 4646,
+  "heading": "進化：ともチョコ のび太＆キュー",
+  "formation": "進化",
+  "name": "ともチョコ のび太＆キュー",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4645/#f4646",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4646.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "恐竜コイン（期間限定）"
+    ],
+    "登場": [
+      "ドラえもんコラボ2020"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,530",
+          "13,588",
+          "252.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,650",
+          "90.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆反撃モードになる 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインリバースダンクレーザーEL （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15530",
+      "attack": "13588",
+      "speed": "252.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4650",
+      "speed": "90.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆反撃モードになる 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインリバースダンクレーザーEL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインリバースダンクレーザーEL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19430",
+      "attack": "18238",
+      "speed": "342.87"
+    }
+  },
+  "observedAt": 1796370479
+}
