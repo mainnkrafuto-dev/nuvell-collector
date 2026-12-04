@@ -1,0 +1,171 @@
+{
+  "dexNo": 4739,
+  "heading": "神化：憎悪を貪る地底魔獣 アガルタ",
+  "formation": "神化",
+  "name": "憎悪を貪る地底魔獣 アガルタ",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4738/#f4739",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4739.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爆絶 〜幽玄の理想郷〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,770",
+          "16,305",
+          "213.13"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,950",
+          "107.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止時に範囲内の敵を毒状態にする 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "破裂斬撃弾 （闇） 副友情 追撃貫通弾 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18770",
+      "attack": "16305",
+      "speed": "213.13"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7950",
+      "speed": "107.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ ダッシュ",
+        "abilities": [
+          "アンチワープ",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止時に範囲内の敵を毒状態にする 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "破裂斬撃弾 （闇） 副友情 追撃貫通弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "破裂斬撃弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 追撃貫通弾 （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22970",
+      "attack": "24255",
+      "speed": "321.08"
+    }
+  },
+  "observedAt": 1796367391
+}
