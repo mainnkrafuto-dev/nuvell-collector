@@ -1,0 +1,172 @@
+{
+  "dexNo": 5243,
+  "heading": "神化：辛苦を与えし無間の支配者 阿鼻",
+  "formation": "神化",
+  "name": "辛苦を与えし無間の支配者 阿鼻",
+  "element": "光",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5242/#f5243",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5243.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爆絶 〜地獄の門〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,837",
+          "15,800",
+          "251.3"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,700",
+          "126.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "回復S アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆スピードダウン(アップ)ウォールにふれる毎にパワーがアップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強電撃 （無） 副友情 パワーフィールド （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17837",
+      "attack": "15800",
+      "speed": "251.3"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7700",
+      "speed": "126.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "回復S アンチワープ",
+        "abilities": [
+          "回復S",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 SSターンチャージ",
+        "abilities": [
+          "アンチ減速壁",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆スピードダウン(アップ)ウォールにふれる毎にパワーがアップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強電撃 （無） 副友情 パワーフィールド （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強電撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 パワーフィールド （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22037",
+      "attack": "23500",
+      "speed": "377.95"
+    }
+  },
+  "observedAt": 1796351147
+}
