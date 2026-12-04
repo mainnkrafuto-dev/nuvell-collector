@@ -1,0 +1,149 @@
+{
+  "dexNo": 3367,
+  "heading": "進化：特進科3年生 フォルテ・N・明村",
+  "formation": "進化",
+  "name": "特進科3年生 フォルテ・N・明村",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3366/#f3367",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3367.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "武装学園戦記T・T"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,127",
+          "21,369",
+          "400.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,125",
+          "60.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 魔族キラーL"
+        ],
+        [
+          "ストライクショット",
+          "ふれる度に爆発する爆弾を、最初の敵にセットする 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスウェーブ （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18127",
+      "attack": "21369",
+      "speed": "400.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3125",
+      "speed": "60.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 魔族キラーL",
+        "abilities": [
+          "アンチダメージウォール",
+          "魔族キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれる度に爆発する爆弾を、最初の敵にセットする 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスウェーブ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22027",
+      "attack": "24494",
+      "speed": "460.58"
+    }
+  },
+  "observedAt": 1796411318
+}
