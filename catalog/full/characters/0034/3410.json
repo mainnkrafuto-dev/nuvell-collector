@@ -1,0 +1,164 @@
+{
+  "dexNo": 3410,
+  "heading": "進化：忌むべき者 奈落",
+  "formation": "進化",
+  "name": "忌むべき者 奈落",
+  "element": "闇",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3409/#f3410",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3410.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "禁忌の獄"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,358",
+          "14,751",
+          "322.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,555",
+          "163.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM リジェネ（ラック）"
+        ],
+        [
+          "ゲージショット",
+          "超アンチワープ（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、トライブパルスで追い討ち 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "スナイプマシンガン （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16358",
+      "attack": "14751",
+      "speed": "322.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6555",
+      "speed": "163.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM リジェネ（ラック）",
+        "abilities": [
+          "マインスイーパーM",
+          "リジェネ（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチワープ（ラック）",
+        "abilities": [
+          "超アンチワープ（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、トライブパルスで追い討ち 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スナイプマシンガン （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スナイプマシンガン （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20258",
+      "attack": "21306",
+      "speed": "485.33"
+    }
+  },
+  "observedAt": 1796410109
+}

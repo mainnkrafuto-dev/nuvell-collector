@@ -1,0 +1,156 @@
+{
+  "dexNo": 4142,
+  "heading": "神化：無なる者 奈落",
+  "formation": "神化",
+  "name": "無なる者 奈落",
+  "element": "闇",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3409/#f4142",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4142.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "禁忌の獄"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,408",
+          "20,852",
+          "121.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,555",
+          "163.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "前方の広範囲に無数の爆発を起こす 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ワンウェイレーザーEL （闇） 副友情 スナイプマシンガン （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20408",
+      "attack": "20852",
+      "speed": "121.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6555",
+      "speed": "163.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール アンチウィンド",
+        "abilities": [
+          "超アンチダメージウォール",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "前方の広範囲に無数の爆発を起こす 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ワンウェイレーザーEL （闇） 副友情 スナイプマシンガン （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ワンウェイレーザーEL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 スナイプマシンガン （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24308",
+      "attack": "27407",
+      "speed": "284.7"
+    }
+  },
+  "observedAt": 1796410109
+}
