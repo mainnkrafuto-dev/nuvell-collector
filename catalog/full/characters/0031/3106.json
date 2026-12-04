@@ -1,0 +1,149 @@
+{
+  "dexNo": 3106,
+  "heading": "進化：風狂の破戒僧 一休",
+  "formation": "進化",
+  "name": "風狂の破戒僧 一休",
+  "element": "闇",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3105/#f3106",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3106.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "昔話英雄録"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,138",
+          "33,489",
+          "209.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,900",
+          "31.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーEL 光属性耐性"
+        ],
+        [
+          "ストライクショット",
+          "反射タイプになり、縦横無尽に駆けまわる 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19138",
+      "attack": "33489",
+      "speed": "209.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4900",
+      "speed": "31.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーEL 光属性耐性",
+        "abilities": [
+          "マインスイーパーEL",
+          "光属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "反射タイプになり、縦横無尽に駆けまわる 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23038",
+      "attack": "38389",
+      "speed": "241.23"
+    }
+  },
+  "observedAt": 1796419453
+}
