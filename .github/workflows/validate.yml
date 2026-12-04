@@ -1,6 +1,8 @@
 name: Validate collector offline
 on:
   workflow_dispatch:
+  pull_request:
+    branches: [main]
 permissions:
   contents: read
 jobs:
@@ -23,7 +25,7 @@ jobs:
       - run: pip install requests beautifulsoup4 pillow
       - run: python -m compileall -q scripts
       - run: python -m unittest discover -s scripts -p 'test_*.py' -v
-      - run: python scripts/collect_full.py --offline
+      - run: python scripts/collect_full.py --offline --retry-legacy-super
       - run: cat catalog/full/audit.json
       - run: python scripts/review_report.py | tee review-report.json
       - run: python scripts/plan_images.py
