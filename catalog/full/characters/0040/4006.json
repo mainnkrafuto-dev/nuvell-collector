@@ -1,0 +1,172 @@
+{
+  "dexNo": 4006,
+  "heading": "神化：夜叉たる鬼門守護師 クシミタマ",
+  "formation": "神化",
+  "name": "夜叉たる鬼門守護師 クシミタマ",
+  "element": "光",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4005/#f4006",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4006.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爆絶 〜魂の高校生〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,882",
+          "15,354",
+          "226.3"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,500",
+          "113.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ ユニバキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール 魔族キラー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーがアップ＆自身の周りに回復フィールドを展開する 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "薙ぎ払い （光） 副友情 全敵落雷 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17882",
+      "attack": "15354",
+      "speed": "226.3"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7500",
+      "speed": "113.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ ユニバキラー",
+        "abilities": [
+          "アンチワープ",
+          "ユニバキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール 魔族キラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "魔族キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーがアップ＆自身の周りに回復フィールドを展開する 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "薙ぎ払い （光） 副友情 全敵落雷 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "薙ぎ払い （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 全敵落雷 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22082",
+      "attack": "22854",
+      "speed": "340.2"
+    }
+  },
+  "observedAt": 1796391418
+}
