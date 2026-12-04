@@ -1,0 +1,165 @@
+{
+  "dexNo": 5327,
+  "heading": "進化：玉狛第１ 木崎レイジ＆烏丸京介",
+  "formation": "進化",
+  "name": "玉狛第１ 木崎レイジ＆烏丸京介",
+  "element": "木",
+  "race": "ボーダー隊員",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5327/#f5327",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5327.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ミッション（期間限定）"
+    ],
+    "登場": [
+      "ワールドトリガーコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,383",
+          "17,488",
+          "250.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,975",
+          "88.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 無属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "「ガイスト」でスピードとパワーがアップ＆停止後に近くの敵に「全武装」を放つ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "スナイプマシンガン （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18383",
+      "attack": "17488",
+      "speed": "250.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5975",
+      "speed": "88.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 無属性耐性",
+        "abilities": [
+          "アンチダメージウォール",
+          "無属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 アンチ減速壁",
+        "abilities": [
+          "アンチ魔法陣",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "「ガイスト」でスピードとパワーがアップ＆停止後に近くの敵に「全武装」を放つ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スナイプマシンガン （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スナイプマシンガン （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22283",
+      "attack": "23463",
+      "speed": "338.6"
+    }
+  },
+  "observedAt": 1796343950
+}
