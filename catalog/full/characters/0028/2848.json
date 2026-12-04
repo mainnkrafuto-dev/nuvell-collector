@@ -1,0 +1,151 @@
+{
+  "dexNo": 2848,
+  "heading": "進化：水兵 サン・カモメーノ",
+  "formation": "進化",
+  "name": "水兵 サン・カモメーノ",
+  "element": "火",
+  "race": "鳥",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2847/#f2848",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2848.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "大海賊クロニクル"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,686",
+          "11,679",
+          "207.83"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,975",
+          "73.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣 レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインバーティカルレーザーL （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12686",
+      "attack": "11679",
+      "speed": "207.83"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3975",
+      "speed": "73.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣 レーザーストップ",
+        "abilities": [
+          "アンチ魔法陣",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインバーティカルレーザーL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインバーティカルレーザーL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15146",
+      "attack": "15654",
+      "speed": "280.93"
+    }
+  },
+  "observedAt": 1796427603
+}
