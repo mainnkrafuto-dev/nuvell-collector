@@ -1,0 +1,150 @@
+{
+  "dexNo": 3495,
+  "heading": "進化前：アスナ",
+  "formation": "進化前",
+  "name": "アスナ",
+  "element": "水",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3495/#f3495",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3495.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "SAOコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,100",
+          "16,383",
+          "279.73"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "800",
+          "13.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "三反射分裂弾 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12100",
+      "attack": "16383",
+      "speed": "279.73"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "800",
+      "speed": "13.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "三反射分裂弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "三反射分裂弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14560",
+      "attack": "17183",
+      "speed": "293.33"
+    }
+  },
+  "observedAt": 1796407717
+}
