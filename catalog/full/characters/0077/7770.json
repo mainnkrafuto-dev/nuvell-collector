@@ -132,6 +132,11 @@
     ]
   },
   "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
   "statsWithTasu": {
     "Lv極": {
       "hp": "22990",
@@ -139,5 +144,5 @@
       "speed": "502.43"
     }
   },
-  "observedAt": 1796083730
+  "observedAt": 1796350044
 }
