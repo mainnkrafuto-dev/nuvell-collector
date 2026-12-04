@@ -12,49 +12,60 @@ def required_stats(formation):
         return ('Lv極', 'Lv120', 'タス最大値')
     return ('Lv極', 'タス最大値')
 
-def repair_metal_tasu(record):
-    if record.get('dexNo') != 5656:
-        return False
+def repair_explicit_tasu(record):
+    """Only normalize explicit dash cells in a unique tasu row, never missing cells."""
+    keys = ('hp','attack','speed')
     rows = [r for t in record.get('tables', []) if 'msl-table--stats' in t.get('classes', []) for r in t.get('rows', []) if r and r[0] == 'タス最大値']
-    if len(rows) != 1 or len(rows[0]) != 4 or rows[0][1] != '−':
+    if len(rows) != 1 or len(rows[0]) != 4:
+        return False
+    cells = rows[0][1:]
+    dash = ('−','－','-','—','–')
+    absent = [k for k,c in zip(keys,cells) if c.strip() in dash]
+    if not absent:
         return False
     try:
-        values = [Decimal(x.replace(',', '')) for x in rows[0][2:]]
+        values = [Decimal('0' if c.strip() in dash else c.strip().replace(',', '')) for c in cells]
         if any(not v.is_finite() or v < 0 or v > 100000000 for v in values):
             return False
-        base = record['stats']['Lv極']
-        tasu = dict(zip(('hp','attack','speed'), ('0', str(values[0]), str(values[1]))))
-        combined = {k: str(Decimal(base[k]) + Decimal(v)) for k,v in tasu.items()}
-    except (KeyError, TypeError, InvalidOperation):
+        tasu = dict(zip(keys, map(str, values)))
+        combined = {}
+        for level in ('Lv極','Lv120'):
+            if level in record['stats']:
+                base = {k: Decimal(record['stats'][level][k]) for k in keys}
+                if any(not v.is_finite() or v < 0 or v > 100000000 for v in base.values()):
+                    return False
+                combined[level] = {k: str(base[k] + Decimal(tasu[k])) for k in keys}
+    except (KeyError, TypeError, ValueError, InvalidOperation):
         return False
-    if record.get('stats', {}).get('タス最大値') == tasu:
+    if not combined or record.get('stats', {}).get('タス最大値') == tasu:
         return False
     record['stats']['タス最大値'] = tasu
-    record.setdefault('statsWithTasu', {})['Lv極'] = combined
+    record.setdefault('statsWithTasu', {}).update(combined)
     record.setdefault('statAvailability', {})['タス最大値'] = 'present'
     record['issues'] = [x for x in record.get('issues', []) if x not in ('invalid stat: タス最大値','missing stat: タス最大値')]
-    record['statNotes'] = {'タス最大値.hp': 'Source explicitly lists −; treated as no HP bonus for No.5656'}
+    notes = record.setdefault('statNotes', {})
+    for k in absent:
+        notes['タス最大値.' + k] = 'Source explicitly lists a dash; treated as no bonus'
     return True
 
 def revalidate_saved_stats(record):
     """Only remove the proven obsolete Lv-max requirement; never clear unrelated issues."""
-    if repair_metal_tasu(record):
-        return True
+    changed = repair_explicit_tasu(record)
     if record.get('formation') not in ('真獣神化', '獣神化・改'):
-        return False
+        return changed
     stats = record.get('stats', {})
     if not all(label in stats for label in required_stats(record['formation'])):
-        return False
+        return changed
     try:
         for label in required_stats(record['formation']):
             for key in ('hp', 'attack', 'speed'):
                 v = Decimal(str(stats[label][key]))
                 if not v.is_finite() or v < 0 or v > 100000000:
-                    return False
+                    return changed
     except (KeyError, TypeError, ValueError, InvalidOperation):
-        return False
+        return changed
     if 'missing stat: Lv極' not in record.get('issues', []):
-        return False
+        return changed
     record['issues'] = [x for x in record['issues'] if x != 'missing stat: Lv極']
     record.setdefault('statAvailability', {})['Lv極'] = 'present' if 'Lv極' in stats else 'not_listed'
     return True
@@ -136,7 +147,7 @@ def parse(html, url):
             for level in ('Lv極','Lv120'):
                 if level in record['stats']:
                     record['statsWithTasu'][level] = {k: str(Decimal(v)+Decimal(tasu[k])) for k,v in record['stats'][level].items()}
-        repair_metal_tasu(record)
+        repair_explicit_tasu(record)
         records.append(record)
     if not records:
         errors.append({'reason':'no valid forms'})
