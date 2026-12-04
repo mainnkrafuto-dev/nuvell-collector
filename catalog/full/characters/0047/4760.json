@@ -1,0 +1,187 @@
+{
+  "dexNo": 4760,
+  "heading": "獣神化：NERV 碇ゲンドウ＆冬月コウゾウ",
+  "formation": "獣神化",
+  "name": "NERV 碇ゲンドウ＆冬月コウゾウ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4759/#f4760",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4760.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "エヴァンゲリヲンコラボ第4弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,724",
+          "21,871",
+          "319.83"
+        ],
+        [
+          "Lv120",
+          "20,148",
+          "22,864",
+          "337.73"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "1,750",
+          "30.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ヒットした敵の弱点を全て出現させる＆弱点の効果をアップさせる 22+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーEL （闇） 副友情 友情アップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18724",
+      "attack": "21871",
+      "speed": "319.83"
+    },
+    "Lv120": {
+      "hp": "20148",
+      "attack": "22864",
+      "speed": "337.73"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "1750",
+      "speed": "30.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM アンチ魔法陣",
+        "abilities": [
+          "マインスイーパーM",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ヒットした敵の弱点を全て出現させる＆弱点の効果をアップさせる 22+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "22+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーEL （闇） 副友情 友情アップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーEL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 友情アップ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23624",
+      "attack": "23621",
+      "speed": "350.43"
+    },
+    "Lv120": {
+      "hp": "25048",
+      "attack": "24614",
+      "speed": "368.33"
+    }
+  },
+  "observedAt": 1796367004
+}
