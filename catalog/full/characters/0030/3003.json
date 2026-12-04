@@ -1,0 +1,118 @@
+{
+  "dexNo": 3003,
+  "heading": "進化前：アルマゲドン",
+  "formation": "進化前",
+  "name": "アルマゲドン",
+  "element": "水",
+  "race": "魔王",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3003/#f3003",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3003.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爆絶 〜終末の扉〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,248",
+          "20,643",
+          "164.67"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーL （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14248",
+      "attack": "20643",
+      "speed": "164.67"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796422846
+}
