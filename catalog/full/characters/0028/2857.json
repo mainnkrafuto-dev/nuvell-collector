@@ -1,0 +1,163 @@
+{
+  "dexNo": 2857,
+  "heading": "進化：堕獄の悪心 デーヴァダッタ",
+  "formation": "進化",
+  "name": "堕獄の悪心 デーヴァダッタ",
+  "element": "光",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2856/#f2857",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2857.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜咎たる者・廻〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,135",
+          "15,255",
+          "227.03"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,450",
+          "115.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "壁に反射する毎に威力が増す弾を放つ 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "気弾 （光）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18135",
+      "attack": "15255",
+      "speed": "227.03"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7450",
+      "speed": "115.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁に反射する毎に威力が増す弾を放つ 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "気弾 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "気弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22035",
+      "attack": "22705",
+      "speed": "342.63"
+    }
+  },
+  "observedAt": 1796427312
+}
