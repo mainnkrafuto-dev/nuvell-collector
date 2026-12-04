@@ -1,0 +1,118 @@
+{
+  "dexNo": 4001,
+  "heading": "進化前：クレヨニッツ",
+  "formation": "進化前",
+  "name": "クレヨニッツ",
+  "element": "光",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4001/#f4001",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4001.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爛漫幻想図書館"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,093",
+          "13,548",
+          "254.93"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、3本の波動砲を放つ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "全属性ホーミング15 （全）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14093",
+      "attack": "13548",
+      "speed": "254.93"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド",
+        "abilities": [
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、3本の波動砲を放つ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全属性ホーミング15 （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全属性ホーミング15 （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796391578
+}
