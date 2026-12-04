@@ -1,0 +1,165 @@
+{
+  "dexNo": 6954,
+  "heading": "神化：支配の邪鉱神 オリハルコン廻",
+  "formation": "神化",
+  "name": "支配の邪鉱神 オリハルコン廻",
+  "element": "光",
+  "race": "鉱物",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4923/#f6954",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6954.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜硬結の邪鉱神・廻〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,811",
+          "19,853",
+          "200.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "9,700",
+          "100.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ減速壁"
+        ],
+        [
+          "ゲージショット",
+          "連撃キラー SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた敵をふれるとスピードがアップする状態にする 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ダブルエナジーサークルL （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18811",
+      "attack": "19853",
+      "speed": "200.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "9700",
+      "speed": "100.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ減速壁",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "連撃キラー SSターン短縮",
+        "abilities": [
+          "連撃キラー",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた敵をふれるとスピードがアップする状態にする 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ダブルエナジーサークルL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ダブルエナジーサークルL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22711",
+      "attack": "29553",
+      "speed": "300.77"
+    }
+  },
+  "observedAt": 1796361809
+}
