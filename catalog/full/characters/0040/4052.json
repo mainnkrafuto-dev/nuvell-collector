@@ -1,0 +1,166 @@
+{
+  "dexNo": 4052,
+  "heading": "進化：十一番隊隊長 更木剣八",
+  "formation": "進化",
+  "name": "十一番隊隊長 更木剣八",
+  "element": "火",
+  "race": "死神",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4051/#f4052",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4052.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ブリーチコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,560",
+          "21,756",
+          "174.33"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,450",
+          "62.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 全属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 ダッシュ 状態異常底力"
+        ],
+        [
+          "ストライクショット",
+          "スピードアップ＆一定期間、弱点/カウンター/全属性キラーになる 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "シャイニングピラー （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20560",
+      "attack": "21756",
+      "speed": "174.33"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7450",
+      "speed": "62.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 全属性耐性",
+        "abilities": [
+          "アンチワープ",
+          "全属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 ダッシュ 状態異常底力",
+        "abilities": [
+          "アンチ魔法陣",
+          "ダッシュ",
+          "状態異常底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードアップ＆一定期間、弱点/カウンター/全属性キラーになる 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "シャイニングピラー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "シャイニングピラー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24460",
+      "attack": "29206",
+      "speed": "236.38"
+    }
+  },
+  "observedAt": 1796389585
+}
