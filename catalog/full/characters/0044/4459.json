@@ -1,0 +1,188 @@
+{
+  "dexNo": 4459,
+  "heading": "獣神化：火星の加護を受けし軍神 マルス",
+  "formation": "獣神化",
+  "name": "火星の加護を受けし軍神 マルス",
+  "element": "火",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4458/#f4459",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4459.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "パンテオンの威光"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,749",
+          "20,578",
+          "394.27"
+        ],
+        [
+          "Lv120",
+          "19,118",
+          "21,596",
+          "413.27"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "3,000",
+          "59.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 木属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵をHP吸収状態にする 24+6ターン"
+        ],
+        [
+          "友情コンボ",
+          "破裂斬撃弾 （火） 副友情 超強メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17749",
+      "attack": "20578",
+      "speed": "394.27"
+    },
+    "Lv120": {
+      "hp": "19118",
+      "attack": "21596",
+      "speed": "413.27"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "3000",
+      "speed": "59.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 木属性耐性",
+        "abilities": [
+          "マインスイーパーM",
+          "木属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック SSターン短縮",
+        "abilities": [
+          "アンチブロック",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵をHP吸収状態にする 24+6ターン",
+        "abilities": [],
+        "subtexts": [
+          "24+6ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "破裂斬撃弾 （火） 副友情 超強メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "破裂斬撃弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 超強メテオ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22649",
+      "attack": "23578",
+      "speed": "453.77"
+    },
+    "Lv120": {
+      "hp": "24018",
+      "attack": "24596",
+      "speed": "472.77"
+    }
+  },
+  "observedAt": 1796376515
+}
