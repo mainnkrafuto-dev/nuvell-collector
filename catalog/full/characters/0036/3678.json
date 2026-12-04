@@ -1,0 +1,171 @@
+{
+  "dexNo": 3678,
+  "heading": "神化：偉大なる者 ルキウス・ティベリウス",
+  "formation": "神化",
+  "name": "偉大なる者 ルキウス・ティベリウス",
+  "element": "木",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3676/#f3678",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3678.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "聖杯伝説Ⅲ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,018",
+          "15,606",
+          "300.57"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,325",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "ショットガン （木） 副友情 大爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17018",
+      "attack": "15606",
+      "speed": "300.57"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5325",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー レーザーストップ",
+        "abilities": [
+          "マインスイーパー",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ショットガン （木） 副友情 大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ショットガン （木）",
+            "annotations": [
+              "（木）"
+            ]
+          },
+          {
+            "text": "副友情 大爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21218",
+      "attack": "20931",
+      "speed": "405.97"
+    }
+  },
+  "observedAt": 1796402075
+}
