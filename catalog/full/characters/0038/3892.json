@@ -1,0 +1,165 @@
+{
+  "dexNo": 3892,
+  "heading": "進化：城之内＆レッドアイズ・ブラックメタルドラゴン",
+  "formation": "進化",
+  "name": "城之内＆レッドアイズ・ブラックメタルドラゴン",
+  "element": "火",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3891/#f3892",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3892.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "遊戯王コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,120",
+          "20,615",
+          "284.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,000",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ロボットキラー"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く＆近くの敵に黒炎弾を放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ブレス （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18120",
+      "attack": "20615",
+      "speed": "284.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2000",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ重力バリア",
+        "abilities": [
+          "飛行",
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ロボットキラー",
+        "abilities": [
+          "アンチブロック",
+          "ロボットキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く＆近くの敵に黒炎弾を放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ブレス （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ブレス （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22020",
+      "attack": "22615",
+      "speed": "313.03"
+    }
+  },
+  "observedAt": 1796395283
+}
