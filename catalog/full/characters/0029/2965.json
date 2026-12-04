@@ -1,0 +1,151 @@
+{
+  "dexNo": 2965,
+  "heading": "進化：池袋で一番強い男 平和島静雄",
+  "formation": "進化",
+  "name": "池袋で一番強い男 平和島静雄",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2964/#f2965",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2965.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "デン玉（期間限定）"
+    ],
+    "登場": [
+      "電撃コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,070",
+          "12,400",
+          "223.7"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,225",
+          "79.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "底力"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵全てをふっとばす 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡大爆破弾 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11070",
+      "attack": "12400",
+      "speed": "223.7"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4225",
+      "speed": "79.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチウィンド",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "底力",
+        "abilities": [
+          "底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵全てをふっとばす 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡大爆破弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13530",
+      "attack": "16625",
+      "speed": "302.75"
+    }
+  },
+  "observedAt": 1796424133
+}
