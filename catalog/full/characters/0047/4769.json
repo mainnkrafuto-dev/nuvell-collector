@@ -1,0 +1,135 @@
+{
+  "dexNo": 4769,
+  "heading": "進化前：第3使徒",
+  "formation": "進化前",
+  "name": "第3使徒",
+  "element": "闇",
+  "race": "使徒",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/4769/#f4769",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4769.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "エヴァンゲリヲンコラボ第4弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,712",
+          "7,805",
+          "261.43"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "750",
+          "26.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "A.T.フィールド"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "三反射分裂弾 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6712",
+      "attack": "7805",
+      "speed": "261.43"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "750",
+      "speed": "26.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "A.T.フィールド",
+        "abilities": [
+          "A.T.フィールド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "三反射分裂弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "三反射分裂弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8112",
+      "attack": "8555",
+      "speed": "287.78"
+    }
+  },
+  "observedAt": 1796366621
+}

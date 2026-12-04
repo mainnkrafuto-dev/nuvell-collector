@@ -1,0 +1,152 @@
+{
+  "dexNo": 4770,
+  "heading": "進化：第3使徒 戦闘モード",
+  "formation": "進化",
+  "name": "第3使徒 戦闘モード",
+  "element": "闇",
+  "race": "使徒",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4769/#f4770",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4770.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "エヴァンゲリヲンコラボ第4弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,838",
+          "9,669",
+          "296.27"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,300",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "A.T.フィールド レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、ビームを放つ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "四反射分裂弾 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11838",
+      "attack": "9669",
+      "speed": "296.27"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3300",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "A.T.フィールド レーザーストップ",
+        "abilities": [
+          "A.T.フィールド",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア アンチ魔法陣",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、ビームを放つ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "四反射分裂弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "四反射分裂弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14298",
+      "attack": "12969",
+      "speed": "400.82"
+    }
+  },
+  "observedAt": 1796366621
+}
