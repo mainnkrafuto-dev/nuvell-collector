@@ -1,0 +1,164 @@
+{
+  "dexNo": 4280,
+  "heading": "進化：春雨第七師団団長 神威",
+  "formation": "進化",
+  "name": "春雨第七師団団長 神威",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4279/#f4280",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4280.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "銀魂コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,911",
+          "16,337",
+          "219.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,575",
+          "78.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "亜人キラーM"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆近くの敵に連続蹴りを放つ 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオン衝撃波3 （木）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17911",
+      "attack": "16337",
+      "speed": "219.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5575",
+      "speed": "78.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド アンチ魔法陣",
+        "abilities": [
+          "アンチウィンド",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "亜人キラーM",
+        "abilities": [
+          "亜人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆近くの敵に連続蹴りを放つ 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオン衝撃波3 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオン衝撃波3 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21811",
+      "attack": "21912",
+      "speed": "297.67"
+    }
+  },
+  "observedAt": 1796382142
+}
