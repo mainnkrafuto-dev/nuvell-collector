@@ -1,0 +1,165 @@
+{
+  "dexNo": 4147,
+  "heading": "進化：異彩の名探偵 シャーロック・ホームズ",
+  "formation": "進化",
+  "name": "異彩の名探偵 シャーロック・ホームズ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4146/#f4147",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4147.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2019"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,987",
+          "20,812",
+          "450.87"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,075",
+          "68"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 超アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 連撃キラーM"
+        ],
+        [
+          "ストライクショット",
+          "比類なき探偵能力で自身のスピードとパワーがアップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強全方位ショットガン （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17987",
+      "attack": "20812",
+      "speed": "450.87"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3075",
+      "speed": "68"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 超アンチダメージウォール",
+        "abilities": [
+          "マインスイーパーM",
+          "超アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 連撃キラーM",
+        "abilities": [
+          "アンチ減速壁",
+          "連撃キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "比類なき探偵能力で自身のスピードとパワーがアップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強全方位ショットガン （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強全方位ショットガン （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21887",
+      "attack": "23887",
+      "speed": "518.87"
+    }
+  },
+  "observedAt": 1796386439
+}
