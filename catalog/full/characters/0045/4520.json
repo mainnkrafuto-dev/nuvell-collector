@@ -1,0 +1,172 @@
+{
+  "dexNo": 4520,
+  "heading": "神化：新年の幸せを願う者 ソロモン",
+  "formation": "神化",
+  "name": "新年の幸せを願う者 ソロモン",
+  "element": "光",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4519/#f4520",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4520.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "正月2019"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,087",
+          "20,519",
+          "335.87"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,025",
+          "51"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 超アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた最初の味方に巨大バリアを付与 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ボムスロー （無） 副友情 貫通弱点ロックオン衝撃波5 （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18087",
+      "attack": "20519",
+      "speed": "335.87"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3025",
+      "speed": "51"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 超アンチウィンド",
+        "abilities": [
+          "マインスイーパーM",
+          "超アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アンチ魔法陣",
+        "abilities": [
+          "アンチブロック",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた最初の味方に巨大バリアを付与 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ボムスロー （無） 副友情 貫通弱点ロックオン衝撃波5 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ボムスロー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 貫通弱点ロックオン衝撃波5 （光）",
+            "annotations": [
+              "副友情",
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22287",
+      "attack": "23544",
+      "speed": "386.87"
+    }
+  },
+  "observedAt": 1796374545
+}
