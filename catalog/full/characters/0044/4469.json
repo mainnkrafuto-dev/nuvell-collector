@@ -1,0 +1,135 @@
+{
+  "dexNo": 4469,
+  "heading": "進化：八化けのうどん狸",
+  "formation": "進化",
+  "name": "八化けのうどん狸",
+  "element": "光",
+  "race": "獣",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4468/#f4469",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4469.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "パンテオンの威光"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,571",
+          "13,556",
+          "196.7"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,650",
+          "69.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "聖騎士キラーEL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵に雷メテオで追い討ち 26ターン"
+        ],
+        [
+          "友情コンボ",
+          "フレア （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12571",
+      "attack": "13556",
+      "speed": "196.7"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4650",
+      "speed": "69.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "聖騎士キラーEL",
+        "abilities": [
+          "聖騎士キラーEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵に雷メテオで追い討ち 26ターン",
+        "abilities": [],
+        "subtexts": [
+          "26ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "フレア （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "フレア （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15031",
+      "attack": "18206",
+      "speed": "266.4"
+    }
+  },
+  "observedAt": 1796376097
+}
