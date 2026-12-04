@@ -1,0 +1,166 @@
+{
+  "dexNo": 5353,
+  "heading": "進化：霊帯之重鬼 紺辺屋もめん",
+  "formation": "進化",
+  "name": "霊帯之重鬼 紺辺屋もめん",
+  "element": "水",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5352/#f5353",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5353.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "黄昏の閃巧廃鬼団"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,239",
+          "15,692",
+          "307.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,350",
+          "109.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ減速床 無属性耐性 ダブルブレイカー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆味方がふれるとスピードがアップする状態になる 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強バウンドボム （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19239",
+      "attack": "15692",
+      "speed": "307.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5350",
+      "speed": "109.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ減速床 無属性耐性 ダブルブレイカー",
+        "abilities": [
+          "飛行",
+          "アンチ減速床",
+          "無属性耐性",
+          "ダブルブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆味方がふれるとスピードがアップする状態になる 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強バウンドボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強バウンドボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23139",
+      "attack": "21042",
+      "speed": "417.48"
+    }
+  },
+  "observedAt": 1796343065
+}
