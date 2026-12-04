@@ -1,0 +1,149 @@
+{
+  "dexNo": 4501,
+  "heading": "神化：歓楽の都市巨獣 ザナドゥ",
+  "formation": "神化",
+  "name": "歓楽の都市巨獣 ザナドゥ",
+  "element": "木",
+  "race": "獣",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4500/#f4501",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4501.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爆絶 〜幽玄の理想郷〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,900",
+          "19,777",
+          "205.67"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "9,675",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップし、仲間にふれるとHPが回復＆状態異常を回復 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "四反射分裂弾 （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17900",
+      "attack": "19777",
+      "speed": "205.67"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "9675",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチダメージウォール",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップし、仲間にふれるとHPが回復＆状態異常を回復 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "四反射分裂弾 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "四反射分裂弾 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22100",
+      "attack": "29452",
+      "speed": "310.22"
+    }
+  },
+  "observedAt": 1796375124
+}
