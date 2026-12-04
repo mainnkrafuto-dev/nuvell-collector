@@ -1,0 +1,164 @@
+{
+  "dexNo": 2912,
+  "heading": "進化：高名なる戦術家 ハンニバル",
+  "formation": "進化",
+  "name": "高名なる戦術家 ハンニバル",
+  "element": "水",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2911/#f2912",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2912.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "英雄譚Ⅱ～道を開く者～"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,044",
+          "20,419",
+          "279.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,975",
+          "42.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "飛行 状態異常回復"
+        ],
+        [
+          "ストライクショット",
+          "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "弱点ロックオン衝撃波5 （水）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19044",
+      "attack": "20419",
+      "speed": "279.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2975",
+      "speed": "42.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "飛行 状態異常回復",
+        "abilities": [
+          "飛行",
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "弱点ロックオン衝撃波5 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "弱点ロックオン衝撃波5 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22944",
+      "attack": "23394",
+      "speed": "321.9"
+    }
+  },
+  "observedAt": 1796425596
+}
