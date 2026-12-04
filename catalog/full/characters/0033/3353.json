@@ -1,0 +1,163 @@
+{
+  "dexNo": 3353,
+  "heading": "進化：真選組のゴリラ局長 近藤勲",
+  "formation": "進化",
+  "name": "真選組のゴリラ局長 近藤勲",
+  "element": "光",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3352/#f3353",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3353.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "銀魂コラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,915",
+          "20,820",
+          "183.33"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,125",
+          "64.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "弱点キラー"
+        ],
+        [
+          "ストライクショット",
+          "7体のゴリラと共に駆け回る 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "薙ぎ払い （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18915",
+      "attack": "20820",
+      "speed": "183.33"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7125",
+      "speed": "64.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "弱点キラー",
+        "abilities": [
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "7体のゴリラと共に駆け回る 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "薙ぎ払い （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "薙ぎ払い （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22815",
+      "attack": "27945",
+      "speed": "247.93"
+    }
+  },
+  "observedAt": 1796411712
+}
