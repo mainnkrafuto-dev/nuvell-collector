@@ -1,0 +1,171 @@
+{
+  "dexNo": 2949,
+  "heading": "神化：赤光の魔術師 フェルメール",
+  "formation": "神化",
+  "name": "赤光の魔術師 フェルメール",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2947/#f2949",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2949.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "悠遠なる大画廊"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,076",
+          "24,586",
+          "244.1"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,600",
+          "36.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 獣キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵の重力バリアを一定ターン消滅させる 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "防御アップ （無） 副友情 反射衝撃波6 （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19076",
+      "attack": "24586",
+      "speed": "244.1"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3600",
+      "speed": "36.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 獣キラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵の重力バリアを一定ターン消滅させる 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "防御アップ （無） 副友情 反射衝撃波6 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "防御アップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 反射衝撃波6 （光）",
+            "annotations": [
+              "副友情",
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23276",
+      "attack": "28186",
+      "speed": "280.65"
+    }
+  },
+  "observedAt": 1796424686
+}
