@@ -1,0 +1,151 @@
+{
+  "dexNo": 3560,
+  "heading": "進化：十本刀 刀狩りの張",
+  "formation": "進化",
+  "name": "十本刀 刀狩りの張",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3559/#f3560",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3560.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "るろうに剣心コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,970",
+          "9,827",
+          "278.73"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,350",
+          "98.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "獣キラー サムライキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、薄刃乃太刀で攻撃 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射拡散弾EL3 （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10970",
+      "attack": "9827",
+      "speed": "278.73"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3350",
+      "speed": "98.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "獣キラー サムライキラー",
+        "abilities": [
+          "獣キラー",
+          "サムライキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、薄刃乃太刀で攻撃 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射拡散弾EL3 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射拡散弾EL3 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13430",
+      "attack": "13177",
+      "speed": "377.33"
+    }
+  },
+  "observedAt": 1796405515
+}
