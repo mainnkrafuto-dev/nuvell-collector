@@ -1,0 +1,163 @@
+{
+  "dexNo": 3479,
+  "heading": "進化：解体野郎 ネズビリー",
+  "formation": "進化",
+  "name": "解体野郎 ネズビリー",
+  "element": "木",
+  "race": "獣",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3478/#f3479",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3479.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "キャッスル・サーガ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,764",
+          "15,808",
+          "305.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,425",
+          "108.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "サムライキラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵にどんぐりメテオで追い討ち 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "どんぐり （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18764",
+      "attack": "15808",
+      "speed": "305.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5425",
+      "speed": "108.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "サムライキラー",
+        "abilities": [
+          "サムライキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵にどんぐりメテオで追い討ち 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "どんぐり （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "どんぐり （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22664",
+      "attack": "21233",
+      "speed": "414.0"
+    }
+  },
+  "observedAt": 1796408131
+}
