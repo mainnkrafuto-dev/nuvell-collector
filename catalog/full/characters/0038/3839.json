@@ -1,0 +1,135 @@
+{
+  "dexNo": 3839,
+  "heading": "進化前：クレイジーショーシャ",
+  "formation": "進化前",
+  "name": "クレイジーショーシャ",
+  "element": "闇",
+  "race": "鉱物",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/3839/#f3839",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3839.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "三国志Ⅳ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "9,663",
+          "12,193",
+          "161.47"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,775",
+          "23.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "鉱物キラーL"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプで敵を激しく貫く 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "リワインドブラスター （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "9663",
+      "attack": "12193",
+      "speed": "161.47"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1775",
+      "speed": "23.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "鉱物キラーL",
+        "abilities": [
+          "鉱物キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプで敵を激しく貫く 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "リワインドブラスター （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "リワインドブラスター （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "11063",
+      "attack": "13968",
+      "speed": "185.27"
+    }
+  },
+  "observedAt": 1796396799
+}
