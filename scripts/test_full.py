@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from full_parser import parse
+from full_parser import parse, required_stats, revalidate_saved_stats
 from full_storage import Storage, read, write
 from full_network import retry_delay
 
@@ -32,6 +32,46 @@ class FullTests(unittest.TestCase):
         self.assertFalse(records[0]['issues'])
         self.assertEqual(records[0]['statAvailability']['Lv極'],'not_listed')
         self.assertEqual(records[0]['statsWithTasu']['Lv120']['attack'],'25317')
+    def test_kai_saved_revalidation(self):
+        r = {'formation':'獣神化・改', 'stats':{k:{'hp':'1','attack':'2','speed':'3.1'} for k in ('Lv120','タス最大値')}, 'issues':['missing stat: Lv極','missing row: 友情コンボ'], 'statAvailability':{'Lv極':'required_missing'}}
+        self.assertTrue(revalidate_saved_stats(r))
+        self.assertEqual(r['issues'], ['missing row: 友情コンボ'])
+        self.assertEqual(r['statAvailability']['Lv極'], 'not_listed')
+        self.assertFalse(revalidate_saved_stats(r))
+        r['issues'] = ['missing stat: Lv極']
+        del r['stats']['Lv120']['attack']
+        self.assertFalse(revalidate_saved_stats(r))
+        self.assertEqual(r['issues'], ['missing stat: Lv極'])
+
+    def test_required_stats_by_formation(self):
+        for form in ('獣神化・改','真獣神化'):
+            self.assertEqual(required_stats(form), ('Lv120','タス最大値'))
+        self.assertEqual(required_stats('獣神化'), ('Lv極','Lv120','タス最大値'))
+        self.assertEqual(required_stats('進化前'), ('Lv極',))
+
+    def test_explicit_tasu_dash(self):
+        r = {'dexNo':5656,'formation':'進化','stats':{'Lv極':{'hp':'5','attack':'928','speed':'545.27'}},'tables':[{'classes':['msl-table--stats'],'rows':[['タス最大値','−','75','55.25']]}],'issues':['invalid stat: タス最大値','missing stat: タス最大値','unrelated']}
+        self.assertTrue(revalidate_saved_stats(r))
+        self.assertEqual(r['statsWithTasu']['Lv極'], {'hp':'5','attack':'1003','speed':'600.52'})
+        self.assertEqual(r['issues'], ['unrelated'])
+        self.assertFalse(revalidate_saved_stats(r))
+        for cells, expected in [
+            (['−','75','55.25'], {'hp':'0','attack':'75','speed':'55.25'}),
+            (['100','−','55.25'], {'hp':'100','attack':'0','speed':'55.25'}),
+            (['100','75','−'], {'hp':'100','attack':'75','speed':'0'}),
+            (['−','−','−'], {'hp':'0','attack':'0','speed':'0'}),
+        ]:
+            x = {'dexNo':1234,'formation':'進化','stats':{'Lv極':{'hp':'5','attack':'928','speed':'545.27'}},'tables':[{'classes':['msl-table--stats'],'rows':[['タス最大値']+cells]}],'issues':['invalid stat: タス最大値','missing stat: タス最大値']}
+            self.assertTrue(revalidate_saved_stats(x))
+            self.assertEqual(x['stats']['タス最大値'], expected)
+            self.assertFalse(x['issues'])
+        for cells in (['−','','75'], ['−','unknown','75'], ['−','75']):
+            x = {'formation':'進化','stats':{'Lv極':{'hp':'5','attack':'928','speed':'545.27'}},'tables':[{'classes':['msl-table--stats'],'rows':[['タス最大値']+cells]}],'issues':['missing stat: タス最大値']}
+            self.assertFalse(revalidate_saved_stats(x))
+            self.assertEqual(x['issues'], ['missing stat: タス最大値'])
+        x['tables'] = []
+        self.assertFalse(revalidate_saved_stats(x))
+
     def test_bad_html(self):
         records,errors=parse('<html>error</html>','https://example.com/')
         self.assertFalse(records)

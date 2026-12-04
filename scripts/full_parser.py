@@ -3,6 +3,73 @@ import re
 from decimal import Decimal, InvalidOperation
 from bs4 import BeautifulSoup
 
+def required_stats(formation):
+    if formation in ('真獣神化', '獣神化・改'):
+        return ('Lv120', 'タス最大値')
+    if formation in ('進化前', '真獣神化前'):
+        return ('Lv極',)
+    if formation == '獣神化':
+        return ('Lv極', 'Lv120', 'タス最大値')
+    return ('Lv極', 'タス最大値')
+
+def repair_explicit_tasu(record):
+    """Only normalize explicit dash cells in a unique tasu row, never missing cells."""
+    keys = ('hp','attack','speed')
+    rows = [r for t in record.get('tables', []) if 'msl-table--stats' in t.get('classes', []) for r in t.get('rows', []) if r and r[0] == 'タス最大値']
+    if len(rows) != 1 or len(rows[0]) != 4:
+        return False
+    cells = rows[0][1:]
+    dash = ('−','－','-','—','–')
+    absent = [k for k,c in zip(keys,cells) if c.strip() in dash]
+    if not absent:
+        return False
+    try:
+        values = [Decimal('0' if c.strip() in dash else c.strip().replace(',', '')) for c in cells]
+        if any(not v.is_finite() or v < 0 or v > 100000000 for v in values):
+            return False
+        tasu = dict(zip(keys, map(str, values)))
+        combined = {}
+        for level in ('Lv極','Lv120'):
+            if level in record['stats']:
+                base = {k: Decimal(record['stats'][level][k]) for k in keys}
+                if any(not v.is_finite() or v < 0 or v > 100000000 for v in base.values()):
+                    return False
+                combined[level] = {k: str(base[k] + Decimal(tasu[k])) for k in keys}
+    except (KeyError, TypeError, ValueError, InvalidOperation):
+        return False
+    if not combined or record.get('stats', {}).get('タス最大値') == tasu:
+        return False
+    record['stats']['タス最大値'] = tasu
+    record.setdefault('statsWithTasu', {}).update(combined)
+    record.setdefault('statAvailability', {})['タス最大値'] = 'present'
+    record['issues'] = [x for x in record.get('issues', []) if x not in ('invalid stat: タス最大値','missing stat: タス最大値')]
+    notes = record.setdefault('statNotes', {})
+    for k in absent:
+        notes['タス最大値.' + k] = 'Source explicitly lists a dash; treated as no bonus'
+    return True
+
+def revalidate_saved_stats(record):
+    """Only remove the proven obsolete Lv-max requirement; never clear unrelated issues."""
+    changed = repair_explicit_tasu(record)
+    if record.get('formation') not in ('真獣神化', '獣神化・改'):
+        return changed
+    stats = record.get('stats', {})
+    if not all(label in stats for label in required_stats(record['formation'])):
+        return changed
+    try:
+        for label in required_stats(record['formation']):
+            for key in ('hp', 'attack', 'speed'):
+                v = Decimal(str(stats[label][key]))
+                if not v.is_finite() or v < 0 or v > 100000000:
+                    return changed
+    except (KeyError, TypeError, ValueError, InvalidOperation):
+        return changed
+    if 'missing stat: Lv極' not in record.get('issues', []):
+        return changed
+    record['issues'] = [x for x in record['issues'] if x != 'missing stat: Lv極']
+    record.setdefault('statAvailability', {})['Lv極'] = 'present' if 'Lv極' in stats else 'not_listed'
+    return True
+
 def parse(html, url):
     doc = BeautifulSoup(html, 'html.parser')
     records, errors = [], []
@@ -66,22 +133,21 @@ def parse(html, url):
             record['tables'].append({'classes': table.get('class', []), 'rows': raw})
         if not record['name'].strip() or not record['race'].strip() or not record['formation']:
             record['issues'].append('missing identity field')
-        required = ('Lv120','タス最大値') if formation == '真獣神化' else ('Lv極',) if formation in ('進化前','真獣神化前') else ('Lv極','タス最大値')
+        required = required_stats(formation)
         for label in required:
             if label not in record['stats']:
                 record['issues'].append('missing stat: '+label)
         for label in ('アビリティ','ストライクショット','友情コンボ'):
             if label not in record['abilityRows']:
                 record['issues'].append('missing row: '+label)
-        if formation in ('獣神化','獣神化・改','真獣神化') and 'Lv120' not in record['stats']:
-            record['issues'].append('missing Lv120')
-        record['statAvailability'] = {label: ('present' if label in record['stats'] else 'required_missing' if label in required or (label == 'Lv120' and formation in ('獣神化','獣神化・改','真獣神化')) else 'not_listed') for label in ('Lv極','Lv120','タス最大値')}
+        record['statAvailability'] = {label: ('present' if label in record['stats'] else 'required_missing' if label in required else 'not_listed') for label in ('Lv極','Lv120','タス最大値')}
         record['statsWithTasu'] = {}
         tasu = record['stats'].get('タス最大値')
         if tasu:
             for level in ('Lv極','Lv120'):
                 if level in record['stats']:
                     record['statsWithTasu'][level] = {k: str(Decimal(v)+Decimal(tasu[k])) for k,v in record['stats'][level].items()}
+        repair_explicit_tasu(record)
         records.append(record)
     if not records:
         errors.append({'reason':'no valid forms'})

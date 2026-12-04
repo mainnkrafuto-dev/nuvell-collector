@@ -6,7 +6,7 @@ from git_checkpoint import checkpoint as git_checkpoint
 import time
 from pathlib import Path
 from urllib.parse import urldefrag
-from full_parser import parse
+from full_parser import parse, revalidate_saved_stats
 from full_storage import Storage, read, write
 from full_network import Network, StopCollection
 
@@ -37,9 +37,19 @@ def ingest(html,url,expected):
     return {'url':url,'expected':sorted(expected),'observed':sorted(r['dexNo'] for r in records),
             'missing':missing,'errors':errors,'complete':not missing and not errors and bool(records)}
 
+def retry_candidates(pages, store, target):
+    from review_report import build
+    approved = {929,1288,1683,1742,2401,3086,3645,3646,3647,3814,3975,
+                7366,7480,7770,7991,8196,8529,8657,8886,8927,8931,8932,9202}
+    return [(r['page'], pages[r['page']]) for r in build(store, target)['pages']
+            if r['page'] in approved and r['page'] in pages
+            and r['category'] == 'legacy_super_type_missing'
+            and not (read(store.page_path(r['page'])) or {}).get('legacyRetryAttempted')]
+
 def main():
     cli = argparse.ArgumentParser()
     cli.add_argument('--offline',action='store_true')
+    cli.add_argument('--retry-legacy-super', action='store_true', help='Only retry reviewed legacy super-type failures from approved pages')
     args = cli.parse_args()
     target = targets()
     pages = {}
@@ -57,7 +67,7 @@ def main():
         if cached.exists() and not STORE.page_path(n).exists():
             report = ingest(cached.read_text(encoding='utf-8'),f'https://game.technophere.com/monst/char/{n}/',expected)
             write(STORE.page_path(n),report)
-    # Revalidate only the specific previously misclassified stored records.
+    # Revalidate only proven obsolete stat requirements; preserve all other errors.
     for n,expected in pages.items():
         report = read(STORE.page_path(n))
         if not report:
@@ -66,12 +76,8 @@ def main():
             record = read(STORE.character_path(dex))
             if not record:
                 continue
-            stats = record.get('stats',{})
-            if record.get('formation') == '真獣神化' and 'Lv120' in stats and 'タス最大値' in stats:
-                issues = record.get('issues',[])
-                if 'missing stat: Lv極' in issues:
-                    record['issues'] = [x for x in issues if x != 'missing stat: Lv極']
-                    STORE.put(record)
+            if revalidate_saved_stats(record):
+                STORE.put(record)
         report['missing'] = [dex for dex in expected if not (read(STORE.character_path(dex)) or {}).get('stats') or (read(STORE.character_path(dex)) or {}).get('issues')]
         report['complete'] = not report['missing'] and not report['errors'] and bool(report['observed'])
         write(STORE.page_path(n),report)
@@ -87,6 +93,8 @@ def main():
         write(STORE.root/'audit.json',{'total':len(target),'missing':len(missing),'invalidSource':len(invalid),'pages':len(pages),'pendingPages':sum(not STORE.page_path(n).exists() for n in pages),'reviewPages':sum(1 for n in pages if STORE.page_path(n).exists() and not (read(STORE.page_path(n)) or {}).get('complete'))})
         return missing
     audit()
+    selected = retry_candidates(pages, STORE, target)
+    print('Approved legacy retry pages:', [n for n, _ in selected], flush=True)
     if args.offline:
         return
     if not state.get('enabled') or time.time()<state.get('notBefore',0):
@@ -96,7 +104,8 @@ def main():
     STORE.save_state(net.state)
     checkpoint()
     try:
-        pending = [(n,ns) for n,ns in pages.items() if not STORE.page_path(n).exists()]
+        retry_ids = {n for n, _ in selected}
+        pending = selected + ([] if args.retry_legacy_super else [(n,ns) for n,ns in pages.items() if not STORE.page_path(n).exists()])
         if pending:
             net.load_policy()
         consecutive = 0
@@ -106,7 +115,23 @@ def main():
             if response.status_code != 200:
                 net.state['enabled'] = False
                 net.stop(f'HTTP {response.status_code}: {url}',86400)
+            if n in retry_ids:
+                # A successful retry must provide every expected missing form before replacing the report.
+                parsed, errors = parse(response.text, url)
+                prior = read(STORE.page_path(n))
+                needed = set(prior.get('missing', []))
+                clean = {r['dexNo'] for r in parsed if not r.get('issues')}
+                if errors or not needed.issubset(clean):
+                    prior['legacyRetryAttempted'] = True
+                    prior['legacyRetryErrors'] = errors
+                    prior['legacyRetryMissing'] = sorted(needed-clean)
+                    write(STORE.page_path(n), prior)
+                    checkpoint()
+                    print('Legacy retry remains under review: '+url, flush=True)
+                    continue
             report = ingest(response.text,url,ns)
+            if n in retry_ids:
+                report['legacyRetryAttempted'] = True
             write(STORE.page_path(n),report)
             audit()
             checkpoint()
