@@ -1,0 +1,167 @@
+{
+  "dexNo": 4015,
+  "heading": "獣神化：鏡の国の兎女王 アリス",
+  "formation": "獣神化",
+  "name": "鏡の国の兎女王 アリス",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4015/#f4015",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4015.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "イースター2019"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,042",
+          "26,851",
+          "381.27"
+        ],
+        [
+          "Lv120",
+          "22,465",
+          "27,926",
+          "398.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール 回復M"
+        ],
+        [
+          "ゲージショット",
+          "状態異常回復"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーがアップ＆最初にふれた的に貫通弾を放つ 16+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通ホーミング18 （闇） 副友情 バラージショットガン （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21042",
+      "attack": "26851",
+      "speed": "381.27"
+    },
+    "Lv120": {
+      "hp": "22465",
+      "attack": "27926",
+      "speed": "398.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール 回復M",
+        "abilities": [
+          "超アンチダメージウォール",
+          "回復M"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "状態異常回復",
+        "abilities": [
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーがアップ＆最初にふれた的に貫通弾を放つ 16+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "16+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通ホーミング18 （闇） 副友情 バラージショットガン （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通ホーミング18 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 バラージショットガン （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [
+    "missing stat: タス最大値"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "required_missing"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796390998
+}
