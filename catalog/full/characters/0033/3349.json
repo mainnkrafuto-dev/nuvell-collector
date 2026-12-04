@@ -1,0 +1,151 @@
+{
+  "dexNo": 3349,
+  "heading": "進化：始末屋 猿飛あやめ",
+  "formation": "進化",
+  "name": "始末屋 猿飛あやめ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3348/#f3349",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3349.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "銀魂コラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,424",
+          "10,086",
+          "261.77"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,425",
+          "91.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵に納豆で追い討ち 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスウェーブ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11424",
+      "attack": "10086",
+      "speed": "261.77"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3425",
+      "speed": "91.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ SSターン短縮",
+        "abilities": [
+          "アンチワープ",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵に納豆で追い討ち 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスウェーブ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13884",
+      "attack": "13511",
+      "speed": "353.57"
+    }
+  },
+  "observedAt": 1796411847
+}
