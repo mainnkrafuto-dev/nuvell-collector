@@ -49,14 +49,28 @@ class FullTests(unittest.TestCase):
         self.assertEqual(required_stats('獣神化'), ('Lv極','Lv120','タス最大値'))
         self.assertEqual(required_stats('進化前'), ('Lv極',))
 
-    def test_metal_explicit_dash(self):
+    def test_explicit_tasu_dash(self):
         r = {'dexNo':5656,'formation':'進化','stats':{'Lv極':{'hp':'5','attack':'928','speed':'545.27'}},'tables':[{'classes':['msl-table--stats'],'rows':[['タス最大値','−','75','55.25']]}],'issues':['invalid stat: タス最大値','missing stat: タス最大値','unrelated']}
         self.assertTrue(revalidate_saved_stats(r))
         self.assertEqual(r['statsWithTasu']['Lv極'], {'hp':'5','attack':'1003','speed':'600.52'})
         self.assertEqual(r['issues'], ['unrelated'])
         self.assertFalse(revalidate_saved_stats(r))
-        r['dexNo'] = 5657
-        self.assertFalse(revalidate_saved_stats(r))
+        for cells, expected in [
+            (['−','75','55.25'], {'hp':'0','attack':'75','speed':'55.25'}),
+            (['100','−','55.25'], {'hp':'100','attack':'0','speed':'55.25'}),
+            (['100','75','−'], {'hp':'100','attack':'75','speed':'0'}),
+            (['−','−','−'], {'hp':'0','attack':'0','speed':'0'}),
+        ]:
+            x = {'dexNo':1234,'formation':'進化','stats':{'Lv極':{'hp':'5','attack':'928','speed':'545.27'}},'tables':[{'classes':['msl-table--stats'],'rows':[['タス最大値']+cells]}],'issues':['invalid stat: タス最大値','missing stat: タス最大値']}
+            self.assertTrue(revalidate_saved_stats(x))
+            self.assertEqual(x['stats']['タス最大値'], expected)
+            self.assertFalse(x['issues'])
+        for cells in (['−','','75'], ['−','unknown','75'], ['−','75']):
+            x = {'formation':'進化','stats':{'Lv極':{'hp':'5','attack':'928','speed':'545.27'}},'tables':[{'classes':['msl-table--stats'],'rows':[['タス最大値']+cells]}],'issues':['missing stat: タス最大値']}
+            self.assertFalse(revalidate_saved_stats(x))
+            self.assertEqual(x['issues'], ['missing stat: タス最大値'])
+        x['tables'] = []
+        self.assertFalse(revalidate_saved_stats(x))
 
     def test_bad_html(self):
         records,errors=parse('<html>error</html>','https://example.com/')
