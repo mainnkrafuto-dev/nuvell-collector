@@ -1,0 +1,164 @@
+{
+  "dexNo": 5254,
+  "heading": "進化：新年の門出を祝う少女 はつひ",
+  "formation": "進化",
+  "name": "新年の門出を祝う少女 はつひ",
+  "element": "光",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5254/#f5254",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5254.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "オラコイン（期間限定）"
+    ],
+    "登場": [
+      "オラコイン第4弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,125",
+          "15,886",
+          "334.03"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,425",
+          "118.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー 友情底力"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆最初にふれた敵の位置に移動 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインダンクレーザーEL （光）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17125",
+      "attack": "15886",
+      "speed": "334.03"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5425",
+      "speed": "118.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー 友情底力",
+        "abilities": [
+          "マインスイーパー",
+          "友情底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆最初にふれた敵の位置に移動 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインダンクレーザーEL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインダンクレーザーEL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21025",
+      "attack": "21311",
+      "speed": "452.18"
+    }
+  },
+  "observedAt": 1796346912
+}
