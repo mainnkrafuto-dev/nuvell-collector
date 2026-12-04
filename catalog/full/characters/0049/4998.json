@@ -1,0 +1,164 @@
+{
+  "dexNo": 4998,
+  "heading": "進化：義賊 ジェントル・クリミナル＆ラブラバ",
+  "formation": "進化",
+  "name": "義賊 ジェントル・クリミナル＆ラブラバ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4997/#f4998",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4998.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ヒロアカコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,861",
+          "15,962",
+          "303.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,450",
+          "107.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた敵をふれるとスピードがアップする状態にし、ふれた壁すべてにスピードアップウォールを張る 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強分裂貫通衝撃波3 （光）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17861",
+      "attack": "15962",
+      "speed": "303.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5450",
+      "speed": "107.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ SSターンチャージ",
+        "abilities": [
+          "アンチワープ",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた敵をふれるとスピードがアップする状態にし、ふれた壁すべてにスピードアップウォールを張る 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強分裂貫通衝撃波3 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強分裂貫通衝撃波3 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21761",
+      "attack": "21412",
+      "speed": "410.83"
+    }
+  },
+  "observedAt": 1796359425
+}
