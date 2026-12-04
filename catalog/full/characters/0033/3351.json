@@ -1,0 +1,163 @@
+{
+  "dexNo": 3351,
+  "heading": "進化：真選組の鬼の副長 土方十四郎",
+  "formation": "進化",
+  "name": "真選組の鬼の副長 土方十四郎",
+  "element": "木",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3350/#f3351",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3351.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "銀魂コラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,324",
+          "16,178",
+          "269.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,525",
+          "94.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆最初にふれた敵にマヨネーズで追い討ち 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "スターレーザーL （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19324",
+      "attack": "16178",
+      "speed": "269.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5525",
+      "speed": "94.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆最初にふれた敵にマヨネーズで追い討ち 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スターレーザーL （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スターレーザーL （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23224",
+      "attack": "21703",
+      "speed": "363.58"
+    }
+  },
+  "observedAt": 1796411776
+}
