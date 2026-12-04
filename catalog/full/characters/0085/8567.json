@@ -187,11 +187,9 @@
       }
     ]
   },
-  "issues": [
-    "missing stat: Lv極"
-  ],
+  "issues": [],
   "statAvailability": {
-    "Lv極": "required_missing",
+    "Lv極": "not_listed",
     "Lv120": "present",
     "タス最大値": "present"
   },

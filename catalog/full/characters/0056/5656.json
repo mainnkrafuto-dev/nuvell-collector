@@ -71,6 +71,11 @@
       "hp": "5",
       "attack": "928",
       "speed": "545.27"
+    },
+    "タス最大値": {
+      "hp": "0",
+      "attack": "75",
+      "speed": "55.25"
     }
   },
   "abilityRows": {
@@ -114,15 +119,21 @@
       }
     ]
   },
-  "issues": [
-    "invalid stat: タス最大値",
-    "missing stat: タス最大値"
-  ],
+  "issues": [],
   "statAvailability": {
     "Lv極": "present",
     "Lv120": "not_listed",
-    "タス最大値": "required_missing"
+    "タス最大値": "present"
   },
-  "statsWithTasu": {},
-  "observedAt": 1796331672
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "5",
+      "attack": "1003",
+      "speed": "600.52"
+    }
+  },
+  "observedAt": 1796331672,
+  "statNotes": {
+    "タス最大値.hp": "Source explicitly lists a dash; treated as no bonus"
+  }
 }

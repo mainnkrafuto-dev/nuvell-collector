@@ -190,9 +190,7 @@
       }
     ]
   },
-  "issues": [
-    "missing stat: Lv極"
-  ],
+  "issues": [],
   "statsWithTasu": {
     "Lv120": {
       "hp": "27120",
@@ -200,5 +198,8 @@
       "speed": "407.12"
     }
   },
-  "observedAt": 1796099311
+  "observedAt": 1796099311,
+  "statAvailability": {
+    "Lv極": "not_listed"
+  }
 }
