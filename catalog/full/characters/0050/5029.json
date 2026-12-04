@@ -1,0 +1,166 @@
+{
+  "dexNo": 5029,
+  "heading": "進化：幽暗なる天下五剣 数珠丸恒次",
+  "formation": "進化",
+  "name": "幽暗なる天下五剣 数珠丸恒次",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5028/#f5029",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5029.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "闇限定"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,643",
+          "23,114",
+          "298.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,375",
+          "45.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ 魔法陣ブースト 弱点キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆弱点にふれる毎にパワーがアップ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "衛星弾8 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20643",
+      "attack": "23114",
+      "speed": "298.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3375",
+      "speed": "45.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ 魔法陣ブースト 弱点キラー",
+        "abilities": [
+          "超アンチワープ",
+          "魔法陣ブースト",
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ダッシュ",
+        "abilities": [
+          "アンチブロック",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆弱点にふれる毎にパワーがアップ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "衛星弾8 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "衛星弾8 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24543",
+      "attack": "26489",
+      "speed": "343.75"
+    }
+  },
+  "observedAt": 1796358166
+}

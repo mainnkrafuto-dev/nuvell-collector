@@ -1,0 +1,136 @@
+{
+  "dexNo": 5028,
+  "heading": "進化前：数珠丸恒次",
+  "formation": "進化前",
+  "name": "数珠丸恒次",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5028/#f5028",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5028.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "闇限定"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,670",
+          "16,948",
+          "174.47"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,650",
+          "17"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "SSターン短縮 超SSターンアクセル"
+        ],
+        [
+          "ストライクショット",
+          "残りHPの99%を消費し、それに応じたダメージを与える 30ターン"
+        ],
+        [
+          "友情コンボ",
+          "大々爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7670",
+      "attack": "16948",
+      "speed": "174.47"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1650",
+      "speed": "17"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "SSターン短縮 超SSターンアクセル",
+        "abilities": [
+          "SSターン短縮",
+          "超SSターンアクセル"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "残りHPの99%を消費し、それに応じたダメージを与える 30ターン",
+        "abilities": [],
+        "subtexts": [
+          "30ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大々爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大々爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "10130",
+      "attack": "18598",
+      "speed": "191.47"
+    }
+  },
+  "observedAt": 1796358166
+}
