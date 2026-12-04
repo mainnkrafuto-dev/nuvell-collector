@@ -1,0 +1,150 @@
+{
+  "dexNo": 5043,
+  "heading": "進化：夢の冒険 フラッグJr.＆ナーナ",
+  "formation": "進化",
+  "name": "夢の冒険 フラッグJr.＆ナーナ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5042/#f5043",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5043.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "フラパ2020"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,877",
+          "18,477",
+          "308.97"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,300",
+          "108.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチ魔法陣 全属性耐性"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にいる敵に、状態異常弾で攻撃 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "スクランブルレーザーL （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18877",
+      "attack": "18477",
+      "speed": "308.97"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6300",
+      "speed": "108.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチ魔法陣 全属性耐性",
+        "abilities": [
+          "マインスイーパー",
+          "アンチ魔法陣",
+          "全属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にいる敵に、状態異常弾で攻撃 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スクランブルレーザーL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スクランブルレーザーL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22777",
+      "attack": "24777",
+      "speed": "417.77"
+    }
+  },
+  "observedAt": 1796357837
+}
