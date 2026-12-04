@@ -1,0 +1,165 @@
+{
+  "dexNo": 5189,
+  "heading": "進化：｢敬神｣のゼルドリス",
+  "formation": "進化",
+  "name": "｢敬神｣のゼルドリス",
+  "element": "火",
+  "race": "魔神",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5189/#f5189",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5189.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "七つの大罪コラボ2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,204",
+          "18,220",
+          "238.07"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,225",
+          "84.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 魔封じ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆すべての敵に”怒りの日”で攻撃 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオン衝撃波3 （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20204",
+      "attack": "18220",
+      "speed": "238.07"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6225",
+      "speed": "84.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 魔封じ",
+        "abilities": [
+          "アンチ重力バリア",
+          "魔封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 SSターン短縮",
+        "abilities": [
+          "アンチ減速壁",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆すべての敵に”怒りの日”で攻撃 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオン衝撃波3 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオン衝撃波3 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24104",
+      "attack": "24445",
+      "speed": "322.22"
+    }
+  },
+  "observedAt": 1796353218
+}
