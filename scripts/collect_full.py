@@ -6,7 +6,7 @@ from git_checkpoint import checkpoint as git_checkpoint
 import time
 from pathlib import Path
 from urllib.parse import urldefrag
-from full_parser import parse
+from full_parser import parse, revalidate_saved_stats
 from full_storage import Storage, read, write
 from full_network import Network, StopCollection
 
@@ -57,7 +57,7 @@ def main():
         if cached.exists() and not STORE.page_path(n).exists():
             report = ingest(cached.read_text(encoding='utf-8'),f'https://game.technophere.com/monst/char/{n}/',expected)
             write(STORE.page_path(n),report)
-    # Revalidate only the specific previously misclassified stored records.
+    # Revalidate only proven obsolete stat requirements; preserve all other errors.
     for n,expected in pages.items():
         report = read(STORE.page_path(n))
         if not report:
@@ -66,12 +66,8 @@ def main():
             record = read(STORE.character_path(dex))
             if not record:
                 continue
-            stats = record.get('stats',{})
-            if record.get('formation') == '真獣神化' and 'Lv120' in stats and 'タス最大値' in stats:
-                issues = record.get('issues',[])
-                if 'missing stat: Lv極' in issues:
-                    record['issues'] = [x for x in issues if x != 'missing stat: Lv極']
-                    STORE.put(record)
+            if revalidate_saved_stats(record):
+                STORE.put(record)
         report['missing'] = [dex for dex in expected if not (read(STORE.character_path(dex)) or {}).get('stats') or (read(STORE.character_path(dex)) or {}).get('issues')]
         report['complete'] = not report['missing'] and not report['errors'] and bool(report['observed'])
         write(STORE.page_path(n),report)
