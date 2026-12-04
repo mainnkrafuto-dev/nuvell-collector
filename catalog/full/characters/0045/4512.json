@@ -1,0 +1,167 @@
+{
+  "dexNo": 4512,
+  "heading": "進化：至高の聖剣 エクスカリバー",
+  "formation": "進化",
+  "name": "至高の聖剣 エクスカリバー",
+  "element": "火",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4511/#f4512",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4512.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンコレDX"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,463",
+          "22,323",
+          "438.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,250",
+          "66.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣 超SSターンアクセル プロテクション"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック 全属性キラー 底力"
+        ],
+        [
+          "ストライクショット",
+          "HPを消費しパワーがアップ＆DW、バリア、ワープ、地雷を無効化 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーEL （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16463",
+      "attack": "22323",
+      "speed": "438.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3250",
+      "speed": "66.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣 超SSターンアクセル プロテクション",
+        "abilities": [
+          "アンチ魔法陣",
+          "超SSターンアクセル",
+          "プロテクション"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック 全属性キラー 底力",
+        "abilities": [
+          "アンチブロック",
+          "全属性キラー",
+          "底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "HPを消費しパワーがアップ＆DW、バリア、ワープ、地雷を無効化 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーEL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーEL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20363",
+      "attack": "25573",
+      "speed": "505.03"
+    }
+  },
+  "observedAt": 1796374708
+}
