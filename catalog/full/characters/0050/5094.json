@@ -1,0 +1,167 @@
+{
+  "dexNo": 5094,
+  "heading": "進化：悪を正す冥界の王子 閻魔",
+  "formation": "進化",
+  "name": "悪を正す冥界の王子 閻魔",
+  "element": "闇",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5093/#f5094",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5094.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "闇限定"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,122",
+          "35,550",
+          "355.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,200",
+          "53.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超マインスイーパー アンチ重力バリア 超SSターンアクセル"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ダッシュM ソウルスティールM"
+        ],
+        [
+          "ストライクショット",
+          "自身の減速率を一定期間緩和する 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "攻防アップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13122",
+      "attack": "35550",
+      "speed": "355.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5200",
+      "speed": "53.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超マインスイーパー アンチ重力バリア 超SSターンアクセル",
+        "abilities": [
+          "超マインスイーパー",
+          "アンチ重力バリア",
+          "超SSターンアクセル"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ダッシュM ソウルスティールM",
+        "abilities": [
+          "アンチ減速壁",
+          "ダッシュM",
+          "ソウルスティールM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身の減速率を一定期間緩和する 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "攻防アップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "攻防アップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17022",
+      "attack": "40750",
+      "speed": "409.32"
+    }
+  },
+  "observedAt": 1796356590
+}
