@@ -1,0 +1,171 @@
+{
+  "dexNo": 4339,
+  "heading": "神化：悲劇の屍術少女 ジュジュ・アロメロ",
+  "formation": "神化",
+  "name": "悲劇の屍術少女 ジュジュ・アロメロ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4337/#f4339",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4339.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "魔法学園ジュエルズ5"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,712",
+          "20,988",
+          "197.57"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,225",
+          "69.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 友情コンボ×2"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ヨーヨー弾 （光） 副友情 拡大爆破弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19712",
+      "attack": "20988",
+      "speed": "197.57"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7225",
+      "speed": "69.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 友情コンボ×2",
+        "abilities": [
+          "アンチダメージウォール",
+          "友情コンボ×2"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁",
+        "abilities": [
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ヨーヨー弾 （光） 副友情 拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ヨーヨー弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 拡大爆破弾 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23912",
+      "attack": "28213",
+      "speed": "267.27"
+    }
+  },
+  "observedAt": 1796380441
+}
