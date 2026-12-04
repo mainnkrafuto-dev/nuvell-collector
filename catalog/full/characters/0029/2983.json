@@ -1,0 +1,150 @@
+{
+  "dexNo": 2983,
+  "heading": "進化：天命の兎闘士 ミューラン",
+  "formation": "進化",
+  "name": "天命の兎闘士 ミューラン",
+  "element": "光",
+  "race": "聖域の狩人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2982/#f2983",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2983.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "神獣の聖域"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,435",
+          "17,896",
+          "310.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,675",
+          "110.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 神獣スレイヤー アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通拡散弾EL3 （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17435",
+      "attack": "17896",
+      "speed": "310.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4675",
+      "speed": "110.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 神獣スレイヤー アンチ魔法陣",
+        "abilities": [
+          "アンチダメージウォール",
+          "神獣スレイヤー",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通拡散弾EL3 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通拡散弾EL3 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21335",
+      "attack": "22571",
+      "speed": "421.2"
+    }
+  },
+  "observedAt": 1796423496
+}
