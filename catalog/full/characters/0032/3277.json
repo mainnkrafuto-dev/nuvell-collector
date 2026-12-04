@@ -1,0 +1,149 @@
+{
+  "dexNo": 3277,
+  "heading": "進化：蓮花の法師 法海",
+  "formation": "進化",
+  "name": "蓮花の法師 法海",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3276/#f3277",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3277.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "グランプリ2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,594",
+          "20,075",
+          "308.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,025",
+          "96.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、十字砲を放つ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ロックオン衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18594",
+      "attack": "20075",
+      "speed": "308.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3025",
+      "speed": "96.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール SSターン短縮",
+        "abilities": [
+          "アンチダメージウォール",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、十字砲を放つ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22494",
+      "attack": "23100",
+      "speed": "404.82"
+    }
+  },
+  "observedAt": 1796414248
+}
