@@ -1,0 +1,165 @@
+{
+  "dexNo": 4887,
+  "heading": "進化：魂のロックンロール 幕末リザレクション",
+  "formation": "進化",
+  "name": "魂のロックンロール 幕末リザレクション",
+  "element": "木",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4886/#f4887",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4887.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "木限定"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,354",
+          "22,139",
+          "353.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,225",
+          "53.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール 超レーザーストップ 魔王キラーL"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆味方を集める 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強スパークバレット （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20354",
+      "attack": "22139",
+      "speed": "353.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3225",
+      "speed": "53.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール 超レーザーストップ 魔王キラーL",
+        "abilities": [
+          "超アンチダメージウォール",
+          "超レーザーストップ",
+          "魔王キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆味方を集める 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強スパークバレット （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強スパークバレット （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24254",
+      "attack": "25364",
+      "speed": "407.15"
+    }
+  },
+  "observedAt": 1796362790
+}
