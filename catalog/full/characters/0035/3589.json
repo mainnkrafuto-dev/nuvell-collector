@@ -1,0 +1,156 @@
+{
+  "dexNo": 3589,
+  "heading": "神化：魔鉱ノ鬼神 白金大将",
+  "formation": "神化",
+  "name": "魔鉱ノ鬼神 白金大将",
+  "element": "光",
+  "race": "鉱物",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3587/#f3589",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3589.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "花咲ク絆ノ浪漫譚"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,935",
+          "24,019",
+          "171.83"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "8,200",
+          "60.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超爆発 （無） 副友情 超強メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19935",
+      "attack": "24019",
+      "speed": "171.83"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "8200",
+      "speed": "60.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチブロック",
+        "abilities": [
+          "マインスイーパー",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超爆発 （無） 副友情 超強メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 超強メテオ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24135",
+      "attack": "32219",
+      "speed": "232.18"
+    }
+  },
+  "observedAt": 1796404682
+}
