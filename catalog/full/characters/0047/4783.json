@@ -1,0 +1,171 @@
+{
+  "dexNo": 4783,
+  "heading": "神化：聴衆呻らす電激奏者 王昭君",
+  "formation": "神化",
+  "name": "聴衆呻らす電激奏者 王昭君",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4781/#f4783",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4783.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "オリエンタルトラベラーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,172",
+          "21,251",
+          "292.4"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,750",
+          "34.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣 カウンターキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "琵琶の音色で味方を動かし敵へ撃ちこむ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "次元斬 （無） 副友情 8方向レーザーS （水）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19172",
+      "attack": "21251",
+      "speed": "292.4"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3750",
+      "speed": "34.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣 カウンターキラー",
+        "abilities": [
+          "アンチ魔法陣",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "琵琶の音色で味方を動かし敵へ撃ちこむ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "次元斬 （無） 副友情 8方向レーザーS （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "次元斬 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 8方向レーザーS （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23372",
+      "attack": "25001",
+      "speed": "327.25"
+    }
+  },
+  "observedAt": 1796366227
+}

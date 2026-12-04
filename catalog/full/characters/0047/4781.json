@@ -1,0 +1,136 @@
+{
+  "dexNo": 4781,
+  "heading": "進化前：王昭君",
+  "formation": "進化前",
+  "name": "王昭君",
+  "element": "光",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4781/#f4781",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4781.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "オリエンタルトラベラーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,239",
+          "15,681",
+          "377.4"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,450",
+          "17.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵に氷メテオで追い討ち 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "追従型貫通弾 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13239",
+      "attack": "15681",
+      "speed": "377.4"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1450",
+      "speed": "17.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチワープ",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵に氷メテオで追い討ち 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "追従型貫通弾 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "追従型貫通弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15699",
+      "attack": "17131",
+      "speed": "395.25"
+    }
+  },
+  "observedAt": 1796366227
+}
