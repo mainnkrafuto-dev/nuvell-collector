@@ -1,0 +1,165 @@
+{
+  "dexNo": 4812,
+  "heading": "進化：絶望粉砕少女 アミダ",
+  "formation": "進化",
+  "name": "絶望粉砕少女 アミダ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4811/#f4812",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4812.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンコレDX"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,057",
+          "22,707",
+          "312.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,325",
+          "47.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア 友情底力"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆近くの敵にインフィニティブレードで攻撃 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵貫通ロックオン衝撃波3 （光）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19057",
+      "attack": "22707",
+      "speed": "312.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3325",
+      "speed": "47.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア 友情底力",
+        "abilities": [
+          "超アンチ重力バリア",
+          "友情底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アンチ減速壁",
+        "abilities": [
+          "アンチブロック",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆近くの敵にインフィニティブレードで攻撃 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵貫通ロックオン衝撃波3 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵貫通ロックオン衝撃波3 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22957",
+      "attack": "26032",
+      "speed": "360.2"
+    }
+  },
+  "observedAt": 1796365309
+}
