@@ -1,0 +1,164 @@
+{
+  "dexNo": 5084,
+  "heading": "進化：壁の王 ヒストリア・レイス",
+  "formation": "進化",
+  "name": "壁の王 ヒストリア・レイス",
+  "element": "木",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5084/#f5084",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5084.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "進撃の巨人コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,151",
+          "16,401",
+          "249.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,600",
+          "88.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "回復S アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "立体機動装置"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた仲間の状態異常を回復する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "四反射分裂弾 （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19151",
+      "attack": "16401",
+      "speed": "249.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5600",
+      "speed": "88.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "回復S アンチ重力バリア",
+        "abilities": [
+          "回復S",
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "立体機動装置",
+        "abilities": [
+          "立体機動装置"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた仲間の状態異常を回復する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "四反射分裂弾 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "四反射分裂弾 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23051",
+      "attack": "22001",
+      "speed": "337.8"
+    }
+  },
+  "observedAt": 1796356745
+}
