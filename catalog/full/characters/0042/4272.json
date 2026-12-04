@@ -1,0 +1,152 @@
+{
+  "dexNo": 4272,
+  "heading": "進化：最強の姉 志村妙",
+  "formation": "進化",
+  "name": "最強の姉 志村妙",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4271/#f4272",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4272.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "銀魂コラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,919",
+          "14,636",
+          "286.23"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,425",
+          "28.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア 超アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "幻獣キラーM 底力"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にいる敵に、卵焼きで攻撃 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウォールムービングバレット （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14919",
+      "attack": "14636",
+      "speed": "286.23"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1425",
+      "speed": "28.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア 超アンチダメージウォール",
+        "abilities": [
+          "超アンチ重力バリア",
+          "超アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "幻獣キラーM 底力",
+        "abilities": [
+          "幻獣キラーM",
+          "底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にいる敵に、卵焼きで攻撃 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウォールムービングバレット （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウォールムービングバレット （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17379",
+      "attack": "16061",
+      "speed": "314.28"
+    }
+  },
+  "observedAt": 1796382483
+}
