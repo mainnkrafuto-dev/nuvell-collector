@@ -1,0 +1,172 @@
+{
+  "dexNo": 3802,
+  "heading": "獣神化：クリスマスの大楽聖 ベートーヴェン",
+  "formation": "獣神化",
+  "name": "クリスマスの大楽聖 ベートーヴェン",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3802/#f3802",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3802.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "クリスマス2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,700",
+          "25,134",
+          "302.8"
+        ],
+        [
+          "Lv120",
+          "20,076",
+          "26,172",
+          "319.83"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "3,100",
+          "37.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "運命の旋律で味方を動かし敵へ撃ちこむ 20+4ターン"
+        ],
+        [
+          "友情コンボ",
+          "爆破拡散弾 （火） 副友情 エナジーサークルM （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18700",
+      "attack": "25134",
+      "speed": "302.8"
+    },
+    "Lv120": {
+      "hp": "20076",
+      "attack": "26172",
+      "speed": "319.83"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "3100",
+      "speed": "37.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチブロック",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "運命の旋律で味方を動かし敵へ撃ちこむ 20+4ターン",
+        "abilities": [],
+        "subtexts": [
+          "20+4ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爆破拡散弾 （火） 副友情 エナジーサークルM （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爆破拡散弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 エナジーサークルM （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23600",
+      "attack": "28234",
+      "speed": "340.2"
+    },
+    "Lv120": {
+      "hp": "24976",
+      "attack": "29272",
+      "speed": "357.23"
+    }
+  },
+  "observedAt": 1796398035
+}
