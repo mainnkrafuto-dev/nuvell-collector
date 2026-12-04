@@ -1,0 +1,172 @@
+{
+  "dexNo": 4571,
+  "heading": "獣神化：勇猛果敢の剣豪将軍 足利義輝",
+  "formation": "獣神化",
+  "name": "勇猛果敢の剣豪将軍 足利義輝",
+  "element": "火",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4570/#f4571",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4571.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "剣豪烈風伝2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,725",
+          "22,999",
+          "299.47"
+        ],
+        [
+          "Lv120",
+          "21,121",
+          "23,991",
+          "316.5"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "3,375",
+          "45.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に弾を放ち、敵を伝う無属性の電気攻撃で追撃 16+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "次元斬 （無） 副友情 電撃弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19725",
+      "attack": "22999",
+      "speed": "299.47"
+    },
+    "Lv120": {
+      "hp": "21121",
+      "attack": "23991",
+      "speed": "316.5"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "3375",
+      "speed": "45.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチダメージウォール",
+        "abilities": [
+          "マインスイーパー",
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に弾を放ち、敵を伝う無属性の電気攻撃で追撃 16+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "16+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "次元斬 （無） 副友情 電撃弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "次元斬 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 電撃弾 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24625",
+      "attack": "26374",
+      "speed": "344.52"
+    },
+    "Lv120": {
+      "hp": "26021",
+      "attack": "27366",
+      "speed": "361.55"
+    }
+  },
+  "observedAt": 1796372952
+}
