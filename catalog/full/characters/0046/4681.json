@@ -1,0 +1,167 @@
+{
+  "dexNo": 4681,
+  "heading": "進化：竜の王 アクノロギア",
+  "formation": "進化",
+  "name": "竜の王 アクノロギア",
+  "element": "闇",
+  "race": "ドラゴン",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4680/#f4681",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4681.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "フェアリーテイルコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "22,135",
+          "24,046",
+          "207.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,225",
+          "73.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 超アンチウィンド ドラゴンキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック ダッシュ ドレイン"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆すべての敵にエターナルフレアで攻撃 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウォールスルーバレット （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "22135",
+      "attack": "24046",
+      "speed": "207.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8225",
+      "speed": "73.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 超アンチウィンド ドラゴンキラー",
+        "abilities": [
+          "飛行",
+          "超アンチウィンド",
+          "ドラゴンキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック ダッシュ ドレイン",
+        "abilities": [
+          "アンチブロック",
+          "ダッシュ",
+          "ドレイン"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆すべての敵にエターナルフレアで攻撃 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウォールスルーバレット （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウォールスルーバレット （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "26035",
+      "attack": "32271",
+      "speed": "280.6"
+    }
+  },
+  "observedAt": 1796369235
+}
