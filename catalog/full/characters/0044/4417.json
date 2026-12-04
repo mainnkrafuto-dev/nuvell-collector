@@ -1,0 +1,149 @@
+{
+  "dexNo": 4417,
+  "heading": "進化：ホームズのおとも アイリーン・アドラー",
+  "formation": "進化",
+  "name": "ホームズのおとも アイリーン・アドラー",
+  "element": "光",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4416/#f4417",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4417.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "フレンドガチャ（恒常）"
+    ],
+    "登場": [
+      "フレンドガチャ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,553",
+          "20,256",
+          "261.17"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,925",
+          "92.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆壁をすり抜け反対側から出現する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡大貫通ロックオン衝撃波 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16553",
+      "attack": "20256",
+      "speed": "261.17"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6925",
+      "speed": "92.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ減速壁",
+        "abilities": [
+          "飛行",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆壁をすり抜け反対側から出現する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡大貫通ロックオン衝撃波 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡大貫通ロックオン衝撃波 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20453",
+      "attack": "27181",
+      "speed": "353.82"
+    }
+  },
+  "observedAt": 1796377804
+}
