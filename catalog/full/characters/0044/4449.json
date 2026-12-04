@@ -1,0 +1,152 @@
+{
+  "dexNo": 4449,
+  "heading": "進化：王直属護衛軍 シャウアプフ",
+  "formation": "進化",
+  "name": "王直属護衛軍 シャウアプフ",
+  "element": "光",
+  "race": "キメラアント",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4448/#f4449",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4449.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ハンターハンターコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,142",
+          "16,906",
+          "297.87"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,775",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ魔法陣 獣キラー"
+        ],
+        [
+          "ゲージショット",
+          "亜人キラー"
+        ],
+        [
+          "ストライクショット",
+          "自身の体を分裂させて無数の分身で攻撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射拡散弾EL5 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16142",
+      "attack": "16906",
+      "speed": "297.87"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5775",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ魔法陣 獣キラー",
+        "abilities": [
+          "飛行",
+          "アンチ魔法陣",
+          "獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "亜人キラー",
+        "abilities": [
+          "亜人キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身の体を分裂させて無数の分身で攻撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射拡散弾EL5 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射拡散弾EL5 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20042",
+      "attack": "22681",
+      "speed": "403.27"
+    }
+  },
+  "observedAt": 1796376812
+}
