@@ -1,0 +1,136 @@
+{
+  "dexNo": 5337,
+  "heading": "進化前：西施",
+  "formation": "進化前",
+  "name": "西施",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5337/#f5337",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5337.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "オリエンタルトラベラーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,377",
+          "15,576",
+          "312.37"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,425",
+          "37.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "分裂貫通衝撃波3 （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11377",
+      "attack": "15576",
+      "speed": "312.37"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1425",
+      "speed": "37.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチワープ",
+        "abilities": [
+          "マインスイーパー",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "分裂貫通衝撃波3 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "分裂貫通衝撃波3 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13837",
+      "attack": "17001",
+      "speed": "349.77"
+    }
+  },
+  "observedAt": 1796343618
+}

@@ -1,0 +1,173 @@
+{
+  "dexNo": 5340,
+  "heading": "獣神化：天地を魅了せし美貌の仙女 西施",
+  "formation": "獣神化",
+  "name": "天地を魅了せし美貌の仙女 西施",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5337/#f5340",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5340.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "オリエンタルトラベラーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,114",
+          "26,825",
+          "336.27"
+        ],
+        [
+          "Lv120",
+          "20,342",
+          "27,644",
+          "356.93"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "3,675",
+          "35.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM アンチワープ 水属性キラー"
+        ],
+        [
+          "ストライクショット",
+          "仙女の力で味方を動かし敵へ撃ちこむ 16+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップ （無） 副友情 超絶爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19114",
+      "attack": "26825",
+      "speed": "336.27"
+    },
+    "Lv120": {
+      "hp": "20342",
+      "attack": "27644",
+      "speed": "356.93"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "3675",
+      "speed": "35.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM アンチワープ 水属性キラー",
+        "abilities": [
+          "マインスイーパーM",
+          "アンチワープ",
+          "水属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仙女の力で味方を動かし敵へ撃ちこむ 16+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "16+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップ （無） 副友情 超絶爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 超絶爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24014",
+      "attack": "30500",
+      "speed": "371.97"
+    },
+    "Lv120": {
+      "hp": "25242",
+      "attack": "31319",
+      "speed": "392.63"
+    }
+  },
+  "observedAt": 1796343618
+}
