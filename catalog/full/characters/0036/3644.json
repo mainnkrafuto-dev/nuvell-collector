@@ -1,0 +1,187 @@
+{
+  "dexNo": 3644,
+  "heading": "獣神化：極ノ忍 HANZO MV",
+  "formation": "獣神化",
+  "name": "極ノ忍 HANZO MV",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3644/#f3644",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3644.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ソラノカナタ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,484",
+          "21,563",
+          "370"
+        ],
+        [
+          "Lv120",
+          "20,875",
+          "22,542",
+          "388.87"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "3,475",
+          "52.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア SSターン短縮"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12+16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通ホーミング12 （火） 副友情 超強斬撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19484",
+      "attack": "21563",
+      "speed": "370"
+    },
+    "Lv120": {
+      "hp": "20875",
+      "attack": "22542",
+      "speed": "388.87"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "3475",
+      "speed": "52.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア SSターン短縮",
+        "abilities": [
+          "アンチ重力バリア",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 12+16ターン",
+        "abilities": [],
+        "subtexts": [
+          "12+16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通ホーミング12 （火） 副友情 超強斬撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通ホーミング12 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 超強斬撃 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24384",
+      "attack": "25038",
+      "speed": "422.7"
+    },
+    "Lv120": {
+      "hp": "25775",
+      "attack": "26017",
+      "speed": "441.57"
+    }
+  },
+  "observedAt": 1796402809
+}
