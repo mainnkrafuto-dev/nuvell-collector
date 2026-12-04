@@ -1,0 +1,137 @@
+{
+  "dexNo": 3173,
+  "heading": "進化前：サポテンダー",
+  "formation": "進化前",
+  "name": "サポテンダー",
+  "element": "火",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/3173/#f3173",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3173.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "FFコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "4,600",
+          "5,985",
+          "198.6"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "2,025",
+          "69.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "多数のホーミング弾を放つ 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通拡散弾L2 （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "4600",
+      "attack": "5985",
+      "speed": "198.6"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "2025",
+      "speed": "69.7"
+    }
+  },
+  "abilityRows": {
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "多数のホーミング弾を放つ 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通拡散弾L2 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通拡散弾L2 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "missing row: アビリティ"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "6000",
+      "attack": "8010",
+      "speed": "268.3"
+    }
+  },
+  "observedAt": 1796417534
+}
