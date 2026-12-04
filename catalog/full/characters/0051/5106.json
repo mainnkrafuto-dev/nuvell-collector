@@ -1,0 +1,150 @@
+{
+  "dexNo": 5106,
+  "heading": "進化：注射機竜 ピキュール・ドラゴン",
+  "formation": "進化",
+  "name": "注射機竜 ピキュール・ドラゴン",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5105/#f5106",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5106.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "鋼鉄の誓い2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,593",
+          "25,879",
+          "152.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,900",
+          "54.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ ロボットキラーM 魔族キラーM"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に全ての敵に波動砲を放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通毒ロックオン衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21593",
+      "attack": "25879",
+      "speed": "152.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8900",
+      "speed": "54.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ ロボットキラーM 魔族キラーM",
+        "abilities": [
+          "アンチワープ",
+          "ロボットキラーM",
+          "魔族キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に全ての敵に波動砲を放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通毒ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通毒ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25493",
+      "attack": "34779",
+      "speed": "207.07"
+    }
+  },
+  "observedAt": 1796356185
+}
