@@ -1,0 +1,171 @@
+{
+  "dexNo": 3778,
+  "heading": "神化：凶暴なる死霊術師 アラミタマ",
+  "formation": "神化",
+  "name": "凶暴なる死霊術師 アラミタマ",
+  "element": "水",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3777/#f3778",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3778.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爆絶 〜魂の高校生〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,158",
+          "14,364",
+          "303.27"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,000",
+          "153"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーがアップ＆ふれた味方の数に応じて攻撃力がアップする 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射レーザーEL4 （水） 副友情 乱気弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17158",
+      "attack": "14364",
+      "speed": "303.27"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7000",
+      "speed": "153"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア レーザーストップ",
+        "abilities": [
+          "アンチ重力バリア",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーがアップ＆ふれた味方の数に応じて攻撃力がアップする 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射レーザーEL4 （水） 副友情 乱気弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射レーザーEL4 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 乱気弾 （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21358",
+      "attack": "21364",
+      "speed": "456.27"
+    }
+  },
+  "observedAt": 1796398860
+}
