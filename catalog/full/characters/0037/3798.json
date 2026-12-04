@@ -1,0 +1,150 @@
+{
+  "dexNo": 3798,
+  "heading": "進化：敗走の神 フォボス",
+  "formation": "進化",
+  "name": "敗走の神 フォボス",
+  "element": "闇",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3797/#f3798",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3798.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "躍動のオリュンポス"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,335",
+          "24,562",
+          "208.1"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,450",
+          "73.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチウィンド アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "衛星弾4 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19335",
+      "attack": "24562",
+      "speed": "208.1"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8450",
+      "speed": "73.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチウィンド アンチ減速壁",
+        "abilities": [
+          "マインスイーパー",
+          "アンチウィンド",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "衛星弾4 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "衛星弾4 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23235",
+      "attack": "33012",
+      "speed": "282.05"
+    }
+  },
+  "observedAt": 1796398205
+}
