@@ -1,0 +1,172 @@
+{
+  "dexNo": 4402,
+  "heading": "神化：豪傑なる局長 芹沢鴨",
+  "formation": "神化",
+  "name": "豪傑なる局長 芹沢鴨",
+  "element": "火",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4400/#f4402",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4402.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝 参之章"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,933",
+          "25,098",
+          "192.9"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,150",
+          "68"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆周囲の敵を斬りつける 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "扇形拡散弾10 （火） 副友情 斬撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17933",
+      "attack": "25098",
+      "speed": "192.9"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7150",
+      "speed": "68"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチワープ",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 ダッシュ",
+        "abilities": [
+          "アンチ減速壁",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆周囲の敵を斬りつける 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "扇形拡散弾10 （火） 副友情 斬撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "扇形拡散弾10 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 斬撃 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22133",
+      "attack": "32248",
+      "speed": "260.9"
+    }
+  },
+  "observedAt": 1796378340
+}
