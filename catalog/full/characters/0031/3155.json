@@ -1,0 +1,164 @@
+{
+  "dexNo": 3155,
+  "heading": "進化：破壊の堕天使 ケフカ",
+  "formation": "進化",
+  "name": "破壊の堕天使 ケフカ",
+  "element": "火",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3154/#f3155",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3155.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "FFコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,155",
+          "15,245",
+          "325.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,200",
+          "115.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にはかいのつばさで攻撃 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "全属性ホーミング25 （全）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18155",
+      "attack": "15245",
+      "speed": "325.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5200",
+      "speed": "115.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチウィンド",
+        "abilities": [
+          "飛行",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にはかいのつばさで攻撃 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全属性ホーミング25 （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全属性ホーミング25 （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22055",
+      "attack": "20445",
+      "speed": "441.37"
+    }
+  },
+  "observedAt": 1796418121
+}
