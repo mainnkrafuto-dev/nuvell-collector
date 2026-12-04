@@ -1,0 +1,151 @@
+{
+  "dexNo": 4451,
+  "heading": "進化：ゲームマスター レイザー",
+  "formation": "進化",
+  "name": "ゲームマスター レイザー",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4450/#f4451",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4451.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ハンターハンターコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,898",
+          "15,867",
+          "175.17"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "5,400",
+          "61.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "光属性キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ ダッシュM"
+        ],
+        [
+          "ストライクショット",
+          "オーラを纏ったボールを放ち、敵をふっとばす 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "気弾 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13898",
+      "attack": "15867",
+      "speed": "175.17"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "5400",
+      "speed": "61.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "光属性キラー",
+        "abilities": [
+          "光属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ ダッシュM",
+        "abilities": [
+          "アンチワープ",
+          "ダッシュM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "オーラを纏ったボールを放ち、敵をふっとばす 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "気弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "気弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16358",
+      "attack": "21267",
+      "speed": "236.37"
+    }
+  },
+  "observedAt": 1796376737
+}
