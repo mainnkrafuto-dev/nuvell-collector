@@ -1,0 +1,136 @@
+{
+  "dexNo": 3165,
+  "heading": "進化：勇者 ウォーリア オブ ライト",
+  "formation": "進化",
+  "name": "勇者 ウォーリア オブ ライト",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3164/#f3165",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3165.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "FFコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,150",
+          "18,484",
+          "212.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,550",
+          "79.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー 魔王キラー"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵の弱点ヒット時に大ダメージを与える 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ホーミング8 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20150",
+      "attack": "18484",
+      "speed": "212.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5550",
+      "speed": "79.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー 魔王キラー",
+        "abilities": [
+          "マインスイーパー",
+          "魔王キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵の弱点ヒット時に大ダメージを与える 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ホーミング8 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ホーミング8 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24050",
+      "attack": "24034",
+      "speed": "291.33"
+    }
+  },
+  "observedAt": 1796417702
+}
