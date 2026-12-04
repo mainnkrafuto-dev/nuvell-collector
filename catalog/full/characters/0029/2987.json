@@ -1,0 +1,135 @@
+{
+  "dexNo": 2987,
+  "heading": "進化前：クリスタル",
+  "formation": "進化前",
+  "name": "クリスタル",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2987/#f2987",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2987.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "魔法学園ジュエルズ8"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,725",
+          "14,921",
+          "370.2"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,450",
+          "37.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "亜人キラーEL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打しふっとばす＆HPを回復 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "次元斬 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15725",
+      "attack": "14921",
+      "speed": "370.2"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1450",
+      "speed": "37.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "亜人キラーEL",
+        "abilities": [
+          "亜人キラーEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打しふっとばす＆HPを回復 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "次元斬 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "次元斬 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18185",
+      "attack": "16371",
+      "speed": "407.6"
+    }
+  },
+  "observedAt": 1796423332
+}
