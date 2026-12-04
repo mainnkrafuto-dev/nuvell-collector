@@ -1,0 +1,137 @@
+{
+  "dexNo": 5196,
+  "heading": "進化：｢不殺｣のグレイロード",
+  "formation": "進化",
+  "name": "｢不殺｣のグレイロード",
+  "element": "水",
+  "race": "魔神",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5196/#f5196",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5196.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "七つの大罪コラボ2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,368",
+          "13,834",
+          "248.57"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,700",
+          "87.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチウィンド ロボットキラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵のターンを”呪縛怨鎖”で増加させる 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通ホーミング6 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12368",
+      "attack": "13834",
+      "speed": "248.57"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4700",
+      "speed": "87.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチウィンド ロボットキラーM",
+        "abilities": [
+          "マインスイーパー",
+          "アンチウィンド",
+          "ロボットキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵のターンを”呪縛怨鎖”で増加させる 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通ホーミング6 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通ホーミング6 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14828",
+      "attack": "18534",
+      "speed": "336.12"
+    }
+  },
+  "observedAt": 1796352641
+}
