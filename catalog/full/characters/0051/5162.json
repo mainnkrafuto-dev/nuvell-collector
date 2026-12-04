@@ -1,0 +1,165 @@
+{
+  "dexNo": 5162,
+  "heading": "進化：暴怒の巨竜 タラスク",
+  "formation": "進化",
+  "name": "暴怒の巨竜 タラスク",
+  "element": "闇",
+  "race": "鉱物",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5161/#f5162",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5162.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "宿命の討魔録"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,112",
+          "21,690",
+          "171.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,425",
+          "61.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック 魔法陣ブースト"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、白爆発を放つ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ブレス （闇）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17112",
+      "attack": "21690",
+      "speed": "171.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7425",
+      "speed": "61.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 友情ブースト",
+        "abilities": [
+          "アンチウィンド",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック 魔法陣ブースト",
+        "abilities": [
+          "アンチブロック",
+          "魔法陣ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、白爆発を放つ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ブレス （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ブレス （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21012",
+      "attack": "29115",
+      "speed": "233.03"
+    }
+  },
+  "observedAt": 1796354033
+}
