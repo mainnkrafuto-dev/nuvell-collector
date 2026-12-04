@@ -1,0 +1,163 @@
+{
+  "dexNo": 4054,
+  "heading": "進化：六番隊隊長 朽木白哉",
+  "formation": "進化",
+  "name": "六番隊隊長 朽木白哉",
+  "element": "火",
+  "race": "死神",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4053/#f4054",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4054.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ブリーチコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,766",
+          "16,624",
+          "293.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,675",
+          "103.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆すべての敵を千本桜景厳で攻撃 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通ホーミング8 （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16766",
+      "attack": "16624",
+      "speed": "293.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5675",
+      "speed": "103.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆すべての敵を千本桜景厳で攻撃 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通ホーミング8 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通ホーミング8 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20666",
+      "attack": "22299",
+      "speed": "397.47"
+    }
+  },
+  "observedAt": 1796389503
+}
