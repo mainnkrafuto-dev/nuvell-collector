@@ -5,37 +5,12 @@
     8929
   ],
   "observed": [
-    8927
+    8927,
+    8928,
+    8929
   ],
-  "missing": [
-    8929,
-    8928
-  ],
-  "errors": [
-    {
-      "dexNo": 8928,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.8928",
-        "闇",
-        "亜人",
-        "貫通",
-        "超パワー",
-        "★6"
-      ]
-    },
-    {
-      "dexNo": 8929,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.8929",
-        "闇",
-        "亜人",
-        "反射",
-        "超砲撃",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
