@@ -1,0 +1,166 @@
+{
+  "dexNo": 4943,
+  "heading": "進化：真理の守護者 ラプラス",
+  "formation": "進化",
+  "name": "真理の守護者 ラプラス",
+  "element": "火",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4942/#f4943",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4943.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "火限定"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,226",
+          "21,144",
+          "309.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,100",
+          "46.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール アンチ魔法陣 レーザーバリアキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ ダッシュM"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "追撃貫通弾 （火）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16226",
+      "attack": "21144",
+      "speed": "309.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3100",
+      "speed": "46.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール アンチ魔法陣 レーザーバリアキラー",
+        "abilities": [
+          "超アンチダメージウォール",
+          "アンチ魔法陣",
+          "レーザーバリアキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ ダッシュM",
+        "abilities": [
+          "アンチワープ",
+          "ダッシュM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "追撃貫通弾 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "追撃貫通弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20126",
+      "attack": "24244",
+      "speed": "356.05"
+    }
+  },
+  "observedAt": 1796361064
+}
