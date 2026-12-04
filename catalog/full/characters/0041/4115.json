@@ -1,0 +1,136 @@
+{
+  "dexNo": 4115,
+  "heading": "進化前：ヴァルカン",
+  "formation": "進化前",
+  "name": "ヴァルカン",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/4115/#f4115",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4115.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "プロメアコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "9,527",
+          "1,387",
+          "165.47"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "4,900",
+          "57.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ドラゴンキラー 聖騎士キラー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "バラージショットガン （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "9527",
+      "attack": "1387",
+      "speed": "165.47"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "4900",
+      "speed": "57.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ドラゴンキラー 聖騎士キラー",
+        "abilities": [
+          "ドラゴンキラー",
+          "聖騎士キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バラージショットガン （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バラージショットガン （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "10927",
+      "attack": "6287",
+      "speed": "223.27"
+    }
+  },
+  "observedAt": 1796387422
+}
