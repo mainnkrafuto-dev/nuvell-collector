@@ -1,0 +1,136 @@
+{
+  "dexNo": 4192,
+  "heading": "進化前：麗日お茶子",
+  "formation": "進化前",
+  "name": "麗日お茶子",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/4192/#f4192",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4192.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ヒロアカコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "8,032",
+          "9,618",
+          "269.1"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "450",
+          "12.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 水属性キラー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ボムスロー （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "8032",
+      "attack": "9618",
+      "speed": "269.1"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "450",
+      "speed": "12.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 水属性キラー",
+        "abilities": [
+          "アンチウィンド",
+          "水属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ボムスロー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ボムスロー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9432",
+      "attack": "10068",
+      "speed": "281.85"
+    }
+  },
+  "observedAt": 1796385129
+}

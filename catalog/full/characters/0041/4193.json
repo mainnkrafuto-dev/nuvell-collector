@@ -1,0 +1,152 @@
+{
+  "dexNo": 4193,
+  "heading": "進化：ゼログラビティ 麗日お茶子",
+  "formation": "進化",
+  "name": "ゼログラビティ 麗日お茶子",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4192/#f4193",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4193.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ヒロアカコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,919",
+          "14,303",
+          "315.6"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,400",
+          "31.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 水属性キラー"
+        ],
+        [
+          "ゲージショット",
+          "飛行 超アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆ふれた敵を浮かせて落とし攻撃 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "ボムスロー （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13919",
+      "attack": "14303",
+      "speed": "315.6"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1400",
+      "speed": "31.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 水属性キラー",
+        "abilities": [
+          "アンチウィンド",
+          "水属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "飛行 超アンチワープ",
+        "abilities": [
+          "飛行",
+          "超アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆ふれた敵を浮かせて落とし攻撃 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ボムスロー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ボムスロー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16379",
+      "attack": "15703",
+      "speed": "347.05"
+    }
+  },
+  "observedAt": 1796385129
+}
