@@ -1,0 +1,149 @@
+{
+  "dexNo": 3763,
+  "heading": "進化：銀世界の狙撃手 リンクス・シベリー",
+  "formation": "進化",
+  "name": "銀世界の狙撃手 リンクス・シベリー",
+  "element": "闇",
+  "race": "獣",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3762/#f3763",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3763.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "魔法学園ジュエルズ4"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,260",
+          "21,563",
+          "146.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,675",
+          "51.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 友情ブースト（ラック）"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、反撃モードになる 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインダンクレーザーEL （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21260",
+      "attack": "21563",
+      "speed": "146.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6675",
+      "speed": "51.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 友情ブースト（ラック）",
+        "abilities": [
+          "アンチワープ",
+          "友情ブースト（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、反撃モードになる 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインダンクレーザーEL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインダンクレーザーEL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25160",
+      "attack": "28238",
+      "speed": "198.08"
+    }
+  },
+  "observedAt": 1796399369
+}
