@@ -3,26 +3,11 @@
   "expected": [
     8932
   ],
-  "observed": [],
-  "missing": [
+  "observed": [
     8932
   ],
-  "errors": [
-    {
-      "dexNo": 8932,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.8932",
-        "闇",
-        "亜人",
-        "貫通",
-        "超砲撃",
-        "★6"
-      ]
-    },
-    {
-      "reason": "no valid forms"
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
