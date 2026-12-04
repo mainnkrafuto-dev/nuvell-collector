@@ -1,0 +1,149 @@
+{
+  "dexNo": 5355,
+  "heading": "進化：豪掘之重鬼 掘朔",
+  "formation": "進化",
+  "name": "豪掘之重鬼 掘朔",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5354/#f5355",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5355.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "黄昏の閃巧廃鬼団"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,235",
+          "26,284",
+          "182.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,975",
+          "63.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 友情コンボ×2"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打＆敵の数が多いほど大ダメージ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "チップソー （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19235",
+      "attack": "26284",
+      "speed": "182.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8975",
+      "speed": "63.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 友情コンボ×2",
+        "abilities": [
+          "アンチワープ",
+          "友情コンボ×2"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打＆敵の数が多いほど大ダメージ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "チップソー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "チップソー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23135",
+      "attack": "35259",
+      "speed": "246.48"
+    }
+  },
+  "observedAt": 1796342975
+}
