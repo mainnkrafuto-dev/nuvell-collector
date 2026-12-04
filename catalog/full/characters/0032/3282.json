@@ -1,0 +1,158 @@
+{
+  "dexNo": 3282,
+  "heading": "神化：天使の牢獄の支配者 サンダルフォン",
+  "formation": "神化",
+  "name": "天使の牢獄の支配者 サンダルフォン",
+  "element": "光",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3280/#f3282",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3282.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,883",
+          "17,536",
+          "349.43"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "2,550",
+          "52.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "リジェネ 超アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "回復M"
+        ],
+        [
+          "ストライクショット",
+          "HIT数で威力が変わる爆弾を、最初の敵にセットし爆発 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "回復弾 （無） 副友情 反射衝撃波6 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19883",
+      "attack": "17536",
+      "speed": "349.43"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "2550",
+      "speed": "52.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "リジェネ 超アンチワープ",
+        "abilities": [
+          "リジェネ",
+          "超アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "回復M",
+        "abilities": [
+          "回復M"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "HIT数で威力が変わる爆弾を、最初の敵にセットし爆発 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "回復弾 （無） 副友情 反射衝撃波6 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "回復弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 反射衝撃波6 （光）",
+            "annotations": [
+              "副友情",
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24083",
+      "attack": "20086",
+      "speed": "402.13"
+    }
+  },
+  "observedAt": 1796414073
+}
