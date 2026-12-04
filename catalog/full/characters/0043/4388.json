@@ -1,0 +1,165 @@
+{
+  "dexNo": 4388,
+  "heading": "進化：「王国」の天聖 マルクト",
+  "formation": "進化",
+  "name": "「王国」の天聖 マルクト",
+  "element": "火",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4387/#f4388",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4388.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜悪しき天聖・廻〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,237",
+          "14,580",
+          "280.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,125",
+          "141.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチ減速壁 聖騎士キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵にHIT数に応じて威力が増すメテオで追い討ち 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射クロスレーザーEL （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17237",
+      "attack": "14580",
+      "speed": "280.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7125",
+      "speed": "141.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチウィンド",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ減速壁 聖騎士キラー",
+        "abilities": [
+          "アンチ減速壁",
+          "聖騎士キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵にHIT数に応じて威力が増すメテオで追い討ち 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射クロスレーザーEL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射クロスレーザーEL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21137",
+      "attack": "21705",
+      "speed": "422.42"
+    }
+  },
+  "observedAt": 1796378767
+}
