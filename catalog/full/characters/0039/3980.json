@@ -1,0 +1,164 @@
+{
+  "dexNo": 3980,
+  "heading": "進化：英気の守護神獣 レキオウ",
+  "formation": "進化",
+  "name": "英気の守護神獣 レキオウ",
+  "element": "火",
+  "race": "神獣",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3979/#f3980",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3980.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "神獣の聖域"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,254",
+          "16,445",
+          "336.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,625",
+          "118.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM リジェネ"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーがアップ＆ヒットした敵の弱点を全て出現させる 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強スパークバレット （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18254",
+      "attack": "16445",
+      "speed": "336.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5625",
+      "speed": "118.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM リジェネ",
+        "abilities": [
+          "マインスイーパーM",
+          "リジェネ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーがアップ＆ヒットした敵の弱点を全て出現させる 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強スパークバレット （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強スパークバレット （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22154",
+      "attack": "22070",
+      "speed": "454.52"
+    }
+  },
+  "observedAt": 1796392364
+}
