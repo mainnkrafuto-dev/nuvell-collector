@@ -1,0 +1,163 @@
+{
+  "dexNo": 4260,
+  "heading": "進化：魂の灯籠姫 葉月",
+  "formation": "進化",
+  "name": "魂の灯籠姫 葉月",
+  "element": "光",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4259/#f4260",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4260.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "夏休み2019"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,704",
+          "14,908",
+          "298.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,100",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "聖騎士キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵すべてをHP吸収状態にする 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "スターレーザーL （光）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18704",
+      "attack": "14908",
+      "speed": "298.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5100",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "聖騎士キラーM",
+        "abilities": [
+          "聖騎士キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵すべてをHP吸収状態にする 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スターレーザーL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スターレーザーL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22604",
+      "attack": "20008",
+      "speed": "403.6"
+    }
+  },
+  "observedAt": 1796382919
+}
