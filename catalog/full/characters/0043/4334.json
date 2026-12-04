@@ -1,0 +1,163 @@
+{
+  "dexNo": 4334,
+  "heading": "進化：深淵を刈りし不死者 シュライミ",
+  "formation": "進化",
+  "name": "深淵を刈りし不死者 シュライミ",
+  "element": "水",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4333/#f4334",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4334.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "魔法学園ジュエルズ5"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,543",
+          "20,773",
+          "200.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,100",
+          "71.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ＆反撃モードになる 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "長薙ぎ払い （水）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19543",
+      "attack": "20773",
+      "speed": "200.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7100",
+      "speed": "71.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ＆反撃モードになる 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "長薙ぎ払い （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "長薙ぎ払い （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23443",
+      "attack": "27873",
+      "speed": "271.93"
+    }
+  },
+  "observedAt": 1796380615
+}
