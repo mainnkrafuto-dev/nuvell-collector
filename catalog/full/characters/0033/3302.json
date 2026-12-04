@@ -1,0 +1,135 @@
+{
+  "dexNo": 3302,
+  "heading": "進化前：ポー&BB-8",
+  "formation": "進化前",
+  "name": "ポー&BB-8",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/3302/#f3302",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3302.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "スタ玉（期間限定）"
+    ],
+    "登場": [
+      "スターウォーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "5,695",
+          "10,125",
+          "267.87"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "975",
+          "26.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウェーブ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "5695",
+      "attack": "10125",
+      "speed": "267.87"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "975",
+      "speed": "26.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウェーブ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "7095",
+      "attack": "11100",
+      "speed": "294.22"
+    }
+  },
+  "observedAt": 1796413421
+}
