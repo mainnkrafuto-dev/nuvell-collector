@@ -1,0 +1,187 @@
+{
+  "dexNo": 5167,
+  "heading": "獣神化：世話焼きお姉さん系オペレーティングAI オペコ MV",
+  "formation": "獣神化",
+  "name": "世話焼きお姉さん系オペレーティングAI オペコ MV",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5167/#f5167",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5167.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ルシファー 絶望の夜明け"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,197",
+          "20,345",
+          "367"
+        ],
+        [
+          "Lv120",
+          "19,645",
+          "21,312",
+          "385.87"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "2,975",
+          "55.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間のパワーを一定期間アップ 12+4ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強プラズマ （闇） 副友情 超強爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18197",
+      "attack": "20345",
+      "speed": "367"
+    },
+    "Lv120": {
+      "hp": "19645",
+      "attack": "21312",
+      "speed": "385.87"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "2975",
+      "speed": "55.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチダメージウォール",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターンチャージ",
+        "abilities": [
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間のパワーを一定期間アップ 12+4ターン",
+        "abilities": [],
+        "subtexts": [
+          "12+4ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強プラズマ （闇） 副友情 超強爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強プラズマ （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 超強爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23097",
+      "attack": "23320",
+      "speed": "422.25"
+    },
+    "Lv120": {
+      "hp": "24545",
+      "attack": "24287",
+      "speed": "441.12"
+    }
+  },
+  "observedAt": 1796353886
+}
