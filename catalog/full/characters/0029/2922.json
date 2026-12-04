@@ -1,0 +1,135 @@
+{
+  "dexNo": 2922,
+  "heading": "進化前：コンモドゥス",
+  "formation": "進化前",
+  "name": "コンモドゥス",
+  "element": "水",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/2922/#f2922",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2922.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "英雄譚Ⅱ～道を開く者～"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "9,151",
+          "11,534",
+          "127.8"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,125",
+          "12.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆反撃モードになる 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ロックオン衝撃波3 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "9151",
+      "attack": "11534",
+      "speed": "127.8"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1125",
+      "speed": "12.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆反撃モードになる 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ロックオン衝撃波3 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ロックオン衝撃波3 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "10551",
+      "attack": "12659",
+      "speed": "140.6"
+    }
+  },
+  "observedAt": 1796425261
+}
