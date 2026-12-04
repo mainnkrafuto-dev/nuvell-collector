@@ -1,0 +1,164 @@
+{
+  "dexNo": 3126,
+  "heading": "進化：愛と美の女神 イシュタル",
+  "formation": "進化",
+  "name": "愛と美の女神 イシュタル",
+  "element": "光",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3125/#f3126",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3126.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "星天のメソポタミア神記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,340",
+          "16,522",
+          "257.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,425",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 重力バリアキラー"
+        ],
+        [
+          "ゲージショット",
+          "魔法陣ブースト"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーが一定期間アップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーハート （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20340",
+      "attack": "16522",
+      "speed": "257.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2425",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 重力バリアキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "重力バリアキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "魔法陣ブースト",
+        "abilities": [
+          "魔法陣ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーが一定期間アップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーハート （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーハート （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24240",
+      "attack": "18947",
+      "speed": "296.7"
+    }
+  },
+  "observedAt": 1796418896
+}
