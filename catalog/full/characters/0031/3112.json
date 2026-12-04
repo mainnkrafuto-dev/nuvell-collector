@@ -1,0 +1,149 @@
+{
+  "dexNo": 3112,
+  "heading": "進化：除雪一筋50年 雪垣匠之助",
+  "formation": "進化",
+  "name": "除雪一筋50年 雪垣匠之助",
+  "element": "水",
+  "race": "ロボット",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3111/#f3112",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3112.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "昔話英雄録"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,745",
+          "16,163",
+          "296.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,525",
+          "104.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー 聖騎士キラー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射レーザーL4 （水）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16745",
+      "attack": "16163",
+      "speed": "296.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5525",
+      "speed": "104.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー 聖騎士キラー",
+        "abilities": [
+          "マインスイーパー",
+          "聖騎士キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射レーザーL4 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射レーザーL4 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20645",
+      "attack": "21688",
+      "speed": "401.0"
+    }
+  },
+  "observedAt": 1796419304
+}
