@@ -1,0 +1,163 @@
+{
+  "dexNo": 4708,
+  "heading": "進化：和菓子の国の流れ者 長命寺アズキ",
+  "formation": "進化",
+  "name": "和菓子の国の流れ者 長命寺アズキ",
+  "element": "光",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4707/#f4708",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4708.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "ストライクパートナーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,346",
+          "20,233",
+          "177.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,925",
+          "62.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "神キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆最初にふれた敵の位置に移動 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "破裂斬撃弾 （光）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18346",
+      "attack": "20233",
+      "speed": "177.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6925",
+      "speed": "62.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "神キラーM",
+        "abilities": [
+          "神キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆最初にふれた敵の位置に移動 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "破裂斬撃弾 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "破裂斬撃弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22246",
+      "attack": "27158",
+      "speed": "240.73"
+    }
+  },
+  "observedAt": 1796368326
+}
