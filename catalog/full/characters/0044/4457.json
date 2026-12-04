@@ -1,0 +1,165 @@
+{
+  "dexNo": 4457,
+  "heading": "進化：「美」の天聖 ティファレト",
+  "formation": "進化",
+  "name": "「美」の天聖 ティファレト",
+  "element": "水",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4456/#f4457",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4457.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜悪しき天聖・廻〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,045",
+          "14,011",
+          "306.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,850",
+          "154.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 聖騎士耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向と全ての敵に波動砲を放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射増殖弾 （水）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19045",
+      "attack": "14011",
+      "speed": "306.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6850",
+      "speed": "154.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 聖騎士耐性",
+        "abilities": [
+          "アンチウィンド",
+          "聖騎士耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ アンチブロック",
+        "abilities": [
+          "アンチワープ",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向と全ての敵に波動砲を放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射増殖弾 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射増殖弾 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22945",
+      "attack": "20861",
+      "speed": "461.43"
+    }
+  },
+  "observedAt": 1796376602
+}
