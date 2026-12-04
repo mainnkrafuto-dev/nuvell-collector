@@ -49,6 +49,15 @@ class FullTests(unittest.TestCase):
         self.assertEqual(required_stats('獣神化'), ('Lv極','Lv120','タス最大値'))
         self.assertEqual(required_stats('進化前'), ('Lv極',))
 
+    def test_metal_explicit_dash(self):
+        r = {'dexNo':5656,'formation':'進化','stats':{'Lv極':{'hp':'5','attack':'928','speed':'545.27'}},'tables':[{'classes':['msl-table--stats'],'rows':[['タス最大値','−','75','55.25']]}],'issues':['invalid stat: タス最大値','missing stat: タス最大値','unrelated']}
+        self.assertTrue(revalidate_saved_stats(r))
+        self.assertEqual(r['statsWithTasu']['Lv極'], {'hp':'5','attack':'1003','speed':'600.52'})
+        self.assertEqual(r['issues'], ['unrelated'])
+        self.assertFalse(revalidate_saved_stats(r))
+        r['dexNo'] = 5657
+        self.assertFalse(revalidate_saved_stats(r))
+
     def test_bad_html(self):
         records,errors=parse('<html>error</html>','https://example.com/')
         self.assertFalse(records)
