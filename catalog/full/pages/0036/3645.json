@@ -5,24 +5,11 @@
   ],
   "observed": [
     3645,
-    5061
-  ],
-  "missing": [
+    5061,
     7864
   ],
-  "errors": [
-    {
-      "dexNo": 7864,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7864",
-        "火",
-        "聖騎士",
-        "反射",
-        "超砲撃",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
