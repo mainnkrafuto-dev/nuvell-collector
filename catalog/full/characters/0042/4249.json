@@ -1,0 +1,173 @@
+{
+  "dexNo": 4249,
+  "heading": "獣神化：ハイ・ライフセーバー ムーα",
+  "formation": "獣神化",
+  "name": "ハイ・ライフセーバー ムーα",
+  "element": "水",
+  "race": "コスモ",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4248/#f4249",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4249.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "夏休み2019"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,100",
+          "34,900",
+          "191.1"
+        ],
+        [
+          "Lv120",
+          "21,547",
+          "36,251",
+          "208"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "5,100",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーEL アンチウィンド 毒キラー"
+        ],
+        [
+          "ストライクショット",
+          "無数の爆裂ホーミングを放つ 16+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通弱点ロックオン衝撃波5 （水） 副友情 超強爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20100",
+      "attack": "34900",
+      "speed": "191.1"
+    },
+    "Lv120": {
+      "hp": "21547",
+      "attack": "36251",
+      "speed": "208"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "5100",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーEL アンチウィンド 毒キラー",
+        "abilities": [
+          "マインスイーパーEL",
+          "アンチウィンド",
+          "毒キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "無数の爆裂ホーミングを放つ 16+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "16+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通弱点ロックオン衝撃波5 （水） 副友情 超強爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通弱点ロックオン衝撃波5 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 超強爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25000",
+      "attack": "40000",
+      "speed": "220.0"
+    },
+    "Lv120": {
+      "hp": "26447",
+      "attack": "41351",
+      "speed": "236.9"
+    }
+  },
+  "observedAt": 1796383347
+}
