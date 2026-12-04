@@ -1,0 +1,149 @@
+{
+  "dexNo": 3191,
+  "heading": "進化：うお座のゆるふわポリス パーシィ",
+  "formation": "進化",
+  "name": "うお座のゆるふわポリス パーシィ",
+  "element": "木",
+  "race": "コスモ",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3190/#f3191",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3191.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "輝け！ステラポリス"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,258",
+          "31,762",
+          "215.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,650",
+          "32.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー 聖騎士キラーL"
+        ],
+        [
+          "ストライクショット",
+          "壁にマシンガンを設置して攻撃 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21258",
+      "attack": "31762",
+      "speed": "215.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4650",
+      "speed": "32.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー 聖騎士キラーL",
+        "abilities": [
+          "マインスイーパー",
+          "聖騎士キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁にマシンガンを設置して攻撃 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25158",
+      "attack": "36412",
+      "speed": "247.77"
+    }
+  },
+  "observedAt": 1796416715
+}
