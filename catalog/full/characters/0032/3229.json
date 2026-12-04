@@ -1,0 +1,170 @@
+{
+  "dexNo": 3229,
+  "heading": "神化：異形なる巨神 ヘカトンケイル",
+  "formation": "神化",
+  "name": "異形なる巨神 ヘカトンケイル",
+  "element": "光",
+  "race": "鉱物",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3227/#f3229",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3229.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "オリュンポスの神秘"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,825",
+          "16,965",
+          "246.57"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,800",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "闇属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーがアップ＆シールドンに大ダメージ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強プラズマ （光） 副友情 8方向レーザーS （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19825",
+      "attack": "16965",
+      "speed": "246.57"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5800",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "闇属性耐性",
+        "abilities": [
+          "闇属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーがアップ＆シールドンに大ダメージ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強プラズマ （光） 副友情 8方向レーザーS （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強プラズマ （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 8方向レーザーS （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24025",
+      "attack": "22765",
+      "speed": "333.27"
+    }
+  },
+  "observedAt": 1796415663
+}
