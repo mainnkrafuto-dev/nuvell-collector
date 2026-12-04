@@ -9,37 +9,12 @@
     1743,
     1744,
     4184,
-    4185
+    4185,
+    7309,
+    7310
   ],
-  "missing": [
-    7310,
-    7309
-  ],
-  "errors": [
-    {
-      "dexNo": 7309,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7309",
-        "木",
-        "妖精",
-        "反射",
-        "超砲撃",
-        "★6"
-      ]
-    },
-    {
-      "dexNo": 7310,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7310",
-        "木",
-        "妖精",
-        "貫通",
-        "超スピード",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
