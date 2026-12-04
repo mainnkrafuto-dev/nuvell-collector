@@ -1,0 +1,164 @@
+{
+  "dexNo": 5117,
+  "heading": "進化：微熱へ誘う異界の小悪魔 リリス",
+  "formation": "進化",
+  "name": "微熱へ誘う異界の小悪魔 リリス",
+  "element": "火",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5116/#f5117",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5117.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "秘海の冒険船"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,710",
+          "16,942",
+          "239.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,800",
+          "85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 魔封じ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "スピードで敵を幻惑し、一定期間、敵の弾を無効化する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡大貫通ロックオン衝撃波 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20710",
+      "attack": "16942",
+      "speed": "239.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5800",
+      "speed": "85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 魔封じ",
+        "abilities": [
+          "アンチワープ",
+          "魔封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードで敵を幻惑し、一定期間、敵の弾を無効化する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡大貫通ロックオン衝撃波 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡大貫通ロックオン衝撃波 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24610",
+      "attack": "22742",
+      "speed": "324.5"
+    }
+  },
+  "observedAt": 1796355866
+}
