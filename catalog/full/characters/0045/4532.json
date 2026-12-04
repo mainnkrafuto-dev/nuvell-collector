@@ -1,0 +1,152 @@
+{
+  "dexNo": 4532,
+  "heading": "進化：配達戦士 ネンガのジョージ",
+  "formation": "進化",
+  "name": "配達戦士 ネンガのジョージ",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/4531/#f4532",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4532.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具5"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,621",
+          "10,863",
+          "248.37"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,750",
+          "87.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチ魔法陣"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック 神キラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーが一定期間アップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "大々爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15621",
+      "attack": "10863",
+      "speed": "248.37"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3750",
+      "speed": "87.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチ魔法陣",
+        "abilities": [
+          "マインスイーパー",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック 神キラー",
+        "abilities": [
+          "アンチブロック",
+          "神キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーが一定期間アップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大々爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大々爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18081",
+      "attack": "14613",
+      "speed": "335.92"
+    }
+  },
+  "observedAt": 1796374022
+}
