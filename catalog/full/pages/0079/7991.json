@@ -5,37 +5,12 @@
     7993
   ],
   "observed": [
-    7991
+    7991,
+    7992,
+    7993
   ],
-  "missing": [
-    7993,
-    7992
-  ],
-  "errors": [
-    {
-      "dexNo": 7992,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7992",
-        "水",
-        "亜人",
-        "反射",
-        "超スピード",
-        "★6"
-      ]
-    },
-    {
-      "dexNo": 7993,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7993",
-        "水",
-        "亜人",
-        "貫通",
-        "超砲撃",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
