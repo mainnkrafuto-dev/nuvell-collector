@@ -1,0 +1,172 @@
+{
+  "dexNo": 3331,
+  "heading": "神化：天界の外科医 カマエル",
+  "formation": "神化",
+  "name": "天界の外科医 カマエル",
+  "element": "火",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3329/#f3331",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3331.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,131",
+          "23,563",
+          "330.33"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,475",
+          "50.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "リジェネ アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "超アンチワープ アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "壁に反射する毎に威力が増す弾を放つ 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "ランページレーザーEL （火） 副友情 大爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14131",
+      "attack": "23563",
+      "speed": "330.33"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3475",
+      "speed": "50.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "リジェネ アンチウィンド",
+        "abilities": [
+          "リジェネ",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチワープ アンチ魔法陣",
+        "abilities": [
+          "超アンチワープ",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁に反射する毎に威力が増す弾を放つ 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ランページレーザーEL （火） 副友情 大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ランページレーザーEL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 大爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18331",
+      "attack": "27038",
+      "speed": "380.48"
+    }
+  },
+  "observedAt": 1796412501
+}

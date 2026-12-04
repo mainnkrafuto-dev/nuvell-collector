@@ -1,0 +1,165 @@
+{
+  "dexNo": 3330,
+  "heading": "進化：神を見る者 カマエル",
+  "formation": "進化",
+  "name": "神を見る者 カマエル",
+  "element": "火",
+  "race": "妖精",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3329/#f3330",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3330.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2018"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,320",
+          "32,837",
+          "259.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,850",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "獣キラーM 弱点キラー"
+        ],
+        [
+          "ストライクショット",
+          "触れた最初の敵を乱打しふっとばす＆HPを回復 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "パワーフィールド （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18320",
+      "attack": "32837",
+      "speed": "259.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4850",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア アンチウィンド",
+        "abilities": [
+          "超アンチ重力バリア",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "獣キラーM 弱点キラー",
+        "abilities": [
+          "獣キラーM",
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "触れた最初の敵を乱打しふっとばす＆HPを回復 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "パワーフィールド （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "パワーフィールド （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22220",
+      "attack": "37687",
+      "speed": "298.83"
+    }
+  },
+  "observedAt": 1796412501
+}
