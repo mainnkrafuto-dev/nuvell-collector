@@ -4,36 +4,12 @@
     8005
   ],
   "observed": [
-    3647
-  ],
-  "missing": [
+    3647,
+    4895,
     8005
   ],
-  "errors": [
-    {
-      "dexNo": 8005,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.8005",
-        "光",
-        "妖精",
-        "貫通",
-        "超バランス",
-        "★6"
-      ]
-    },
-    {
-      "dexNo": 4895,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.4895",
-        "光",
-        "妖精",
-        "貫通",
-        "超バランス",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
