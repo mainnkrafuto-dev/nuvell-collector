@@ -1,0 +1,149 @@
+{
+  "dexNo": 3698,
+  "heading": "進化：微睡みのいばら姫 ネム",
+  "formation": "進化",
+  "name": "微睡みのいばら姫 ネム",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3697/#f3698",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3698.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "風と自由のファンタジア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,131",
+          "25,304",
+          "290.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,700",
+          "43.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 重力バリアキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆最初に最初にふれた敵種族に大ダメージ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通拡散弾EL5 （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20131",
+      "attack": "25304",
+      "speed": "290.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3700",
+      "speed": "43.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 重力バリアキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "重力バリアキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆最初に最初にふれた敵種族に大ダメージ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通拡散弾EL5 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通拡散弾EL5 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24031",
+      "attack": "29004",
+      "speed": "333.72"
+    }
+  },
+  "observedAt": 1796401284
+}
