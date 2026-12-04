@@ -1,0 +1,171 @@
+{
+  "dexNo": 3524,
+  "heading": "神化：光輝く者 ルー",
+  "formation": "神化",
+  "name": "光輝く者 ルー",
+  "element": "光",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3522/#f3524",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3524.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "光と風のケルト叙事詩"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,803",
+          "22,069",
+          "314.17"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,225",
+          "47.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 魔王キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く＆ブロックを無効化する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップ （無） 副友情 反射衝撃波6 （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18803",
+      "attack": "22069",
+      "speed": "314.17"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3225",
+      "speed": "47.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 魔王キラー",
+        "abilities": [
+          "飛行",
+          "魔王キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く＆ブロックを無効化する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップ （無） 副友情 反射衝撃波6 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 反射衝撃波6 （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23003",
+      "attack": "25294",
+      "speed": "361.77"
+    }
+  },
+  "observedAt": 1796406707
+}
