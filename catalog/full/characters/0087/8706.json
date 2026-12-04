@@ -1,0 +1,166 @@
+{
+  "dexNo": 8706,
+  "heading": "進化：妄想を描く蛇神 千石撫子",
+  "formation": "進化",
+  "name": "妄想を描く蛇神 千石撫子",
+  "element": "火",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2828/#f8706",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8706.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "物語シリーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,563",
+          "18,771",
+          "258.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,400",
+          "88.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチ重力バリア 超マインスイーパーM 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック バイタルキラー"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後にすべての敵をクチナワが攻撃 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強クロス分身弾 （火）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21563",
+      "attack": "18771",
+      "speed": "258.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5400",
+      "speed": "88.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチ重力バリア 超マインスイーパーM 友情ブースト",
+        "abilities": [
+          "超アンチ重力バリア",
+          "超マインスイーパーM",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック バイタルキラー",
+        "abilities": [
+          "アンチブロック",
+          "バイタルキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後にすべての敵をクチナワが攻撃 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強クロス分身弾 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強クロス分身弾 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25463",
+      "attack": "24171",
+      "speed": "347.23"
+    }
+  },
+  "observedAt": 1796428331
+}
