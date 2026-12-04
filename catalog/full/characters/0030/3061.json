@@ -1,0 +1,170 @@
+{
+  "dexNo": 3061,
+  "heading": "神化：開国レスラー グレートペリー",
+  "formation": "神化",
+  "name": "開国レスラー グレートペリー",
+  "element": "水",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3059/#f3061",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3061.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝弐之章"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,160",
+          "18,686",
+          "412.33"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "2,725",
+          "62.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "状態異常回復"
+        ],
+        [
+          "ストライクショット",
+          "DWにふれる度に自身のパワーがアップ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "分裂貫通衝撃波3 （水） 副友情 毒拡散8 （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18160",
+      "attack": "18686",
+      "speed": "412.33"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "2725",
+      "speed": "62.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "状態異常回復",
+        "abilities": [
+          "状態異常回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "DWにふれる度に自身のパワーがアップ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "分裂貫通衝撃波3 （水） 副友情 毒拡散8 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "分裂貫通衝撃波3 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 毒拡散8 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22360",
+      "attack": "21411",
+      "speed": "474.43"
+    }
+  },
+  "observedAt": 1796420923
+}
