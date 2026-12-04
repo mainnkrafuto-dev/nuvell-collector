@@ -1,0 +1,172 @@
+{
+  "dexNo": 4168,
+  "heading": "神化：銀河奇術団首領 ホールズ・ブラック",
+  "formation": "神化",
+  "name": "銀河奇術団首領 ホールズ・ブラック",
+  "element": "水",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3196/#f4168",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4168.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "輝け！ステラポリス"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,916",
+          "13,738",
+          "275.57"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "4,700",
+          "72.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチウィンド カウンターキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆敵にふれる毎に貫通弾を周囲に放つ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶バラージショットガン （水） 副友情 貫通拡散弾L2 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19916",
+      "attack": "13738",
+      "speed": "275.57"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "4700",
+      "speed": "72.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチウィンド カウンターキラー",
+        "abilities": [
+          "飛行",
+          "アンチウィンド",
+          "カウンターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆敵にふれる毎に貫通弾を周囲に放つ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶バラージショットガン （水） 副友情 貫通拡散弾L2 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶バラージショットガン （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 貫通拡散弾L2 （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24116",
+      "attack": "18438",
+      "speed": "347.82"
+    }
+  },
+  "observedAt": 1796416536
+}
