@@ -1,0 +1,136 @@
+{
+  "dexNo": 3402,
+  "heading": "進化：ちびちび大進撃 豆だぬき",
+  "formation": "進化",
+  "name": "ちびちび大進撃 豆だぬき",
+  "element": "木",
+  "race": "獣",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3401/#f3402",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3402.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "戦国風雲絵巻ー巻ノ五ー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "9,617",
+          "9,397",
+          "308.6"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,200",
+          "108.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、拡散弾で追い討ち 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "大々爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "9617",
+      "attack": "9397",
+      "speed": "308.6"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3200",
+      "speed": "108.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ重力バリア",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、拡散弾で追い討ち 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大々爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大々爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "12077",
+      "attack": "12597",
+      "speed": "417.4"
+    }
+  },
+  "observedAt": 1796410367
+}
