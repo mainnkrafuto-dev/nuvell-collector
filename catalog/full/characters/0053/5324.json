@@ -1,0 +1,151 @@
+{
+  "dexNo": 5324,
+  "heading": "進化：アフトクラトル エネドラ",
+  "formation": "進化",
+  "name": "アフトクラトル エネドラ",
+  "element": "闇",
+  "race": "近界民",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/5323/#f5324",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5324.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ワールドトリガーコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,942",
+          "10,241",
+          "291.13"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,500",
+          "102.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 光属性キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にいるすべての敵に、「泥の王」で攻撃 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "中距離毒拡散弾9 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11942",
+      "attack": "10241",
+      "speed": "291.13"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3500",
+      "speed": "102.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 光属性キラー",
+        "abilities": [
+          "アンチウィンド",
+          "光属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にいるすべての敵に、「泥の王」で攻撃 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "中距離毒拡散弾9 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "中距離毒拡散弾9 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14402",
+      "attack": "13741",
+      "speed": "393.98"
+    }
+  },
+  "observedAt": 1796344219
+}
