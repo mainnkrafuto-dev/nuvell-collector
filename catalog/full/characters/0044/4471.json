@@ -1,0 +1,164 @@
+{
+  "dexNo": 4471,
+  "heading": "進化：山を駆けし雪女 ツララ",
+  "formation": "進化",
+  "name": "山を駆けし雪女 ツララ",
+  "element": "闇",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4470/#f4471",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4471.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "パンテオンの威光"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,127",
+          "13,991",
+          "319.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,775",
+          "113.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣 SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆アイテムが1段階成長 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強氷塊 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19127",
+      "attack": "13991",
+      "speed": "319.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4775",
+      "speed": "113.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣 SSターン短縮",
+        "abilities": [
+          "アンチ魔法陣",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆アイテムが1段階成長 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強氷塊 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強氷塊 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23027",
+      "attack": "18766",
+      "speed": "432.88"
+    }
+  },
+  "observedAt": 1796376018
+}
