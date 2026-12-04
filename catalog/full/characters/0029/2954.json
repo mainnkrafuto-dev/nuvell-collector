@@ -1,0 +1,164 @@
+{
+  "dexNo": 2954,
+  "heading": "進化：色彩の探求者 モネ",
+  "formation": "進化",
+  "name": "色彩の探求者 モネ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2953/#f2954",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2954.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "悠遠なる大画廊"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,938",
+          "18,606",
+          "378.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,725",
+          "57.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 重力バリアキラーL"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "全属性エナジーサークル （全）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19938",
+      "attack": "18606",
+      "speed": "378.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2725",
+      "speed": "57.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 重力バリアキラーL",
+        "abilities": [
+          "飛行",
+          "重力バリアキラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全属性エナジーサークル （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全属性エナジーサークル （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23838",
+      "attack": "21331",
+      "speed": "436.63"
+    }
+  },
+  "observedAt": 1796424536
+}
