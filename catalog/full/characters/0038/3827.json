@@ -1,0 +1,164 @@
+{
+  "dexNo": 3827,
+  "heading": "進化：曹丕 子桓",
+  "formation": "進化",
+  "name": "曹丕 子桓",
+  "element": "水",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3826/#f3827",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3827.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "三国志Ⅳ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,255",
+          "27,473",
+          "247.87"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,025",
+          "37.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 火属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "火属性キラー"
+        ],
+        [
+          "ストライクショット",
+          "壁にバウンドすればするほど、攻撃力がアップする 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "コピー （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20255",
+      "attack": "27473",
+      "speed": "247.87"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4025",
+      "speed": "37.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 火属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "火属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "火属性キラー",
+        "abilities": [
+          "火属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁にバウンドすればするほど、攻撃力がアップする 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "コピー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "コピー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24155",
+      "attack": "31498",
+      "speed": "285.27"
+    }
+  },
+  "observedAt": 1796397225
+}
