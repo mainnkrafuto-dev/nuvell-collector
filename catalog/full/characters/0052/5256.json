@@ -1,0 +1,157 @@
+{
+  "dexNo": 5256,
+  "heading": "神化：新たなる年の聖剣 エクスカリバー",
+  "formation": "神化",
+  "name": "新たなる年の聖剣 エクスカリバー",
+  "element": "火",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5255/#f5256",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5256.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "正月2021"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,937",
+          "26,564",
+          "304.73"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,925",
+          "45.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチワープ バリア SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "壁にふれる毎にパワーがアップ＆味方を動かし敵へ撃ちこむ 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "オートジャベリン （火） 副友情 放電 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18937",
+      "attack": "26564",
+      "speed": "304.73"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3925",
+      "speed": "45.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチワープ バリア SSターン短縮",
+        "abilities": [
+          "超アンチワープ",
+          "バリア",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁にふれる毎にパワーがアップ＆味方を動かし敵へ撃ちこむ 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "オートジャベリン （火） 副友情 放電 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "オートジャベリン （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 放電 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23137",
+      "attack": "30489",
+      "speed": "350.63"
+    }
+  },
+  "observedAt": 1796346825
+}
