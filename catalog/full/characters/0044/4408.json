@@ -1,0 +1,149 @@
+{
+  "dexNo": 4408,
+  "heading": "進化：新選組諸士調役兼監察 山崎丞",
+  "formation": "進化",
+  "name": "新選組諸士調役兼監察 山崎丞",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/4407/#f4408",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4408.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝 参之章"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,661",
+          "17,151",
+          "308.93"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,850",
+          "109.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18661",
+      "attack": "17151",
+      "speed": "308.93"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5850",
+      "speed": "109.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ魔法陣",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、レーザーで追い討ち 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22561",
+      "attack": "23001",
+      "speed": "418.58"
+    }
+  },
+  "observedAt": 1796378110
+}
