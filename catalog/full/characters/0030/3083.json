@@ -1,0 +1,172 @@
+{
+  "dexNo": 3083,
+  "heading": "獣神化：輝けるサンタ楽長 モーツァルト",
+  "formation": "獣神化",
+  "name": "輝けるサンタ楽長 モーツァルト",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/3083/#f3083",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3083.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "クリスマス2017"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,102",
+          "24,214",
+          "281.33"
+        ],
+        [
+          "Lv120",
+          "19,466",
+          "25,232",
+          "298.33"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "2,875",
+          "40.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーL アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "多数のホーミング弾を放つ 16+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ホーミング18 （光） 副友情 ホーミング28 （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18102",
+      "attack": "24214",
+      "speed": "281.33"
+    },
+    "Lv120": {
+      "hp": "19466",
+      "attack": "25232",
+      "speed": "298.33"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "2875",
+      "speed": "40.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーL アンチウィンド",
+        "abilities": [
+          "マインスイーパーL",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "多数のホーミング弾を放つ 16+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "16+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ホーミング18 （光） 副友情 ホーミング28 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ホーミング18 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 ホーミング28 （光）",
+            "annotations": [
+              "副友情",
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23002",
+      "attack": "27089",
+      "speed": "322.13"
+    },
+    "Lv120": {
+      "hp": "24366",
+      "attack": "28107",
+      "speed": "339.13"
+    }
+  },
+  "observedAt": 1796420118
+}
