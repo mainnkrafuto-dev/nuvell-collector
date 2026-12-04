@@ -1,0 +1,151 @@
+{
+  "dexNo": 3507,
+  "heading": "進化：《レッドプレイヤー》クラディール",
+  "formation": "進化",
+  "name": "《レッドプレイヤー》クラディール",
+  "element": "水",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/3506/#f3507",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3507.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "SAOコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,565",
+          "9,884",
+          "240.8"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,375",
+          "85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド 聖騎士キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にいる敵に、瓶を投げつけて攻撃 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン毒衝撃波6 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12565",
+      "attack": "9884",
+      "speed": "240.8"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3375",
+      "speed": "85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド 聖騎士キラーM",
+        "abilities": [
+          "アンチウィンド",
+          "聖騎士キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にいる敵に、瓶を投げつけて攻撃 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン毒衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン毒衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15025",
+      "attack": "13259",
+      "speed": "325.8"
+    }
+  },
+  "observedAt": 1796407294
+}
