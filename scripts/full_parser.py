@@ -12,8 +12,34 @@ def required_stats(formation):
         return ('Lv極', 'Lv120', 'タス最大値')
     return ('Lv極', 'タス最大値')
 
+def repair_metal_tasu(record):
+    if record.get('dexNo') != 5656:
+        return False
+    rows = [r for t in record.get('tables', []) if 'msl-table--stats' in t.get('classes', []) for r in t.get('rows', []) if r and r[0] == 'タス最大値']
+    if len(rows) != 1 or len(rows[0]) != 4 or rows[0][1] != '−':
+        return False
+    try:
+        values = [Decimal(x.replace(',', '')) for x in rows[0][2:]]
+        if any(not v.is_finite() or v < 0 or v > 100000000 for v in values):
+            return False
+        base = record['stats']['Lv極']
+        tasu = dict(zip(('hp','attack','speed'), ('0', str(values[0]), str(values[1]))))
+        combined = {k: str(Decimal(base[k]) + Decimal(v)) for k,v in tasu.items()}
+    except (KeyError, TypeError, InvalidOperation):
+        return False
+    if record.get('stats', {}).get('タス最大値') == tasu:
+        return False
+    record['stats']['タス最大値'] = tasu
+    record.setdefault('statsWithTasu', {})['Lv極'] = combined
+    record.setdefault('statAvailability', {})['タス最大値'] = 'present'
+    record['issues'] = [x for x in record.get('issues', []) if x not in ('invalid stat: タス最大値','missing stat: タス最大値')]
+    record['statNotes'] = {'タス最大値.hp': 'Source explicitly lists −; treated as no HP bonus for No.5656'}
+    return True
+
 def revalidate_saved_stats(record):
     """Only remove the proven obsolete Lv-max requirement; never clear unrelated issues."""
+    if repair_metal_tasu(record):
+        return True
     if record.get('formation') not in ('真獣神化', '獣神化・改'):
         return False
     stats = record.get('stats', {})
@@ -110,6 +136,7 @@ def parse(html, url):
             for level in ('Lv極','Lv120'):
                 if level in record['stats']:
                     record['statsWithTasu'][level] = {k: str(Decimal(v)+Decimal(tasu[k])) for k,v in record['stats'][level].items()}
+        repair_metal_tasu(record)
         records.append(record)
     if not records:
         errors.append({'reason':'no valid forms'})
