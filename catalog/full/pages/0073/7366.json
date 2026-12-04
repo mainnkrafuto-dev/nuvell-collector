@@ -5,37 +5,12 @@
     7368
   ],
   "observed": [
-    7366
+    7366,
+    7367,
+    7368
   ],
-  "missing": [
-    7368,
-    7367
-  ],
-  "errors": [
-    {
-      "dexNo": 7367,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7367",
-        "闇",
-        "亜人",
-        "貫通",
-        "超スピード",
-        "★6"
-      ]
-    },
-    {
-      "dexNo": 7368,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.7368",
-        "闇",
-        "亜人",
-        "貫通",
-        "超砲撃",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true,
+  "legacyRetryAttempted": true
 }
