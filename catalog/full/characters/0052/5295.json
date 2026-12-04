@@ -1,0 +1,171 @@
+{
+  "dexNo": 5295,
+  "heading": "神化：魔性のパフォーマー テレシー＆パレシー",
+  "formation": "神化",
+  "name": "魔性のパフォーマー テレシー＆パレシー",
+  "element": "光",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/5293/#f5295",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5295.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "絶対解明！サイエンス☆プリンセス"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,291",
+          "17,185",
+          "282.93"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,875",
+          "100.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "リジェネ アンチブロック"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字炸裂弾 （光） 副友情 超メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15291",
+      "attack": "17185",
+      "speed": "282.93"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5875",
+      "speed": "100.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "リジェネ アンチブロック",
+        "abilities": [
+          "リジェネ",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆シールドンとビットンに大ダメージ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字炸裂弾 （光） 副友情 超メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字炸裂弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 超メテオ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19491",
+      "attack": "23060",
+      "speed": "383.23"
+    }
+  },
+  "observedAt": 1796345351
+}
