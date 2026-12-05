@@ -1,0 +1,135 @@
+{
+  "dexNo": 1117,
+  "heading": "進化前：デプス",
+  "formation": "進化前",
+  "name": "デプス",
+  "element": "水",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/1117/#f1117",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1117.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "グレイト・スピリッツ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "8,908",
+          "12,480",
+          "139.2"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,200",
+          "13.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔王キラー"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、水のレーザーを放つ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発S （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "8908",
+      "attack": "12480",
+      "speed": "139.2"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1200",
+      "speed": "13.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔王キラー",
+        "abilities": [
+          "魔王キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、水のレーザーを放つ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発S （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発S （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "10308",
+      "attack": "13680",
+      "speed": "152.8"
+    }
+  },
+  "observedAt": 1796490180
+}
