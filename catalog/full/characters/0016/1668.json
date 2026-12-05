@@ -1,0 +1,164 @@
+{
+  "dexNo": 1668,
+  "heading": "進化：聖魔転生 レイ×天草四郎",
+  "formation": "進化",
+  "name": "聖魔転生 レイ×天草四郎",
+  "element": "水",
+  "race": "エヴァパイロット",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1667/#f1668",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1668.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "エヴァンゲリヲンコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,239",
+          "19,281",
+          "268.93"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "1,875",
+          "27.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "シンクロ マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "巨大なA.T.フィールドで敵の攻撃を防ぐ 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字レーザーL （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21239",
+      "attack": "19281",
+      "speed": "268.93"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "1875",
+      "speed": "27.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "シンクロ マインスイーパー",
+        "abilities": [
+          "シンクロ",
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "巨大なA.T.フィールドで敵の攻撃を防ぐ 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字レーザーL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字レーザーL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25139",
+      "attack": "21156",
+      "speed": "296.13"
+    }
+  },
+  "observedAt": 1796472944
+}
