@@ -1,0 +1,118 @@
+{
+  "dexNo": 2094,
+  "heading": "進化前：ゼットン",
+  "formation": "進化前",
+  "name": "ゼットン",
+  "element": "火",
+  "race": "怪獣",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2094/#f2094",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2094.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ウルトラマンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,281",
+          "12,120",
+          "217.53"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "多数のホーミング弾を放つ 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーL （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17281",
+      "attack": "12120",
+      "speed": "217.53"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "多数のホーミング弾を放つ 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796459236
+}
