@@ -1,0 +1,173 @@
+{
+  "dexNo": 729,
+  "heading": "神化：百獣神 ヘラクレス",
+  "formation": "神化",
+  "name": "百獣神 ヘラクレス",
+  "element": "木",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/727/#f729",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/729.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "星屑のオリュンポス"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,360",
+          "26,634",
+          "246.13"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "−",
+          "37.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ドラゴンキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、破壊の砲撃を放つ 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーL （木） 副友情 超強ホーミング4 （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17360",
+      "attack": "26634",
+      "speed": "246.13"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "0",
+      "speed": "37.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ドラゴンキラー",
+        "abilities": [
+          "ドラゴンキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、破壊の砲撃を放つ 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーL （木） 副友情 超強ホーミング4 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーL （木）",
+            "annotations": [
+              "（木）"
+            ]
+          },
+          {
+            "text": "副友情 超強ホーミング4 （光）",
+            "annotations": [
+              "副友情",
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21560",
+      "attack": "26634",
+      "speed": "283.53"
+    }
+  },
+  "statNotes": {
+    "タス最大値.attack": "Source explicitly lists a dash; treated as no bonus"
+  },
+  "observedAt": 1796507896
+}
