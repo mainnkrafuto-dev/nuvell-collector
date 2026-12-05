@@ -1,0 +1,149 @@
+{
+  "dexNo": 1381,
+  "heading": "進化：衛星少女 サテライト",
+  "formation": "進化",
+  "name": "衛星少女 サテライト",
+  "element": "闇",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1380/#f1381",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1381.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "2015年6月後半"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,369",
+          "21,934",
+          "181.93"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,500",
+          "64.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にサテライト砲を放ち、ホーミング弾で追い討ち 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "ワンウェイレーザーEL （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17369",
+      "attack": "21934",
+      "speed": "181.93"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7500",
+      "speed": "64.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチウィンド",
+        "abilities": [
+          "飛行",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にサテライト砲を放ち、ホーミング弾で追い討ち 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ワンウェイレーザーEL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ワンウェイレーザーEL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21269",
+      "attack": "29434",
+      "speed": "246.53"
+    }
+  },
+  "observedAt": 1796482151
+}
