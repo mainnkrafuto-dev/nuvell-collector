@@ -1,0 +1,135 @@
+{
+  "dexNo": 508,
+  "heading": "進化：凄然なる厳鬼 土方歳三",
+  "formation": "進化",
+  "name": "凄然なる厳鬼 土方歳三",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/507/#f508",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/508.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,035",
+          "14,291",
+          "297.03"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,775",
+          "59.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔封じL"
+        ],
+        [
+          "ストライクショット",
+          "鬼の副長の力で、自身のスピードとパワーがアップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強次元斬 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12035",
+      "attack": "14291",
+      "speed": "297.03"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2775",
+      "speed": "59.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔封じL",
+        "abilities": [
+          "魔封じL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "鬼の副長の力で、自身のスピードとパワーがアップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強次元斬 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強次元斬 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14495",
+      "attack": "17066",
+      "speed": "356.53"
+    }
+  },
+  "observedAt": 1796514567
+}
