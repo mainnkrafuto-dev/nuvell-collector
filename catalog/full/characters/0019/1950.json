@@ -1,0 +1,171 @@
+{
+  "dexNo": 1950,
+  "heading": "神化：美しき舞踏家 ジラフィーヌ",
+  "formation": "神化",
+  "name": "美しき舞踏家 ジラフィーヌ",
+  "element": "火",
+  "race": "獣",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1948/#f1950",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1950.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "花降ル都ノ革命譚"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,661",
+          "15,562",
+          "257.03"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,350",
+          "90.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "妖精キラー 魔封じ"
+        ],
+        [
+          "ストライクショット",
+          "敵にバウンドする毎に、弾を周囲に放つ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字レーザーL （火） 副友情 十字レーザーS （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16661",
+      "attack": "15562",
+      "speed": "257.03"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5350",
+      "speed": "90.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "妖精キラー 魔封じ",
+        "abilities": [
+          "妖精キラー",
+          "魔封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にバウンドする毎に、弾を周囲に放つ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字レーザーL （火） 副友情 十字レーザーS （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字レーザーL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 十字レーザーS （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20861",
+      "attack": "20912",
+      "speed": "347.98"
+    }
+  },
+  "observedAt": 1796464167
+}
