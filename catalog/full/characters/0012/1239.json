@@ -1,0 +1,118 @@
+{
+  "dexNo": 1239,
+  "heading": "進化前：鉄扇公主",
+  "formation": "進化前",
+  "name": "鉄扇公主",
+  "element": "水",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1239/#f1239",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1239.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "西遊記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,033",
+          "9,854",
+          "243.07"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "幻獣キラー"
+        ],
+        [
+          "ストライクショット",
+          "敵にバウンドする毎に、芭蕉扇の波動を周囲に放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字レーザーM （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14033",
+      "attack": "9854",
+      "speed": "243.07"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "幻獣キラー",
+        "abilities": [
+          "幻獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にバウンドする毎に、芭蕉扇の波動を周囲に放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字レーザーM （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字レーザーM （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796486668
+}

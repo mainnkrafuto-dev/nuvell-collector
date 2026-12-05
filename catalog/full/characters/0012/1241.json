@@ -1,0 +1,171 @@
+{
+  "dexNo": 1241,
+  "heading": "神化：翠雲仙女 鉄扇公主",
+  "formation": "神化",
+  "name": "翠雲仙女 鉄扇公主",
+  "element": "水",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1239/#f1241",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1241.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "西遊記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,040",
+          "12,688",
+          "234.53"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "4,325",
+          "82.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔族キラーM 魔族耐性"
+        ],
+        [
+          "ゲージショット",
+          "幻獣キラーL"
+        ],
+        [
+          "ストライクショット",
+          "敵にバウンドする毎に、衝撃波を周囲に放つ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射クロスレーザーL （水） 副友情 十字レーザーS （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19040",
+      "attack": "12688",
+      "speed": "234.53"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "4325",
+      "speed": "82.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔族キラーM 魔族耐性",
+        "abilities": [
+          "魔族キラーM",
+          "魔族耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "幻獣キラーL",
+        "abilities": [
+          "幻獣キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にバウンドする毎に、衝撃波を周囲に放つ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射クロスレーザーL （水） 副友情 十字レーザーS （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射クロスレーザーL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 十字レーザーS （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23240",
+      "attack": "17013",
+      "speed": "316.98"
+    }
+  },
+  "observedAt": 1796486668
+}

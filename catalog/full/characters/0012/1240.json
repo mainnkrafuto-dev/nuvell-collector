@@ -1,0 +1,163 @@
+{
+  "dexNo": 1240,
+  "heading": "進化：氷麗妖魔 鉄扇公主",
+  "formation": "進化",
+  "name": "氷麗妖魔 鉄扇公主",
+  "element": "水",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1239/#f1240",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1240.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "西遊記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,099",
+          "13,288",
+          "229.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,525",
+          "80.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "幻獣キラーM"
+        ],
+        [
+          "ゲージショット",
+          "魔族キラーL"
+        ],
+        [
+          "ストライクショット",
+          "敵にバウンドする毎に、芭蕉扇の波動を周囲に放つ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射クロスレーザーL （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18099",
+      "attack": "13288",
+      "speed": "229.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4525",
+      "speed": "80.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "幻獣キラーM",
+        "abilities": [
+          "幻獣キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "魔族キラーL",
+        "abilities": [
+          "魔族キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にバウンドする毎に、芭蕉扇の波動を周囲に放つ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射クロスレーザーL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射クロスレーザーL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21999",
+      "attack": "17813",
+      "speed": "310.58"
+    }
+  },
+  "observedAt": 1796486668
+}
