@@ -1,0 +1,165 @@
+{
+  "dexNo": 1622,
+  "heading": "進化：宇宙生物 クトゥルフ",
+  "formation": "進化",
+  "name": "宇宙生物 クトゥルフ",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1621/#f1622",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1622.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ユメ玉（期間限定）"
+    ],
+    "登場": [
+      "ユメ玉第3弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,741",
+          "20,121",
+          "132.03"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,925",
+          "46.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔人キラー 神キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "敵の弱点にヒットした際に超ダメージを与える 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "フレイム （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18741",
+      "attack": "20121",
+      "speed": "132.03"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6925",
+      "speed": "46.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔人キラー 神キラー",
+        "abilities": [
+          "魔人キラー",
+          "神キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール ダッシュ",
+        "abilities": [
+          "アンチダメージウォール",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵の弱点にヒットした際に超ダメージを与える 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "フレイム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "フレイム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22641",
+      "attack": "27046",
+      "speed": "178.78"
+    }
+  },
+  "observedAt": 1796474083
+}
