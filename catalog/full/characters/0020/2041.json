@@ -1,0 +1,156 @@
+{
+  "dexNo": 2041,
+  "heading": "神化：白虎神 申公豹",
+  "formation": "神化",
+  "name": "白虎神 申公豹",
+  "element": "火",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2039/#f2041",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2041.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "封神演義"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,626",
+          "17,014",
+          "299.43"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,800",
+          "106.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 幻獣キラー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字レーザーL （火） 副友情 スピードアップS （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17626",
+      "attack": "17014",
+      "speed": "299.43"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5800",
+      "speed": "106.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 幻獣キラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "幻獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字レーザーL （火） 副友情 スピードアップS （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字レーザーL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 スピードアップS （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21826",
+      "attack": "22814",
+      "speed": "405.68"
+    }
+  },
+  "observedAt": 1796461025
+}
