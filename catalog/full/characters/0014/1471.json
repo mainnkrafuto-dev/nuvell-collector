@@ -1,0 +1,152 @@
+{
+  "dexNo": 1471,
+  "heading": "神化：マルチバーストビクトリー",
+  "formation": "神化",
+  "name": "マルチバーストビクトリー",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1471/#f1471",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1471.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特典入手（期間限定）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,779",
+          "24,659",
+          "155.27"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "8,425",
+          "55.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、レーザーで追い打ち 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ワンウェイレーザーEL （火） 副友情 ワンウェイレーザーEL （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17779",
+      "attack": "24659",
+      "speed": "155.27"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "8425",
+      "speed": "55.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、レーザーで追い打ち 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ワンウェイレーザーEL （火） 副友情 ワンウェイレーザーEL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ワンウェイレーザーEL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 ワンウェイレーザーEL （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21979",
+      "attack": "33084",
+      "speed": "210.52"
+    }
+  },
+  "observedAt": 1796479081
+}
