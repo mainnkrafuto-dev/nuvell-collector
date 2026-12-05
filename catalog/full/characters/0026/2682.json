@@ -1,0 +1,118 @@
+{
+  "dexNo": 2682,
+  "heading": "進化前：シュモクマン",
+  "formation": "進化前",
+  "name": "シュモクマン",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2682/#f2682",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2682.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "モンスト・ウォーズ2"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,929",
+          "19,247",
+          "204.63"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "メテオ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15929",
+      "attack": "19247",
+      "speed": "204.63"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "メテオ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796439164
+}
