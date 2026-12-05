@@ -1,0 +1,156 @@
+{
+  "dexNo": 1196,
+  "heading": "神化：ラブゾンビ・ジュリエット",
+  "formation": "神化",
+  "name": "ラブゾンビ・ジュリエット",
+  "element": "光",
+  "race": "魔王",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1194/#f1196",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1196.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "Demon's Opera"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,818",
+          "25,643",
+          "260.1"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,750",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "ヒットしたボスの弱点を全て出現させる 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ホーミング8 （光） 副友情 超強メテオ （無）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17818",
+      "attack": "25643",
+      "speed": "260.1"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3750",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチウィンド",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ヒットしたボスの弱点を全て出現させる 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ホーミング8 （光） 副友情 超強メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ホーミング8 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 超強メテオ （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22018",
+      "attack": "29393",
+      "speed": "299.2"
+    }
+  },
+  "observedAt": 1796488118
+}
