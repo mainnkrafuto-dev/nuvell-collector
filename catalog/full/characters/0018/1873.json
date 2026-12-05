@@ -1,0 +1,155 @@
+{
+  "dexNo": 1873,
+  "heading": "神化：絡繰仕業師 近松門左衛門",
+  "formation": "神化",
+  "name": "絡繰仕業師 近松門左衛門",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1871/#f1873",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1873.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "剣豪烈風伝"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,652",
+          "24,530",
+          "163.03"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "8,375",
+          "57.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔人キラーL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、拡散弾で追い討ち 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "フレイム （無） 副友情 ホーミング8 （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19652",
+      "attack": "24530",
+      "speed": "163.03"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "8375",
+      "speed": "57.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔人キラーL",
+        "abilities": [
+          "魔人キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、拡散弾で追い討ち 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "フレイム （無） 副友情 ホーミング8 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "フレイム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 ホーミング8 （火）",
+            "annotations": [
+              "副友情",
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23852",
+      "attack": "32905",
+      "speed": "220.83"
+    }
+  },
+  "observedAt": 1796466529
+}
