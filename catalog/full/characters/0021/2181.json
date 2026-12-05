@@ -1,0 +1,151 @@
+{
+  "dexNo": 2181,
+  "heading": "進化：スーパーヒーロー ブラックウィドウ",
+  "formation": "進化",
+  "name": "スーパーヒーロー ブラックウィドウ",
+  "element": "闇",
+  "race": "マベツム",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2180/#f2181",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2181.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "マベツムコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,456",
+          "13,377",
+          "288.17"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,300",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "回復S アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "最初にふれた敵と自身を繋ぐ直線上にいる敵に大ダメージ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "リワインドブラスター （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14456",
+      "attack": "13377",
+      "speed": "288.17"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1300",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "回復S アンチブロック",
+        "abilities": [
+          "回復S",
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "最初にふれた敵と自身を繋ぐ直線上にいる敵に大ダメージ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "リワインドブラスター （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "リワインドブラスター （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16916",
+      "attack": "14677",
+      "speed": "317.07"
+    }
+  },
+  "observedAt": 1796456517
+}
