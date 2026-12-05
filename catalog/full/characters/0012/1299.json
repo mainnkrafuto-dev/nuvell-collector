@@ -1,0 +1,136 @@
+{
+  "dexNo": 1299,
+  "heading": "進化：第6使徒 戦闘モード",
+  "formation": "進化",
+  "name": "第6使徒 戦闘モード",
+  "element": "水",
+  "race": "使徒",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1298/#f1299",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1299.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "エヴァンゲリヲンコラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,570",
+          "13,441",
+          "273.13"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,225",
+          "59.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "A.T.フィールド アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、加粒子砲を放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "加粒子砲 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16570",
+      "attack": "13441",
+      "speed": "273.13"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4225",
+      "speed": "59.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "A.T.フィールド アンチ魔法陣",
+        "abilities": [
+          "A.T.フィールド",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、加粒子砲を放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "加粒子砲 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "加粒子砲 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19030",
+      "attack": "17666",
+      "speed": "332.63"
+    }
+  },
+  "observedAt": 1796484847
+}
