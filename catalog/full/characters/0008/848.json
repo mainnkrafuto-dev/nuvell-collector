@@ -1,0 +1,135 @@
+{
+  "dexNo": 848,
+  "heading": "進化：魔導兵器 グラトニー",
+  "formation": "進化",
+  "name": "魔導兵器 グラトニー",
+  "element": "水",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/847/#f848",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/848.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "夢と魔法のファンタジア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,732",
+          "13,349",
+          "114.7"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,550",
+          "40"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "火属性耐性"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、レーザーで追い討ち 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン衝撃波6 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18732",
+      "attack": "13349",
+      "speed": "114.7"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4550",
+      "speed": "40"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "火属性耐性",
+        "abilities": [
+          "火属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、レーザーで追い討ち 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21192",
+      "attack": "17899",
+      "speed": "154.7"
+    }
+  },
+  "observedAt": 1796503945
+}
