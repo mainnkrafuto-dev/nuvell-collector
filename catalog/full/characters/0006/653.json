@@ -1,0 +1,136 @@
+{
+  "dexNo": 653,
+  "heading": "進化：3式機龍 メカゴジラ",
+  "formation": "進化",
+  "name": "3式機龍 メカゴジラ",
+  "element": "水",
+  "race": "怪獣",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/652/#f653",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/653.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ゴジ玉（期間限定）"
+    ],
+    "登場": [
+      "ゴジラコラボ1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,882",
+          "25,221",
+          "196.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,425",
+          "29.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー 怪獣キラー"
+        ],
+        [
+          "ストライクショット",
+          "フレイムを前方の広範囲に放出 19ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ホーミング8 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18882",
+      "attack": "25221",
+      "speed": "196.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3425",
+      "speed": "29.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー 怪獣キラー",
+        "abilities": [
+          "マインスイーパー",
+          "怪獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "フレイムを前方の広範囲に放出 19ターン",
+        "abilities": [],
+        "subtexts": [
+          "19ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ホーミング8 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ホーミング8 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22782",
+      "attack": "28646",
+      "speed": "226.12"
+    }
+  },
+  "observedAt": 1796510421
+}
