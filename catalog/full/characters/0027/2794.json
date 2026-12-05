@@ -1,0 +1,136 @@
+{
+  "dexNo": 2794,
+  "heading": "進化前：竹中半兵衛",
+  "formation": "進化前",
+  "name": "竹中半兵衛",
+  "element": "木",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2794/#f2794",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2794.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "戦国風雲絵巻ー巻ノ四ー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,642",
+          "21,008",
+          "212.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,025",
+          "21.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間を一定期間、スピードアップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "次元斬 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16642",
+      "attack": "21008",
+      "speed": "212.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2025",
+      "speed": "21.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間を一定期間、スピードアップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "次元斬 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "次元斬 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19102",
+      "attack": "23033",
+      "speed": "233.37"
+    }
+  },
+  "observedAt": 1796435486
+}
