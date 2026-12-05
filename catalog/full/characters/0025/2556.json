@@ -1,0 +1,136 @@
+{
+  "dexNo": 2556,
+  "heading": "進化前：ヘイムダル",
+  "formation": "進化前",
+  "name": "ヘイムダル",
+  "element": "光",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2556/#f2556",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2556.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "戦乱のラグナロク"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,453",
+          "14,153",
+          "390.57"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,375",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵の重力バリアを一定ターン消滅させる 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通ホーミング6 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14453",
+      "attack": "14153",
+      "speed": "390.57"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1375",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵の重力バリアを一定ターン消滅させる 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通ホーミング6 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通ホーミング6 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16913",
+      "attack": "15528",
+      "speed": "429.67"
+    }
+  },
+  "observedAt": 1796443417
+}
