@@ -1,0 +1,149 @@
+{
+  "dexNo": 1661,
+  "heading": "進化：古き世界の終わり バベル",
+  "formation": "進化",
+  "name": "古き世界の終わり バベル",
+  "element": "光",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1660/#f1661",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1661.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "覇者の塔"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,823",
+          "22,113",
+          "148.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "10,950",
+          "74.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 魔族キラーM"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ＆反撃モードになる 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "ワンウェイレーザーEL （光）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19823",
+      "attack": "22113",
+      "speed": "148.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "10950",
+      "speed": "74.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 魔族キラーM",
+        "abilities": [
+          "マインスイーパーM",
+          "魔族キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ＆反撃モードになる 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ワンウェイレーザーEL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ワンウェイレーザーEL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23723",
+      "attack": "33063",
+      "speed": "223.1"
+    }
+  },
+  "observedAt": 1796473099
+}
