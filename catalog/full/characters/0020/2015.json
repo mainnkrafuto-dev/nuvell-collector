@@ -1,0 +1,136 @@
+{
+  "dexNo": 2015,
+  "heading": "進化：強欲虫 ハーミィ",
+  "formation": "進化",
+  "name": "強欲虫 ハーミィ",
+  "element": "火",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2014/#f2015",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2015.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "リコルの大冒険"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,806",
+          "16,132",
+          "140.97"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "5,500",
+          "49.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "鉱物耐性 鉱物キラーEL"
+        ],
+        [
+          "ストライクショット",
+          "フレイムを前方の広範囲に放出 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "フレイム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13806",
+      "attack": "16132",
+      "speed": "140.97"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "5500",
+      "speed": "49.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "鉱物耐性 鉱物キラーEL",
+        "abilities": [
+          "鉱物耐性",
+          "鉱物キラーEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "フレイムを前方の広範囲に放出 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "フレイム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "フレイム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16266",
+      "attack": "21632",
+      "speed": "190.27"
+    }
+  },
+  "observedAt": 1796461784
+}

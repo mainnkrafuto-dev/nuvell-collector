@@ -1,0 +1,135 @@
+{
+  "dexNo": 2014,
+  "heading": "進化前：ハーミィ",
+  "formation": "進化前",
+  "name": "ハーミィ",
+  "element": "火",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/2014/#f2014",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2014.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "リコルの大冒険"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "8,059",
+          "12,316",
+          "127.73"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,200",
+          "12.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "鉱物キラーL"
+        ],
+        [
+          "ストライクショット",
+          "フレイムを前方の広範囲に放出 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "フレイム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "8059",
+      "attack": "12316",
+      "speed": "127.73"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1200",
+      "speed": "12.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "鉱物キラーL",
+        "abilities": [
+          "鉱物キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "フレイムを前方の広範囲に放出 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "フレイム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "フレイム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9459",
+      "attack": "13516",
+      "speed": "140.53"
+    }
+  },
+  "observedAt": 1796461784
+}
