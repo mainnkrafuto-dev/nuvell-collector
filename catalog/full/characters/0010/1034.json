@@ -1,0 +1,150 @@
+{
+  "dexNo": 1034,
+  "heading": "進化：初夢の女神 アリエス",
+  "formation": "進化",
+  "name": "初夢の女神 アリエス",
+  "element": "光",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1033/#f1034",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1034.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "新春2015"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,339",
+          "18,619",
+          "280.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,925",
+          "99.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ ロボットキラーM レーザーストップ"
+        ],
+        [
+          "ストライクショット",
+          "多数のホーミング弾を放つ 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射レーザーS8 （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17339",
+      "attack": "18619",
+      "speed": "280.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4925",
+      "speed": "99.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ ロボットキラーM レーザーストップ",
+        "abilities": [
+          "アンチワープ",
+          "ロボットキラーM",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "多数のホーミング弾を放つ 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射レーザーS8 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射レーザーS8 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21239",
+      "attack": "23544",
+      "speed": "380.18"
+    }
+  },
+  "observedAt": 1796498236
+}
