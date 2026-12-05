@@ -1,0 +1,158 @@
+{
+  "dexNo": 2650,
+  "heading": "神化：重機少女 ロッキンドリィ",
+  "formation": "神化",
+  "name": "重機少女 ロッキンドリィ",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2648/#f2650",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2650.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "夏の夜の妖精物語"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,883",
+          "22,579",
+          "148.13"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,775",
+          "51.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ転送壁 闇属性耐性 友情ブーストM"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、十字砲を放つ 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライデントレーザーL （光） 副友情 インボリュートスフィア・モア （火）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19883",
+      "attack": "22579",
+      "speed": "148.13"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7775",
+      "speed": "51.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ転送壁 闇属性耐性 友情ブーストM",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ転送壁",
+          "闇属性耐性",
+          "友情ブーストM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、十字砲を放つ 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライデントレーザーL （光） 副友情 インボリュートスフィア・モア （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライデントレーザーL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 インボリュートスフィア・モア （火）",
+            "annotations": [
+              "副友情",
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24083",
+      "attack": "30354",
+      "speed": "199.98"
+    }
+  },
+  "observedAt": 1796440301
+}

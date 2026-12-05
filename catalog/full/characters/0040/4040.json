@@ -1,0 +1,165 @@
+{
+  "dexNo": 4040,
+  "heading": "進化：ドジっ娘スタッフ ラブリードリィ",
+  "formation": "進化",
+  "name": "ドジっ娘スタッフ ラブリードリィ",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2648/#f4040",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4040.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "夏の夜の妖精物語"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,406",
+          "17,669",
+          "248.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,325",
+          "87.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア 底力"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶貫通拡散弾EL3 （光）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19406",
+      "attack": "17669",
+      "speed": "248.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5325",
+      "speed": "87.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール マインスイーパー",
+        "abilities": [
+          "アンチダメージウォール",
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア 底力",
+        "abilities": [
+          "アンチ重力バリア",
+          "底力"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶貫通拡散弾EL3 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶貫通拡散弾EL3 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23306",
+      "attack": "22994",
+      "speed": "336.35"
+    }
+  },
+  "observedAt": 1796440301
+}
