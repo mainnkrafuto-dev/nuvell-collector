@@ -1,0 +1,150 @@
+{
+  "dexNo": 2072,
+  "heading": "進化：荒くれ巨人 サイクロプス",
+  "formation": "進化",
+  "name": "荒くれ巨人 サイクロプス",
+  "element": "木",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2071/#f2072",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2072.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,229",
+          "16,839",
+          "184.37"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "5,725",
+          "64.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "大々爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15229",
+      "attack": "16839",
+      "speed": "184.37"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "5725",
+      "speed": "64.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド",
+        "abilities": [
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大々爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大々爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17689",
+      "attack": "22564",
+      "speed": "248.97"
+    }
+  },
+  "observedAt": 1796460058
+}
