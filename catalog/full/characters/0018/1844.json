@@ -1,0 +1,151 @@
+{
+  "dexNo": 1844,
+  "heading": "進化：赤き重戦車 ザンギエフ",
+  "formation": "進化",
+  "name": "赤き重戦車 ザンギエフ",
+  "element": "闇",
+  "race": "ファイター",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1843/#f1844",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1844.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ストリートファイターコラボ2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,605",
+          "21,991",
+          "190.7"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,150",
+          "18.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ ファイターキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "触れた最初の敵にスクリューパイルドライバーを放つ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ダブルラリアット （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17605",
+      "attack": "21991",
+      "speed": "190.7"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2150",
+      "speed": "18.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ ファイターキラー",
+        "abilities": [
+          "アンチワープ",
+          "ファイターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "触れた最初の敵にスクリューパイルドライバーを放つ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ダブルラリアット （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ダブルラリアット （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20065",
+      "attack": "24141",
+      "speed": "209.4"
+    }
+  },
+  "observedAt": 1796467533
+}
