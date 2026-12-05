@@ -1,0 +1,119 @@
+{
+  "dexNo": 1619,
+  "heading": "進化前：左慈",
+  "formation": "進化前",
+  "name": "左慈",
+  "element": "光",
+  "race": "魔王",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1619/#f1619",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1619.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ユメ玉（期間限定）"
+    ],
+    "登場": [
+      "ユメ玉第3弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,301",
+          "11,515",
+          "318.17"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "妖精キラー サムライキラー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射拡散弾EL3 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11301",
+      "attack": "11515",
+      "speed": "318.17"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "妖精キラー サムライキラー",
+        "abilities": [
+          "妖精キラー",
+          "サムライキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射拡散弾EL3 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射拡散弾EL3 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796474155
+}
