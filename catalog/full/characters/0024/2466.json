@@ -1,0 +1,163 @@
+{
+  "dexNo": 2466,
+  "heading": "進化：血を求む美女 モスキート",
+  "formation": "進化",
+  "name": "血を求む美女 モスキート",
+  "element": "光",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2465/#f2466",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2466.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "聖杯伝説Ⅱ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,141",
+          "9,388",
+          "184.93"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,200",
+          "65.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "亜人キラーL"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーL （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20141",
+      "attack": "9388",
+      "speed": "184.93"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3200",
+      "speed": "65.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "亜人キラーL",
+        "abilities": [
+          "亜人キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24041",
+      "attack": "12588",
+      "speed": "250.38"
+    }
+  },
+  "observedAt": 1796446535
+}
