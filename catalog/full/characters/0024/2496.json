@@ -1,0 +1,163 @@
+{
+  "dexNo": 2496,
+  "heading": "進化：未来の魔女 アルティミシア",
+  "formation": "進化",
+  "name": "未来の魔女 アルティミシア",
+  "element": "光",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2495/#f2496",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2496.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "FFコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,118",
+          "16,158",
+          "223"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,525",
+          "79.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵にヘル・ジャッジメントで追い討ち 30ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ホーミング8 （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19118",
+      "attack": "16158",
+      "speed": "223"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5525",
+      "speed": "79.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行",
+        "abilities": [
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵にヘル・ジャッジメントで追い討ち 30ターン",
+        "abilities": [],
+        "subtexts": [
+          "30ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ホーミング8 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ホーミング8 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23018",
+      "attack": "21683",
+      "speed": "302.05"
+    }
+  },
+  "observedAt": 1796445447
+}
