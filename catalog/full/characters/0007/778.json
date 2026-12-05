@@ -1,0 +1,135 @@
+{
+  "dexNo": 778,
+  "heading": "進化前：ロダン",
+  "formation": "進化前",
+  "name": "ロダン",
+  "element": "木",
+  "race": "鉱物",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/778/#f778",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/778.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "不滅なる交響曲"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,679",
+          "13,168",
+          "158"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,275",
+          "15.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ストライクショット",
+          "自身がパワーアップ 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "大爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7679",
+      "attack": "13168",
+      "speed": "158"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1275",
+      "speed": "15.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身がパワーアップ 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9079",
+      "attack": "14443",
+      "speed": "173.3"
+    }
+  },
+  "observedAt": 1796506251
+}
