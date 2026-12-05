@@ -1,0 +1,132 @@
+{
+  "dexNo": 618,
+  "heading": "進化：なよ竹のかぐや姫 LW",
+  "formation": "進化",
+  "name": "なよ竹のかぐや姫 LW",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/617/#f618",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/618.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特典入手（期間限定）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,772",
+          "12,628",
+          "213.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,450",
+          "42.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "仲間にふれると、HPが特大回復 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡散弾EL3 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10772",
+      "attack": "12628",
+      "speed": "213.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2450",
+      "speed": "42.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間にふれると、HPが特大回復 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡散弾EL3 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡散弾EL3 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13232",
+      "attack": "15078",
+      "speed": "255.57"
+    }
+  },
+  "observedAt": 1796511630
+}
