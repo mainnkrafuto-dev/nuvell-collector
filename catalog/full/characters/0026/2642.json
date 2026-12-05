@@ -1,0 +1,118 @@
+{
+  "dexNo": 2642,
+  "heading": "進化前：オペレーションクラブ",
+  "formation": "進化前",
+  "name": "オペレーションクラブ",
+  "element": "火",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2642/#f2642",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2642.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "夏の夜の妖精物語"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,904",
+          "15,128",
+          "251"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "鉱物キラー"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "VレーザーM （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15904",
+      "attack": "15128",
+      "speed": "251"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "鉱物キラー",
+        "abilities": [
+          "鉱物キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "VレーザーM （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "VレーザーM （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796440546
+}
