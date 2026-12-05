@@ -1,0 +1,135 @@
+{
+  "dexNo": 1900,
+  "heading": "進化前：タマネギヘッド",
+  "formation": "進化前",
+  "name": "タマネギヘッド",
+  "element": "木",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/1900/#f1900",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1900.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "キッチンヒーローズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,735",
+          "10,737",
+          "145.53"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,025",
+          "14.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 10ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ホーミング4 （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6735",
+      "attack": "10737",
+      "speed": "145.53"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1025",
+      "speed": "14.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 10ターン",
+        "abilities": [],
+        "subtexts": [
+          "10ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ホーミング4 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ホーミング4 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8135",
+      "attack": "11762",
+      "speed": "160.03"
+    }
+  },
+  "observedAt": 1796465609
+}
