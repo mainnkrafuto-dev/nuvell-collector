@@ -1,0 +1,149 @@
+{
+  "dexNo": 2258,
+  "heading": "進化：墓所の死霊使い ダンテ",
+  "formation": "進化",
+  "name": "墓所の死霊使い ダンテ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2257/#f2258",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2258.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "暗黒幻想図書館"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,179",
+          "20,233",
+          "434.93"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,950",
+          "65.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "状態異常回復 超アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵すべてに、雷で追い討ち 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "電撃 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17179",
+      "attack": "20233",
+      "speed": "434.93"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2950",
+      "speed": "65.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "状態異常回復 超アンチワープ",
+        "abilities": [
+          "状態異常回復",
+          "超アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵すべてに、雷で追い討ち 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "電撃 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "電撃 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21079",
+      "attack": "23183",
+      "speed": "500.38"
+    }
+  },
+  "observedAt": 1796453808
+}
