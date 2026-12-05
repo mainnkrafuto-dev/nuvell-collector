@@ -1,0 +1,150 @@
+{
+  "dexNo": 1933,
+  "heading": "進化：機甲闘姫 エウロパ",
+  "formation": "進化",
+  "name": "機甲闘姫 エウロパ",
+  "element": "木",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1933/#f1933",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1933.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ユメ玉第4弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,901",
+          "10,319",
+          "217.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,500",
+          "76.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーM （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13901",
+      "attack": "10319",
+      "speed": "217.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3500",
+      "speed": "76.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行",
+        "abilities": [
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーM （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーM （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16361",
+      "attack": "13819",
+      "speed": "293.57"
+    }
+  },
+  "observedAt": 1796464609
+}
