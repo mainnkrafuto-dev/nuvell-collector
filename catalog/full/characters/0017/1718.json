@@ -1,0 +1,135 @@
+{
+  "dexNo": 1718,
+  "heading": "進化前：ジキル＆ハイド",
+  "formation": "進化前",
+  "name": "ジキル＆ハイド",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1718/#f1718",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1718.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2015"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,856",
+          "14,484",
+          "307"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,400",
+          "30.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "三反射分裂弾 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10856",
+      "attack": "14484",
+      "speed": "307"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1400",
+      "speed": "30.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "三反射分裂弾 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "三反射分裂弾 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13316",
+      "attack": "15884",
+      "speed": "337.6"
+    }
+  },
+  "observedAt": 1796471328
+}
