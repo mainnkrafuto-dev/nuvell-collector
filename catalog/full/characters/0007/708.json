@@ -1,0 +1,150 @@
+{
+  "dexNo": 708,
+  "heading": "進化：聖鳥神 ガルーダ",
+  "formation": "進化",
+  "name": "聖鳥神 ガルーダ",
+  "element": "水",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/707/#f708",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/708.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "愛と魂のヴェーダ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,078",
+          "9,148",
+          "280.77"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,100",
+          "98.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行"
+        ],
+        [
+          "ゲージショット",
+          "鉱物キラー"
+        ],
+        [
+          "ストライクショット",
+          "壁にバウンドすればするほど、攻撃力がアップする 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡散弾EL3 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12078",
+      "attack": "9148",
+      "speed": "280.77"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3100",
+      "speed": "98.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行",
+        "abilities": [
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "鉱物キラー",
+        "abilities": [
+          "鉱物キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁にバウンドすればするほど、攻撃力がアップする 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡散弾EL3 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡散弾EL3 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14538",
+      "attack": "12248",
+      "speed": "379.37"
+    }
+  },
+  "observedAt": 1796508555
+}
