@@ -1,0 +1,164 @@
+{
+  "dexNo": 2313,
+  "heading": "進化：邪眼師 飛影",
+  "formation": "進化",
+  "name": "邪眼師 飛影",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2312/#f2313",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2313.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "幽遊白書コラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,457",
+          "21,191",
+          "356.4"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,050",
+          "35.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 魔封じ"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、邪王炎殺黒龍波を放つ 26ターン"
+        ],
+        [
+          "友情コンボ",
+          "次元斬 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18457",
+      "attack": "21191",
+      "speed": "356.4"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2050",
+      "speed": "35.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 魔封じ",
+        "abilities": [
+          "アンチダメージウォール",
+          "魔封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、邪王炎殺黒龍波を放つ 26ターン",
+        "abilities": [],
+        "subtexts": [
+          "26ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "次元斬 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "次元斬 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22357",
+      "attack": "23241",
+      "speed": "392.1"
+    }
+  },
+  "observedAt": 1796451845
+}
