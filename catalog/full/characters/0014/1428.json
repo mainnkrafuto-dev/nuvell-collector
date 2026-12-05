@@ -1,0 +1,150 @@
+{
+  "dexNo": 1428,
+  "heading": "進化：密林の戦士 ブランカ",
+  "formation": "進化",
+  "name": "密林の戦士 ブランカ",
+  "element": "闇",
+  "race": "ファイター",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1427/#f1428",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1428.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ストリートファイターコラボ1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,889",
+          "14,528",
+          "417.53"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "850",
+          "24.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ファイターキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵すべてに、雷で追い討ち 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "エレクトリックサンダー （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13889",
+      "attack": "14528",
+      "speed": "417.53"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "850",
+      "speed": "24.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ファイターキラー",
+        "abilities": [
+          "ファイターキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵すべてに、雷で追い討ち 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エレクトリックサンダー （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エレクトリックサンダー （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16349",
+      "attack": "15378",
+      "speed": "442.23"
+    }
+  },
+  "observedAt": 1796480777
+}
