@@ -1,0 +1,149 @@
+{
+  "dexNo": 2579,
+  "heading": "進化：宇宙の運び屋 マゼラン",
+  "formation": "進化",
+  "name": "宇宙の運び屋 マゼラン",
+  "element": "木",
+  "race": "コスモ",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2578/#f2579",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2579.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "ギャラクシーアドベンチャー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,039",
+          "20,081",
+          "382.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,925",
+          "57.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "水属性耐性 ユニバキラーEL"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、波動砲を放つ 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射レーザーL4 （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19039",
+      "attack": "20081",
+      "speed": "382.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2925",
+      "speed": "57.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "水属性耐性 ユニバキラーEL",
+        "abilities": [
+          "水属性耐性",
+          "ユニバキラーEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、波動砲を放つ 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射レーザーL4 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射レーザーL4 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22939",
+      "attack": "23006",
+      "speed": "440.63"
+    }
+  },
+  "observedAt": 1796442706
+}
