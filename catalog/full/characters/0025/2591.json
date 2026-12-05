@@ -1,0 +1,135 @@
+{
+  "dexNo": 2591,
+  "heading": "進化前：スペース・デスワーム",
+  "formation": "進化前",
+  "name": "スペース・デスワーム",
+  "element": "闇",
+  "race": "ユニバース",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/2591/#f2591",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2591.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "ギャラクシーアドベンチャー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "8,266",
+          "14,934",
+          "170.4"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,450",
+          "17"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、レーザーで追い討ち 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "毒霧 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "8266",
+      "attack": "14934",
+      "speed": "170.4"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1450",
+      "speed": "17"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、レーザーで追い討ち 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "毒霧 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "毒霧 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9666",
+      "attack": "16384",
+      "speed": "187.4"
+    }
+  },
+  "observedAt": 1796442292
+}
