@@ -1,0 +1,134 @@
+{
+  "dexNo": 759,
+  "heading": "進化：八木君と毛雲汰宇失",
+  "formation": "進化",
+  "name": "八木君と毛雲汰宇失",
+  "element": "火",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/759/#f759",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/759.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特典入手（期間限定）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "8,022",
+          "9,422",
+          "431.4"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "900",
+          "21.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "ゲージショット",
+          "ダブルブレイカー"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ＆反撃モードになる 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡散弾EL3 （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "8022",
+      "attack": "9422",
+      "speed": "431.4"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "900",
+      "speed": "21.25"
+    }
+  },
+  "abilityRows": {
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ダブルブレイカー",
+        "abilities": [
+          "ダブルブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ＆反撃モードになる 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡散弾EL3 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡散弾EL3 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "missing row: アビリティ"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "10482",
+      "attack": "10322",
+      "speed": "452.65"
+    }
+  },
+  "observedAt": 1796506909
+}
