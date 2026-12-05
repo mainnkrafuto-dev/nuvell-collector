@@ -1,0 +1,151 @@
+{
+  "dexNo": 516,
+  "heading": "進化：モンストマリン",
+  "formation": "進化",
+  "name": "モンストマリン",
+  "element": "水",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/515/#f516",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/516.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "スマホ戦隊 モンストファイブ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,005",
+          "12,841",
+          "231.8"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,250",
+          "46.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーL 弱点キラー"
+        ],
+        [
+          "ゲージショット",
+          "火属性キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵の重力バリアを自身を含め7ターン消滅させる 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵貫通ロックオン衝撃波3 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15005",
+      "attack": "12841",
+      "speed": "231.8"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1250",
+      "speed": "46.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーL 弱点キラー",
+        "abilities": [
+          "マインスイーパーL",
+          "弱点キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "火属性キラー",
+        "abilities": [
+          "火属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵の重力バリアを自身を含め7ターン消滅させる 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵貫通ロックオン衝撃波3 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵貫通ロックオン衝撃波3 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17465",
+      "attack": "14091",
+      "speed": "278.6"
+    }
+  },
+  "observedAt": 1796514323
+}
