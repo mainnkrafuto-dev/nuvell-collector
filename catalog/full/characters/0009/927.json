@@ -1,0 +1,136 @@
+{
+  "dexNo": 927,
+  "heading": "進化前：バトラ",
+  "formation": "進化前",
+  "name": "バトラ",
+  "element": "闇",
+  "race": "怪獣",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/927/#f927",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/927.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ゴジ玉（期間限定）"
+    ],
+    "登場": [
+      "ゴジラコラボ1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,684",
+          "11,294",
+          "307.47"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,100",
+          "30.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "敵にバウンドする毎に、プリズムを周囲に放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン衝撃波6 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7684",
+      "attack": "11294",
+      "speed": "307.47"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1100",
+      "speed": "30.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ重力バリア",
+        "abilities": [
+          "飛行",
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にバウンドする毎に、プリズムを周囲に放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン衝撃波6 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン衝撃波6 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "10144",
+      "attack": "12394",
+      "speed": "338.07"
+    }
+  },
+  "observedAt": 1796501645
+}

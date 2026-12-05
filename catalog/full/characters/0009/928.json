@@ -1,0 +1,148 @@
+{
+  "dexNo": 928,
+  "heading": "進化：破壊魔獣 バトラ",
+  "formation": "進化",
+  "name": "破壊魔獣 バトラ",
+  "element": "闇",
+  "race": "怪獣",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/927/#f928",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/928.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ゴジ玉（期間限定）"
+    ],
+    "登場": [
+      "ゴジラコラボ1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,496",
+          "15,965",
+          "300.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,450",
+          "106.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "敵にバウンドする毎に、音速波を周囲に放つ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ロックオン衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12496",
+      "attack": "15965",
+      "speed": "300.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5450",
+      "speed": "106.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にバウンドする毎に、音速波を周囲に放つ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16396",
+      "attack": "21415",
+      "speed": "406.45"
+    }
+  },
+  "observedAt": 1796501645
+}
