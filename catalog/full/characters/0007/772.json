@@ -1,0 +1,136 @@
+{
+  "dexNo": 772,
+  "heading": "進化：ピアノの詩人 ショパン",
+  "formation": "進化",
+  "name": "ピアノの詩人 ショパン",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/771/#f772",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/772.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "不滅なる交響曲"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,735",
+          "14,146",
+          "400.73"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,300",
+          "60.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 弱点キラーL"
+        ],
+        [
+          "ストライクショット",
+          "仲間にふれると、HPが特大回復 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ダブルエナジーサークルM （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15735",
+      "attack": "14146",
+      "speed": "400.73"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1300",
+      "speed": "60.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 弱点キラーL",
+        "abilities": [
+          "アンチダメージウォール",
+          "弱点キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間にふれると、HPが特大回復 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ダブルエナジーサークルM （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ダブルエナジーサークルM （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18195",
+      "attack": "15446",
+      "speed": "461.13"
+    }
+  },
+  "observedAt": 1796506500
+}
