@@ -1,0 +1,165 @@
+{
+  "dexNo": 2806,
+  "heading": "進化：山を護りし雪女 こゆき",
+  "formation": "進化",
+  "name": "山を護りし雪女 こゆき",
+  "element": "水",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2805/#f2806",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2806.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "戦国風雲絵巻ー巻ノ四ー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,141",
+          "22,020",
+          "197.7"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,525",
+          "69.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ魔法陣 魔人キラーM 獣キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射拡散弾EL3 （水）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20141",
+      "attack": "22020",
+      "speed": "197.7"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7525",
+      "speed": "69.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ魔法陣 魔人キラーM 獣キラーM",
+        "abilities": [
+          "アンチ魔法陣",
+          "魔人キラーM",
+          "獣キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射拡散弾EL3 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射拡散弾EL3 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24041",
+      "attack": "29545",
+      "speed": "267.4"
+    }
+  },
+  "observedAt": 1796435169
+}
