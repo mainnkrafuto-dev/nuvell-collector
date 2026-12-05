@@ -1,0 +1,151 @@
+{
+  "dexNo": 1972,
+  "heading": "進化：アンドロメダ星座の青銅聖闘士 瞬",
+  "formation": "進化",
+  "name": "アンドロメダ星座の青銅聖闘士 瞬",
+  "element": "闇",
+  "race": "青銅聖闘士",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1971/#f1972",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1972.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "聖闘士星矢コラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,340",
+          "12,924",
+          "352.6"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,275",
+          "34.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "回復 アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ＆反撃モードになる 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "サンダーウェーブ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16340",
+      "attack": "12924",
+      "speed": "352.6"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1275",
+      "speed": "34.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "回復 アンチダメージウォール",
+        "abilities": [
+          "回復",
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ＆反撃モードになる 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "サンダーウェーブ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "サンダーウェーブ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18800",
+      "attack": "14199",
+      "speed": "387.5"
+    }
+  },
+  "observedAt": 1796463351
+}
