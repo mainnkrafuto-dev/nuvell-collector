@@ -1,0 +1,135 @@
+{
+  "dexNo": 719,
+  "heading": "進化前：ブラウン",
+  "formation": "進化前",
+  "name": "ブラウン",
+  "element": "闇",
+  "race": "LINE",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/719/#f719",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/719.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "LINEコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,178",
+          "7,626",
+          "168.53"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "725",
+          "17"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵にどんぐりメテオで追い討ち 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーS （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7178",
+      "attack": "7626",
+      "speed": "168.53"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "725",
+      "speed": "17"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵にどんぐりメテオで追い討ち 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーS （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーS （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8578",
+      "attack": "8351",
+      "speed": "185.53"
+    }
+  },
+  "observedAt": 1796508149
+}
