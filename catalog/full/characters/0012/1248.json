@@ -1,0 +1,171 @@
+{
+  "dexNo": 1248,
+  "heading": "神化：大力王 牛魔王",
+  "formation": "神化",
+  "name": "大力王 牛魔王",
+  "element": "闇",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1246/#f1248",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1248.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "西遊記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,342",
+          "21,822",
+          "209.6"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "8,650",
+          "49.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール リジェネ"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "仲間たちを率いて敵へ撃ちこむ 26ターン"
+        ],
+        [
+          "友情コンボ",
+          "トライアングルボム （無） 副友情 オートジャベリン （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20342",
+      "attack": "21822",
+      "speed": "209.6"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "8650",
+      "speed": "49.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール リジェネ",
+        "abilities": [
+          "アンチダメージウォール",
+          "リジェネ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間たちを率いて敵へ撃ちこむ 26ターン",
+        "abilities": [],
+        "subtexts": [
+          "26ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "トライアングルボム （無） 副友情 オートジャベリン （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "トライアングルボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 オートジャベリン （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24542",
+      "attack": "30472",
+      "speed": "258.9"
+    }
+  },
+  "observedAt": 1796486437
+}
