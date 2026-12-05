@@ -1,0 +1,164 @@
+{
+  "dexNo": 2486,
+  "heading": "進化：リミットブレイク クラウド",
+  "formation": "進化",
+  "name": "リミットブレイク クラウド",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2485/#f2486",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2486.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "FFコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,537",
+          "20,073",
+          "296.43"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "1,950",
+          "29.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 亜人キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵に超究武神覇斬で攻撃 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ロックオン衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20537",
+      "attack": "20073",
+      "speed": "296.43"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "1950",
+      "speed": "29.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 亜人キラー",
+        "abilities": [
+          "アンチダメージウォール",
+          "亜人キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵に超究武神覇斬で攻撃 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24437",
+      "attack": "22023",
+      "speed": "326.18"
+    }
+  },
+  "observedAt": 1796445880
+}
