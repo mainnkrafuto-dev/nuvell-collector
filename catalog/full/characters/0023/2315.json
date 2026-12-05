@@ -1,0 +1,163 @@
+{
+  "dexNo": 2315,
+  "heading": "進化：風使い 陣",
+  "formation": "進化",
+  "name": "風使い 陣",
+  "element": "火",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2314/#f2315",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2315.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "幽遊白書コラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,170",
+          "15,139",
+          "312.27"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,175",
+          "110.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵を風でふっ飛ばす 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通拡散弾EL3 （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17170",
+      "attack": "15139",
+      "speed": "312.27"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5175",
+      "speed": "110.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行",
+        "abilities": [
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵を風でふっ飛ばす 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通拡散弾EL3 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通拡散弾EL3 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21070",
+      "attack": "20314",
+      "speed": "422.77"
+    }
+  },
+  "observedAt": 1796451758
+}
