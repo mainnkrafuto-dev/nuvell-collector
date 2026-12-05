@@ -1,0 +1,164 @@
+{
+  "dexNo": 1166,
+  "heading": "進化：眠れるおやゆび姫ティアラ",
+  "formation": "進化",
+  "name": "眠れるおやゆび姫ティアラ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1165/#f1166",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1166.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "愛と勇気のファンタジア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,103",
+          "19,283",
+          "269.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,825",
+          "40.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 全属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵に森のメテオで追い討ち 30ターン"
+        ],
+        [
+          "友情コンボ",
+          "防御アップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19103",
+      "attack": "19283",
+      "speed": "269.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2825",
+      "speed": "40.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 全属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "全属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵に森のメテオで追い討ち 30ターン",
+        "abilities": [],
+        "subtexts": [
+          "30ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "防御アップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "防御アップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23003",
+      "attack": "22108",
+      "speed": "310.03"
+    }
+  },
+  "observedAt": 1796488831
+}
