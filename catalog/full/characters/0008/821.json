@@ -1,0 +1,136 @@
+{
+  "dexNo": 821,
+  "heading": "進化：キリン",
+  "formation": "進化",
+  "name": "キリン",
+  "element": "光",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/821/#f821",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/821.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特典（期間限定）"
+    ],
+    "登場": [
+      "モンハンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,027",
+          "7,468",
+          "402.3"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "725",
+          "40"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ドラゴンキラーL 魔族キラーL"
+        ],
+        [
+          "ストライクショット",
+          "敵にバウンドする毎に、光の刃を周囲に放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡散弾EL3 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7027",
+      "attack": "7468",
+      "speed": "402.3"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "725",
+      "speed": "40"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ドラゴンキラーL 魔族キラーL",
+        "abilities": [
+          "ドラゴンキラーL",
+          "魔族キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にバウンドする毎に、光の刃を周囲に放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡散弾EL3 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡散弾EL3 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9487",
+      "attack": "8193",
+      "speed": "442.3"
+    }
+  },
+  "observedAt": 1796504859
+}
