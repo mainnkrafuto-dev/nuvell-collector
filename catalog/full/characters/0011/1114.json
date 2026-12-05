@@ -1,0 +1,170 @@
+{
+  "dexNo": 1114,
+  "heading": "神化：妖精猫 ケット・シー",
+  "formation": "神化",
+  "name": "妖精猫 ケット・シー",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1112/#f1114",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1114.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "グレイト・スピリッツ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "22,001",
+          "17,497",
+          "193.87"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,150",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "亜人キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、破壊の波動砲を放つ 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ホーミング12 （闇） 副友情 ワンウェイレーザーM （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "22001",
+      "attack": "17497",
+      "speed": "193.87"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3150",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "亜人キラー",
+        "abilities": [
+          "亜人キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、破壊の波動砲を放つ 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ホーミング12 （闇） 副友情 ワンウェイレーザーM （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ホーミング12 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 ワンウェイレーザーM （木）",
+            "annotations": [
+              "副友情",
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "26201",
+      "attack": "20647",
+      "speed": "222.77"
+    }
+  },
+  "observedAt": 1796490353
+}
