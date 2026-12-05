@@ -1,0 +1,156 @@
+{
+  "dexNo": 608,
+  "heading": "神化：死者の守護女神 セルケト",
+  "formation": "神化",
+  "name": "死者の守護女神 セルケト",
+  "element": "木",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/606/#f608",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/608.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "太陽と神々の賛歌"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,065",
+          "20,231",
+          "257.87"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,825",
+          "91"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "敵の弱点にヒットした際に大ダメージを与える 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射拡散弾EL5 （木） 副友情 バーティカルレーザーM （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17065",
+      "attack": "20231",
+      "speed": "257.87"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5825",
+      "speed": "91"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチ魔法陣",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵の弱点にヒットした際に大ダメージを与える 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射拡散弾EL5 （木） 副友情 バーティカルレーザーM （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射拡散弾EL5 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          },
+          {
+            "text": "副友情 バーティカルレーザーM （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21265",
+      "attack": "26056",
+      "speed": "348.87"
+    }
+  },
+  "observedAt": 1796511937
+}
