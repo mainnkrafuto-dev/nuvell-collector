@@ -1,0 +1,148 @@
+{
+  "dexNo": 3211,
+  "heading": "進化：黄金スタッフ パイン",
+  "formation": "進化",
+  "name": "黄金スタッフ パイン",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1902/#f3211",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3211.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "キッチンヒーローズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,126",
+          "17,763",
+          "225.13"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,075",
+          "79.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ストライクショット",
+          "射出した方向に巨大なミサイルを投下し、着弾点で爆発する 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーL （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18126",
+      "attack": "17763",
+      "speed": "225.13"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6075",
+      "speed": "79.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "射出した方向に巨大なミサイルを投下し、着弾点で爆発する 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22026",
+      "attack": "23838",
+      "speed": "304.18"
+    }
+  },
+  "observedAt": 1796465520
+}
