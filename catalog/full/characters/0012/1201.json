@@ -1,0 +1,149 @@
+{
+  "dexNo": 1201,
+  "heading": "進化：ガーゴイル・パンクス",
+  "formation": "進化",
+  "name": "ガーゴイル・パンクス",
+  "element": "火",
+  "race": "鉱物",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1200/#f1201",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1201.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "Demon's Opera"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,433",
+          "26,642",
+          "218.07"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,200",
+          "58.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵すべてを激しくふっとばす 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "ブーメラン （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19433",
+      "attack": "26642",
+      "speed": "218.07"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8200",
+      "speed": "58.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ魔法陣",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵すべてを激しくふっとばす 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ブーメラン （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ブーメラン （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23333",
+      "attack": "34842",
+      "speed": "276.72"
+    }
+  },
+  "observedAt": 1796487944
+}
