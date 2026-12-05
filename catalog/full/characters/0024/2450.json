@@ -1,0 +1,149 @@
+{
+  "dexNo": 2450,
+  "heading": "進化：太陽の騎士 ガウェイン",
+  "formation": "進化",
+  "name": "太陽の騎士 ガウェイン",
+  "element": "火",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2449/#f2450",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2450.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "聖杯伝説Ⅱ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,552",
+          "29,919",
+          "202.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,400",
+          "30.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 聖騎士キラーM"
+        ],
+        [
+          "ストライクショット",
+          "反射タイプになり、縦横無尽に駆けまわる 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "ダンクレーザーEL （火）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20552",
+      "attack": "29919",
+      "speed": "202.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4400",
+      "speed": "30.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 聖騎士キラーM",
+        "abilities": [
+          "マインスイーパーM",
+          "聖騎士キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "反射タイプになり、縦横無尽に駆けまわる 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ダンクレーザーEL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ダンクレーザーEL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24452",
+      "attack": "34319",
+      "speed": "233.43"
+    }
+  },
+  "observedAt": 1796447035
+}
