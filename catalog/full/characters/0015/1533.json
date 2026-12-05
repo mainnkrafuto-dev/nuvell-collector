@@ -1,0 +1,135 @@
+{
+  "dexNo": 1533,
+  "heading": "進化前：スペードエース",
+  "formation": "進化前",
+  "name": "スペードエース",
+  "element": "闇",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/1533/#f1533",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1533.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "虹と冒険のファンタジア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,920",
+          "12,305",
+          "152.27"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,200",
+          "15.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔王キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーサークルS （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7920",
+      "attack": "12305",
+      "speed": "152.27"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1200",
+      "speed": "15.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔王キラー",
+        "abilities": [
+          "魔王キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーサークルS （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーサークルS （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9320",
+      "attack": "13505",
+      "speed": "167.57"
+    }
+  },
+  "observedAt": 1796477105
+}
