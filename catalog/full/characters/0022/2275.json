@@ -1,0 +1,148 @@
+{
+  "dexNo": 2275,
+  "heading": "進化：死神騎士 クー・フーリン",
+  "formation": "進化",
+  "name": "死神騎士 クー・フーリン",
+  "element": "木",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2275/#f2275",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2275.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "ハロウィン2016"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,749",
+          "20,463",
+          "289.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,000",
+          "44.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ダメージウォール、バリア、ワープ、地雷を無効化する 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ホーミング8 （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19749",
+      "attack": "20463",
+      "speed": "289.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3000",
+      "speed": "44.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ダメージウォール、バリア、ワープ、地雷を無効化する 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ホーミング8 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ホーミング8 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23649",
+      "attack": "23463",
+      "speed": "334.0"
+    }
+  },
+  "observedAt": 1796453173
+}
