@@ -1,0 +1,172 @@
+{
+  "dexNo": 2118,
+  "heading": "神化：メカゴジラ&機龍隊隊員アスカ",
+  "formation": "神化",
+  "name": "メカゴジラ&機龍隊隊員アスカ",
+  "element": "光",
+  "race": "ゴジエヴァ",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1671/#f2118",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2118.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "エヴァンゲリヲンコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,804",
+          "19,755",
+          "293.33"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "1,925",
+          "29.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "シンクロ アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "ホーミング弾を放ち、アブソリュード・ゼロで追い討ち[br]※レーザーバリアは無効 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "リワインドブラスター （光） 副友情 スピードアップS （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18804",
+      "attack": "19755",
+      "speed": "293.33"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "1925",
+      "speed": "29.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "シンクロ アンチウィンド",
+        "abilities": [
+          "シンクロ",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール SSターン短縮",
+        "abilities": [
+          "アンチダメージウォール",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ホーミング弾を放ち、アブソリュード・ゼロで追い討ち[br]※レーザーバリアは無効 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "リワインドブラスター （光） 副友情 スピードアップS （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "リワインドブラスター （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 スピードアップS （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23004",
+      "attack": "21680",
+      "speed": "323.08"
+    }
+  },
+  "observedAt": 1796472776
+}
