@@ -1,0 +1,136 @@
+{
+  "dexNo": 964,
+  "heading": "進化：精霊鳥神サンダーバードS",
+  "formation": "進化",
+  "name": "精霊鳥神サンダーバードS",
+  "element": "火",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/963/#f964",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/964.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "2014年11月後半"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,143",
+          "12,856",
+          "257.8"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,375",
+          "91"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン衝撃波6 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12143",
+      "attack": "12856",
+      "speed": "257.8"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4375",
+      "speed": "91"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチワープ",
+        "abilities": [
+          "飛行",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14603",
+      "attack": "17231",
+      "speed": "348.8"
+    }
+  },
+  "observedAt": 1796500574
+}
