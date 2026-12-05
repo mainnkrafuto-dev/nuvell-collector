@@ -1,0 +1,135 @@
+{
+  "dexNo": 934,
+  "heading": "進化前：シャークマン",
+  "formation": "進化前",
+  "name": "シャークマン",
+  "element": "水",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/934/#f934",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/934.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "2014年11月後半"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,814",
+          "13,001",
+          "146.53"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,250",
+          "14.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン衝撃波3 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7814",
+      "attack": "13001",
+      "speed": "146.53"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1250",
+      "speed": "14.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン衝撃波3 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン衝撃波3 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9214",
+      "attack": "14251",
+      "speed": "161.03"
+    }
+  },
+  "observedAt": 1796501487
+}

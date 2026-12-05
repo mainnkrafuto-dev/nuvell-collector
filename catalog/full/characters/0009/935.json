@@ -1,0 +1,136 @@
+{
+  "dexNo": 935,
+  "heading": "進化：魔海半魚人 シャークマン",
+  "formation": "進化",
+  "name": "魔海半魚人 シャークマン",
+  "element": "水",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/934/#f935",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/935.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "2014年11月後半"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,387",
+          "19,238",
+          "140.3"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "6,550",
+          "49.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ レーザーストップ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆亜人に大ダメージ 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "ウォールボム （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13387",
+      "attack": "19238",
+      "speed": "140.3"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "6550",
+      "speed": "49.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ レーザーストップ",
+        "abilities": [
+          "アンチワープ",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆亜人に大ダメージ 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ウォールボム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ウォールボム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15847",
+      "attack": "25788",
+      "speed": "189.6"
+    }
+  },
+  "observedAt": 1796501487
+}
