@@ -1,0 +1,148 @@
+{
+  "dexNo": 926,
+  "heading": "進化：バイオ怪獣 ビオランテ",
+  "formation": "進化",
+  "name": "バイオ怪獣 ビオランテ",
+  "element": "木",
+  "race": "怪獣",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/925/#f926",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/926.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ゴジラコラボ1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,343",
+          "17,050",
+          "201.23"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,850",
+          "69.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "サムライキラーL"
+        ],
+        [
+          "ストライクショット",
+          "毒霧を前方の広範囲に放出、敵を毒にして大ダメージ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン毒衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20343",
+      "attack": "17050",
+      "speed": "201.23"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5850",
+      "speed": "69.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "サムライキラーL",
+        "abilities": [
+          "サムライキラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "毒霧を前方の広範囲に放出、敵を毒にして大ダメージ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン毒衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン毒衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24243",
+      "attack": "22900",
+      "speed": "270.93"
+    }
+  },
+  "observedAt": 1796501727
+}
