@@ -1,0 +1,118 @@
+{
+  "dexNo": 2096,
+  "heading": "進化前：バルタン星人",
+  "formation": "進化前",
+  "name": "バルタン星人",
+  "element": "水",
+  "race": "怪獣",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2096/#f2096",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2096.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ウルトラマンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,405",
+          "15,955",
+          "334.97"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、波動砲を放つ 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字レーザーM （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16405",
+      "attack": "15955",
+      "speed": "334.97"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、波動砲を放つ 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字レーザーM （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字レーザーM （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796459151
+}
