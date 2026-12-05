@@ -1,0 +1,136 @@
+{
+  "dexNo": 2261,
+  "heading": "進化：検非違使 石原石之進",
+  "formation": "進化",
+  "name": "検非違使 石原石之進",
+  "element": "火",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2260/#f2261",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2261.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "暗黒幻想図書館"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,685",
+          "18,832",
+          "140.8"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "6,425",
+          "49.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "メテオ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13685",
+      "attack": "18832",
+      "speed": "140.8"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "6425",
+      "speed": "49.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア アンチウィンド",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードで敵を幻惑し、一定ターン、敵の弾を無効化する 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "メテオ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16145",
+      "attack": "25257",
+      "speed": "190.1"
+    }
+  },
+  "observedAt": 1796453736
+}
