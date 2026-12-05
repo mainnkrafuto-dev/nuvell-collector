@@ -1,0 +1,149 @@
+{
+  "dexNo": 2736,
+  "heading": "進化：獰猛なる征服者 フカヒレ皇帝",
+  "formation": "進化",
+  "name": "獰猛なる征服者 フカヒレ皇帝",
+  "element": "火",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2735/#f2736",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2736.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "花舞ウ郷ノ戦記譚"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,145",
+          "19,052",
+          "244.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,550",
+          "86.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "4人に分身して、駆け回る 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発L （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19145",
+      "attack": "19052",
+      "speed": "244.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6550",
+      "speed": "86.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ減速壁",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "4人に分身して、駆け回る 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発L （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発L （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23045",
+      "attack": "25602",
+      "speed": "330.9"
+    }
+  },
+  "observedAt": 1796437583
+}
