@@ -1,0 +1,143 @@
+{
+  "dexNo": 514,
+  "heading": "神化：桜光戦士モンストローズ",
+  "formation": "神化",
+  "name": "桜光戦士モンストローズ",
+  "element": "火",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/512/#f514",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/514.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "スマホ戦隊 モンストファイブ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,274",
+          "22,689",
+          "372.53"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "1,325",
+          "37.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーが大アップ＆ビットンに大ダメージ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーL （火） 副友情 バーティカルレーザーS （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19274",
+      "attack": "22689",
+      "speed": "372.53"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "1325",
+      "speed": "37.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチワープ",
+        "abilities": [
+          "飛行",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーが大アップ＆ビットンに大ダメージ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーL （火） 副友情 バーティカルレーザーS （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 バーティカルレーザーS （光）",
+            "annotations": [
+              "副友情",
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23474",
+      "attack": "24014",
+      "speed": "409.93"
+    }
+  },
+  "observedAt": 1796514408
+}
