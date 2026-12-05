@@ -1,0 +1,118 @@
+{
+  "dexNo": 2137,
+  "heading": "進化前：本多忠勝",
+  "formation": "進化前",
+  "name": "本多忠勝",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2137/#f2137",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2137.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "戦国風雲絵巻－巻ノ参－"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,829",
+          "16,451",
+          "255.83"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "光属性耐性"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング12 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14829",
+      "attack": "16451",
+      "speed": "255.83"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "光属性耐性",
+        "abilities": [
+          "光属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング12 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング12 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796457856
+}
