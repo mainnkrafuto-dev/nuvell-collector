@@ -75,7 +75,7 @@ jobs:
           else
             python -u scripts/collect_full.py
           fi
-      - name: Continue collection after normal time budget exit
+      - name: Continue collection after normal exit or short cooldown
         if: success()
         env:
           GH_TOKEN: ${{ github.token }}
@@ -88,6 +88,24 @@ jobs:
           import json, os, subprocess, time
           with open('/tmp/nuvell-progress.json') as f:
               p = json.load(f)
+          # Keep long cooldowns on the scheduled recovery path.
+          # Only wait when enough of the job's six-hour budget remains.
+          if (p.get('enabled') is True and p.get('status') == 'cooldown'
+              and not p.get('manualReview') and not p.get('reviewRequired')
+              and not p.get('complete') and p.get('endedAt', 0) >= time.time() - 600):
+              delay = max(0, p.get('notBefore', 0) - time.time())
+              if delay <= 3600 and p.get('elapsed', 21600) + delay < 19800:
+                  print(f'Waiting {delay:.0f}s for cooldown expiry', flush=True)
+                  time.sleep(delay + 1)
+                  subprocess.run(['git','fetch','origin','main'],check=True)
+                  p = json.loads(subprocess.check_output(['git','show','origin/main:catalog/full/progress.json'],text=True))
+                  if (p.get('enabled') is True and p.get('status') == 'cooldown'
+                      and not p.get('manualReview') and not p.get('reviewRequired')
+                      and not p.get('complete') and p.get('notBefore',0) <= time.time()):
+                      subprocess.run(['gh','workflow','run','collect-full.yml','--repo',
+                                      os.environ['GITHUB_REPOSITORY'],'--ref','main',
+                                      '-f','mode=continue'],check=True)
+                  raise SystemExit(0)
           if (p.get('enabled') is True and p.get('status') == 'waiting'
               and p.get('endReason') == 'time budget exhausted'
               and not p.get('manualReview') and not p.get('reviewRequired')
