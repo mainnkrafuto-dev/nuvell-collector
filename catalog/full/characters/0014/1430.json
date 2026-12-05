@@ -1,0 +1,149 @@
+{
+  "dexNo": 1430,
+  "heading": "進化：拳を極めし者 豪鬼",
+  "formation": "進化",
+  "name": "拳を極めし者 豪鬼",
+  "element": "火",
+  "race": "ファイター",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1429/#f1430",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1430.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ストリートファイターコラボ1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,913",
+          "24,068",
+          "178.47"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "8,275",
+          "62.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ドラゴンキラーM 獣キラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵に真・瞬獄殺を放つ 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "灼熱波動拳 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17913",
+      "attack": "24068",
+      "speed": "178.47"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "8275",
+      "speed": "62.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ドラゴンキラーM 獣キラーM",
+        "abilities": [
+          "ドラゴンキラーM",
+          "獣キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵に真・瞬獄殺を放つ 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "灼熱波動拳 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "灼熱波動拳 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21813",
+      "attack": "32343",
+      "speed": "241.37"
+    }
+  },
+  "observedAt": 1796480706
+}
