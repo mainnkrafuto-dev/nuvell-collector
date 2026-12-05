@@ -1,0 +1,135 @@
+{
+  "dexNo": 885,
+  "heading": "進化：殺刃ミイラ マミー",
+  "formation": "進化",
+  "name": "殺刃ミイラ マミー",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/884/#f885",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/885.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "2014年10月後半"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,200",
+          "11,900",
+          "275.13"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,050",
+          "96.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "妖精キラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、ホラー光線を放つ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング12 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11200",
+      "attack": "11900",
+      "speed": "275.13"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4050",
+      "speed": "96.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "妖精キラーM",
+        "abilities": [
+          "妖精キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、ホラー光線を放つ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング12 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング12 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13660",
+      "attack": "15950",
+      "speed": "372.03"
+    }
+  },
+  "observedAt": 1796502997
+}
