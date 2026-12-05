@@ -1,0 +1,151 @@
+{
+  "dexNo": 1365,
+  "heading": "進化：端麗なる笛の名手 平敦盛",
+  "formation": "進化",
+  "name": "端麗なる笛の名手 平敦盛",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1364/#f1365",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1365.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "源平"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,202",
+          "8,759",
+          "275.67"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,975",
+          "96.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラーM レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆アイテムが1段階成長 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通ホーミング6 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13202",
+      "attack": "8759",
+      "speed": "275.67"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2975",
+      "speed": "96.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラーM レーザーストップ",
+        "abilities": [
+          "ロボットキラーM",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆アイテムが1段階成長 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通ホーミング6 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通ホーミング6 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15662",
+      "attack": "11734",
+      "speed": "372.57"
+    }
+  },
+  "observedAt": 1796482729
+}
