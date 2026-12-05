@@ -1,0 +1,163 @@
+{
+  "dexNo": 2362,
+  "heading": "進化：美しき聖夜姫 メリィ",
+  "formation": "進化",
+  "name": "美しき聖夜姫 メリィ",
+  "element": "火",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2361/#f2362",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2362.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "クリスマス2016"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,595",
+          "11,686",
+          "299"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,000",
+          "106.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "仲間たちを率いて敵へ撃ちこむ 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14595",
+      "attack": "11686",
+      "speed": "299"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4000",
+      "speed": "106.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間たちを率いて敵へ撃ちこむ 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18495",
+      "attack": "15686",
+      "speed": "405.25"
+    }
+  },
+  "observedAt": 1796449869
+}
