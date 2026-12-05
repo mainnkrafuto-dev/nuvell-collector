@@ -1,0 +1,135 @@
+{
+  "dexNo": 505,
+  "heading": "進化前：近藤勇",
+  "formation": "進化前",
+  "name": "近藤勇",
+  "element": "光",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/505/#f505",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/505.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "9,128",
+          "12,542",
+          "164.43"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "2,425",
+          "16.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔族キラー"
+        ],
+        [
+          "ストライクショット",
+          "壬生狼の魂で、自身のスピードがアップ 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーS （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "9128",
+      "attack": "12542",
+      "speed": "164.43"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "2425",
+      "speed": "16.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔族キラー",
+        "abilities": [
+          "魔族キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壬生狼の魂で、自身のスピードがアップ 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーS （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーS （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "10528",
+      "attack": "14967",
+      "speed": "180.63"
+    }
+  },
+  "observedAt": 1796514655
+}
