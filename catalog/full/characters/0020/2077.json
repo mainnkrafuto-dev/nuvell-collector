@@ -1,0 +1,137 @@
+{
+  "dexNo": 2077,
+  "heading": "進化：合体魔獣 キメラ・ザコネミーズ",
+  "formation": "進化",
+  "name": "合体魔獣 キメラ・ザコネミーズ",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2076/#f2077",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2077.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,702",
+          "11,488",
+          "275.1"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,900",
+          "96.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール アンチ減速壁 SSターンチャージ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通ホーミング6 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15702",
+      "attack": "11488",
+      "speed": "275.1"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3900",
+      "speed": "96.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール アンチ減速壁 SSターンチャージ",
+        "abilities": [
+          "アンチダメージウォール",
+          "アンチ減速壁",
+          "SSターンチャージ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通ホーミング6 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通ホーミング6 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18162",
+      "attack": "15388",
+      "speed": "372.0"
+    }
+  },
+  "observedAt": 1796459901
+}
