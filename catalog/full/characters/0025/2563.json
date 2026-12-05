@@ -1,0 +1,165 @@
+{
+  "dexNo": 2563,
+  "heading": "進化：古の巨人兵器 ヨトゥン",
+  "formation": "進化",
+  "name": "古の巨人兵器 ヨトゥン",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2562/#f2563",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2563.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "戦乱のラグナロク"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,936",
+          "20,353",
+          "177.33"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,000",
+          "62.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "幻獣キラーM ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "自身がパワーアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "超爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19936",
+      "attack": "20353",
+      "speed": "177.33"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7000",
+      "speed": "62.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー アンチウィンド",
+        "abilities": [
+          "マインスイーパー",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "幻獣キラーM ダッシュ",
+        "abilities": [
+          "幻獣キラーM",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身がパワーアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23836",
+      "attack": "27353",
+      "speed": "240.23"
+    }
+  },
+  "observedAt": 1796443260
+}
