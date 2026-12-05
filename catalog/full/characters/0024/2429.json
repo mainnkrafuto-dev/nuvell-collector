@@ -1,0 +1,164 @@
+{
+  "dexNo": 2429,
+  "heading": "進化：掘削型探索メカ モグディガー",
+  "formation": "進化",
+  "name": "掘削型探索メカ モグディガー",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2428/#f2429",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2429.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "参上！ベビーアーク団！"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,940",
+          "20,616",
+          "277.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,000",
+          "41.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM 幻獣キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ魔法陣"
+        ],
+        [
+          "ストライクショット",
+          "射出した方向に巨大なミサイルを投下し、着弾点で爆発する 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "ショットガン （木）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19940",
+      "attack": "20616",
+      "speed": "277.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3000",
+      "speed": "41.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM 幻獣キラーM",
+        "abilities": [
+          "マインスイーパーM",
+          "幻獣キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ魔法陣",
+        "abilities": [
+          "アンチ魔法陣"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "射出した方向に巨大なミサイルを投下し、着弾点で爆発する 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ショットガン （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ショットガン （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23840",
+      "attack": "23616",
+      "speed": "319.28"
+    }
+  },
+  "observedAt": 1796447679
+}
