@@ -1,0 +1,150 @@
+{
+  "dexNo": 581,
+  "heading": "進化：世界蛇 ヨルムンガンド",
+  "formation": "進化",
+  "name": "世界蛇 ヨルムンガンド",
+  "element": "水",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/580/#f581",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/581.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "運命のラグナロク"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,459",
+          "12,196",
+          "165.5"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,750",
+          "66.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "神キラーL"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "触れた敵に、ミッドガルドの雨が降り注ぐ 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "ワンウェイレーザーL （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14459",
+      "attack": "12196",
+      "speed": "165.5"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4750",
+      "speed": "66.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "神キラーL",
+        "abilities": [
+          "神キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "触れた敵に、ミッドガルドの雨が降り注ぐ 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ワンウェイレーザーL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ワンウェイレーザーL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "16919",
+      "attack": "16946",
+      "speed": "231.8"
+    }
+  },
+  "observedAt": 1796512829
+}
