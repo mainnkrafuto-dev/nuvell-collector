@@ -1,0 +1,165 @@
+{
+  "dexNo": 973,
+  "heading": "進化：月想ノ女神 ツクヨミ",
+  "formation": "進化",
+  "name": "月想ノ女神 ツクヨミ",
+  "element": "闇",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/972/#f973",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/973.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜開闢の大和神話・廻〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,402",
+          "15,811",
+          "297.5"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,400",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー 獣キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ 神キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打しふっとばす＆HPを回復 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "落雷 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17402",
+      "attack": "15811",
+      "speed": "297.5"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5400",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー 獣キラー",
+        "abilities": [
+          "マインスイーパー",
+          "獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ 神キラー",
+        "abilities": [
+          "アンチワープ",
+          "神キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打しふっとばす＆HPを回復 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "落雷 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "落雷 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21302",
+      "attack": "21211",
+      "speed": "402.9"
+    }
+  },
+  "observedAt": 1796500252
+}
