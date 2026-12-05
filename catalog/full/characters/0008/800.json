@@ -1,0 +1,156 @@
+{
+  "dexNo": 800,
+  "heading": "神化：東照大権現 徳川家康",
+  "formation": "神化",
+  "name": "東照大権現 徳川家康",
+  "element": "闇",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/798/#f800",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/800.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "戦国風雲絵巻ー巻ノ弐ー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,960",
+          "22,952",
+          "401.9"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "2,975",
+          "60.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 光属性耐性"
+        ],
+        [
+          "ストライクショット",
+          "権現砲を撃ったあと、ホーミング弾で追い討ち 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ホーミング8 （闇） 副友情 拡散弾L2 （木）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18960",
+      "attack": "22952",
+      "speed": "401.9"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "2975",
+      "speed": "60.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 光属性耐性",
+        "abilities": [
+          "アンチ重力バリア",
+          "光属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "権現砲を撃ったあと、ホーミング弾で追い討ち 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ホーミング8 （闇） 副友情 拡散弾L2 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ホーミング8 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 拡散弾L2 （木）",
+            "annotations": [
+              "副友情",
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23160",
+      "attack": "25927",
+      "speed": "462.3"
+    }
+  },
+  "observedAt": 1796505687
+}
