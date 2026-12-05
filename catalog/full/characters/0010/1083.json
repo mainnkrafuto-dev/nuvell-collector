@@ -1,0 +1,135 @@
+{
+  "dexNo": 1083,
+  "heading": "進化前：イモ男爵",
+  "formation": "進化前",
+  "name": "イモ男爵",
+  "element": "木",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/1083/#f1083",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1083.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "三銃士"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,547",
+          "9,543",
+          "217"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "925",
+          "21.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "敵にふれるたびに、巨大化し敵をなぎ倒す 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "大爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7547",
+      "attack": "9543",
+      "speed": "217"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "925",
+      "speed": "21.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にふれるたびに、巨大化し敵をなぎ倒す 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8947",
+      "attack": "10468",
+      "speed": "238.3"
+    }
+  },
+  "observedAt": 1796496630
+}
