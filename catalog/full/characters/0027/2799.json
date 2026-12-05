@@ -1,0 +1,171 @@
+{
+  "dexNo": 2799,
+  "heading": "神化：美麗なる忠臣 森蘭丸",
+  "formation": "神化",
+  "name": "美麗なる忠臣 森蘭丸",
+  "element": "光",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2797/#f2799",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2799.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "戦国風雲絵巻ー巻ノ四ー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,478",
+          "18,942",
+          "401.1"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "2,775",
+          "61.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "亜人キラー 魔族キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプで敵を貫く＆DW、バリア、ワープ、地雷が無効 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "気弾 （光） 副友情 大爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19478",
+      "attack": "18942",
+      "speed": "401.1"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "2775",
+      "speed": "61.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "亜人キラー 魔族キラー",
+        "abilities": [
+          "亜人キラー",
+          "魔族キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプで敵を貫く＆DW、バリア、ワープ、地雷が無効 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "気弾 （光） 副友情 大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "気弾 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 大爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23678",
+      "attack": "21717",
+      "speed": "462.3"
+    }
+  },
+  "observedAt": 1796435409
+}
