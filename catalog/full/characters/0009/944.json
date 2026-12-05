@@ -1,0 +1,132 @@
+{
+  "dexNo": 944,
+  "heading": "進化：からあげクンレギュラー",
+  "formation": "進化",
+  "name": "からあげクンレギュラー",
+  "element": "光",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/944/#f944",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/944.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特典入手（期間限定）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,912",
+          "6,608",
+          "364.33"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "650",
+          "36.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "からあげ自身のスピードがアップ 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "爪楊枝拡散弾EL3 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6912",
+      "attack": "6608",
+      "speed": "364.33"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "650",
+      "speed": "36.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "からあげ自身のスピードがアップ 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "爪楊枝拡散弾EL3 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "爪楊枝拡散弾EL3 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9372",
+      "attack": "7258",
+      "speed": "400.88"
+    }
+  },
+  "observedAt": 1796501146
+}
