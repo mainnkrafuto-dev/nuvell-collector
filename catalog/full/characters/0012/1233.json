@@ -1,0 +1,164 @@
+{
+  "dexNo": 1233,
+  "heading": "進化：開光僧 三蔵法師",
+  "formation": "進化",
+  "name": "開光僧 三蔵法師",
+  "element": "光",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1232/#f1233",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1233.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "西遊記"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,220",
+          "17,677",
+          "379.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,575",
+          "56.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "闇属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ 闇属性キラー"
+        ],
+        [
+          "ストライクショット",
+          "敵の弱点にヒットした際に特大ダメージを与える 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射レーザーL4 （光）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17220",
+      "attack": "17677",
+      "speed": "379.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2575",
+      "speed": "56.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "闇属性耐性",
+        "abilities": [
+          "闇属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ 闇属性キラー",
+        "abilities": [
+          "アンチワープ",
+          "闇属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵の弱点にヒットした際に特大ダメージを与える 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射レーザーL4 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射レーザーL4 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21120",
+      "attack": "20252",
+      "speed": "436.15"
+    }
+  },
+  "observedAt": 1796486912
+}
