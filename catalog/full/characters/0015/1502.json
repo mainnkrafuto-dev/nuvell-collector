@@ -1,0 +1,163 @@
+{
+  "dexNo": 1502,
+  "heading": "進化：ビーチの奇跡 ADW's",
+  "formation": "進化",
+  "name": "ビーチの奇跡 ADW's",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1501/#f1502",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1502.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンスト夏休み第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,076",
+          "13,760",
+          "296.73"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,700",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "回復S"
+        ],
+        [
+          "ストライクショット",
+          "触れた敵全員に、巨大どんぐりを落として追撃 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "超爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16076",
+      "attack": "13760",
+      "speed": "296.73"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4700",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "回復S",
+        "abilities": [
+          "回復S"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "触れた敵全員に、巨大どんぐりを落として追撃 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19976",
+      "attack": "18460",
+      "speed": "401.28"
+    }
+  },
+  "observedAt": 1796477964
+}
