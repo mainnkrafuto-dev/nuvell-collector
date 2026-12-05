@@ -1,0 +1,149 @@
+{
+  "dexNo": 2152,
+  "heading": "進化：農耕の女神 ペルセポネ",
+  "formation": "進化",
+  "name": "農耕の女神 ペルセポネ",
+  "element": "木",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2151/#f2152",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2152.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "栄光のオリュンポス"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,110",
+          "24,811",
+          "274.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,625",
+          "41.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ アンチウィンド"
+        ],
+        [
+          "ストライクショット",
+          "味方を動かし敵へ撃ちこむ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーバースト4 （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17110",
+      "attack": "24811",
+      "speed": "274.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3625",
+      "speed": "41.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ アンチウィンド",
+        "abilities": [
+          "アンチワープ",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "味方を動かし敵へ撃ちこむ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーバースト4 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーバースト4 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21010",
+      "attack": "28436",
+      "speed": "316.28"
+    }
+  },
+  "observedAt": 1796457466
+}
