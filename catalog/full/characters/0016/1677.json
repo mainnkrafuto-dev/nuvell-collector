@@ -1,0 +1,165 @@
+{
+  "dexNo": 1677,
+  "heading": "進化：新ラー×第6使徒",
+  "formation": "進化",
+  "name": "新ラー×第6使徒",
+  "element": "水",
+  "race": "使徒",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1676/#f1677",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1677.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "エヴァンゲリヲンコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,736",
+          "15,852",
+          "232.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,425",
+          "82.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "A.T.フィールド レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆近くの敵に接近し、フレイムで攻撃 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ホーミング12 （水）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19736",
+      "attack": "15852",
+      "speed": "232.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5425",
+      "speed": "82.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "A.T.フィールド レーザーストップ",
+        "abilities": [
+          "A.T.フィールド",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ SSターン短縮",
+        "abilities": [
+          "アンチワープ",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆近くの敵に接近し、フレイムで攻撃 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ホーミング12 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ホーミング12 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23636",
+      "attack": "21277",
+      "speed": "314.82"
+    }
+  },
+  "observedAt": 1796472623
+}
