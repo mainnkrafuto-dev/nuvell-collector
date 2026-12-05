@@ -1,0 +1,135 @@
+{
+  "dexNo": 2100,
+  "heading": "進化前：レッドキング",
+  "formation": "進化前",
+  "name": "レッドキング",
+  "element": "光",
+  "race": "怪獣",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/2100/#f2100",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2100.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ウルトラマンコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "8,702",
+          "11,081",
+          "118.37"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,075",
+          "11.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "ワンウェイレーザーM （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "8702",
+      "attack": "11081",
+      "speed": "118.37"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1075",
+      "speed": "11.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ワンウェイレーザーM （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ワンウェイレーザーM （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "10102",
+      "attack": "12156",
+      "speed": "130.27"
+    }
+  },
+  "observedAt": 1796458991
+}
