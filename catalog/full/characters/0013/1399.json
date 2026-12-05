@@ -1,0 +1,150 @@
+{
+  "dexNo": 1399,
+  "heading": "進化：捕われの踊子 モルジアナ",
+  "formation": "進化",
+  "name": "捕われの踊子 モルジアナ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1398/#f1399",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1399.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "アラビアンナイト・ギャラクシー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,441",
+          "12,392",
+          "356.73"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,825",
+          "34.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーL"
+        ],
+        [
+          "ゲージショット",
+          "シールドブレイカー"
+        ],
+        [
+          "ストライクショット",
+          "敵の弱点にヒットした際に超ダメージを与える 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強毒拡散8 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13441",
+      "attack": "12392",
+      "speed": "356.73"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1825",
+      "speed": "34.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーL",
+        "abilities": [
+          "マインスイーパーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "シールドブレイカー",
+        "abilities": [
+          "シールドブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵の弱点にヒットした際に超ダメージを与える 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強毒拡散8 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強毒拡散8 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15901",
+      "attack": "14217",
+      "speed": "391.58"
+    }
+  },
+  "observedAt": 1796481761
+}
