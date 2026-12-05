@@ -1,0 +1,164 @@
+{
+  "dexNo": 2509,
+  "heading": "進化：偉大なる造物主 アトゥム",
+  "formation": "進化",
+  "name": "偉大なる造物主 アトゥム",
+  "element": "闇",
+  "race": "神",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2508/#f2509",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2509.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "太陽と神々の祝祭"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,033",
+          "18,355",
+          "400.63"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,675",
+          "60.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "幻獣キラーM"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に複数の貫通衝撃波を放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "スピードアップ （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19033",
+      "attack": "18355",
+      "speed": "400.63"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2675",
+      "speed": "60.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチダメージウォール",
+        "abilities": [
+          "飛行",
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "幻獣キラーM",
+        "abilities": [
+          "幻獣キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に複数の貫通衝撃波を放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スピードアップ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スピードアップ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22933",
+      "attack": "21030",
+      "speed": "460.98"
+    }
+  },
+  "observedAt": 1796444940
+}
