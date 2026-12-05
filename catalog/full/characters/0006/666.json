@@ -1,0 +1,135 @@
+{
+  "dexNo": 666,
+  "heading": "進化前：百地三太夫",
+  "formation": "進化前",
+  "name": "百地三太夫",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/666/#f666",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/666.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "NINJA~修羅の陣~"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "8,126",
+          "15,115",
+          "120.07"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,450",
+          "11.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "サムライキラーL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、大剣でふっとばす 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "貫通ホーミング4 （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "8126",
+      "attack": "15115",
+      "speed": "120.07"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1450",
+      "speed": "11.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "サムライキラーL",
+        "abilities": [
+          "サムライキラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、大剣でふっとばす 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "貫通ホーミング4 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "貫通ホーミング4 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "9526",
+      "attack": "16565",
+      "speed": "131.97"
+    }
+  },
+  "observedAt": 1796509910
+}
