@@ -1,0 +1,156 @@
+{
+  "dexNo": 1149,
+  "heading": "神化：荒御霊 滝夜叉姫",
+  "formation": "神化",
+  "name": "荒御霊 滝夜叉姫",
+  "element": "闇",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1147/#f1149",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1149.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "陰陽師"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,281",
+          "17,187",
+          "285.17"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,875",
+          "101.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール 亜人キラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーサークルM （闇） 副友情 クロスレーザーS （火）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17281",
+      "attack": "17187",
+      "speed": "285.17"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5875",
+      "speed": "101.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール 亜人キラーM",
+        "abilities": [
+          "アンチダメージウォール",
+          "亜人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーサークルM （闇） 副友情 クロスレーザーS （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーサークルM （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 クロスレーザーS （火）",
+            "annotations": [
+              "副友情",
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21481",
+      "attack": "23062",
+      "speed": "386.32"
+    }
+  },
+  "observedAt": 1796489308
+}
