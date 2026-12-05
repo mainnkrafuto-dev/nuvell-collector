@@ -1,0 +1,151 @@
+{
+  "dexNo": 1820,
+  "heading": "進化：山の神の使者 なまはげ",
+  "formation": "進化",
+  "name": "山の神の使者 なまはげ",
+  "element": "木",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1819/#f1820",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1820.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "デビルズ・ファミリー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,531",
+          "16,281",
+          "161.23"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "5,550",
+          "57"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ 獣キラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵にどんぐりメテオで追い討ち 28ターン"
+        ],
+        [
+          "友情コンボ",
+          "薙ぎ払い （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13531",
+      "attack": "16281",
+      "speed": "161.23"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "5550",
+      "speed": "57"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ 獣キラー",
+        "abilities": [
+          "アンチワープ",
+          "獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック",
+        "abilities": [
+          "アンチブロック"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵にどんぐりメテオで追い討ち 28ターン",
+        "abilities": [],
+        "subtexts": [
+          "28ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "薙ぎ払い （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "薙ぎ払い （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15991",
+      "attack": "21831",
+      "speed": "218.23"
+    }
+  },
+  "observedAt": 1796468185
+}
