@@ -1,0 +1,164 @@
+{
+  "dexNo": 4290,
+  "heading": "神化：炎の闘神 ニルヴァーナ廻",
+  "formation": "神化",
+  "name": "炎の闘神 ニルヴァーナ廻",
+  "element": "火",
+  "race": "闘神",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2235/#f4290",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4290.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜禍き闘神・廻〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,144",
+          "13,456",
+          "301.57"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,575",
+          "152.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "敵にバウンドする毎に、貫通弾を周囲に放つ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "バラージショットガン （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18144",
+      "attack": "13456",
+      "speed": "301.57"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6575",
+      "speed": "152.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール SSターン短縮",
+        "abilities": [
+          "アンチダメージウォール",
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にバウンドする毎に、貫通弾を周囲に放つ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バラージショットガン （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バラージショットガン （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22044",
+      "attack": "20031",
+      "speed": "453.72"
+    }
+  },
+  "observedAt": 1796454552
+}
