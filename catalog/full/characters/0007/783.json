@@ -1,0 +1,165 @@
+{
+  "dexNo": 783,
+  "heading": "進化：万能の天才 ダ・ヴィンチ",
+  "formation": "進化",
+  "name": "万能の天才 ダ・ヴィンチ",
+  "element": "闇",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/782/#f783",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/783.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "不滅なる交響曲"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,842",
+          "17,586",
+          "325.97"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,675",
+          "115.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "幻獣キラー レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア 重力バリアキラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵すべてに、雷で追い討ち 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通ホーミング8 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16842",
+      "attack": "17586",
+      "speed": "325.97"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3675",
+      "speed": "115.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "幻獣キラー レーザーストップ",
+        "abilities": [
+          "幻獣キラー",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア 重力バリアキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "重力バリアキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵すべてに、雷で追い討ち 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通ホーミング8 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通ホーミング8 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20742",
+      "attack": "21261",
+      "speed": "441.57"
+    }
+  },
+  "observedAt": 1796506102
+}
