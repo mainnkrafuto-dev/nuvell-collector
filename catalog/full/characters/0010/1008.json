@@ -1,0 +1,149 @@
+{
+  "dexNo": 1008,
+  "heading": "進化：エージェント・スピカ",
+  "formation": "進化",
+  "name": "エージェント・スピカ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1007/#f1008",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1008.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "スターダスト・エージェント"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,851",
+          "18,208",
+          "278.57"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,650",
+          "41.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔族キラーEL 獣キラーEL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打しふっとばす＆HPを回復 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通拡散弾EL3 （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20851",
+      "attack": "18208",
+      "speed": "278.57"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2650",
+      "speed": "41.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔族キラーEL 獣キラーEL",
+        "abilities": [
+          "魔族キラーEL",
+          "獣キラーEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打しふっとばす＆HPを回復 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通拡散弾EL3 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通拡散弾EL3 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24751",
+      "attack": "20858",
+      "speed": "320.22"
+    }
+  },
+  "observedAt": 1796499145
+}
