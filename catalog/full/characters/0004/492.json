@@ -1,0 +1,135 @@
+{
+  "dexNo": 492,
+  "heading": "進化前：ジョン万次郎",
+  "formation": "進化前",
+  "name": "ジョン万次郎",
+  "element": "光",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/492/#f492",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/492.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,395",
+          "9,566",
+          "205.4"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,875",
+          "40.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "鉱物キラー"
+        ],
+        [
+          "ストライクショット",
+          "ゴールドラッシュの勢いで自身のスピードがアップ 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発S （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6395",
+      "attack": "9566",
+      "speed": "205.4"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1875",
+      "speed": "40.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "鉱物キラー",
+        "abilities": [
+          "鉱物キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ゴールドラッシュの勢いで自身のスピードがアップ 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発S （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発S （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "7795",
+      "attack": "11441",
+      "speed": "246.2"
+    }
+  },
+  "observedAt": 1796515085
+}
