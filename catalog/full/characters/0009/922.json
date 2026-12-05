@@ -1,0 +1,148 @@
+{
+  "dexNo": 922,
+  "heading": "進化：カブトロス・マキシマム",
+  "formation": "進化",
+  "name": "カブトロス・マキシマム",
+  "element": "闇",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/921/#f922",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/922.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "特殊防衛部隊 M・D・T"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,150",
+          "19,979",
+          "208.33"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "6,825",
+          "55.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、十字砲を放つ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング18 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20150",
+      "attack": "19979",
+      "speed": "208.33"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "6825",
+      "speed": "55.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行",
+        "abilities": [
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、十字砲を放つ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング18 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング18 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24050",
+      "attack": "26804",
+      "speed": "263.58"
+    }
+  },
+  "observedAt": 1796501803
+}
