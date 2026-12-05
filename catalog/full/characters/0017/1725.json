@@ -1,0 +1,151 @@
+{
+  "dexNo": 1725,
+  "heading": "進化：弾丸ランナー 南極兄弟",
+  "formation": "進化",
+  "name": "弾丸ランナー 南極兄弟",
+  "element": "水",
+  "race": "鳥",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1724/#f1725",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1725.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "クリスマス2016"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,937",
+          "8,089",
+          "299.9"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,750",
+          "105.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 亜人キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "全敵ロックオンレーザーM （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12937",
+      "attack": "8089",
+      "speed": "299.9"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2750",
+      "speed": "105.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 亜人キラーM",
+        "abilities": [
+          "アンチ重力バリア",
+          "亜人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "全敵ロックオンレーザーM （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "全敵ロックオンレーザーM （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15397",
+      "attack": "10839",
+      "speed": "405.3"
+    }
+  },
+  "observedAt": 1796471171
+}
