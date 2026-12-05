@@ -1,0 +1,152 @@
+{
+  "dexNo": 1565,
+  "heading": "進化：金を抱く竜 ファフニール",
+  "formation": "進化",
+  "name": "金を抱く竜 ファフニール",
+  "element": "光",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1564/#f1565",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1565.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "ラグナロク・サーガ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,960",
+          "19,997",
+          "151.1"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,925",
+          "22.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール アンチ減速壁"
+        ],
+        [
+          "ゲージショット",
+          "ビットンブレイカー ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "壁にふれる毎にパワーがアップ 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "超絶貫通ホーミング6 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14960",
+      "attack": "19997",
+      "speed": "151.1"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2925",
+      "speed": "22.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール アンチ減速壁",
+        "abilities": [
+          "超アンチダメージウォール",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ビットンブレイカー ダッシュ",
+        "abilities": [
+          "ビットンブレイカー",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁にふれる毎にパワーがアップ 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超絶貫通ホーミング6 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超絶貫通ホーミング6 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17420",
+      "attack": "22922",
+      "speed": "173.2"
+    }
+  },
+  "observedAt": 1796475982
+}
