@@ -1,0 +1,170 @@
+{
+  "dexNo": 909,
+  "heading": "神化：MDT マッドイノベーター",
+  "formation": "神化",
+  "name": "MDT マッドイノベーター",
+  "element": "光",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/907/#f909",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/909.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "特殊防衛部隊 M・D・T"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,380",
+          "24,929",
+          "200.7"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,675",
+          "29.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "闇属性キラー"
+        ],
+        [
+          "ストライクショット",
+          "ロボットパワーで壁に触れる毎に自身のパワーがアップ 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "エナジーサークルM （光） 副友情 貫通ホーミング4 （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21380",
+      "attack": "24929",
+      "speed": "200.7"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3675",
+      "speed": "29.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "闇属性キラー",
+        "abilities": [
+          "闇属性キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ロボットパワーで壁に触れる毎に自身のパワーがアップ 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "エナジーサークルM （光） 副友情 貫通ホーミング4 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "エナジーサークルM （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 貫通ホーミング4 （木）",
+            "annotations": [
+              "副友情",
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25580",
+      "attack": "28604",
+      "speed": "230.45"
+    }
+  },
+  "observedAt": 1796502306
+}
