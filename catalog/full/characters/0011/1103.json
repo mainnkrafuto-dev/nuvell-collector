@@ -1,0 +1,163 @@
+{
+  "dexNo": 1103,
+  "heading": "進化：火の精霊 サラマンダー",
+  "formation": "進化",
+  "name": "火の精霊 サラマンダー",
+  "element": "火",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1102/#f1103",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1103.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "グレイト・スピリッツ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,613",
+          "19,295",
+          "265.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,825",
+          "39.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "魔王キラーM"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、炎のレーザーで追い討ち 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "フレイム （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18613",
+      "attack": "19295",
+      "speed": "265.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2825",
+      "speed": "39.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "魔王キラーM",
+        "abilities": [
+          "魔王キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、炎のレーザーで追い討ち 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "フレイム （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "フレイム （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22513",
+      "attack": "22120",
+      "speed": "305.48"
+    }
+  },
+  "observedAt": 1796490650
+}
