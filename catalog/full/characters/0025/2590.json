@@ -1,0 +1,165 @@
+{
+  "dexNo": 2590,
+  "heading": "進化：ふわふわ妖精 ケサランパサラン",
+  "formation": "進化",
+  "name": "ふわふわ妖精 ケサランパサラン",
+  "element": "光",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2589/#f2590",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2590.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "ギャラクシーアドベンチャー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,079",
+          "15,615",
+          "269.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,325",
+          "76.5"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 回復S"
+        ],
+        [
+          "ゲージショット",
+          "アンチブロック アクシスキラーM"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ホーミング8 （光）"
+        ],
+        [
+          "ラックスキル",
+          "友情コンボクリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18079",
+      "attack": "15615",
+      "speed": "269.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5325",
+      "speed": "76.5"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 回復S",
+        "abilities": [
+          "飛行",
+          "回復S"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチブロック アクシスキラーM",
+        "abilities": [
+          "アンチブロック",
+          "アクシスキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ホーミング8 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ホーミング8 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "友情コンボクリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21979",
+      "attack": "20940",
+      "speed": "345.8"
+    }
+  },
+  "observedAt": 1796442361
+}
