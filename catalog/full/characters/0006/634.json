@@ -1,0 +1,155 @@
+{
+  "dexNo": 634,
+  "heading": "神化：地獄の悪魔 アスタロト",
+  "formation": "神化",
+  "name": "地獄の悪魔 アスタロト",
+  "element": "火",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/632/#f634",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/634.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "悪魔組曲"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,311",
+          "15,589",
+          "192.5"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,375",
+          "68"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "獣キラーL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング18 （火） 副友情 貫通ホーミング4 （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16311",
+      "attack": "15589",
+      "speed": "192.5"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5375",
+      "speed": "68"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "獣キラーL",
+        "abilities": [
+          "獣キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング18 （火） 副友情 貫通ホーミング4 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング18 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 貫通ホーミング4 （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20511",
+      "attack": "20964",
+      "speed": "260.5"
+    }
+  },
+  "observedAt": 1796511129
+}
