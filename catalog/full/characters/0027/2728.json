@@ -1,0 +1,171 @@
+{
+  "dexNo": 2728,
+  "heading": "神化：花ノ国の精 紫苑",
+  "formation": "神化",
+  "name": "花ノ国の精 紫苑",
+  "element": "火",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2726/#f2728",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2728.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "花舞ウ郷ノ戦記譚"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,832",
+          "19,445",
+          "313.03"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "2,850",
+          "47.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "回復"
+        ],
+        [
+          "ストライクショット",
+          "仲間たちを率いて敵へ撃ちこむ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "スクランブルレーザーM （火） 副友情 大爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19832",
+      "attack": "19445",
+      "speed": "313.03"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "2850",
+      "speed": "47.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチワープ",
+        "abilities": [
+          "飛行",
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "回復",
+        "abilities": [
+          "回復"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間たちを率いて敵へ撃ちこむ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スクランブルレーザーM （火） 副友情 大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スクランブルレーザーM （火）",
+            "annotations": [
+              "（火）"
+            ]
+          },
+          {
+            "text": "副友情 大爆発 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24032",
+      "attack": "22295",
+      "speed": "360.63"
+    }
+  },
+  "observedAt": 1796437820
+}
