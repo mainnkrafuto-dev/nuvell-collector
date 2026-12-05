@@ -1,0 +1,149 @@
+{
+  "dexNo": 535,
+  "heading": "進化：暗黒総統 デスアーク",
+  "formation": "進化",
+  "name": "暗黒総統 デスアーク",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/534/#f535",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/535.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "スマホ戦隊 モンストファイブ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,045",
+          "27,962",
+          "225.6"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "9,550",
+          "54.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 鳥獣封じL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、レーザーで追い討ち 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "防御ダウンブラスト （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19045",
+      "attack": "27962",
+      "speed": "225.6"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "9550",
+      "speed": "54.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 鳥獣封じL",
+        "abilities": [
+          "アンチ重力バリア",
+          "鳥獣封じL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、レーザーで追い討ち 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "防御ダウンブラスト （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "防御ダウンブラスト （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22945",
+      "attack": "37512",
+      "speed": "280.0"
+    }
+  },
+  "observedAt": 1796513691
+}
