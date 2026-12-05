@@ -1,0 +1,171 @@
+{
+  "dexNo": 971,
+  "heading": "神化：絶望聖女ジャンヌ・ダルク",
+  "formation": "神化",
+  "name": "絶望聖女ジャンヌ・ダルク",
+  "element": "闇",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/969/#f971",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/971.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（限定）"
+    ],
+    "登場": [
+      "モンストジェネレーション2013＆2014"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "22,118",
+          "15,884",
+          "235.67"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "2,325",
+          "35.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "鉱物キラーM 幻獣キラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり敵を貫く＆アイテムが1段階成長 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーL （闇） 副友情 十字レーザーS （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "22118",
+      "attack": "15884",
+      "speed": "235.67"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "2325",
+      "speed": "35.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "鉱物キラーM 幻獣キラーM",
+        "abilities": [
+          "鉱物キラーM",
+          "幻獣キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり敵を貫く＆アイテムが1段階成長 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーL （闇） 副友情 十字レーザーS （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 十字レーザーS （火）",
+            "annotations": [
+              "副友情",
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "26318",
+      "attack": "18209",
+      "speed": "271.37"
+    }
+  },
+  "observedAt": 1796500324
+}
