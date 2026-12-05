@@ -1,0 +1,165 @@
+{
+  "dexNo": 1852,
+  "heading": "進化：鶴の射手 オリガミ",
+  "formation": "進化",
+  "name": "鶴の射手 オリガミ",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1851/#f1852",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1852.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "3DS"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,774",
+          "19,248",
+          "310.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,700",
+          "109.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "回復 アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア アンチ減速壁"
+        ],
+        [
+          "ストライクショット",
+          "無数の爆裂ホーミング弾を放つ 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強全属性ホーミング25 （全）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19774",
+      "attack": "19248",
+      "speed": "310.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3700",
+      "speed": "109.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "回復 アンチウィンド",
+        "abilities": [
+          "回復",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア アンチ減速壁",
+        "abilities": [
+          "アンチ重力バリア",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "無数の爆裂ホーミング弾を放つ 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強全属性ホーミング25 （全）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強全属性ホーミング25 （全）",
+            "annotations": [
+              "（全）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23674",
+      "attack": "22948",
+      "speed": "420.18"
+    }
+  },
+  "observedAt": 1796467193
+}
