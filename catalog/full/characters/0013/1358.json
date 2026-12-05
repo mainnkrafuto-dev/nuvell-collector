@@ -1,0 +1,170 @@
+{
+  "dexNo": 1358,
+  "heading": "神化：平大相国 平清盛",
+  "formation": "神化",
+  "name": "平大相国 平清盛",
+  "element": "水",
+  "race": "サムライ",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1356/#f1358",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1358.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "源平"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,200",
+          "13,961",
+          "187.3"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "4,775",
+          "66.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "火属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、3本の光線で総攻撃 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "十字レーザーL （水） 副友情 ワンウェイレーザーM （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19200",
+      "attack": "13961",
+      "speed": "187.3"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "4775",
+      "speed": "66.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "火属性耐性",
+        "abilities": [
+          "火属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、3本の光線で総攻撃 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "十字レーザーL （水） 副友情 ワンウェイレーザーM （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "十字レーザーL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 ワンウェイレーザーM （水）",
+            "annotations": [
+              "副友情",
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23400",
+      "attack": "18736",
+      "speed": "253.6"
+    }
+  },
+  "observedAt": 1796482971
+}
