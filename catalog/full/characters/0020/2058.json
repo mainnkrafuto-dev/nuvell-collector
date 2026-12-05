@@ -1,0 +1,149 @@
+{
+  "dexNo": 2058,
+  "heading": "進化：武力の神器 天叢雲",
+  "formation": "進化",
+  "name": "武力の神器 天叢雲",
+  "element": "木",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2057/#f2058",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2058.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "伝説の武具"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,312",
+          "29,191",
+          "209.2"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,275",
+          "31.45"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ドラゴンキラーEL 妖精キラーEL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ホーミング8 （木）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20312",
+      "attack": "29191",
+      "speed": "209.2"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4275",
+      "speed": "31.45"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ドラゴンキラーEL 妖精キラーEL",
+        "abilities": [
+          "ドラゴンキラーEL",
+          "妖精キラーEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ホーミング8 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ホーミング8 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24212",
+      "attack": "33466",
+      "speed": "240.65"
+    }
+  },
+  "observedAt": 1796460473
+}
