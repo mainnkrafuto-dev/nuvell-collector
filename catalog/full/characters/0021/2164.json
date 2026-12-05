@@ -1,0 +1,151 @@
+{
+  "dexNo": 2164,
+  "heading": "進化：無慈悲なスナイパー バルバトス",
+  "formation": "進化",
+  "name": "無慈悲なスナイパー バルバトス",
+  "element": "木",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2163/#f2164",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2164.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "栄光のオリュンポス"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,633",
+          "8,917",
+          "311.97"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,025",
+          "109.65"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆ふれた敵の攻撃力を吸収する 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "跳弾 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12633",
+      "attack": "8917",
+      "speed": "311.97"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3025",
+      "speed": "109.65"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド レーザーストップ",
+        "abilities": [
+          "アンチウィンド",
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆ふれた敵の攻撃力を吸収する 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "跳弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "跳弾 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15093",
+      "attack": "11942",
+      "speed": "421.62"
+    }
+  },
+  "observedAt": 1796457143
+}
