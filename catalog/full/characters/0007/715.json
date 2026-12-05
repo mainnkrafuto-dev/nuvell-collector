@@ -1,0 +1,163 @@
+{
+  "dexNo": 715,
+  "heading": "進化：宇宙の支配者 クリシュナ",
+  "formation": "進化",
+  "name": "宇宙の支配者 クリシュナ",
+  "element": "闇",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/714/#f715",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/715.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "愛と魂のヴェーダ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,297",
+          "14,005",
+          "237.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,775",
+          "84.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "敵にバウンドする毎に、闇の刃を周囲に放つ 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射拡散弾EL5 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18297",
+      "attack": "14005",
+      "speed": "237.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4775",
+      "speed": "84.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラーM",
+        "abilities": [
+          "ロボットキラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵にバウンドする毎に、闇の刃を周囲に放つ 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射拡散弾EL5 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射拡散弾EL5 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22197",
+      "attack": "18780",
+      "speed": "321.73"
+    }
+  },
+  "observedAt": 1796508320
+}
