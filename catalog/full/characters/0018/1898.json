@@ -1,0 +1,163 @@
+{
+  "dexNo": 1898,
+  "heading": "進化：甲殻機動ブルーロブスター",
+  "formation": "進化",
+  "name": "甲殻機動ブルーロブスター",
+  "element": "水",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1897/#f1898",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1898.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "キッチンヒーローズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,118",
+          "12,313",
+          "319.87"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,200",
+          "113.05"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "魔族キラー"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング18 （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15118",
+      "attack": "12313",
+      "speed": "319.87"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4200",
+      "speed": "113.05"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "魔族キラー",
+        "abilities": [
+          "魔族キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向にレーザーを放ち、ホーミング弾で追い討ち 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング18 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング18 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19018",
+      "attack": "16513",
+      "speed": "432.92"
+    }
+  },
+  "observedAt": 1796465683
+}

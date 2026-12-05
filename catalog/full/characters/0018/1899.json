@@ -1,0 +1,170 @@
+{
+  "dexNo": 1899,
+  "heading": "神化：巨大鋏獣ブルーロブスター",
+  "formation": "神化",
+  "name": "巨大鋏獣ブルーロブスター",
+  "element": "水",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1897/#f1899",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1899.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "キッチンヒーローズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,071",
+          "20,861",
+          "158.93"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "7,125",
+          "56.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング18 （水） 副友情 十字レーザーS （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18071",
+      "attack": "20861",
+      "speed": "158.93"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "7125",
+      "speed": "56.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチウィンド",
+        "abilities": [
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵で爆発し、周囲の敵を巻き込み大ダメージ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング18 （水） 副友情 十字レーザーS （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング18 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 十字レーザーS （光）",
+            "annotations": [
+              "副友情",
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22271",
+      "attack": "27986",
+      "speed": "215.03"
+    }
+  },
+  "observedAt": 1796465683
+}
