@@ -1,0 +1,156 @@
+{
+  "dexNo": 2537,
+  "heading": "神化：嵐を呼ぶ女 カラミティ・ジェーン",
+  "formation": "神化",
+  "name": "嵐を呼ぶ女 カラミティ・ジェーン",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2535/#f2537",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2537.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "ブレイブ・ガールズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,955",
+          "23,549",
+          "260.47"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "2,675",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラーEL 亜人キラーEL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ショットガン （光） 副友情 ホーミング8 （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20955",
+      "attack": "23549",
+      "speed": "260.47"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "2675",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラーEL 亜人キラーEL",
+        "abilities": [
+          "ロボットキラーEL",
+          "亜人キラーEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ショットガン （光） 副友情 ホーミング8 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ショットガン （光）",
+            "annotations": [
+              "（光）"
+            ]
+          },
+          {
+            "text": "副友情 ホーミング8 （木）",
+            "annotations": [
+              "副友情",
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25155",
+      "attack": "26224",
+      "speed": "299.57"
+    }
+  },
+  "observedAt": 1796444069
+}

@@ -1,0 +1,135 @@
+{
+  "dexNo": 2535,
+  "heading": "進化前：カラミティ・ジェーン",
+  "formation": "進化前",
+  "name": "カラミティ・ジェーン",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2535/#f2535",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2535.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "ブレイブ・ガールズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,161",
+          "16,570",
+          "240.23"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,625",
+          "23.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "壁にマシンガンを設置して攻撃 21ターン"
+        ],
+        [
+          "友情コンボ",
+          "スパークバレット （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15161",
+      "attack": "16570",
+      "speed": "240.23"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1625",
+      "speed": "23.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "壁にマシンガンを設置して攻撃 21ターン",
+        "abilities": [],
+        "subtexts": [
+          "21ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "スパークバレット （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "スパークバレット （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17621",
+      "attack": "18195",
+      "speed": "264.03"
+    }
+  },
+  "observedAt": 1796444069
+}
