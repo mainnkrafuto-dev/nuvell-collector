@@ -1,0 +1,135 @@
+{
+  "dexNo": 2233,
+  "heading": "進化：狂騒モンキー コン・ブリオ",
+  "formation": "進化",
+  "name": "狂騒モンキー コン・ブリオ",
+  "element": "闇",
+  "race": "獣",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/2232/#f2233",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2233.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "絢爛なる大画廊"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,369",
+          "17,754",
+          "123.73"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "6,050",
+          "43.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "獣キラーL"
+        ],
+        [
+          "ストライクショット",
+          "反射タイプになり、縦横無尽に駆けまわる 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーL （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15369",
+      "attack": "17754",
+      "speed": "123.73"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "6050",
+      "speed": "43.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "獣キラーL",
+        "abilities": [
+          "獣キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "反射タイプになり、縦横無尽に駆けまわる 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーL （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーL （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17829",
+      "attack": "23804",
+      "speed": "167.13"
+    }
+  },
+  "observedAt": 1796454717
+}
