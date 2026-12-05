@@ -1,0 +1,150 @@
+{
+  "dexNo": 1611,
+  "heading": "進化：狂芸師ビッグ・リーゼント",
+  "formation": "進化",
+  "name": "狂芸師ビッグ・リーゼント",
+  "element": "光",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1610/#f1611",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1611.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストハロウィン2015"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,423",
+          "8,803",
+          "294.67"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,000",
+          "103.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ふっとばす 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "白爆発M （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10423",
+      "attack": "8803",
+      "speed": "294.67"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3000",
+      "speed": "103.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ふっとばす 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "白爆発M （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "白爆発M （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "12883",
+      "attack": "11803",
+      "speed": "398.37"
+    }
+  },
+  "observedAt": 1796474558
+}
