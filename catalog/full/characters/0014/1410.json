@@ -1,0 +1,118 @@
+{
+  "dexNo": 1410,
+  "heading": "進化前：ランプの精 マリーダ",
+  "formation": "進化前",
+  "name": "ランプの精 マリーダ",
+  "element": "光",
+  "race": "魔人",
+  "shot": "貫通",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1410/#f1410",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1410.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "アラビアンナイト・ギャラクシー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,337",
+          "14,727",
+          "227.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔人キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵すべてに、雷で追い討ち 26ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーL （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13337",
+      "attack": "14727",
+      "speed": "227.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔人キラー",
+        "abilities": [
+          "魔人キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵すべてに、雷で追い討ち 26ターン",
+        "abilities": [],
+        "subtexts": [
+          "26ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーL （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーL （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "not_listed"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796481370
+}
