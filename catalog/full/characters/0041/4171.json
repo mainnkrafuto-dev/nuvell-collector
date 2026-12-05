@@ -1,0 +1,171 @@
+{
+  "dexNo": 4171,
+  "heading": "神化：遊園の地を描く者 カナン",
+  "formation": "神化",
+  "name": "遊園の地を描く者 カナン",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2760/#f4171",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4171.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "爆絶 〜理想郷の高校生〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,800",
+          "13,445",
+          "298.7"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,555",
+          "151.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ゲージショット",
+          "アンチダメージウォール 魔法陣ブースト"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "マーキングレーザー （闇） 副友情 次元斬 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19800",
+      "attack": "13445",
+      "speed": "298.7"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6555",
+      "speed": "151.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチダメージウォール 魔法陣ブースト",
+        "abilities": [
+          "アンチダメージウォール",
+          "魔法陣ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "マーキングレーザー （闇） 副友情 次元斬 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "マーキングレーザー （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 次元斬 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24000",
+      "attack": "20000",
+      "speed": "450.0"
+    }
+  },
+  "observedAt": 1796436560
+}
