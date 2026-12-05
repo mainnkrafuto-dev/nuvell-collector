@@ -1,0 +1,164 @@
+{
+  "dexNo": 4243,
+  "heading": "神化：水の闘神 ドゥーム廻",
+  "formation": "神化",
+  "name": "水の闘神 ドゥーム廻",
+  "element": "水",
+  "race": "闘神",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2169/#f4243",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4243.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "超絶 〜禍き闘神・廻〜"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,601",
+          "22,928",
+          "170.17"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,850",
+          "60.35"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーM"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "敵に触れる毎に、フレアを放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ツインホライゾンレーザーEL （水）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18601",
+      "attack": "22928",
+      "speed": "170.17"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7850",
+      "speed": "60.35"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーM",
+        "abilities": [
+          "マインスイーパーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ ダッシュ",
+        "abilities": [
+          "アンチワープ",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵に触れる毎に、フレアを放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ツインホライゾンレーザーEL （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ツインホライゾンレーザーEL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22501",
+      "attack": "30778",
+      "speed": "230.52"
+    }
+  },
+  "observedAt": 1796456906
+}
