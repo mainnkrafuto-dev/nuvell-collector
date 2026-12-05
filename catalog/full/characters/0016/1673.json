@@ -1,0 +1,135 @@
+{
+  "dexNo": 1673,
+  "heading": "進化前：カヲル×ルシファー",
+  "formation": "進化前",
+  "name": "カヲル×ルシファー",
+  "element": "闇",
+  "race": "エヴァパイロット",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1673/#f1673",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1673.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "エヴァンゲリヲンコラボ第2弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,545",
+          "14,804",
+          "255.47"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "725",
+          "12.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "シンクロ"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "プラズマ （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11545",
+      "attack": "14804",
+      "speed": "255.47"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "725",
+      "speed": "12.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "シンクロ",
+        "abilities": [
+          "シンクロ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "プラズマ （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "プラズマ （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14005",
+      "attack": "15529",
+      "speed": "268.27"
+    }
+  },
+  "observedAt": 1796472688
+}
