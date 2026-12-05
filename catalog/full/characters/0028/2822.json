@@ -1,0 +1,163 @@
+{
+  "dexNo": 2822,
+  "heading": "進化：猫に魅せられた少女 羽川翼",
+  "formation": "進化",
+  "name": "猫に魅せられた少女 羽川翼",
+  "element": "水",
+  "race": "怪異",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2821/#f2822",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2822.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "物語シリーズコラボ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,026",
+          "15,252",
+          "291.67"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "5,200",
+          "103.7"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ゲージショット",
+          "えにゃじードレイン"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーがアップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "プラズマ （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17026",
+      "attack": "15252",
+      "speed": "291.67"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "5200",
+      "speed": "103.7"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "えにゃじードレイン",
+        "abilities": [
+          "えにゃじードレイン"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーがアップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "プラズマ （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "プラズマ （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20926",
+      "attack": "20452",
+      "speed": "395.37"
+    }
+  },
+  "observedAt": 1796434585
+}
