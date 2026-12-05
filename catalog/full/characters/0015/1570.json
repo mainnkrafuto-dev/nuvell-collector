@@ -1,0 +1,151 @@
+{
+  "dexNo": 1570,
+  "heading": "進化：赤戦のドラゴンフライ",
+  "formation": "進化",
+  "name": "赤戦のドラゴンフライ",
+  "element": "火",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1569/#f1570",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1570.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "ラグナロク・サーガ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,818",
+          "10,614",
+          "276.1"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,600",
+          "96.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ減速壁"
+        ],
+        [
+          "ゲージショット",
+          "亜人キラー"
+        ],
+        [
+          "ストライクショット",
+          "狙った方向に、波動砲を放つ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強反射拡散弾EL3 （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11818",
+      "attack": "10614",
+      "speed": "276.1"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3600",
+      "speed": "96.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ減速壁",
+        "abilities": [
+          "飛行",
+          "アンチ減速壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "亜人キラー",
+        "abilities": [
+          "亜人キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "狙った方向に、波動砲を放つ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強反射拡散弾EL3 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強反射拡散弾EL3 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14278",
+      "attack": "14214",
+      "speed": "373.0"
+    }
+  },
+  "observedAt": 1796475819
+}
