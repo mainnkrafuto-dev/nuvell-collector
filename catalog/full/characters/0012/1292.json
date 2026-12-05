@@ -1,0 +1,135 @@
+{
+  "dexNo": 1292,
+  "heading": "進化前：マリ&仮設5号機",
+  "formation": "進化前",
+  "name": "マリ&仮設5号機",
+  "element": "木",
+  "race": "エヴァパイロット",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/1292/#f1292",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1292.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（期間限定）"
+    ],
+    "登場": [
+      "エヴァンゲリヲンコラボ第1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,179",
+          "11,181",
+          "180.47"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,075",
+          "17.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "シンクロ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、爆破する 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーM （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10179",
+      "attack": "11181",
+      "speed": "180.47"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1075",
+      "speed": "17.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "シンクロ",
+        "abilities": [
+          "シンクロ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、爆破する 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーM （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーM （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "11579",
+      "attack": "12256",
+      "speed": "198.37"
+    }
+  },
+  "observedAt": 1796485095
+}
