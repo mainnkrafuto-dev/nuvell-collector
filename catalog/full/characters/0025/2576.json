@@ -1,0 +1,165 @@
+{
+  "dexNo": 2576,
+  "heading": "進化：宇宙商人 マルコ・ポーロ",
+  "formation": "進化",
+  "name": "宇宙商人 マルコ・ポーロ",
+  "element": "水",
+  "race": "コスモ",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2575/#f2576",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2576.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "ギャラクシーアドベンチャー"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,206",
+          "17,571",
+          "374.53"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,575",
+          "56.95"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチウィンド"
+        ],
+        [
+          "ゲージショット",
+          "ドラゴンキラーM 魔人キラーM"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、壁に触れると反射タイプに戻る 8ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通拡散弾EL3 （水）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19206",
+      "attack": "17571",
+      "speed": "374.53"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2575",
+      "speed": "56.95"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチウィンド",
+        "abilities": [
+          "飛行",
+          "アンチウィンド"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "ドラゴンキラーM 魔人キラーM",
+        "abilities": [
+          "ドラゴンキラーM",
+          "魔人キラーM"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、壁に触れると反射タイプに戻る 8ターン",
+        "abilities": [],
+        "subtexts": [
+          "8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通拡散弾EL3 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通拡散弾EL3 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23106",
+      "attack": "20146",
+      "speed": "431.48"
+    }
+  },
+  "observedAt": 1796442792
+}
