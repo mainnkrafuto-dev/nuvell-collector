@@ -1,0 +1,163 @@
+{
+  "dexNo": 1130,
+  "heading": "進化：晴明の式神 出雲",
+  "formation": "進化",
+  "name": "晴明の式神 出雲",
+  "element": "水",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/1129/#f1130",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1130.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "陰陽師"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,789",
+          "20,224",
+          "273.17"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,950",
+          "40.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "火属性耐性"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり敵を貫く＆アイテムが1段階成長 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "毒拡散16 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18789",
+      "attack": "20224",
+      "speed": "273.17"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2950",
+      "speed": "40.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "火属性耐性",
+        "abilities": [
+          "火属性耐性"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり敵を貫く＆アイテムが1段階成長 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "毒拡散16 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "毒拡散16 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22689",
+      "attack": "23174",
+      "speed": "313.97"
+    }
+  },
+  "observedAt": 1796489855
+}
