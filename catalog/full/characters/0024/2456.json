@@ -1,0 +1,163 @@
+{
+  "dexNo": 2456,
+  "heading": "進化：無垢なる騎士 パーシヴァル",
+  "formation": "進化",
+  "name": "無垢なる騎士 パーシヴァル",
+  "element": "光",
+  "race": "聖騎士",
+  "shot": "貫通",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2455/#f2456",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2456.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "聖杯伝説Ⅱ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "16,826",
+          "16,119",
+          "261.37"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "2,350",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパー"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ＆反撃モードになる 22ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強貫通ホーミング12 （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "16826",
+      "attack": "16119",
+      "speed": "261.37"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "2350",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパー",
+        "abilities": [
+          "マインスイーパー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ＆反撃モードになる 22ターン",
+        "abilities": [],
+        "subtexts": [
+          "22ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強貫通ホーミング12 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強貫通ホーミング12 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "20726",
+      "attack": "18469",
+      "speed": "300.47"
+    }
+  },
+  "observedAt": 1796446867
+}
