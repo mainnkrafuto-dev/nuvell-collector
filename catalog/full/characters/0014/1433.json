@@ -1,0 +1,135 @@
+{
+  "dexNo": 1433,
+  "heading": "進化前：バルログ",
+  "formation": "進化前",
+  "name": "バルログ",
+  "element": "光",
+  "race": "ファイター",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/1433/#f1433",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1433.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ストリートファイターコラボ1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,523",
+          "6,806",
+          "330.27"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "650",
+          "33.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーS （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6523",
+      "attack": "6806",
+      "speed": "330.27"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "650",
+      "speed": "33.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーS （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーS （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "7923",
+      "attack": "7456",
+      "speed": "363.47"
+    }
+  },
+  "observedAt": 1796480526
+}

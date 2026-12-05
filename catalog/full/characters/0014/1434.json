@@ -1,0 +1,150 @@
+{
+  "dexNo": 1434,
+  "heading": "進化：血塗られた鉤爪 バルログ",
+  "formation": "進化",
+  "name": "血塗られた鉤爪 バルログ",
+  "element": "光",
+  "race": "ファイター",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1433/#f1434",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1434.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "ストリートファイターコラボ1弾"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,392",
+          "9,999",
+          "315.43"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,400",
+          "111.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ゲージショット",
+          "飛行"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピード＆パワーがアップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーM （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11392",
+      "attack": "9999",
+      "speed": "315.43"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3400",
+      "speed": "111.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "飛行",
+        "abilities": [
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピード＆パワーがアップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーM （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーM （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13852",
+      "attack": "13399",
+      "speed": "426.83"
+    }
+  },
+  "observedAt": 1796480526
+}
