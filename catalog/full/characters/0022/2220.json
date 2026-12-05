@@ -1,0 +1,163 @@
+{
+  "dexNo": 2220,
+  "heading": "進化：情熱の画家 ゴッホ",
+  "formation": "進化",
+  "name": "情熱の画家 ゴッホ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/2219/#f2220",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2220.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "絢爛なる大画廊"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,167",
+          "22,688",
+          "314.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,325",
+          "47.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "レーザーストップ"
+        ],
+        [
+          "ゲージショット",
+          "SSターン短縮"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超爆発 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20167",
+      "attack": "22688",
+      "speed": "314.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3325",
+      "speed": "47.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "レーザーストップ",
+        "abilities": [
+          "レーザーストップ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "SSターン短縮",
+        "abilities": [
+          "SSターン短縮"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24067",
+      "attack": "26013",
+      "speed": "362.4"
+    }
+  },
+  "observedAt": 1796455139
+}
