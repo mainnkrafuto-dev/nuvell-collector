@@ -1,0 +1,155 @@
+{
+  "dexNo": 631,
+  "heading": "神化：地獄の支配者 サタン",
+  "formation": "神化",
+  "name": "地獄の支配者 サタン",
+  "element": "闇",
+  "race": "魔王",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/629/#f631",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/631.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "悪魔組曲"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "20,138",
+          "29,552",
+          "228"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "4,325",
+          "34"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "神王封じ"
+        ],
+        [
+          "ストライクショット",
+          "魔王の力を解放して、魔導砲を放つ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ホーミング8 （闇） 副友情 白爆発S （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "20138",
+      "attack": "29552",
+      "speed": "228"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "4325",
+      "speed": "34"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "神王封じ",
+        "abilities": [
+          "神王封じ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "魔王の力を解放して、魔導砲を放つ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ホーミング8 （闇） 副友情 白爆発S （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ホーミング8 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 白爆発S （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "24338",
+      "attack": "33877",
+      "speed": "262"
+    }
+  },
+  "observedAt": 1796511207
+}
