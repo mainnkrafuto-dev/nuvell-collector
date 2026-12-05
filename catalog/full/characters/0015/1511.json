@@ -1,0 +1,151 @@
+{
+  "dexNo": 1511,
+  "heading": "進化：炎の手刀 くるみ割り人形",
+  "formation": "進化",
+  "name": "炎の手刀 くるみ割り人形",
+  "element": "火",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/1510/#f1511",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1511.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "虹と冒険のファンタジア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "14,675",
+          "20,622",
+          "174.97"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,050",
+          "26.4"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "鉱物キラーL"
+        ],
+        [
+          "ゲージショット",
+          "アンチ重力バリア ダッシュ"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆反撃モードになる 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強メテオ （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "14675",
+      "attack": "20622",
+      "speed": "174.97"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3050",
+      "speed": "26.4"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "鉱物キラーL",
+        "abilities": [
+          "鉱物キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ重力バリア ダッシュ",
+        "abilities": [
+          "アンチ重力バリア",
+          "ダッシュ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆反撃モードになる 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強メテオ （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強メテオ （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "17135",
+      "attack": "23672",
+      "speed": "201.37"
+    }
+  },
+  "observedAt": 1796477812
+}
