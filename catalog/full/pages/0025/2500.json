@@ -6,9 +6,7 @@
   "observed": [
     2500
   ],
-  "missing": [
-    2500
-  ],
+  "missing": [],
   "errors": [],
-  "complete": false
+  "complete": true
 }

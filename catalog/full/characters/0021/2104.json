@@ -116,11 +116,10 @@
           }
         ]
       }
-    ]
+    ],
+    "アビリティ": []
   },
-  "issues": [
-    "missing row: アビリティ"
-  ],
+  "issues": [],
   "statAvailability": {
     "Lv極": "present",
     "Lv120": "not_listed",
@@ -133,5 +132,7 @@
       "speed": "230.33"
     }
   },
-  "observedAt": 1796458816
+  "observedAt": 1796458816,
+  "abilityAvailability": "confirmed_none",
+  "abilityNotes": "User confirmed this form has no base ability; original source omits the row. Gauge abilities are preserved."
 }

@@ -61,6 +61,11 @@
       "hp": "999",
       "attack": "999",
       "speed": "33.3"
+    },
+    "タス最大値": {
+      "hp": "0",
+      "attack": "0",
+      "speed": "0"
     }
   },
   "abilityRows": {
@@ -90,17 +95,26 @@
           }
         ]
       }
-    ]
+    ],
+    "アビリティ": []
   },
-  "issues": [
-    "missing stat: タス最大値",
-    "missing row: アビリティ"
-  ],
+  "issues": [],
   "statAvailability": {
     "Lv極": "present",
     "Lv120": "not_listed",
-    "タス最大値": "required_missing"
+    "タス最大値": "user_confirmed_none"
   },
-  "statsWithTasu": {},
-  "observedAt": 1796401449
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "999",
+      "attack": "999",
+      "speed": "33.3"
+    }
+  },
+  "observedAt": 1796401449,
+  "abilityAvailability": "confirmed_none",
+  "abilityNotes": "User confirmed this form has no base ability; original source omits the row. Gauge abilities are preserved.",
+  "statNotes": {
+    "タス最大値": "User supplied value (2026-12-06); source row absent."
+  }
 }

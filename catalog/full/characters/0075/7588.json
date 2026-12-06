@@ -84,6 +84,11 @@
       "hp": "4900",
       "attack": "10950",
       "speed": "86.7"
+    },
+    "Lv120": {
+      "hp": "19270",
+      "attack": "23385",
+      "speed": "187.33"
     }
   },
   "abilityRows": {
@@ -157,12 +162,10 @@
       }
     ]
   },
-  "issues": [
-    "missing Lv120"
-  ],
+  "issues": [],
   "statAvailability": {
     "Lv極": "present",
-    "Lv120": "required_missing",
+    "Lv120": "user_confirmed",
     "タス最大値": "present"
   },
   "statsWithTasu": {
@@ -170,7 +173,15 @@
       "hp": "22810",
       "attack": "33355",
       "speed": "257.17"
+    },
+    "Lv120": {
+      "hp": "24170",
+      "attack": "34335",
+      "speed": "274.03"
     }
   },
-  "observedAt": 1796258851
+  "observedAt": 1796258851,
+  "statNotes": {
+    "Lv120": "User supplied value (2026-12-06); source row absent."
+  }
 }
