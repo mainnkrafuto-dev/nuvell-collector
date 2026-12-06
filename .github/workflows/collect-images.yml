@@ -40,7 +40,7 @@ jobs:
           from full_storage import read, write
           from image_stage_gate import ready
           p = Path('catalog/image-state/control.json')
-          c = read(p, {'autoResume': True})
+          c = read(p, {'autoResume': False})
           s = read(p.parent/'progress.json', {})
           mode = os.environ['MODE']
           if mode == 'stop':
