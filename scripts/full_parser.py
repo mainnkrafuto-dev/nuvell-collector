@@ -3,6 +3,27 @@ import re
 from decimal import Decimal, InvalidOperation
 from bs4 import BeautifulSoup
 
+# Explicitly reviewed forms only; absence of a source row is not generally proof of no ability.
+CONFIRMED_NO_ABILITY = frozenset((134, 138, 142, 150, 164, 168, 170, 172))
+
+def normalize_confirmed_no_ability(record):
+    if record.get('dexNo') not in CONFIRMED_NO_ABILITY:
+        return False
+    rows = record.get('abilityRows', {})
+    if 'アビリティ' in rows and rows['アビリティ'] != []:
+        return False
+    if not all(rows.get(k) for k in ('ストライクショット', '友情コンボ')):
+        return False
+    if any(r and r[0] == 'アビリティ' for t in record.get('tables', []) for r in t.get('rows', [])):
+        return False
+    if 'missing row: アビリティ' not in record.get('issues', []):
+        return False
+    rows['アビリティ'] = []
+    record['abilityAvailability'] = 'confirmed_none'
+    record['abilityNotes'] = 'User confirmed this form has no ability; original source omits the row.'
+    record['issues'] = [x for x in record['issues'] if x != 'missing row: アビリティ']
+    return True
+
 def required_stats(formation):
     if formation in ('真獣神化', '獣神化・改'):
         return ('Lv120', 'タス最大値')
@@ -51,6 +72,7 @@ def repair_explicit_tasu(record):
 def revalidate_saved_stats(record):
     """Only remove the proven obsolete Lv-max requirement; never clear unrelated issues."""
     changed = repair_explicit_tasu(record)
+    changed = normalize_confirmed_no_ability(record) or changed
     if record.get('formation') not in ('真獣神化', '獣神化・改'):
         return changed
     stats = record.get('stats', {})
@@ -148,6 +170,7 @@ def parse(html, url):
                 if level in record['stats']:
                     record['statsWithTasu'][level] = {k: str(Decimal(v)+Decimal(tasu[k])) for k,v in record['stats'][level].items()}
         repair_explicit_tasu(record)
+        normalize_confirmed_no_ability(record)
         records.append(record)
     if not records:
         errors.append({'reason':'no valid forms'})

@@ -98,11 +98,10 @@
           }
         ]
       }
-    ]
+    ],
+    "アビリティ": []
   },
-  "issues": [
-    "missing row: アビリティ"
-  ],
+  "issues": [],
   "statAvailability": {
     "Lv極": "present",
     "Lv120": "not_listed",
@@ -115,5 +114,7 @@
       "speed": "224.4"
     }
   },
-  "observedAt": 1796527469
+  "observedAt": 1796527469,
+  "abilityAvailability": "confirmed_none",
+  "abilityNotes": "User confirmed this form has no ability; original source omits the row."
 }
