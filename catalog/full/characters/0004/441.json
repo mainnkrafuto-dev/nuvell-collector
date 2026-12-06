@@ -1,0 +1,155 @@
+{
+  "dexNo": 441,
+  "heading": "神化：女神 テキーラシャイン",
+  "formation": "神化",
+  "name": "女神 テキーラシャイン",
+  "element": "水",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/439/#f441",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/441.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "悠久のエルフヘイム"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,555",
+          "26,911",
+          "225.77"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,250",
+          "45.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "翡翠の力で、ヒットしたボスの弱点を全て出現させる 25ターン"
+        ],
+        [
+          "友情コンボ",
+          "ワンウェイレーザーEL （水） 副友情 クロスレーザーS （光）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19555",
+      "attack": "26911",
+      "speed": "225.77"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5250",
+      "speed": "45.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "翡翠の力で、ヒットしたボスの弱点を全て出現させる 25ターン",
+        "abilities": [],
+        "subtexts": [
+          "25ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ワンウェイレーザーEL （水） 副友情 クロスレーザーS （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ワンウェイレーザーEL （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 クロスレーザーS （光）",
+            "annotations": [
+              "副友情",
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23755",
+      "attack": "32161",
+      "speed": "271.67"
+    }
+  },
+  "observedAt": 1796516662
+}
