@@ -1,0 +1,119 @@
+{
+  "dexNo": 378,
+  "heading": "進化前：コダマS",
+  "formation": "進化前",
+  "name": "コダマS",
+  "element": "水",
+  "race": "妖精",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/378/#f378",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/378.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,091",
+          "8,153",
+          "154.2"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,280",
+          "33.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "ストライクショット",
+          "ハモンの力で、自身のスピードが大アップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン衝撃波3 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6091",
+      "attack": "8153",
+      "speed": "154.2"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1280",
+      "speed": "33.3"
+    }
+  },
+  "abilityRows": {
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ハモンの力で、自身のスピードが大アップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン衝撃波3 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン衝撃波3 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "missing row: アビリティ"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "7491",
+      "attack": "9433",
+      "speed": "187.5"
+    }
+  },
+  "observedAt": 1796518653
+}
