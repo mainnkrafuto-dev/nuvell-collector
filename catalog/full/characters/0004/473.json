@@ -1,0 +1,148 @@
+{
+  "dexNo": 473,
+  "heading": "進化：吉備津彦命 桃太郎",
+  "formation": "進化",
+  "name": "吉備津彦命 桃太郎",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/472/#f473",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/473.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "おとぎの国のファンタジア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,732",
+          "16,425",
+          "356.77"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,200",
+          "72.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、剣で敵を貫く 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン衝撃波6 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21732",
+      "attack": "16425",
+      "speed": "356.77"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3200",
+      "speed": "72.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、剣で敵を貫く 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25632",
+      "attack": "19625",
+      "speed": "429.07"
+    }
+  },
+  "observedAt": 1796515834
+}

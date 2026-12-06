@@ -1,0 +1,142 @@
+{
+  "dexNo": 474,
+  "heading": "神化：鬼殺しの桃太郎",
+  "formation": "神化",
+  "name": "鬼殺しの桃太郎",
+  "element": "火",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/472/#f474",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/474.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "おとぎの国のファンタジア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "23,012",
+          "29,700",
+          "144.53"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "5,850",
+          "28.9"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "吉備団子の力で仲間を弾いて敵へ撃ちこむ 26ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン衝撃波6 （無） 副友情 クロスレーザーS （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "23012",
+      "attack": "29700",
+      "speed": "144.53"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "5850",
+      "speed": "28.9"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "吉備団子の力で仲間を弾いて敵へ撃ちこむ 26ターン",
+        "abilities": [],
+        "subtexts": [
+          "26ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン衝撃波6 （無） 副友情 クロスレーザーS （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 クロスレーザーS （木）",
+            "annotations": [
+              "副友情",
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "27212",
+      "attack": "35550",
+      "speed": "173.43"
+    }
+  },
+  "observedAt": 1796515834
+}
