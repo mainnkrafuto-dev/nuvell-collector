@@ -1,0 +1,119 @@
+{
+  "dexNo": 163,
+  "heading": "進化前：ケイトス",
+  "formation": "進化前",
+  "name": "ケイトス",
+  "element": "水",
+  "race": "幻獣",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/163/#f163",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/163.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,517",
+          "13,981",
+          "114.57"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "2,240",
+          "24.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "ストライクショット",
+          "水の力でパワーが大アップ 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーM （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7517",
+      "attack": "13981",
+      "speed": "114.57"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "2240",
+      "speed": "24.8"
+    }
+  },
+  "abilityRows": {
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "水の力でパワーが大アップ 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーM （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーM （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "missing row: アビリティ"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8917",
+      "attack": "16221",
+      "speed": "139.37"
+    }
+  },
+  "observedAt": 1796526741
+}
