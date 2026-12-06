@@ -1,0 +1,135 @@
+{
+  "dexNo": 409,
+  "heading": "進化前：リン・ツー",
+  "formation": "進化前",
+  "name": "リン・ツー",
+  "element": "火",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/409/#f409",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/409.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "ロイゼの大冒険"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,302",
+          "21,456",
+          "181.17"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,960",
+          "49"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチワープ"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、炎の左足で敵をふっとばす 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "大々爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10302",
+      "attack": "21456",
+      "speed": "181.17"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1960",
+      "speed": "49"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチワープ",
+        "abilities": [
+          "アンチワープ"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、炎の左足で敵をふっとばす 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大々爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大々爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "12762",
+      "attack": "23416",
+      "speed": "230.17"
+    }
+  },
+  "observedAt": 1796517763
+}

@@ -1,0 +1,155 @@
+{
+  "dexNo": 432,
+  "heading": "神化：マーティカル リン・ツー",
+  "formation": "神化",
+  "name": "マーティカル リン・ツー",
+  "element": "火",
+  "race": "聖騎士",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/409/#f432",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/432.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "ロイゼの大冒険"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,446",
+          "31,243",
+          "195.97"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "6,150",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "幻獣キラーL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、灼熱の左足で敵をふっとばす 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超爆発 （無） 副友情 ワンウェイレーザーM （火）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15446",
+      "attack": "31243",
+      "speed": "195.97"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "6150",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "幻獣キラーL",
+        "abilities": [
+          "幻獣キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、灼熱の左足で敵をふっとばす 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超爆発 （無） 副友情 ワンウェイレーザーM （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 ワンウェイレーザーM （火）",
+            "annotations": [
+              "副友情",
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "19646",
+      "attack": "37393",
+      "speed": "235.07"
+    }
+  },
+  "observedAt": 1796517763
+}
