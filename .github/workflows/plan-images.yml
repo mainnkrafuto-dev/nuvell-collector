@@ -34,6 +34,18 @@ jobs:
           from pathlib import Path
           p=json.loads(Path('image-plan.json').read_text())
           print('Image inventory:',p['counts'])
+          from collections import Counter
+          target=set()
+          for name in ('rebuilt-listing.json','branch-additions.json'):
+              data=json.loads((Path('catalog')/name).read_text())
+              target.update(int(c['dexNo']) for c in (data['characters'] if isinstance(data,dict) else data))
+          rows=[row for row in p['records'] if row['dexNo'] in target]
+          assert len(rows)==len(target)==3987
+          print('Target-only inventory:',dict(Counter(row['status'] for row in rows)))
+          Path('image-plan-target.json').write_text(json.dumps({'counts':dict(Counter(row['status'] for row in rows)),'records':rows},ensure_ascii=False,indent=2))
+          for row in rows:
+              if row['status']!='present':
+                  print('TARGET',row['dexNo'],row['name'],row['status'])
           for row in p['records']:
               if row['status'] != 'present':
                   print(row['dexNo'],row['name'],row['status'],row['url'])
@@ -41,4 +53,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: image-plan
-          path: image-plan.json
+          path: |
+            image-plan.json
+            image-plan-target.json
