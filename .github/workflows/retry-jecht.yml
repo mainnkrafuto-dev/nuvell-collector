@@ -1,0 +1,39 @@
+name: Recover final Jecht record
+on:
+  push:
+    paths:
+      - '.github/workflows/retry-jecht.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catalog-collection
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: mainnkrafuto-dev/nuvell
+          ref: e4f6ed68ad74457556293a49074f07a369ff2ebd
+          path: fixtures
+          sparse-checkout: catalog/branches
+          persist-credentials: false
+      - run: |
+          mkdir -p catalog/branches
+          cp fixtures/catalog/branches/8680.html catalog/branches/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4 requests
+      - run: |
+          python -m unittest discover -s scripts -p 'test_full*.py'
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python -u scripts/retry_jecht.py
