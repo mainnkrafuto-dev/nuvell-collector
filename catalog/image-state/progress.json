@@ -2,10 +2,10 @@
   "enabled": true,
   "notBefore": 1796494988.442997,
   "failures": 0,
-  "nextRequestAt": 1796600346.2573302,
+  "nextRequestAt": 1796600356.2574415,
   "status": "running",
-  "requestCount": 1,
-  "elapsed": 0.0008854866027832031,
+  "requestCount": 2,
+  "elapsed": 12.804937362670898,
   "rateLimitStreak": 0,
   "consecutive429": 0,
   "lastRun": {
@@ -15,5 +15,5 @@
     "endReason": "time budget exhausted"
   },
   "startedAt": 1796600333.4355133,
-  "heartbeatAt": 1796600333.453381
+  "heartbeatAt": 1796600346.2574296
 }
