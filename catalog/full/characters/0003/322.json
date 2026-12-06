@@ -1,0 +1,132 @@
+{
+  "dexNo": 322,
+  "heading": "進化：命婦神 稲荷",
+  "formation": "進化",
+  "name": "命婦神 稲荷",
+  "element": "闇",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/321/#f322",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/322.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,768",
+          "18,888",
+          "338"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,310",
+          "49"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔王キラーL"
+        ],
+        [
+          "ストライクショット",
+          "触れた敵全員に、黒妖狐の波動で猛追撃 30ターン"
+        ],
+        [
+          "友情コンボ",
+          "超爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18768",
+      "attack": "18888",
+      "speed": "338"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4310",
+      "speed": "49"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔王キラーL",
+        "abilities": [
+          "魔王キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "触れた敵全員に、黒妖狐の波動で猛追撃 30ターン",
+        "abilities": [],
+        "subtexts": [
+          "30ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22668",
+      "attack": "23198",
+      "speed": "387"
+    }
+  },
+  "observedAt": 1796520923
+}
