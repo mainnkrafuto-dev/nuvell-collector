@@ -1,0 +1,136 @@
+{
+  "dexNo": 328,
+  "heading": "進化前：草薙フウカ",
+  "formation": "進化前",
+  "name": "草薙フウカ",
+  "element": "木",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/328/#f328",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/328.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "鋼鉄の誓い"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,403",
+          "8,437",
+          "321.43"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,280",
+          "33.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "大地の武具の力で、自身のスピードとパワーが大アップ 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "大爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6403",
+      "attack": "8437",
+      "speed": "321.43"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1280",
+      "speed": "33.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ重力バリア",
+        "abilities": [
+          "飛行",
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "大地の武具の力で、自身のスピードとパワーが大アップ 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "7803",
+      "attack": "9717",
+      "speed": "354.73"
+    }
+  },
+  "observedAt": 1796520673
+}
