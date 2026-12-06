@@ -1,0 +1,135 @@
+{
+  "dexNo": 249,
+  "heading": "進化：蛮竜騎ドゥカティ",
+  "formation": "進化",
+  "name": "蛮竜騎ドゥカティ",
+  "element": "火",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/248/#f249",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/249.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "勇躍の獣騎兵"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,663",
+          "10,500",
+          "355.93"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,240",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、口から吐く火炎で追い討ち 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーL （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12663",
+      "attack": "10500",
+      "speed": "355.93"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2240",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、口から吐く火炎で追い討ち 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーL （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーL （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15123",
+      "attack": "12740",
+      "speed": "395.03"
+    }
+  },
+  "observedAt": 1796523926
+}
