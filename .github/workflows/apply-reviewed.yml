@@ -1,0 +1,42 @@
+name: Apply reviewed catalog corrections
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-reviewed.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catalog-collection
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4 requests
+      - name: Validate and apply offline
+        run: |
+          python -m unittest discover -s scripts -p 'test_full*.py'
+          python scripts/collect_full.py --offline
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('catalog/full')
+          a=json.loads((p/'audit.json').read_text())
+          print(a)
+          assert a['missing']==1 and a['reviewPages']==1 and a['pendingPages']==0 and a['invalidSource']==0, a
+          missing=[n for f in (p/'audit').glob('*.json') for n in json.loads(f.read_text())['missing']]
+          assert missing==[3157], missing
+          PY
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add catalog/full
+          git diff --cached --quiet || (git commit -m 'Apply verified manual catalog corrections offline' && git push origin main)
