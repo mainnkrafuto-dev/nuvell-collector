@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notBefore": 1796494988.442997,
   "failures": 0,
   "nextRequestAt": 1796528147.7474208,
@@ -7,12 +7,12 @@
   "retryAfter": null,
   "stoppedAt": null,
   "requestCount": 131,
-  "elapsed": 10767.071449518204,
-  "status": "running",
+  "elapsed": 10773.152584314346,
+  "status": "review",
   "startedAt": 1796517299.5419288,
   "heartbeatAt": 1796528066.6133702,
-  "endReason": null,
-  "endedAt": null,
+  "endReason": "collection finished",
+  "endedAt": 1796528072.6945033,
   "lastRun": {
     "startedAt": 1796496362.0014775,
     "endedAt": 1796517275.1339173,
@@ -22,6 +22,6 @@
     "requestCount": 257
   },
   "complete": false,
-  "reviewRequired": false,
+  "reviewRequired": true,
   "rateLimitStreak": 0
 }
