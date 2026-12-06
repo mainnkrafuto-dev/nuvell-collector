@@ -40,7 +40,7 @@ jobs:
       - run: pip install requests beautifulsoup4
       - name: Validate
         run: |
-          python -m compileall -q scripts/full_parser.py scripts/full_storage.py scripts/full_network.py scripts/collect_full.py
+          python -m compileall -q scripts/full_parser.py scripts/full_storage.py scripts/full_network.py scripts/collect_full.py scripts/collect_latest.py scripts/latest_discovery.py
           python -m unittest discover -s scripts -p 'test_full*.py'
       - name: Configure
         env:
@@ -75,6 +75,12 @@ jobs:
           else
             python -u scripts/collect_full.py
           fi
+      - name: Daily incremental discovery after initial collection
+        if: success()
+        env:
+          MODE: ${{ inputs.mode || 'scheduled' }}
+        run: |
+          if [ "$MODE" = scheduled ]; then python -u scripts/collect_latest.py; fi
       - name: Continue collection after normal exit or short cooldown
         if: success()
         env:
