@@ -1,0 +1,132 @@
+{
+  "dexNo": 162,
+  "heading": "進化：霊鳥フェニックス",
+  "formation": "進化",
+  "name": "霊鳥フェニックス",
+  "element": "火",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/161/#f162",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/162.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,600",
+          "10,793",
+          "338.63"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,680",
+          "68.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間を特大回復させる 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡散弾EL3 （火）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12600",
+      "attack": "10793",
+      "speed": "338.63"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1680",
+      "speed": "68.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行",
+        "abilities": [
+          "飛行"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間を特大回復させる 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡散弾EL3 （火）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡散弾EL3 （火）",
+            "annotations": [
+              "（火）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15060",
+      "attack": "12473",
+      "speed": "406.93"
+    }
+  },
+  "observedAt": 1796526825
+}
