@@ -1,0 +1,132 @@
+{
+  "dexNo": 159,
+  "heading": "進化前：アリュール",
+  "formation": "進化前",
+  "name": "アリュール",
+  "element": "闇",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/159/#f159",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/159.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,210",
+          "6,601",
+          "165.47"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,280",
+          "33.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "妖精キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間全員を1ターン無敵にする 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング4 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7210",
+      "attack": "6601",
+      "speed": "165.47"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1280",
+      "speed": "33.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "妖精キラー",
+        "abilities": [
+          "妖精キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間全員を1ターン無敵にする 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング4 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング4 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8610",
+      "attack": "7881",
+      "speed": "198.77"
+    }
+  },
+  "observedAt": 1796526914
+}
