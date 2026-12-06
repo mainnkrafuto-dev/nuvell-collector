@@ -1,0 +1,148 @@
+{
+  "dexNo": 353,
+  "heading": "進化：モンタナ",
+  "formation": "進化",
+  "name": "モンタナ",
+  "element": "闇",
+  "race": "ユニオン",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/352/#f353",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/353.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "モンスト・ウォーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,964",
+          "28,032",
+          "246.3"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,310",
+          "49"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔王キラーEL"
+        ],
+        [
+          "ストライクショット",
+          "自身のスピードとパワーが大アップ＆ビットンに大ダメージ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強ホーミング8 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17964",
+      "attack": "28032",
+      "speed": "246.3"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4310",
+      "speed": "49"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔王キラーEL",
+        "abilities": [
+          "魔王キラーEL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "自身のスピードとパワーが大アップ＆ビットンに大ダメージ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強ホーミング8 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強ホーミング8 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "21864",
+      "attack": "32342",
+      "speed": "295.3"
+    }
+  },
+  "observedAt": 1796519698
+}
