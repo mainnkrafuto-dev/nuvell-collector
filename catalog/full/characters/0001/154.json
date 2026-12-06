@@ -1,0 +1,132 @@
+{
+  "dexNo": 154,
+  "heading": "進化：蛇足姫マリーミー",
+  "formation": "進化",
+  "name": "蛇足姫マリーミー",
+  "element": "水",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/153/#f154",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/154.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,150",
+          "8,932",
+          "201.1"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,560",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "亜人キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた仲間を一定期間、大スピードアップ 23ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーM （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12150",
+      "attack": "8932",
+      "speed": "201.1"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1560",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "亜人キラー",
+        "abilities": [
+          "亜人キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた仲間を一定期間、大スピードアップ 23ターン",
+        "abilities": [],
+        "subtexts": [
+          "23ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーM （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーM （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14610",
+      "attack": "10492",
+      "speed": "240.2"
+    }
+  },
+  "observedAt": 1796527161
+}
