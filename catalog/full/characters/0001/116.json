@@ -1,0 +1,135 @@
+{
+  "dexNo": 116,
+  "heading": "進化：ウィザードアーノルド",
+  "formation": "進化",
+  "name": "ウィザードアーノルド",
+  "element": "木",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/115/#f116",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/116.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "魔導の戦士たち"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,600",
+          "9,991",
+          "338.97"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,680",
+          "68.34"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "シールドブレイカー"
+        ],
+        [
+          "ストライクショット",
+          "魔法の力で爆発し周囲の敵を巻き込みダメージを与える 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング6 （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12600",
+      "attack": "9991",
+      "speed": "338.97"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1680",
+      "speed": "68.34"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "シールドブレイカー",
+        "abilities": [
+          "シールドブレイカー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "魔法の力で爆発し周囲の敵を巻き込みダメージを与える 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング6 （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング6 （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15060",
+      "attack": "11671",
+      "speed": "407.31"
+    }
+  },
+  "observedAt": 1796527892
+}
