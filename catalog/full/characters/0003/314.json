@@ -1,0 +1,132 @@
+{
+  "dexNo": 314,
+  "heading": "進化：朱天童子",
+  "formation": "進化",
+  "name": "朱天童子",
+  "element": "火",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/313/#f314",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/314.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,052",
+          "24,586",
+          "150.97"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,240",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラーL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、鬼の怪力で敵をふっとばす 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "大々爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11052",
+      "attack": "24586",
+      "speed": "150.97"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2240",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラーL",
+        "abilities": [
+          "ロボットキラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、鬼の怪力で敵をふっとばす 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大々爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大々爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13512",
+      "attack": "26826",
+      "speed": "190.07"
+    }
+  },
+  "observedAt": 1796521263
+}
