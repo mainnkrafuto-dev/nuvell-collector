@@ -4,7 +4,36 @@ from decimal import Decimal, InvalidOperation
 from bs4 import BeautifulSoup
 
 # Explicitly reviewed forms only; absence of a source row is not generally proof of no ability.
-CONFIRMED_NO_ABILITY = frozenset((134, 138, 142, 150, 164, 168, 170, 172))
+CONFIRMED_NO_ABILITY = frozenset((134, 138, 142, 150, 164, 168, 170, 172, 174, 176, 178, 180, 706, 759, 824, 1026, 1306, 2104, 2238, 2500, 3173, 3692, 4776, 9105))
+CONFIRMED_GAUGE = {706: ['アンチ重力バリア'], 759: ['ダブルブレイカー'], 1026: ['回復S','アンチ重力バリア'], 2104: ['回復S'], 2238: ['アンチ重力バリア','アンチダメージウォール'], 2500: ['SSターン短縮'], 3173: ['SSターン短縮']}
+REVIEWED_TASU = {3373: ('3900','5600','86.70'), 3857: ('3900','7250','63.75'), 6301: ('3900','5775','86.70'), 8451: ('3900','10225','79.05'), **dict.fromkeys((5426,6598,6599,7314,9194,3692,9105), ('0','0','0'))}
+REVIEWED_LV120 = {4985: ('17939','22906','338.97'),6571: ('17792','25993','393.10'),7588: ('19270','23385','187.33'),7794: ('21889','37939','275.23'),8917: ('17723','28460','412.17')}
+
+def normalize_reviewed_stats(record):
+    changed = False
+    n = record.get('dexNo')
+    stats = record.get('stats', {})
+    keys = ('hp','attack','speed')
+    for label, values in (('タス最大値', REVIEWED_TASU.get(n)), ('Lv120', REVIEWED_LV120.get(n))):
+        if values is None or label in stats:
+            continue
+        errors = ('missing stat: '+label, 'missing '+label)
+        if not any(x in record.get('issues', []) for x in errors):
+            continue
+        # Preserve source tables and never override a contradictory raw row.
+        if any(row and row[0] == label for t in record.get('tables', []) for row in t.get('rows', [])):
+            continue
+        stats[label] = dict(zip(keys, values))
+        record.setdefault('statAvailability', {})[label] = 'user_confirmed_none' if label == 'タス最大値' and all(Decimal(v)==0 for v in values) else 'user_confirmed'
+        record.setdefault('statNotes', {})[label] = 'User supplied value (2026-12-06); source row absent.'
+        record['issues'] = [x for x in record['issues'] if x not in errors]
+        changed = True
+    if changed and 'タス最大値' in stats:
+        for level in ('Lv極','Lv120'):
+            if level in stats:
+                record.setdefault('statsWithTasu', {})[level] = {k: str(Decimal(stats[level][k])+Decimal(stats['タス最大値'][k])) for k in keys}
+    return changed
+
 
 def normalize_confirmed_no_ability(record):
     if record.get('dexNo') not in CONFIRMED_NO_ABILITY:
@@ -18,9 +47,12 @@ def normalize_confirmed_no_ability(record):
         return False
     if 'missing row: アビリティ' not in record.get('issues', []):
         return False
+    gauge = [a for row in rows.get('ゲージショット', []) for a in row.get('abilities', [])]
+    if sorted(gauge) != sorted(CONFIRMED_GAUGE.get(record['dexNo'], [])):
+        return False
     rows['アビリティ'] = []
     record['abilityAvailability'] = 'confirmed_none'
-    record['abilityNotes'] = 'User confirmed this form has no ability; original source omits the row.'
+    record['abilityNotes'] = 'User confirmed this form has no base ability; original source omits the row. Gauge abilities are preserved.'
     record['issues'] = [x for x in record['issues'] if x != 'missing row: アビリティ']
     return True
 
@@ -73,6 +105,7 @@ def revalidate_saved_stats(record):
     """Only remove the proven obsolete Lv-max requirement; never clear unrelated issues."""
     changed = repair_explicit_tasu(record)
     changed = normalize_confirmed_no_ability(record) or changed
+    changed = normalize_reviewed_stats(record) or changed
     if record.get('formation') not in ('真獣神化', '獣神化・改'):
         return changed
     stats = record.get('stats', {})
@@ -113,6 +146,9 @@ def parse(html, url):
             continue
         seen.add(n)
         tags = [x.get_text(strip=True) for x in form.select('.msl-form__basic .msl-tag')]
+        supplied_race = n == 3157 and tags == ['No.3157','水','反射','バランス','★6']
+        if supplied_race:
+            tags.insert(2, '亜人')
         if len(tags) != 6 or tags[0] != f'No.{n}' or tags[1] not in ('火','水','木','光','闇') or tags[3] not in ('反射','貫通') or tags[4] not in ('バランス','パワー','スピード','砲撃','超バランス','超パワー','超スピード','超砲撃'):
             errors.append({'dexNo': n, 'reason': 'invalid basic tags', 'tags': tags})
             continue
@@ -124,6 +160,8 @@ def parse(html, url):
                       battleType=tags[4], rarity=tags[5], source_url=url+'#f'+str(n),
                       image_source=(img.get('data-src') or img.get('src')) if img else None,
                       pageMetadata=metadata, tables=[], stats={}, abilityRows={}, issues=[])
+        if supplied_race:
+            record['identityNotes'] = {'race': 'User confirmed 亜人 (2026-12-06); source tag absent.'}
         for table in form.select('table'):
             raw = []
             for tr in table.select('tr'):
@@ -171,6 +209,7 @@ def parse(html, url):
                     record['statsWithTasu'][level] = {k: str(Decimal(v)+Decimal(tasu[k])) for k,v in record['stats'][level].items()}
         repair_explicit_tasu(record)
         normalize_confirmed_no_ability(record)
+        normalize_reviewed_stats(record)
         records.append(record)
     if not records:
         errors.append({'reason':'no valid forms'})
