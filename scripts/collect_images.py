@@ -66,13 +66,23 @@ def main():
         raise SystemExit('Manual review required')
     if state.get('manualReview'):
         raise SystemExit('Manual review required')
-    state['enabled'] = True
+    if state.get('requestCount') is not None:
+        state['lastRun'] = {k: state[k] for k in ('requestCount','elapsed','endedAt','endReason') if k in state}
+    for k in ('endReason','endedAt','heartbeatAt','lastError','retryAfter','stoppedAt'):
+        state.pop(k,None)
+    state.update(enabled=True,status='starting',startedAt=time.time(),requestCount=0,elapsed=0)
     STATE.save_state(state)
     def checkpoint():
         paths = ['catalog/image-state']
         if IMAGES.exists():
             paths.append(str(IMAGES))
-        git_checkpoint(paths, 'Checkpoint image collection')
+        git_checkpoint(paths, 'Checkpoint image collection', protected_paths=[
+            'scripts/collect_images.py', 'scripts/git_checkpoint.py',
+            'scripts/full_network.py', 'scripts/full_storage.py',
+            'scripts/plan_images.py', 'scripts/image_stage_gate.py',
+            '.github/workflows/collect-images.yml',
+            'catalog/full/characters', 'catalog/full/audit.json', 'catalog/full/progress.json'
+        ])
     net = Network(STATE, checkpoint, time.time() + 350*60, base_interval=max(10, state.get('imageInterval', 10)), jitter=0)
     try:
         pending = [r for r in plan['records'] if r['status'] == 'candidate']

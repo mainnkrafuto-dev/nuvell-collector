@@ -1,4 +1,5 @@
 name: Collect evolution images
+# Resume from the latest committed image checkpoint after collector maintenance.
 on:
   workflow_dispatch:
     inputs:

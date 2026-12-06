@@ -2,13 +2,14 @@ import subprocess
 import time
 import os
 
-def checkpoint(paths, message):
+def checkpoint(paths, message, protected_paths=None):
+    protected_paths = ['scripts', '.github/workflows'] if protected_paths is None else list(protected_paths)
     def run(args, check=True):
         return subprocess.run(['git', *args], check=check, timeout=120)
     # Never continue collecting after a code-changing rebase.
     if os.environ.get('GITHUB_ACTIONS') == 'true':
         run(['fetch','origin','main'])
-        changed = subprocess.check_output(['git','diff','--name-only','HEAD','origin/main','--','scripts','.github/workflows'],text=True,timeout=120).strip()
+        changed = subprocess.check_output(['git','diff','--name-only','HEAD','origin/main','--',*protected_paths],text=True,timeout=120).strip()
         if changed:
             raise RuntimeError('Collector code changed; restart with latest checkout')
     run(['add','--',*paths])
@@ -24,7 +25,7 @@ def checkpoint(paths, message):
             break
         run(['fetch','origin','main'])
         if os.environ.get('GITHUB_ACTIONS') == 'true':
-            changed = subprocess.check_output(['git','diff','--name-only','HEAD','origin/main','--','scripts','.github/workflows'],text=True,timeout=120).strip()
+            changed = subprocess.check_output(['git','diff','--name-only','HEAD','origin/main','--',*protected_paths],text=True,timeout=120).strip()
             if changed:
                 raise RuntimeError('Collector code changed during checkpoint; restart required')
         if run(['rebase','origin/main'],False).returncode != 0:
