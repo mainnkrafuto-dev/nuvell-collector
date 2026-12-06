@@ -1,0 +1,122 @@
+{
+  "dexNo": 234,
+  "heading": "進化前：神宮寺百花",
+  "formation": "進化前",
+  "name": "神宮寺百花",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/234/#f234",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/234.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "〜変身ヒロイン〜 モンストZ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,850",
+          "6,765",
+          "319.13"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,280",
+          "33.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "ストライクショット",
+          "正義の力でふれた仲間を短期間、スピードアップ 17ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡散弾L2 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6850",
+      "attack": "6765",
+      "speed": "319.13"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1280",
+      "speed": "33.3"
+    }
+  },
+  "abilityRows": {
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "正義の力でふれた仲間を短期間、スピードアップ 17ターン",
+        "abilities": [],
+        "subtexts": [
+          "17ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡散弾L2 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡散弾L2 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "missing row: アビリティ"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8250",
+      "attack": "8045",
+      "speed": "352.43"
+    }
+  },
+  "observedAt": 1796524529
+}

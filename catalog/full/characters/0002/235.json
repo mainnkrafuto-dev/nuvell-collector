@@ -1,0 +1,135 @@
+{
+  "dexNo": 235,
+  "heading": "進化：モンスト・イエロー",
+  "formation": "進化",
+  "name": "モンスト・イエロー",
+  "element": "光",
+  "race": "亜人",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/234/#f235",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/235.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "〜変身ヒロイン〜 モンストZ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,960",
+          "11,681",
+          "353"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,240",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "妖精キラー"
+        ],
+        [
+          "ストライクショット",
+          "正義の力でスピードがめちゃアップ 11ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡散弾EL3 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11960",
+      "attack": "11681",
+      "speed": "353"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2240",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "妖精キラー",
+        "abilities": [
+          "妖精キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "正義の力でスピードがめちゃアップ 11ターン",
+        "abilities": [],
+        "subtexts": [
+          "11ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡散弾EL3 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡散弾EL3 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14420",
+      "attack": "13921",
+      "speed": "392.1"
+    }
+  },
+  "observedAt": 1796524529
+}
