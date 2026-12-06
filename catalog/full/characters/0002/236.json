@@ -1,0 +1,122 @@
+{
+  "dexNo": 236,
+  "heading": "進化前：椿クロエ",
+  "formation": "進化前",
+  "name": "椿クロエ",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/236/#f236",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/236.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "〜変身ヒロイン〜 モンストZ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,660",
+          "7,216",
+          "183.37"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,280",
+          "33.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "ストライクショット",
+          "せいぎのちからですぴーどとぱわーがちゅうあっぷ 11ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーS （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6660",
+      "attack": "7216",
+      "speed": "183.37"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1280",
+      "speed": "33.3"
+    }
+  },
+  "abilityRows": {
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "せいぎのちからですぴーどとぱわーがちゅうあっぷ 11ターン",
+        "abilities": [],
+        "subtexts": [
+          "11ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーS （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーS （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "missing row: アビリティ"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8060",
+      "attack": "8496",
+      "speed": "216.67"
+    }
+  },
+  "observedAt": 1796524439
+}
