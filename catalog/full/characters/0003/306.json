@@ -1,0 +1,135 @@
+{
+  "dexNo": 306,
+  "heading": "進化：独眼竜 伊達政宗",
+  "formation": "進化",
+  "name": "独眼竜 伊達政宗",
+  "element": "水",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/305/#f306",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/306.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "戦国風雲絵巻"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,960",
+          "12,849",
+          "318.13"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,240",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "天を翔る竜の如く、味方に触れる毎に己のスピードがアップ 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "ロックオン衝撃波6 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11960",
+      "attack": "12849",
+      "speed": "318.13"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2240",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "天を翔る竜の如く、味方に触れる毎に己のスピードがアップ 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ロックオン衝撃波6 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ロックオン衝撃波6 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14420",
+      "attack": "15089",
+      "speed": "357.23"
+    }
+  },
+  "observedAt": 1796521581
+}
