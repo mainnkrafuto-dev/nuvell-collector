@@ -1,0 +1,132 @@
+{
+  "dexNo": 189,
+  "heading": "進化前：タートルアサシン",
+  "formation": "進化前",
+  "name": "タートルアサシン",
+  "element": "闇",
+  "race": "魔王",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/189/#f189",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/189.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,138",
+          "7,831",
+          "125.37"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,560",
+          "24.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラー"
+        ],
+        [
+          "ストライクショット",
+          "聖獣の力でパワーが大アップ 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング4 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7138",
+      "attack": "7831",
+      "speed": "125.37"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1560",
+      "speed": "24.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラー",
+        "abilities": [
+          "ロボットキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "聖獣の力でパワーが大アップ 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング4 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング4 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8538",
+      "attack": "9391",
+      "speed": "150.17"
+    }
+  },
+  "observedAt": 1796525692
+}

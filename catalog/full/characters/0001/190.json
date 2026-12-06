@@ -1,0 +1,132 @@
+{
+  "dexNo": 190,
+  "heading": "進化：D.T.Aゲンブ",
+  "formation": "進化",
+  "name": "D.T.Aゲンブ",
+  "element": "闇",
+  "race": "魔王",
+  "shot": "貫通",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/189/#f190",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/190.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,497",
+          "13,694",
+          "146.63"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,740",
+          "29.2"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラー"
+        ],
+        [
+          "ストライクショット",
+          "聖獣の力でパワーが特大アップ 18ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング6 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12497",
+      "attack": "13694",
+      "speed": "146.63"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2740",
+      "speed": "29.2"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラー",
+        "abilities": [
+          "ロボットキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "聖獣の力でパワーが特大アップ 18ターン",
+        "abilities": [],
+        "subtexts": [
+          "18ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング6 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング6 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14957",
+      "attack": "16434",
+      "speed": "175.83"
+    }
+  },
+  "observedAt": 1796525692
+}
