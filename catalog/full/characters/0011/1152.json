@@ -1,0 +1,155 @@
+{
+  "dexNo": 1152,
+  "heading": "神化：獣撃機動兵 ナナミ",
+  "formation": "神化",
+  "name": "獣撃機動兵 ナナミ",
+  "element": "水",
+  "race": "ロボット",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/326/#f1152",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1152.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "鋼鉄の誓い"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,419",
+          "21,892",
+          "324.67"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "3,200",
+          "49.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "ふれた敵すべてを、ふっとばす 24ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング18 （水） 副友情 短距離拡散弾9 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19419",
+      "attack": "21892",
+      "speed": "324.67"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "3200",
+      "speed": "49.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア",
+        "abilities": [
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた敵すべてを、ふっとばす 24ターン",
+        "abilities": [],
+        "subtexts": [
+          "24ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング18 （水） 副友情 短距離拡散弾9 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング18 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          },
+          {
+            "text": "副友情 短距離拡散弾9 （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23619",
+      "attack": "25092",
+      "speed": "373.97"
+    }
+  },
+  "observedAt": 1796520761
+}
