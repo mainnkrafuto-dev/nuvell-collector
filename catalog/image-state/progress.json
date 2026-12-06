@@ -2,11 +2,11 @@
   "enabled": true,
   "notBefore": 1796494988.442997,
   "failures": 0,
-  "nextRequestAt": 1796558420.5398786,
+  "nextRequestAt": 1796558430.5399947,
   "status": "running",
-  "heartbeatAt": 1796558408.477034,
-  "requestCount": 1287,
-  "elapsed": 15300.706787109375,
+  "heartbeatAt": 1796558420.539981,
+  "requestCount": 1288,
+  "elapsed": 15312.76973414421,
   "rateLimitStreak": 0,
   "consecutive429": 0
 }
