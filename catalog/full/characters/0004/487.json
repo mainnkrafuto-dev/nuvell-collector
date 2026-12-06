@@ -1,0 +1,135 @@
+{
+  "dexNo": 487,
+  "heading": "進化前：勝海舟",
+  "formation": "進化前",
+  "name": "勝海舟",
+  "element": "水",
+  "race": "サムライ",
+  "shot": "貫通",
+  "battleType": "スピード",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/487/#f487",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/487.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "幕末維新伝"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,027",
+          "6,818",
+          "338.37"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,325",
+          "68"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アクシスキラー"
+        ],
+        [
+          "ストライクショット",
+          "黒船の汽笛で自身のスピードがアップ 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "バーティカルレーザーM （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7027",
+      "attack": "6818",
+      "speed": "338.37"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1325",
+      "speed": "68"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アクシスキラー",
+        "abilities": [
+          "アクシスキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "黒船の汽笛で自身のスピードがアップ 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "バーティカルレーザーM （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "バーティカルレーザーM （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8427",
+      "attack": "8143",
+      "speed": "406.37"
+    }
+  },
+  "observedAt": 1796515254
+}
