@@ -5,6 +5,8 @@ from full_storage import Storage,read,write
 from full_network import Network,StopCollection
 from full_parser import parse
 from latest_discovery import cards,pending,LIST
+from collect_images import save_image
+from plan_images import valid_webp
 from image_stage_gate import ready
 from git_checkpoint import checkpoint as commit
 FULL=Path('catalog/full')
@@ -24,8 +26,10 @@ def main():
     state.update(enabled=True,status='starting',nextRequestAt=max(state.get('nextRequestAt',0),image.get('nextRequestAt',0),full.get('nextRequestAt',0)),requestCount=0)
     STATE.save_state(state)
     def checkpoint():
-        commit(['catalog/latest-state','catalog/full/characters'],'Checkpoint daily catalog discovery')
-    net=Network(STATE,checkpoint,now+40*60)
+        paths=['catalog/latest-state','catalog/full/characters']
+        if Path('catalog/images').exists():paths.append('catalog/images')
+        commit(paths,'Checkpoint daily catalog discovery')
+    net=Network(STATE,checkpoint,now+40*60,base_interval=80,jitter=30)
     try:
         net.load_policy()
         response=net.fetch(LIST)
@@ -51,11 +55,26 @@ def main():
             actual={r['dexNo']:r for r in records}
             if errors or any(n not in actual or actual[n].get('issues') or actual[n]['element']!=r['element'] or actual[n]['formation']!=r['formation'] for n,r in expected.items()):
                 raise ValueError('Unresolved latest detail '+url)
+            fresh=[]
             for r in records:
                 n=r['dexNo'];old=read(DETAIL.character_path(n))
                 if old and old.get('source_url')!=r['source_url']:raise ValueError('Changed source identity')
-                if not old or old.get('issues'):
-                    r['observedAt']=int(time.time());DETAIL.put(r)
+                if (not old or old.get('issues')) and not r.get('issues'):
+                    r['observedAt']=int(time.time());fresh.append(r)
+            # Validate and collect new icons before publishing any new detail.
+            for r in fresh:
+                n=r['dexNo'];url_expected=f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
+                if r.get('image_source')!=url_expected:raise ValueError(f'Invalid image identity {n}')
+                p=Path('catalog/images')/f'{n//100:04d}'/f'{n}.webp'
+                if not p.exists() or not valid_webp(p):
+                    image_response=net.fetch(url_expected)
+                    if image_response.status_code!=200:net.stop('latest image unavailable',3600)
+                    save_image(image_response.content,p)
+                    checkpoint()
+            for r in fresh:DETAIL.put(r)
+            for n,listing in expected.items():
+                if n in {r['dexNo'] for r in fresh}:
+                    STATE.put({**listing,'issues':[]})
             del queue[url]
             write(STATE.root/'listing.json',{'dexNos':sorted(current),'pending':queue})
             checkpoint()
