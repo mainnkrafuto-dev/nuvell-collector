@@ -1,0 +1,135 @@
+{
+  "dexNo": 406,
+  "heading": "進化：デビルドラゴン",
+  "formation": "進化",
+  "name": "デビルドラゴン",
+  "element": "闇",
+  "race": "ドラゴン",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/405/#f406",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/406.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "神々の覚醒"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "19,642",
+          "16,753",
+          "369.83"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "3,275",
+          "74.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "魔王キラーL"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、ドラゴンレーザーで追い討ち 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡散弾EL3 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "19642",
+      "attack": "16753",
+      "speed": "369.83"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "3275",
+      "speed": "74.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "魔王キラーL",
+        "abilities": [
+          "魔王キラーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、ドラゴンレーザーで追い討ち 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡散弾EL3 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡散弾EL3 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "23542",
+      "attack": "20028",
+      "speed": "444.63"
+    }
+  },
+  "observedAt": 1796517852
+}
