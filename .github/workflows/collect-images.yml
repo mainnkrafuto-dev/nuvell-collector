@@ -6,6 +6,9 @@ on:
         type: choice
         options: [validate, start, stop]
         default: validate
+  push:
+    paths:
+      - '.github/workflows/collect-images.yml'
   workflow_run:
     workflows: ['Collect full character data']
     types: [completed]
@@ -29,7 +32,7 @@ jobs:
       - name: Determine eligibility
         id: gate
         env:
-          MODE: ${{ inputs.mode || 'resume' }}
+          MODE: ${{ inputs.mode || (github.event_name == 'push' && 'start') || 'resume' }}
         run: |
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
