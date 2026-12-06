@@ -1,0 +1,149 @@
+{
+  "dexNo": 349,
+  "heading": "進化：コルセア",
+  "formation": "進化",
+  "name": "コルセア",
+  "element": "木",
+  "race": "ユニオン",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/348/#f349",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/349.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "モンスト・ウォーズ"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "15,015",
+          "20,531",
+          "371.8"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "4,310",
+          "49"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 アンチ重力バリア"
+        ],
+        [
+          "ストライクショット",
+          "空軍の命令と共に、仲間を弾いて敵へ撃ちこむ 26ターン"
+        ],
+        [
+          "友情コンボ",
+          "反射クロスレーザーL （木）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "15015",
+      "attack": "20531",
+      "speed": "371.8"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "4310",
+      "speed": "49"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 アンチ重力バリア",
+        "abilities": [
+          "飛行",
+          "アンチ重力バリア"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "空軍の命令と共に、仲間を弾いて敵へ撃ちこむ 26ターン",
+        "abilities": [],
+        "subtexts": [
+          "26ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "反射クロスレーザーL （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "反射クロスレーザーL （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "18915",
+      "attack": "24841",
+      "speed": "420.8"
+    }
+  },
+  "observedAt": 1796519863
+}
