@@ -1,0 +1,135 @@
+{
+  "dexNo": 481,
+  "heading": "進化前：かぐや姫",
+  "formation": "進化前",
+  "name": "かぐや姫",
+  "element": "闇",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/481/#f481",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/481.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ],
+    "登場": [
+      "おとぎの国のファンタジア"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "5,831",
+          "7,216",
+          "182.37"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,400",
+          "36.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "仲間にふれると、HPが特大回復 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "拡散弾L3 （闇）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "5831",
+      "attack": "7216",
+      "speed": "182.37"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1400",
+      "speed": "36.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "仲間にふれると、HPが特大回復 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "拡散弾L3 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "拡散弾L3 （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "7231",
+      "attack": "8616",
+      "speed": "218.97"
+    }
+  },
+  "observedAt": 1796515505
+}
