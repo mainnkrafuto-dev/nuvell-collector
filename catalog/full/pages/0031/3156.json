@@ -4,23 +4,10 @@
     3157
   ],
   "observed": [
-    3156
-  ],
-  "missing": [
+    3156,
     3157
   ],
-  "errors": [
-    {
-      "dexNo": 3157,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.3157",
-        "水",
-        "反射",
-        "バランス",
-        "★6"
-      ]
-    }
-  ],
-  "complete": false
+  "missing": [],
+  "errors": [],
+  "complete": true
 }
