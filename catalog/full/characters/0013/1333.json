@@ -1,0 +1,155 @@
+{
+  "dexNo": 1333,
+  "heading": "神化：退廃の黒薔薇 ハーレー",
+  "formation": "神化",
+  "name": "退廃の黒薔薇 ハーレー",
+  "element": "闇",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/256/#f1333",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1333.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "勇躍の獣騎兵"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "18,250",
+          "27,742",
+          "230.23"
+        ],
+        [
+          "タス最大値",
+          "4,200",
+          "4,050",
+          "34.85"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "マインスイーパーL"
+        ],
+        [
+          "ストライクショット",
+          "敵の弱点にヒットした際に超ダメージを与える 20ターン"
+        ],
+        [
+          "友情コンボ",
+          "超爆発 （無） 副友情 ホーミング8 （闇）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "18250",
+      "attack": "27742",
+      "speed": "230.23"
+    },
+    "タス最大値": {
+      "hp": "4200",
+      "attack": "4050",
+      "speed": "34.85"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "マインスイーパーL",
+        "abilities": [
+          "マインスイーパーL"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "敵の弱点にヒットした際に超ダメージを与える 20ターン",
+        "abilities": [],
+        "subtexts": [
+          "20ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超爆発 （無） 副友情 ホーミング8 （闇）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          },
+          {
+            "text": "副友情 ホーミング8 （闇）",
+            "annotations": [
+              "副友情",
+              "（闇）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22450",
+      "attack": "31792",
+      "speed": "265.08"
+    }
+  },
+  "observedAt": 1796523586
+}
