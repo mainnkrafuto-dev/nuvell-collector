@@ -1,0 +1,119 @@
+{
+  "dexNo": 372,
+  "heading": "進化前：朱鬼S",
+  "formation": "進化前",
+  "name": "朱鬼S",
+  "element": "光",
+  "race": "魔族",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/372/#f372",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/372.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "7,171",
+          "13,890",
+          "131.33"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "1,280",
+          "33.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "ストライクショット",
+          "ふれた最初の敵を打撃し、鬼の力で敵をふっとばす 13ターン"
+        ],
+        [
+          "友情コンボ",
+          "大爆発 （無）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "7171",
+      "attack": "13890",
+      "speed": "131.33"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "1280",
+      "speed": "33.3"
+    }
+  },
+  "abilityRows": {
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を打撃し、鬼の力で敵をふっとばす 13ターン",
+        "abilities": [],
+        "subtexts": [
+          "13ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "大爆発 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "大爆発 （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    "missing row: アビリティ"
+  ],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "8571",
+      "attack": "15170",
+      "speed": "164.63"
+    }
+  },
+  "observedAt": 1796518905
+}
