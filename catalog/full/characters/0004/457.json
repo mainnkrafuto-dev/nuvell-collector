@@ -1,0 +1,132 @@
+{
+  "dexNo": 457,
+  "heading": "進化前：電撃のタートルアサシン",
+  "formation": "進化前",
+  "name": "電撃のタートルアサシン",
+  "element": "光",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★4",
+  "source_url": "https://game.technophere.com/monst/char/457/#f457",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/457.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特典入手（期間限定）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "6,300",
+          "11,744",
+          "150.47"
+        ],
+        [
+          "タス最大値",
+          "1,400",
+          "2,275",
+          "29.75"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラー"
+        ],
+        [
+          "ストライクショット",
+          "光の力で、自身のスピードがアップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング4 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "6300",
+      "attack": "11744",
+      "speed": "150.47"
+    },
+    "タス最大値": {
+      "hp": "1400",
+      "attack": "2275",
+      "speed": "29.75"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラー",
+        "abilities": [
+          "ロボットキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "光の力で、自身のスピードがアップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング4 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング4 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "7700",
+      "attack": "14019",
+      "speed": "180.22"
+    }
+  },
+  "observedAt": 1796516324
+}

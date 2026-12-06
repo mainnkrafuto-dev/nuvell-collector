@@ -1,0 +1,132 @@
+{
+  "dexNo": 458,
+  "heading": "進化：電撃のD.T.Aゲンブ",
+  "formation": "進化",
+  "name": "電撃のD.T.Aゲンブ",
+  "element": "光",
+  "race": "魔王",
+  "shot": "反射",
+  "battleType": "パワー",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/457/#f458",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/458.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "特典入手（期間限定）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "10,793",
+          "20,786",
+          "166.07"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "4,050",
+          "33.15"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "ロボットキラー"
+        ],
+        [
+          "ストライクショット",
+          "閃光の力で、自身のスピードが大アップ 12ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング6 （光）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "10793",
+      "attack": "20786",
+      "speed": "166.07"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "4050",
+      "speed": "33.15"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "ロボットキラー",
+        "abilities": [
+          "ロボットキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "閃光の力で、自身のスピードが大アップ 12ターン",
+        "abilities": [],
+        "subtexts": [
+          "12ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング6 （光）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング6 （光）",
+            "annotations": [
+              "（光）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "13253",
+      "attack": "24836",
+      "speed": "199.22"
+    }
+  },
+  "observedAt": 1796516324
+}
