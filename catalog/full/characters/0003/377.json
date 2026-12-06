@@ -1,0 +1,132 @@
+{
+  "dexNo": 377,
+  "heading": "進化：翠緑の虎姫 ビャッコS",
+  "formation": "進化",
+  "name": "翠緑の虎姫 ビャッコS",
+  "element": "水",
+  "race": "亜人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/376/#f377",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/377.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "13,166",
+          "16,072",
+          "366.87"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "1,680",
+          "68.3"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "貫通タイプになり、敵を貫く 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "超強バラージショットガン （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "13166",
+      "attack": "16072",
+      "speed": "366.87"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "1680",
+      "speed": "68.3"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "貫通タイプになり、敵を貫く 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "超強バラージショットガン （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "超強バラージショットガン （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "15626",
+      "attack": "17752",
+      "speed": "435.17"
+    }
+  },
+  "observedAt": 1796518742
+}
