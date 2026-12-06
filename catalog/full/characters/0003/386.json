@@ -1,0 +1,135 @@
+{
+  "dexNo": 386,
+  "heading": "進化前：ヴァルキリー",
+  "formation": "進化前",
+  "name": "ヴァルキリー",
+  "element": "木",
+  "race": "神",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/386/#f386",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/386.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ガチャ（恒常）"
+    ],
+    "登場": [
+      "神々の覚醒"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "12,241",
+          "15,433",
+          "235.3"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "3,000",
+          "46.8"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチダメージウォール"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、女神の力で敵をふっとばす 15ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロスレーザーM （木）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "12241",
+      "attack": "15433",
+      "speed": "235.3"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "3000",
+      "speed": "46.8"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチダメージウォール",
+        "abilities": [
+          "アンチダメージウォール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、女神の力で敵をふっとばす 15ターン",
+        "abilities": [],
+        "subtexts": [
+          "15ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロスレーザーM （木）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロスレーザーM （木）",
+            "annotations": [
+              "（木）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14701",
+      "attack": "18433",
+      "speed": "282.1"
+    }
+  },
+  "observedAt": 1796518406
+}
