@@ -1,0 +1,133 @@
+{
+  "dexNo": 273,
+  "heading": "進化：水星魔機将マーキュリー",
+  "formation": "進化",
+  "name": "水星魔機将マーキュリー",
+  "element": "水",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★5",
+  "source_url": "https://game.technophere.com/monst/char/272/#f273",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/273.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（恒常）"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "11,970",
+          "10,253",
+          "372.5"
+        ],
+        [
+          "タス最大値",
+          "2,460",
+          "2,240",
+          "39.1"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "飛行 獣キラー"
+        ],
+        [
+          "ストライクショット",
+          "ふれた最初の敵を乱打し、水星の光線で追い討ち 14ターン"
+        ],
+        [
+          "友情コンボ",
+          "ホーミング6 （水）"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "11970",
+      "attack": "10253",
+      "speed": "372.5"
+    },
+    "タス最大値": {
+      "hp": "2460",
+      "attack": "2240",
+      "speed": "39.1"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "飛行 獣キラー",
+        "abilities": [
+          "飛行",
+          "獣キラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "ふれた最初の敵を乱打し、水星の光線で追い討ち 14ターン",
+        "abilities": [],
+        "subtexts": [
+          "14ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ホーミング6 （水）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ホーミング6 （水）",
+            "annotations": [
+              "（水）"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "14430",
+      "attack": "12493",
+      "speed": "411.6"
+    }
+  },
+  "observedAt": 1796522953
+}
