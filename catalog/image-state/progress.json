@@ -1,9 +1,9 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notBefore": 1796494988.442997,
   "failures": 0,
   "nextRequestAt": 1796611136.5940113,
-  "status": "running",
+  "status": "complete",
   "requestCount": 871,
   "elapsed": 10790.695137500763,
   "rateLimitStreak": 0,
@@ -15,5 +15,7 @@
     "endReason": "time budget exhausted"
   },
   "startedAt": 1796600333.4355133,
-  "heartbeatAt": 1796611124.1476307
+  "heartbeatAt": 1796611124.1476307,
+  "manualReview": false,
+  "endedAt": 1796611133.0273836
 }
