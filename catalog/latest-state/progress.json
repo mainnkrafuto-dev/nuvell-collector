@@ -3,8 +3,9 @@
   "notBefore": 0,
   "failures": 0,
   "status": "running",
-  "nextRequestAt": 1796618400.2070043,
-  "requestCount": 2,
-  "heartbeatAt": 1796618295.3895056,
-  "elapsed": 105.95983004570007
+  "nextRequestAt": 1796618508.9842613,
+  "requestCount": 3,
+  "heartbeatAt": 1796618400.207139,
+  "elapsed": 210.7774624824524,
+  "rateLimitStreak": 0
 }
