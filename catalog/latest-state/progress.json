@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "notBefore": 0,
+  "failures": 0,
+  "status": "running",
+  "nextRequestAt": 1796618282.8279436,
+  "requestCount": 1,
+  "heartbeatAt": 1796618189.429771,
+  "elapsed": 9.274482727050781e-05
+}
