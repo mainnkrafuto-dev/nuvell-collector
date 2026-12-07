@@ -1,0 +1,166 @@
+{
+  "dexNo": 9595,
+  "heading": "進化：聖夜に奪する者 サンタテーゼ",
+  "formation": "進化",
+  "name": "聖夜に奪する者 サンタテーゼ",
+  "element": "木",
+  "race": "幻妖",
+  "shot": "反射",
+  "battleType": "砲撃",
+  "rarity": "★6",
+  "source_url": "https://game.technophere.com/monst/char/9594/#f9595",
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9595.webp",
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "モンストクリスマス2026"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "21,279",
+          "21,894",
+          "228.87"
+        ],
+        [
+          "タス最大値",
+          "3,900",
+          "7,475",
+          "81.6"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア（ラック） アンチワープ マインスイーパーM 友情ブースト"
+        ],
+        [
+          "ゲージショット",
+          "アンチ転送壁"
+        ],
+        [
+          "ストライクショット",
+          "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン"
+        ],
+        [
+          "友情コンボ",
+          "マーキングミサイル （無）"
+        ],
+        [
+          "ラックスキル",
+          "クリティカル"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "21279",
+      "attack": "21894",
+      "speed": "228.87"
+    },
+    "タス最大値": {
+      "hp": "3900",
+      "attack": "7475",
+      "speed": "81.6"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア（ラック） アンチワープ マインスイーパーM 友情ブースト",
+        "abilities": [
+          "アンチ重力バリア（ラック）",
+          "アンチワープ",
+          "マインスイーパーM",
+          "友情ブースト"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチ転送壁",
+        "abilities": [
+          "アンチ転送壁"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードがアップ＆敵の弱点ヒット時に大ダメージを与える 16ターン",
+        "abilities": [],
+        "subtexts": [
+          "16ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "マーキングミサイル （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "マーキングミサイル （無）",
+            "annotations": [
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "クリティカル",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "not_listed",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "25179",
+      "attack": "29369",
+      "speed": "310.47"
+    }
+  },
+  "observedAt": 1796618404
+}
