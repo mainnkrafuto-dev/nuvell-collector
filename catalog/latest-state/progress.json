@@ -1,18 +1,18 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notBefore": 0,
   "failures": 0,
-  "status": "running",
+  "status": "pending_retry",
   "nextRequestAt": 1796747959.9349844,
   "requestCount": 2,
   "heartbeatAt": 1796747851.662235,
-  "elapsed": 109.46810054779053,
+  "elapsed": 114.54968643188477,
   "rateLimitStreak": 0,
   "manualReview": false,
   "endReason": "Some characters will retry automatically",
-  "endedAt": 1796705854.9483554,
+  "endedAt": 1796747856.7438252,
   "lastListing": 1796705743.5239477,
   "pendingCount": 1,
   "retryCount": 1,
-  "lastSuccess": 1796705854.9483473
+  "lastSuccess": 1796747856.7438195
 }
