@@ -1,5 +1,6 @@
 import unittest
 from collect_latest import record_problem, RETRY, DAY
+from latest_discovery import cards,pending
 
 class LatestRetryTest(unittest.TestCase):
     def test_per_character_retry_is_bounded_and_independent(self):
@@ -11,5 +12,19 @@ class LatestRetryTest(unittest.TestCase):
         self.assertEqual(failed['9592']['retryAt'],200+2*RETRY)
         for i in range(10):record_problem(failed,9592,'missing',300)
         self.assertEqual(failed['9592']['retryAt'],300+DAY)
+
+    def test_bad_listing_card_does_not_block_valid_neighbor(self):
+        html='<a href="/monst/char/9592/#f9999">ドーヴァーオーズ 獣神化 木 No.9592</a><a href="/monst/char/9593/#f9593">ヒステリシア 獣神化 水 No.9593</a>'
+        issues=[]
+        self.assertEqual([r['dexNo'] for r in cards(html,issues)],[9593])
+        self.assertEqual(issues[0]['dexNo'],9592)
+        with self.assertRaises(ValueError):cards(html)
+
+    def test_changed_existing_identity_does_not_block_new_dex(self):
+        rows=[{'dexNo':1,'source_url':'https://game.technophere.com/monst/char/1/#f1','formation':'獣神化'},{'dexNo':2,'source_url':'https://game.technophere.com/monst/char/2/#f2','formation':'進化'}]
+        issues=[]
+        queue=pending(rows,lambda n:{'source_url':'https://game.technophere.com/monst/char/3/#f1','formation':'獣神化','issues':[]} if n==1 else None,issues)
+        self.assertEqual([r['dexNo'] for v in queue.values() for r in v],[2])
+        self.assertEqual(issues[0]['dexNo'],1)
 
 if __name__=='__main__':unittest.main()

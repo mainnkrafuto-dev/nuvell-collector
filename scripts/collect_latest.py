@@ -48,14 +48,23 @@ def main():
         if now>=state.get('lastListing',state.get('lastSuccess',0))+DAY or not current:
             response=net.fetch(LIST)
             if response.status_code!=200:net.stop('latest listing unavailable',3600)
-            rows=cards(response.text)
+            listing_issues=[]
+            rows=cards(response.text,listing_issues)
             new_ids={r['dexNo'] for r in rows}
             if current and not current&new_ids:
                 # Keep pending identities and surface the coverage gap, not a permanent stop.
                 net.state['listingWarning']='Latest listing overlap lost; catch-up coverage not guaranteed'
             else:net.state.pop('listingWarning',None)
             current=new_ids
-            found=pending(rows,lambda n:read(DETAIL.character_path(n)))
+            found=pending(rows,lambda n:read(DETAIL.character_path(n)),listing_issues)
+            blocked={e['dexNo'] for e in listing_issues}
+            write(STATE.root/'listing-issues.json',listing_issues)
+            net.state['listingIssueCount']=len(listing_issues)
+            # A conflicting listing identity must not be published from stale queued metadata.
+            for url,items in list(queue.items()):
+                queue[url]=[r for r in items if r['dexNo'] not in blocked]
+                if not queue[url]:del queue[url]
+            for n in blocked:failures.pop(str(n),None)
             for url,items in found.items():
                 merged={r['dexNo']:r for r in queue.get(url,[])}
                 merged.update({r['dexNo']:r for r in items})
@@ -74,10 +83,12 @@ def main():
             if response.status_code!=200:
                 for n in expected:record_problem(failures,n,'detail HTTP '+str(response.status_code),time.time())
                 save_queue();continue
-            records,errors=parse(response.text,url)
+            try:records,errors=parse(response.text,url)
+            except (ValueError,TypeError,KeyError,AttributeError,ArithmeticError) as exc:
+                for n in expected:record_problem(failures,n,'detail parse: '+type(exc).__name__+': '+str(exc)[:300],time.time())
+                save_queue();continue
             actual={r['dexNo']:r for r in records}
             failed_ids={e.get('dexNo') for e in errors}
-            done=set()
             for n,l in expected.items():
                 r=actual.get(n)
                 reason=None
@@ -85,7 +96,7 @@ def main():
                 elif r.get('issues'):reason='; '.join(r['issues'])
                 elif any(r.get(k)!=l.get(k) for k in ('source_url','element','formation')):reason='listing/detail identity mismatch'
                 old=read(DETAIL.character_path(n))
-                if old and old.get('source_url')!=l['source_url']:reason='changed source identity'
+                if old and (old.get('source_url')!=l['source_url'] or (not old.get('issues') and old.get('formation')!=l['formation'])):reason='changed source identity or formation'
                 if reason:
                     record_problem(failures,n,reason,time.time());save_queue();continue
                 url_expected=f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
@@ -104,7 +115,6 @@ def main():
                     r['observedAt']=int(time.time());DETAIL.put(r)
                 STATE.put({**l,'issues':[]})
                 failures.pop(str(n),None)
-                done.add(n)
                 queue[url]=[item for item in queue[url] if item['dexNo']!=n]
                 if not queue[url]:del queue[url]
                 save_queue()

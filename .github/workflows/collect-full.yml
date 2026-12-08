@@ -2,7 +2,7 @@ name: Collect full character data
 on:
   push:
     branches: [main]
-    paths: ['scripts/collect_latest.py', 'scripts/test_full_latest_retry.py', '.github/workflows/collect-full.yml']
+    paths: ['scripts/collect_latest.py', 'scripts/latest_discovery.py', 'scripts/test_full_latest_retry.py', '.github/workflows/collect-full.yml']
   workflow_dispatch:
     inputs:
       mode:
