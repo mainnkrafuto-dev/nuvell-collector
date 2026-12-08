@@ -1,0 +1,23 @@
+name: Monitor regression
+on:
+  push:
+    paths: ['index.html', 'latest-monitor.js', 'tests/monitor.test.cjs', 'tests/monitor-browser.test.cjs', '.github/workflows/monitor-regression.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  monitor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/monitor.test.cjs
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 > /tmp/monitor-http.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ > /dev/null && break; sleep 1; done
+          node tests/monitor-browser.test.cjs

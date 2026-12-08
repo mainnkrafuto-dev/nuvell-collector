@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');const {project}=require('../latest-monitor.js');
+const now=1796706000,p={status:'pending_retry',enabled:false,lastListing:1796705743,lastSuccess:1796705854,manualReview:false},l={dexNos:[9592,9593,9595],pending:{url:[{dexNo:9592,name:'ドーヴァーオーズ'}]}},r={'9592':{reason:'missing stat: Lv120',attempts:1,retryAt:1796727452}},c={autoResume:true},img={status:'complete'},full={status:'complete',complete:true};
+let m=project(p,l,r,[],c,img,full,now);assert.equal(m.label,'再試行待ち');assert.equal(m.enabled,true);assert.equal(m.rows[0].reason,'Lv120ステータス未掲載');assert.equal(m.retryCount,1);assert.equal(m.done,2);assert.equal(m.nextAt,1796727452);assert.equal(m.latestNo,9595);
+assert.equal(project({...p,manualReview:true},l,r,[],c,img,full,now).nextAt,null);
+assert.equal(project({...p,notBefore:1796800000},l,r,[],c,img,full,now).nextAt,1796800000);
+assert.equal(project({...p,status:'running',enabled:true,heartbeatAt:now},l,r,[],c,img,full,now).state,'running');
+assert.equal(project(p,l,r,[{dexNo:9593,reason:'bad'}],c,img,full,now).done,1);
+assert.equal(project({...p,status:'complete'},{dexNos:[9595],pending:{}},{},[],c,img,full,now).rows.length,0);
+assert.equal(project(p,l,r,[],{autoResume:false},img,full,now).enabled,false);
+console.log('Daily monitor projection: retry, cooldown, manual pause, running, listing issues and completed PASS');

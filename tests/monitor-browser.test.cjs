@@ -1,0 +1,16 @@
+const {chromium,webkit}=require('playwright');
+const assert=require('node:assert/strict');
+(async()=>{for(const engine of [chromium,webkit]){
+ const browser=await engine.launch();
+ try{
+ const page=await browser.newPage({viewport:{width:390,height:844}});const errors=[];page.on('pageerror',e=>errors.push(e.message));const now=Date.now()/1000;
+ const fixtures={'latest-state/progress.json':{status:'pending_retry',enabled:false,lastListing:now-100,lastSuccess:now-80,heartbeatAt:now-90,requestCount:3},'latest-state/listing.json':{dexNos:[9592,9593,9595],pending:{url:[{dexNo:9592,name:'ドーヴァーオーズ'}]}},'latest-state/retry.json':{'9592':{reason:'missing stat: Lv120',attempts:1,retryAt:now+20000}},'latest-state/listing-issues.json':[],'image-state/control.json':{autoResume:true},'image-state/progress.json':{status:'complete',enabled:false},'full/progress.json':{status:'complete',complete:true,enabled:false},'full/audit.json':{total:3987,missing:0,pages:3938,pendingPages:0,reviewPages:0}};
+ const fulfill=(r,data)=>r.fulfill({json:data,headers:{'access-control-allow-origin':'*'}});
+ await page.route('https://raw.githubusercontent.com/**',r=>{const key=new URL(r.request().url()).pathname.split('/catalog/')[1];return key in fixtures?fulfill(r,fixtures[key]):r.fulfill({status:404,headers:{'access-control-allow-origin':'*'}})});
+ await page.route('https://api.github.com/**',r=>{const path=new URL(r.request().url()).pathname;if(path.includes('/actions/runs'))return fulfill(r,{workflow_runs:[]});if(path.includes('/contents/catalog'))return fulfill(r,[{name:'images',type:'dir',sha:'a'.repeat(40)}]);return fulfill(r,{truncated:false,tree:Array.from({length:5209},(_,i)=>({path:String(Math.floor((i+1)/100)).padStart(4,'0')+'/'+(i+1)+'.webp',type:'blob',size:100}))})});
+ await page.goto('http://127.0.0.1:8765/');await page.getByText('Lv120ステータス未掲載',{exact:true}).waitFor();assert.equal(await page.locator('#latestHero span').innerText(),'再試行待ち');assert.equal(await page.locator('#latestNumber').innerText(),'1体');assert.equal(await page.locator('#latestTab').getAttribute('aria-selected'),'true');assert.equal(await page.locator('#latestRetry').innerText(),'1');assert.equal(await page.locator('#latestDex').innerText(),'9,595');assert.equal(await page.locator('#detailProgress').isVisible(),false);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+ await page.locator('#detailTab').click();await page.getByText('100.00%',{exact:true}).first().waitFor();assert.equal(await page.locator('#latestQueue').isVisible(),false);
+ await page.locator('#imageTab').click();await page.waitForFunction(()=>document.getElementById('imgPercent').textContent==='100.00%');assert.match(await page.locator('#imgNotice').innerText(),/初回以降の追加画像 3件/);
+ await page.locator('#latestTab').click();await page.reload();await page.getByText('Lv120ステータス未掲載',{exact:true}).waitFor();assert.equal(await page.locator('#latestTab').getAttribute('aria-selected'),'true');assert.deepEqual(errors,[]);console.log(engine.name()+': current retry, tab selection, no overflow, image growth and reload PASS');
+ }finally{await browser.close()}
+}})().catch(e=>{console.error(e);process.exitCode=1});
