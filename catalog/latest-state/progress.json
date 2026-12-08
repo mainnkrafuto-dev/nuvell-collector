@@ -1,15 +1,18 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notBefore": 0,
   "failures": 0,
-  "status": "running",
+  "status": "pending_retry",
   "nextRequestAt": 1796705957.5668287,
   "requestCount": 3,
   "heartbeatAt": 1796705849.5649307,
-  "elapsed": 202.82698345184326,
+  "elapsed": 208.21040534973145,
   "rateLimitStreak": 0,
   "manualReview": false,
-  "endReason": "Resume per-character retry after isolated missing Lv120 source data",
-  "endedAt": 1796618943.7002292,
-  "lastListing": 1796705743.5239477
+  "endReason": "Some characters will retry automatically",
+  "endedAt": 1796705854.9483554,
+  "lastListing": 1796705743.5239477,
+  "pendingCount": 1,
+  "retryCount": 1,
+  "lastSuccess": 1796705854.9483473
 }
