@@ -2,13 +2,13 @@
   "enabled": false,
   "notBefore": 0,
   "failures": 0,
-  "status": "review",
+  "status": "pending_retry",
   "nextRequestAt": 1796619045.1971865,
   "requestCount": 8,
   "heartbeatAt": 1796618939.205312,
   "elapsed": 754.2705490589142,
   "rateLimitStreak": 0,
-  "manualReview": true,
-  "endReason": "Unresolved latest detail https://game.technophere.com/monst/char/9592/",
+  "manualReview": false,
+  "endReason": "Resume per-character retry after isolated missing Lv120 source data",
   "endedAt": 1796618943.7002292
 }

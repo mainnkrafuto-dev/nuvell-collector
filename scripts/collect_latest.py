@@ -13,6 +13,14 @@ FULL=Path('catalog/full')
 STATE=Storage(Path('catalog/latest-state'))
 DETAIL=Storage(FULL)
 DAY=86400
+RETRY=6*3600
+
+def record_problem(failures, n, reason, now):
+    key=str(n)
+    old=failures.get(key,{})
+    attempts=old.get('attempts',0)+1
+    failures[key]={'reason':reason,'attempts':attempts,'retryAt':now+min(DAY,RETRY*2**min(attempts-1,2))}
+
 def main():
     now=time.time()
     state=STATE.state()
@@ -21,7 +29,10 @@ def main():
     full=DETAIL.state()
     if not ready(FULL) or image.get('status')!='complete' or not control.get('autoResume') or image.get('manualReview') or state.get('manualReview') or state.get('paused'):
         print('Daily discovery blocked by collection stage or manual control');return
-    if now<max(state.get('lastSuccess',0)+DAY,state.get('notBefore',0),image.get('notBefore',0),full.get('notBefore',0)):
+    previous=read(STATE.root/'listing.json',{})
+    failures=read(STATE.root/'retry.json',{})
+    retry_due=any(v.get('retryAt',0)<=now for v in failures.values()) or any(str(r['dexNo']) not in failures for items in previous.get('pending',{}).values() for r in items)
+    if now<max(state.get('notBefore',0),image.get('notBefore',0),full.get('notBefore',0)) or (now<state.get('lastListing',state.get('lastSuccess',0))+DAY and not retry_due):
         print('Daily discovery not due');return
     state.update(enabled=True,status='starting',nextRequestAt=max(state.get('nextRequestAt',0),image.get('nextRequestAt',0),full.get('nextRequestAt',0)),requestCount=0)
     STATE.save_state(state)
@@ -32,58 +43,81 @@ def main():
     net=Network(STATE,checkpoint,now+40*60,base_interval=80,jitter=30)
     try:
         net.load_policy()
-        response=net.fetch(LIST)
-        if response.status_code!=200:net.stop('latest listing unavailable',3600)
-        rows=cards(response.text)
-        previous=read(STATE.root/'listing.json',{})
-        old_ids=set(previous.get('dexNos',[]))
-        current={r['dexNo'] for r in rows}
-        if old_ids and not old_ids&current:
-            raise ValueError('Latest listing overlap lost; manual catch-up required')
-        queue=pending(rows,lambda n:read(DETAIL.character_path(n)))
-        for url,items in previous.get('pending',{}).items():
-            existing={r['dexNo'] for r in queue.get(url,[])}
-            for row in items:
-                if row['dexNo'] not in existing:queue.setdefault(url,[]).append(row)
-        write(STATE.root/'listing.json',{'dexNos':sorted(current),'pending':queue})
-        checkpoint()
+        current=set(previous.get('dexNos',[]))
+        queue=previous.get('pending',{})
+        if now>=state.get('lastListing',state.get('lastSuccess',0))+DAY or not current:
+            response=net.fetch(LIST)
+            if response.status_code!=200:net.stop('latest listing unavailable',3600)
+            rows=cards(response.text)
+            new_ids={r['dexNo'] for r in rows}
+            if current and not current&new_ids:
+                # Keep pending identities and surface the coverage gap, not a permanent stop.
+                net.state['listingWarning']='Latest listing overlap lost; catch-up coverage not guaranteed'
+            else:net.state.pop('listingWarning',None)
+            current=new_ids
+            found=pending(rows,lambda n:read(DETAIL.character_path(n)))
+            for url,items in found.items():
+                merged={r['dexNo']:r for r in queue.get(url,[])}
+                merged.update({r['dexNo']:r for r in items})
+                queue[url]=list(merged.values())
+            net.state['lastListing']=time.time()
+            STATE.save_state(net.state)
+        def save_queue():
+            write(STATE.root/'listing.json',{'dexNos':sorted(current),'pending':queue})
+            write(STATE.root/'retry.json',failures)
+            checkpoint()
+        save_queue()
         for url,items in list(queue.items()):
+            expected={r['dexNo']:r for r in items if failures.get(str(r['dexNo']),{}).get('retryAt',0)<=time.time()}
+            if not expected:continue
             response=net.fetch(url)
-            if response.status_code!=200:net.stop('latest detail unavailable',3600)
+            if response.status_code!=200:
+                for n in expected:record_problem(failures,n,'detail HTTP '+str(response.status_code),time.time())
+                save_queue();continue
             records,errors=parse(response.text,url)
-            expected={r['dexNo']:r for r in items}
             actual={r['dexNo']:r for r in records}
-            if errors or any(n not in actual or actual[n].get('issues') or actual[n]['element']!=r['element'] or actual[n]['formation']!=r['formation'] for n,r in expected.items()):
-                raise ValueError('Unresolved latest detail '+url)
-            fresh=[]
-            for r in records:
-                n=r['dexNo'];old=read(DETAIL.character_path(n))
-                if old and old.get('source_url')!=r['source_url']:raise ValueError('Changed source identity')
-                if (not old or old.get('issues')) and not r.get('issues'):
-                    r['observedAt']=int(time.time());fresh.append(r)
-            # Validate and collect new icons before publishing any new detail.
-            for r in fresh:
-                n=r['dexNo'];url_expected=f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
-                if r.get('image_source')!=url_expected:raise ValueError(f'Invalid image identity {n}')
+            failed_ids={e.get('dexNo') for e in errors}
+            done=set()
+            for n,l in expected.items():
+                r=actual.get(n)
+                reason=None
+                if n in failed_ids or not r:reason='missing or invalid form: '+str([e for e in errors if e.get('dexNo') in (None,n)])
+                elif r.get('issues'):reason='; '.join(r['issues'])
+                elif any(r.get(k)!=l.get(k) for k in ('source_url','element','formation')):reason='listing/detail identity mismatch'
+                old=read(DETAIL.character_path(n))
+                if old and old.get('source_url')!=l['source_url']:reason='changed source identity'
+                if reason:
+                    record_problem(failures,n,reason,time.time());save_queue();continue
+                url_expected=f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
+                if r.get('image_source')!=url_expected:
+                    record_problem(failures,n,'invalid image identity',time.time());save_queue();continue
                 p=Path('catalog/images')/f'{n//100:04d}'/f'{n}.webp'
                 if not p.exists() or not valid_webp(p):
                     image_response=net.fetch(url_expected)
-                    if image_response.status_code!=200:net.stop('latest image unavailable',3600)
-                    save_image(image_response.content,p)
+                    if image_response.status_code!=200:
+                        record_problem(failures,n,'image HTTP '+str(image_response.status_code),time.time());save_queue();continue
+                    try:save_image(image_response.content,p)
+                    except (ValueError,OSError) as exc:
+                        record_problem(failures,n,'invalid image: '+str(exc),time.time());save_queue();continue
                     checkpoint()
-            for r in fresh:DETAIL.put(r)
-            for n,listing in expected.items():
-                if n in {r['dexNo'] for r in fresh}:
-                    STATE.put({**listing,'issues':[]})
-            del queue[url]
-            write(STATE.root/'listing.json',{'dexNos':sorted(current),'pending':queue})
-            checkpoint()
-        net.state.update(lastSuccess=time.time(),status='complete',enabled=False)
+                if not old or old.get('issues'):
+                    r['observedAt']=int(time.time());DETAIL.put(r)
+                STATE.put({**l,'issues':[]})
+                failures.pop(str(n),None)
+                done.add(n)
+                queue[url]=[item for item in queue[url] if item['dexNo']!=n]
+                if not queue[url]:del queue[url]
+                save_queue()
+            # Other forms on a page are not promoted unless independently listed.
+        net.state['pendingCount']=sum(len(v) for v in queue.values())
+        net.state['retryCount']=len(failures)
+        net.state.update(lastSuccess=time.time(),status='pending_retry' if queue else 'complete',enabled=False,endReason='Some characters will retry automatically' if queue else 'daily discovery complete')
     except StopCollection as exc:
         if net.state.get('status') in ('running','starting'):net.state.update(status='waiting',endReason=str(exc))
         print(str(exc),flush=True)
     except Exception as exc:
-        net.state.update(status='review',manualReview=True,endReason=str(exc))
+        # Global faults remain visible and retry later; access-policy stops above are untouched.
+        net.state.update(status='error',endReason=str(exc),notBefore=max(net.state.get('notBefore',0),time.time()+3600))
         raise
     finally:
         net.state.update(enabled=False,requestCount=net.count,elapsed=time.time()-net.started,endedAt=time.time())
