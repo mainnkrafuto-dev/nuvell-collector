@@ -1,6 +1,6 @@
 {
   "9592": {
-    "reason": "missing stat: Lv120",
+    "reason": "missing acquisition; missing basic: battleType; missing basic: race; missing basic: rarity; missing basic: shot; missing detail; missing row: アビリティ; missing row: ストライクショット; missing row: 友情コンボ; missing stat: Lv120; missing stat: Lv極; missing stat: タス最大値; missing image",
     "attempts": 2,
     "retryAt": 1796791054.8866315
   }

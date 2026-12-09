@@ -88,7 +88,8 @@
         "name": "ドーヴァーオーズ",
         "formation": "獣神化",
         "element": "木",
-        "source_url": "https://game.technophere.com/monst/char/9592/#f9592"
+        "source_url": "https://game.technophere.com/monst/char/9592/#f9592",
+        "detailAvailable": true
       }
     ]
   }
