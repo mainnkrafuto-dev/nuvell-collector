@@ -10,8 +10,9 @@ class LatestRetryTest(unittest.TestCase):
         self.assertNotIn('9593',failed)
         record_problem(failed,9592,'missing stat: Lv120',200)
         self.assertEqual(failed['9592']['retryAt'],200+2*RETRY)
-        for i in range(10):record_problem(failed,9592,'missing',300)
+        for i in range(1000):record_problem(failed,9592,'missing',300)
         self.assertEqual(failed['9592']['retryAt'],300+DAY)
+        self.assertEqual(failed['9592']['attempts'],1002)
 
     def test_partial_merge_never_erases_known_information(self):
         old=dict(formation='獣神化',race='神',shot='反射',battleType='バランス',rarity='★6',stats={'Lv極':{'hp':'100','attack':'200','speed':'300'}},abilityRows={'アビリティ':[]},pageMetadata={'入手方法':['ガチャ（恒常）']})
