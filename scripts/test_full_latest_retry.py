@@ -1,5 +1,5 @@
 import unittest
-from collect_latest import record_problem, merge_partial, RETRY, DAY
+from collect_latest import record_problem, merge_partial, listing_observation, RETRY, DAY
 from latest_discovery import cards,pending
 
 class LatestRetryTest(unittest.TestCase):
@@ -24,6 +24,15 @@ class LatestRetryTest(unittest.TestCase):
         self.assertNotIn('missing stat: Lv120',m['issues'])
         self.assertIn('アビリティ',m['abilityRows'])
         self.assertEqual(m['pageMetadata'],old['pageMetadata'])
+
+    def test_listing_only_is_explicitly_incomplete(self):
+        r=listing_observation({'dexNo':123,'name':'試験','formation':'獣神化','element':'火','source_url':'https://game.technophere.com/monst/char/123/#f123'})
+        self.assertEqual(r['name'],'試験')
+        self.assertIsNone(r['rarity'])
+        self.assertEqual(r['race'],'不明')
+        self.assertEqual(r['stats'],{})
+        self.assertIn('missing detail',r['issues'])
+        self.assertTrue(r['listingOnly'])
 
     def test_bad_listing_card_does_not_block_valid_neighbor(self):
         html='<a href="/monst/char/9592/#f9999">ドーヴァーオーズ 獣神化 木 No.9592</a><a href="/monst/char/9593/#f9593">ヒステリシア 獣神化 水 No.9593</a>'

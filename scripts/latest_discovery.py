@@ -35,7 +35,7 @@ def pending(rows,store,issues=None):
     result={}
     for c in rows:
         n=c['dexNo'];old=store(n)
-        if old and (old.get('source_url')!=c['source_url'] or (not old.get('issues') and old.get('formation')!=c['formation'])):
+        if old and (old.get('source_url')!=c['source_url'] or old.get('formation')!=c['formation']):
             reason=f'Source identity or formation changed {n}'
             if issues is None:raise ValueError(reason)
             issues.append({'dexNo':n,'reason':reason});continue

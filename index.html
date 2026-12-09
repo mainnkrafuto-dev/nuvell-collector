@@ -16,7 +16,7 @@ async function loadLatest(){
  $('latestNotice').textContent='更新中…';
  try{
  const root='https://raw.githubusercontent.com/'+repo+'/main/catalog/',t='?t='+Date.now();
- const [p,l,r,issues,c,img,full]=await Promise.all([json(root+'latest-state/progress.json'+t),json(root+'latest-state/listing.json'+t),optionalJson(root+'latest-state/retry.json'+t,{}),optionalJson(root+'latest-state/listing-issues.json'+t,[]),json(root+'image-state/control.json'+t),json(root+'image-state/progress.json'+t),json(root+'full/progress.json'+t)]);
+ const [p,l,r,issues,c,img,full,published]=await Promise.all([json(root+'latest-state/progress.json'+t),json(root+'latest-state/listing.json'+t),optionalJson(root+'latest-state/retry.json'+t,{}),optionalJson(root+'latest-state/listing-issues.json'+t,[]),json(root+'image-state/control.json'+t),json(root+'image-state/progress.json'+t),json(root+'full/progress.json'+t),optionalJson('https://mainnkrafuto-dev.github.io/nuvell/catalog/terminal-candidate/manifest.json'+t,null).catch(()=>null)]);
  if(!Array.isArray(l.dexNos)||!l.pending||typeof r!=='object'||!r||!Array.isArray(issues))throw Error('新キャラ収集データの形式が不正');
  const now=Date.now()/1000,m=NuvellLatestMonitor.project(p,l,r,issues,c,img,full,now);
  const status=$('latestHero');status.dataset.state=m.state;status.querySelector('span').textContent=m.label;$('latestReactor').dataset.state=m.state;$('latestTrack').classList.toggle('running',m.state==='running');
@@ -30,7 +30,8 @@ async function loadLatest(){
  $('latestListing').textContent=date(p.lastListing);$('latestListingNext').textContent=m.enabled?schedule(m.nextListingAt):'—';$('latestHeartbeat').textContent=date(p.heartbeatAt);$('latestEnded').textContent=date(p.endedAt);$('latestRequests').textContent=fmt(p.requestCount)+'件';$('latestCooldown').textContent=m.gate>now?date(m.gate):'なし';$('latestReason').textContent=m.reason||'—';$('latestIssues').textContent=fmt(m.problems.length)+'件';
  const list=$('latestRows');list.replaceChildren();
  function addRow(name,dex,reason,meta){const row=document.createElement('div');row.className='queueItem';const title=document.createElement('div');title.className='queueTitle';const label=document.createElement('strong');label.textContent=name;const no=document.createElement('small');no.textContent='No.'+dex;title.append(label,no);const msg=document.createElement('div');msg.className='queueReason';msg.textContent=reason;const sub=document.createElement('div');sub.className='queueMeta';sub.textContent=meta;row.append(title,msg,sub);list.append(row)}
- for(const row of m.rows)addRow(row.name||'キャラクター',row.dexNo,(row.detailAvailable?'暫定データ取得済み・補完中 ／ ':'未取得 ／ ')+(row.reason||'詳細・画像の取得待ち'),row.attempts?'試行 '+row.attempts+'回 ／ 次回 '+(m.enabled?schedule(Math.max(row.retryAt,m.gate)):'停止・条件待ち'):'初回取得待ち');
+ const liveIds=Array.isArray(published?.activeDexNos)&&Array.isArray(published?.historicalDexNos)?new Set([...published.activeDexNos,...published.historicalDexNos]):null;
+ for(const row of m.rows)addRow(row.name||'キャラクター',row.dexNo,(liveIds?.has(row.dexNo)?'掲載済み・補完中 ／ ':!liveIds?'掲載状況未確認 ／ ':row.detailAvailable?'未掲載・暫定データ取得済み ／ ':'未掲載・取得待ち ／ ')+(row.reason||'詳細・画像の取得待ち'),row.attempts?'試行 '+row.attempts+'回 ／ 次回 '+(m.enabled?schedule(Math.max(row.retryAt,m.gate)):'停止・条件待ち'):'初回取得待ち');
  for(const row of m.problems)addRow('一覧情報の確認待ち',row.dexNo,NuvellLatestMonitor.reason(row.reason),m.enabled?'次回一覧確認 '+schedule(m.nextListingAt):'停止・条件待ち');
  if(!list.children.length){const empty=document.createElement('p');empty.className='queueEmpty';empty.textContent='未処理・再確認のキャラはありません。';list.append(empty)}
  $('latestWarning').hidden=!m.coverageWarning;$('latestWarning').textContent=m.coverageWarning?'一覧の重複期間を確認できません。未検出キャラが存在する可能性があります。':'';

@@ -3,6 +3,7 @@ import time
 from copy import deepcopy
 from decimal import Decimal
 import re
+import unicodedata
 from pathlib import Path
 from full_storage import Storage,read,write
 from full_network import Network,StopCollection
@@ -24,6 +25,14 @@ def record_problem(failures, n, reason, now):
     attempts=old.get('attempts',0)+1
     failures[key]={'reason':reason,'attempts':attempts,'retryAt':now+min(DAY,RETRY*2**min(attempts-1,2))}
 
+def normalized_name(value):
+    return re.sub(r'[\s・]', '', unicodedata.normalize('NFKC', value or ''))
+
+def listing_observation(l):
+    # The listing establishes the dex, display name, attribute, formation and source.
+    # It is not evidence of rarity, stats, abilities, image or acquisition method.
+    return merge_partial(None,{**l,'listingOnly':True,'race':'不明','shot':'不明','battleType':'不明','rarity':None,'image_source':None,'stats':{},'abilityRows':{},'pageMetadata':{},'issues':[]})
+
 def merge_partial(old, new):
     """Merge observations for one verified identity; never erase observed fields."""
     old=old or {}
@@ -36,15 +45,17 @@ def merge_partial(old, new):
         for label,value in new.get(key,{}).items():
             if key=='stats' and any(x in new.get('issues',[]) for x in ('duplicate stat: '+label,'invalid stat: '+label)):continue
             if value or label not in merged[key]:merged[key][label]=deepcopy(value)
-    issues=[]
+    issues=['missing detail'] if merged.get('listingOnly') else []
     for k in ('race','shot','battleType','rarity'):
         if merged.get(k) in (None,'','不明','-','—'):issues.append('missing basic: '+k)
+    for problem in set(old.get('issues',[])+new.get('issues',[])):
+        if problem.startswith(('invalid stat: ','duplicate stat: ')) and problem.split(': ',1)[1] not in merged['stats']:issues.append(problem)
     for label in required_stats(merged['formation']):
         if label not in merged['stats']:issues.append('missing stat: '+label)
     for label in ('アビリティ','ストライクショット','友情コンボ'):
         if label not in merged['abilityRows']:issues.append('missing row: '+label)
     if not merged['pageMetadata'].get('入手方法'):issues.append('missing acquisition')
-    merged['issues']=issues
+    merged['issues']=sorted(set(issues))
     merged['statAvailability']={k:('present' if k in merged['stats'] else 'required_missing' if k in required_stats(merged['formation']) else 'not_listed') for k in ('Lv極','Lv120','タス最大値')}
     merged['statsWithTasu']={}
     if 'タス最大値' in merged['stats']:
@@ -97,9 +108,12 @@ def main():
                 queue[url]=[r for r in items if r['dexNo'] not in blocked]
                 if not queue[url]:del queue[url]
             for n in blocked:failures.pop(str(n),None)
+            for n in blocked:
+                prior=read(STATE.character_path(n))
+                if prior and prior.get('issues'):STATE.put({**prior,'identityBlocked':True})
             for url,items in found.items():
                 merged={r['dexNo']:r for r in queue.get(url,[])}
-                merged.update({r['dexNo']:r for r in items})
+                merged.update({r['dexNo']:{**merged.get(r['dexNo'],{}),**r} for r in items})
                 queue[url]=list(merged.values())
             net.state['lastListing']=time.time()
             STATE.save_state(net.state)
@@ -107,6 +121,19 @@ def main():
             write(STATE.root/'listing.json',{'dexNos':sorted(current),'pending':queue})
             write(STATE.root/'retry.json',failures)
             checkpoint()
+        # Persist verified listing-only observations even before the next detail retry.
+        # Existing records and known identity conflicts are never overwritten.
+        for items in queue.values():
+            for l in items:
+                n=l['dexNo']
+                old=read(DETAIL.character_path(n))
+                if old:continue
+                record=listing_observation(l)
+                record['issues'].append('missing image')
+                record['observedAt']=int(time.time())
+                DETAIL.put(record)
+                l['detailAvailable']=True
+                STATE.put({**l,'issues':record['issues'][:],'detailAvailable':True})
         save_queue()
         for url,items in list(queue.items()):
             expected={r['dexNo']:r for r in items if failures.get(str(r['dexNo']),{}).get('retryAt',0)<=time.time()}
@@ -130,9 +157,13 @@ def main():
                 if old and (old.get('source_url')!=l['source_url'] or old.get('formation')!=l['formation']):reason='changed source identity or formation'
                 if not reason and (not r.get('name') or not r.get('formation') or 'missing identity field' in r.get('issues',[])):
                     reason='missing identity field'
-                if not reason and old and old.get('name') and old['name']!=r['name']:
+                if not reason and not normalized_name(r['name']).endswith(normalized_name(l['name'])):reason='listing/detail name mismatch'
+                if not reason and old and old.get('name') and old['name']!=r['name'] and not (old.get('listingOnly') and normalized_name(r['name']).endswith(normalized_name(old['name']))):
                     reason='changed source name'
                 if reason:
+                    if reason in ('listing/detail identity mismatch','changed source identity or formation','changed source name','listing/detail name mismatch'):
+                        prior=read(STATE.character_path(n))
+                        if prior and prior.get('issues'):STATE.put({**prior,'identityBlocked':True})
                     record_problem(failures,n,reason,time.time());save_queue();continue
                 url_expected=f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
                 if r.get('image_source') not in (None,'',url_expected):
