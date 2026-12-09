@@ -125,7 +125,7 @@ def revalidate_saved_stats(record):
     record.setdefault('statAvailability', {})['Lv極'] = 'present' if 'Lv極' in stats else 'not_listed'
     return True
 
-def parse(html, url):
+def parse(html, url, partial=False):
     doc = BeautifulSoup(html, 'html.parser')
     records, errors = [], []
     metadata = {}
@@ -149,7 +149,20 @@ def parse(html, url):
         supplied_race = n == 3157 and tags == ['No.3157','水','反射','バランス','★6']
         if supplied_race:
             tags.insert(2, '亜人')
-        if len(tags) != 6 or tags[0] != f'No.{n}' or tags[1] not in ('火','水','木','光','闇') or tags[3] not in ('反射','貫通') or tags[4] not in ('バランス','パワー','スピード','砲撃','超バランス','超パワー','超スピード','超砲撃'):
+        missing_basic = []
+        if partial and tags and tags[0] == f'No.{n}' and len(tags) < 6:
+            elements=('火','水','木','光','闇'); shots=('反射','貫通'); types=('バランス','パワー','スピード','砲撃','超バランス','超パワー','超スピード','超砲撃')
+            rest=tags[1:]; categories=[elements,None,shots,types,tuple('★'+str(i) for i in range(1,7))]
+            values=[]; pos=0; invalid=False
+            for key,allowed in zip(('element','race','shot','battleType','rarity'),categories):
+                if pos<len(rest) and (rest[pos] in allowed if allowed is not None else rest[pos] not in elements+shots+types+categories[-1] and bool(rest[pos].strip()) and rest[pos] not in ('不明','-','—')):
+                    values.append(rest[pos]);pos+=1
+                else:
+                    values.append(None);missing_basic.append('missing basic: '+key)
+            if pos==len(rest) and values[0] in elements:
+                tags=[tags[0],values[0],values[1] or '不明',values[2] or '不明',values[3] or '不明',values[4]]
+            else:missing_basic=[]
+        if len(tags) != 6 or tags[0] != f'No.{n}' or tags[1] not in ('火','水','木','光','闇') or tags[3] not in ('反射','貫通')+ (('不明',) if missing_basic else ()) or tags[4] not in ('バランス','パワー','スピード','砲撃','超バランス','超パワー','超スピード','超砲撃')+(('不明',) if missing_basic else ()):
             errors.append({'dexNo': n, 'reason': 'invalid basic tags', 'tags': tags})
             continue
         heading = h.get_text(' ', strip=True)
@@ -159,7 +172,7 @@ def parse(html, url):
                       name=name or heading, element=tags[1], race=tags[2], shot=tags[3],
                       battleType=tags[4], rarity=tags[5], source_url=url+'#f'+str(n),
                       image_source=(img.get('data-src') or img.get('src')) if img else None,
-                      pageMetadata=metadata, tables=[], stats={}, abilityRows={}, issues=[])
+                      pageMetadata=metadata, tables=[], stats={}, abilityRows={}, issues=missing_basic[:])
         if supplied_race:
             record['identityNotes'] = {'race': 'User confirmed 亜人 (2026-12-06); source tag absent.'}
         for table in form.select('table'):

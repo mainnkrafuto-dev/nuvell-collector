@@ -1,9 +1,12 @@
 """Daily incremental detail discovery, using the existing collection lock."""
 import time
+from copy import deepcopy
+from decimal import Decimal
+import re
 from pathlib import Path
 from full_storage import Storage,read,write
 from full_network import Network,StopCollection
-from full_parser import parse
+from full_parser import parse, required_stats
 from latest_discovery import cards,pending,LIST
 from collect_images import save_image
 from plan_images import valid_webp
@@ -20,6 +23,35 @@ def record_problem(failures, n, reason, now):
     old=failures.get(key,{})
     attempts=old.get('attempts',0)+1
     failures[key]={'reason':reason,'attempts':attempts,'retryAt':now+min(DAY,RETRY*2**min(attempts-1,2))}
+
+def merge_partial(old, new):
+    """Merge observations for one verified identity; never erase observed fields."""
+    old=old or {}
+    merged=deepcopy(new)
+    for k in ('race','shot','battleType','rarity','image_source'):
+        if merged.get(k) in (None,'','不明','-','—') and old.get(k) not in (None,'','不明','-','—'):
+            merged[k]=old[k]
+    for key in ('stats','abilityRows','pageMetadata'):
+        merged[key]=deepcopy(old.get(key,{}))
+        for label,value in new.get(key,{}).items():
+            if key=='stats' and any(x in new.get('issues',[]) for x in ('duplicate stat: '+label,'invalid stat: '+label)):continue
+            if value or label not in merged[key]:merged[key][label]=deepcopy(value)
+    issues=[]
+    for k in ('race','shot','battleType','rarity'):
+        if merged.get(k) in (None,'','不明','-','—'):issues.append('missing basic: '+k)
+    for label in required_stats(merged['formation']):
+        if label not in merged['stats']:issues.append('missing stat: '+label)
+    for label in ('アビリティ','ストライクショット','友情コンボ'):
+        if label not in merged['abilityRows']:issues.append('missing row: '+label)
+    if not merged['pageMetadata'].get('入手方法'):issues.append('missing acquisition')
+    merged['issues']=issues
+    merged['statAvailability']={k:('present' if k in merged['stats'] else 'required_missing' if k in required_stats(merged['formation']) else 'not_listed') for k in ('Lv極','Lv120','タス最大値')}
+    merged['statsWithTasu']={}
+    if 'タス最大値' in merged['stats']:
+        for level in ('Lv極','Lv120'):
+            if level in merged['stats']:
+                merged['statsWithTasu'][level]={k:str(Decimal(v)+Decimal(merged['stats']['タス最大値'][k])) for k,v in merged['stats'][level].items()}
+    return merged
 
 def main():
     now=time.time()
@@ -83,7 +115,7 @@ def main():
             if response.status_code!=200:
                 for n in expected:record_problem(failures,n,'detail HTTP '+str(response.status_code),time.time())
                 save_queue();continue
-            try:records,errors=parse(response.text,url)
+            try:records,errors=parse(response.text,url,partial=True)
             except (ValueError,TypeError,KeyError,AttributeError,ArithmeticError) as exc:
                 for n in expected:record_problem(failures,n,'detail parse: '+type(exc).__name__+': '+str(exc)[:300],time.time())
                 save_queue();continue
@@ -93,27 +125,53 @@ def main():
                 r=actual.get(n)
                 reason=None
                 if n in failed_ids or not r:reason='missing or invalid form: '+str([e for e in errors if e.get('dexNo') in (None,n)])
-                elif r.get('issues'):reason='; '.join(r['issues'])
                 elif any(r.get(k)!=l.get(k) for k in ('source_url','element','formation')):reason='listing/detail identity mismatch'
                 old=read(DETAIL.character_path(n))
-                if old and (old.get('source_url')!=l['source_url'] or (not old.get('issues') and old.get('formation')!=l['formation'])):reason='changed source identity or formation'
+                if old and (old.get('source_url')!=l['source_url'] or old.get('formation')!=l['formation']):reason='changed source identity or formation'
+                if not reason and (not r.get('name') or not r.get('formation') or 'missing identity field' in r.get('issues',[])):
+                    reason='missing identity field'
+                if not reason and old and old.get('name') and old['name']!=r['name']:
+                    reason='changed source name'
                 if reason:
                     record_problem(failures,n,reason,time.time());save_queue();continue
                 url_expected=f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
-                if r.get('image_source')!=url_expected:
+                if r.get('image_source') not in (None,'',url_expected):
                     record_problem(failures,n,'invalid image identity',time.time());save_queue();continue
+                r=merge_partial(old,r)
                 p=Path('catalog/images')/f'{n//100:04d}'/f'{n}.webp'
-                if not p.exists() or not valid_webp(p):
-                    image_response=net.fetch(url_expected)
-                    if image_response.status_code!=200:
-                        record_problem(failures,n,'image HTTP '+str(image_response.status_code),time.time());save_queue();continue
-                    try:save_image(image_response.content,p)
-                    except (ValueError,OSError) as exc:
-                        record_problem(failures,n,'invalid image: '+str(exc),time.time());save_queue();continue
-                    checkpoint()
+                image_ready=p.exists() and valid_webp(p)
+                def store_observation():
+                    r['issues']=[x for x in r['issues'] if x!='missing image']
+                    if not image_ready:r['issues'].append('missing image')
+                    r['observedAt']=int(time.time())
+                    if not old or old.get('issues'):DETAIL.put(r)
+                    l['detailAvailable']=True
+                    STATE.put({**l,'issues':r['issues'][:],'detailAvailable':True})
+                    if r['issues']:record_problem(failures,n,'; '.join(r['issues']),time.time())
+                    save_queue()
+                # Checkpoint known information before a potentially failing image request.
+                if not image_ready:
+                    store_observation()
+                    if r.get('image_source')==url_expected:
+                        image_response=net.fetch(url_expected)
+                        if image_response.status_code==200:
+                            try:save_image(image_response.content,p);image_ready=valid_webp(p)
+                            except (ValueError,OSError):image_ready=False
+                    if image_ready:
+                        r['issues']=[x for x in r['issues'] if x!='missing image']
+                        DETAIL.put(r)
+                if r['issues']:
+                    # Do not consume two retry attempts for one detail fetch.
+                    if image_ready or str(n) not in failures:
+                        if image_ready and str(n) in failures:failures[str(n)]['reason']='; '.join(r['issues'])
+                        else:record_problem(failures,n,'; '.join(r['issues']),time.time())
+                    l['detailAvailable']=True
+                    STATE.put({**l,'issues':r['issues'][:],'detailAvailable':True})
+                    if not old or old.get('issues'):DETAIL.put(r)
+                    save_queue();continue
                 if not old or old.get('issues'):
                     r['observedAt']=int(time.time());DETAIL.put(r)
-                STATE.put({**l,'issues':[]})
+                STATE.put({**l,'issues':[],'detailAvailable':True})
                 failures.pop(str(n),None)
                 queue[url]=[item for item in queue[url] if item['dexNo']!=n]
                 if not queue[url]:del queue[url]

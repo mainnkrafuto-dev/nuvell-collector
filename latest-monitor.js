@@ -5,7 +5,7 @@ const num=v=>typeof v==='number'&&Number.isFinite(v)?v:0;
 const DAY=86400;
 function reason(v){
  const s=String(v||'');
- const map={'missing stat: Lv120':'Lv120ステータス未掲載','missing stat: Lv極':'Lv極ステータス未掲載','missing stat: タス最大値':'タス最大値未掲載','missing row: アビリティ':'アビリティ未掲載','missing row: ストライクショット':'SS未掲載','missing row: 友情コンボ':'友情未掲載','invalid image identity':'画像の識別情報が不一致','listing/detail identity mismatch':'一覧と詳細の識別情報が不一致','Some characters will retry automatically':'一部キャラは自動再試行','daily discovery complete':'新キャラ収集完了','HTTP 429':'アクセス回数制限','time budget exhausted':'実行時間上限','server error':'取得先サーバーエラー'};
+ const map={'missing acquisition':'入手方法未掲載','missing image':'画像未取得','missing basic: race':'種族未掲載','missing basic: shot':'撃種未掲載','missing basic: battleType':'戦型未掲載','missing basic: rarity':'レアリティ未掲載','missing stat: Lv120':'Lv120ステータス未掲載','missing stat: Lv極':'Lv極ステータス未掲載','missing stat: タス最大値':'タス最大値未掲載','missing row: アビリティ':'アビリティ未掲載','missing row: ストライクショット':'SS未掲載','missing row: 友情コンボ':'友情未掲載','invalid image identity':'画像の識別情報が不一致','listing/detail identity mismatch':'一覧と詳細の識別情報が不一致','Some characters will retry automatically':'一部キャラは自動再試行','daily discovery complete':'新キャラ収集完了','HTTP 429':'アクセス回数制限','time budget exhausted':'実行時間上限','server error':'取得先サーバーエラー'};
  return s.split('; ').map(v=>map[v]||v).join(' / ');
 }
 function project(p,l,r,issues,control,image,full,now){

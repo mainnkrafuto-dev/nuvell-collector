@@ -1,5 +1,5 @@
 import unittest
-from collect_latest import record_problem, RETRY, DAY
+from collect_latest import record_problem, merge_partial, RETRY, DAY
 from latest_discovery import cards,pending
 
 class LatestRetryTest(unittest.TestCase):
@@ -12,6 +12,18 @@ class LatestRetryTest(unittest.TestCase):
         self.assertEqual(failed['9592']['retryAt'],200+2*RETRY)
         for i in range(10):record_problem(failed,9592,'missing',300)
         self.assertEqual(failed['9592']['retryAt'],300+DAY)
+
+    def test_partial_merge_never_erases_known_information(self):
+        old=dict(formation='獣神化',race='神',shot='反射',battleType='バランス',rarity='★6',stats={'Lv極':{'hp':'100','attack':'200','speed':'300'}},abilityRows={'アビリティ':[]},pageMetadata={'入手方法':['ガチャ（恒常）']})
+        new=dict(formation='獣神化',race='不明',shot='反射',battleType='バランス',rarity=None,stats={'Lv120':{'hp':'110','attack':'210','speed':'310'}},abilityRows={},pageMetadata={})
+        m=merge_partial(old,new)
+        self.assertEqual(m['race'],'神')
+        self.assertEqual(m['rarity'],'★6')
+        self.assertEqual(set(m['stats']),{'Lv極','Lv120'})
+        self.assertIn('missing stat: タス最大値',m['issues'])
+        self.assertNotIn('missing stat: Lv120',m['issues'])
+        self.assertIn('アビリティ',m['abilityRows'])
+        self.assertEqual(m['pageMetadata'],old['pageMetadata'])
 
     def test_bad_listing_card_does_not_block_valid_neighbor(self):
         html='<a href="/monst/char/9592/#f9999">ドーヴァーオーズ 獣神化 木 No.9592</a><a href="/monst/char/9593/#f9593">ヒステリシア 獣神化 水 No.9593</a>'
