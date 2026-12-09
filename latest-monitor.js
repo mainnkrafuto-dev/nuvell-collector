@@ -11,7 +11,7 @@ function reason(v){
 function project(p,l,r,issues,control,image,full,now){
  const listingIds=new Set(l.dexNos||[]),pending=new Map();
  for(const items of Object.values(l.pending||{}))for(const v of items)if(Number.isSafeInteger(v.dexNo))pending.set(v.dexNo,v);
- const rows=[...pending.values()].map(v=>{const x=r[String(v.dexNo)];return {...v,reason:reason(x?.reason),rawReason:x?.reason||'',attempts:num(x?.attempts),retryAt:num(x?.retryAt)};}).sort((a,b)=>(a.retryAt||0)-(b.retryAt||0)||a.dexNo-b.dexNo);
+ const rows=[...pending.values()].map(v=>{const x=r[String(v.dexNo)];return {...v,reason:reason(x?.reason),rawReason:x?.reason||'',attempts:num(x?.attempts),detailRetryAt:num(x?.retryAt),imageRetryAt:num(x?.imageRetryAt),retryAt:x?.imageRetryAt?Math.min(num(x?.retryAt)||Infinity,num(x?.imageRetryAt)):num(x?.retryAt)};}).sort((a,b)=>(a.retryAt||0)-(b.retryAt||0)||a.dexNo-b.dexNo);
  const problems=Array.isArray(issues)?issues:[],bad=new Set(problems.map(x=>x.dexNo));
  const remaining=[...listingIds].filter(n=>pending.has(n)||bad.has(n)).length;
  const due=Math.min(num(p.lastListing||p.lastSuccess)+DAY,...rows.map(x=>x.retryAt||now));

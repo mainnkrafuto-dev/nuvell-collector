@@ -1,5 +1,10 @@
 import unittest
-from collect_latest import record_problem, merge_partial, listing_observation, RETRY, DAY
+from collect_latest import record_problem, merge_partial, listing_observation, record_image_problem, image_due, collect_pending_image, icon_url, RETRY, DAY
+from unittest.mock import patch, Mock
+import tempfile
+from pathlib import Path
+from io import BytesIO
+from PIL import Image
 from latest_discovery import cards,pending
 
 class LatestRetryTest(unittest.TestCase):
@@ -34,6 +39,28 @@ class LatestRetryTest(unittest.TestCase):
         self.assertEqual(r['stats'],{})
         self.assertIn('missing detail',r['issues'])
         self.assertTrue(r['listingOnly'])
+
+    def test_image_independent_of_detail_retry(self):
+        n=9592
+        l=dict(dexNo=n,name='ドーヴァーオーズ',formation='獣神化',element='木',source_url='https://game.technophere.com/monst/char/9592/#f9592')
+        old=listing_observation(l);old['issues'].append('missing image')
+        failures={str(n):{'reason':'missing detail; missing image','attempts':2,'retryAt':9999999999}}
+        buf=BytesIO();Image.new('RGB',(8,8)).save(buf,'WEBP')
+        net=Mock();net.fetch.return_value=Mock(status_code=200,content=buf.getvalue())
+        with tempfile.TemporaryDirectory() as tmp, patch('collect_latest.icon_path',return_value=Path(tmp)/'9592.webp'), patch('collect_latest.read',side_effect=[old,{}]), patch('collect_latest.DETAIL') as detail, patch('collect_latest.STATE'):
+            self.assertTrue(image_due(l,failures,100))
+            self.assertTrue(collect_pending_image(l,failures,net,lambda:None))
+            net.fetch.assert_called_once_with(icon_url(n))
+            updated=detail.put.call_args.args[0]
+            self.assertIn('missing detail',updated['issues'])
+            self.assertNotIn('missing image',updated['issues'])
+            self.assertEqual(updated['image_source'],icon_url(n))
+            self.assertEqual(failures[str(n)]['retryAt'],9999999999)
+            self.assertEqual(failures[str(n)]['attempts'],2)
+        record_image_problem(failures,n,'image HTTP 404',100)
+        self.assertEqual(failures[str(n)]['imageRetryAt'],100+RETRY)
+        record_problem(failures,n,'missing detail',200)
+        self.assertEqual(failures[str(n)]['imageRetryAt'],100+RETRY)
 
     def test_bad_listing_card_does_not_block_valid_neighbor(self):
         html='<a href="/monst/char/9592/#f9999">ドーヴァーオーズ 獣神化 木 No.9592</a><a href="/monst/char/9593/#f9593">ヒステリシア 獣神化 水 No.9593</a>'

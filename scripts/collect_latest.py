@@ -23,7 +23,51 @@ def record_problem(failures, n, reason, now):
     key=str(n)
     old=failures.get(key,{})
     attempts=old.get('attempts',0)+1
-    failures[key]={'reason':reason,'attempts':attempts,'retryAt':now+min(DAY,RETRY*2**min(attempts-1,2))}
+    failures[key]={**old,'reason':reason,'attempts':attempts,'retryAt':now+min(DAY,RETRY*2**min(attempts-1,2))}
+
+def icon_url(n):
+    return f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
+
+def icon_path(n):
+    return Path('catalog/images')/f'{n//100:04d}'/f'{n}.webp'
+
+def image_due(row,failures,now):
+    n=row['dexNo']
+    p=icon_path(n)
+    return not (p.exists() and valid_webp(p)) and failures.get(str(n),{}).get('imageRetryAt',0)<=now
+
+def record_image_problem(failures,n,reason,now):
+    f=failures.setdefault(str(n),{})
+    attempts=f.get('imageAttempts',0)+1
+    f.update(imageAttempts=attempts,imageReason=reason,imageRetryAt=now+min(DAY,RETRY*2**min(attempts-1,2)))
+
+def collect_pending_image(l,failures,net,save_queue):
+    n=l['dexNo'];key=str(n);p=icon_path(n);url=icon_url(n)
+    old=read(DETAIL.character_path(n))
+    if not old or any(old.get(k)!=l.get(k) for k in ('source_url','formation','element')):return False
+    marker=read(STATE.character_path(n)) or {}
+    if marker.get('identityBlocked'):return False
+    if old.get('image_source') not in (None,'',url):return False
+    if p.exists() and valid_webp(p):return True
+    if not image_due(l,failures,time.time()):return False
+    response=net.fetch(url)
+    try:
+        if response.status_code!=200:raise ValueError('image HTTP '+str(response.status_code))
+        save_image(response.content,p)
+        if not valid_webp(p):raise ValueError('invalid WebP')
+    except (ValueError,OSError) as exc:
+        record_image_problem(failures,n,str(exc),time.time());save_queue();return False
+    old['image_source']=url
+    old['issues']=[x for x in old.get('issues',[]) if x!='missing image']
+    DETAIL.put(old)
+    l['detailAvailable']=True
+    STATE.put({**l,'issues':old['issues'][:],'detailAvailable':True})
+    f=failures.get(key)
+    if f is not None:
+        for field in ('imageAttempts','imageReason','imageRetryAt'):f.pop(field,None)
+        if old['issues']:f['reason']='; '.join(old['issues'])
+    save_queue()
+    return True
 
 def normalized_name(value):
     return re.sub(r'[\s・]', '', unicodedata.normalize('NFKC', value or ''))
@@ -97,7 +141,7 @@ def main():
         write(STATE.root/'listing.json',previous)
         write(STATE.root/'retry.json',failures)
         commit(['catalog/latest-state','catalog/full/characters'],'Checkpoint verified listing-only catalog identities')
-    retry_due=any(v.get('retryAt',0)<=now for v in failures.values()) or any(str(r['dexNo']) not in failures for items in previous.get('pending',{}).values() for r in items)
+    retry_due=any(v.get('retryAt',0)<=now for v in failures.values()) or any(str(r['dexNo']) not in failures or image_due(r,failures,now) for items in previous.get('pending',{}).values() for r in items)
     if now<max(state.get('notBefore',0),image.get('notBefore',0),full.get('notBefore',0)) or (now<state.get('lastListing',state.get('lastSuccess',0))+DAY and not retry_due):
         print('Daily discovery not due');return
     state.update(enabled=True,status='starting',nextRequestAt=max(state.get('nextRequestAt',0),image.get('nextRequestAt',0),full.get('nextRequestAt',0)),requestCount=0)
@@ -146,6 +190,11 @@ def main():
             checkpoint()
         seed_listing_records(queue,failures,time.time())
         save_queue()
+        # The dex-addressed icon is collected before any detail request or parsing.
+        # Both paths share the same Network policy, cooldown, lock and request budget.
+        for items in queue.values():
+            for l in items:
+                collect_pending_image(l,failures,net,save_queue)
         for url,items in list(queue.items()):
             expected={r['dexNo']:r for r in items if failures.get(str(r['dexNo']),{}).get('retryAt',0)<=time.time()}
             if not expected:continue
@@ -176,38 +225,15 @@ def main():
                         prior=read(STATE.character_path(n))
                         if prior and prior.get('issues'):STATE.put({**prior,'identityBlocked':True})
                     record_problem(failures,n,reason,time.time());save_queue();continue
-                url_expected=f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
+                url_expected=icon_url(n)
                 if r.get('image_source') not in (None,'',url_expected):
                     record_problem(failures,n,'invalid image identity',time.time());save_queue();continue
                 r=merge_partial(old,r)
-                p=Path('catalog/images')/f'{n//100:04d}'/f'{n}.webp'
-                image_ready=p.exists() and valid_webp(p)
-                def store_observation():
-                    r['issues']=[x for x in r['issues'] if x!='missing image']
-                    if not image_ready:r['issues'].append('missing image')
-                    r['observedAt']=int(time.time())
-                    if not old or old.get('issues'):DETAIL.put(r)
-                    l['detailAvailable']=True
-                    STATE.put({**l,'issues':r['issues'][:],'detailAvailable':True})
-                    if r['issues']:record_problem(failures,n,'; '.join(r['issues']),time.time())
-                    save_queue()
-                # Checkpoint known information before a potentially failing image request.
-                checkpointed=False
-                if not image_ready:
-                    store_observation()
-                    checkpointed=True
-                    if r.get('image_source')==url_expected:
-                        image_response=net.fetch(url_expected)
-                        if image_response.status_code==200:
-                            try:save_image(image_response.content,p);image_ready=valid_webp(p)
-                            except (ValueError,OSError):image_ready=False
-                    if image_ready:
-                        r['issues']=[x for x in r['issues'] if x!='missing image']
-                        DETAIL.put(r)
+                p=icon_path(n)
+                if p.exists() and valid_webp(p):r['image_source']=url_expected
+                else:r['issues'].append('missing image')
                 if r['issues']:
-                    # Do not consume two retry attempts for one detail fetch.
-                    if checkpointed:failures[str(n)]['reason']='; '.join(r['issues'])
-                    else:record_problem(failures,n,'; '.join(r['issues']),time.time())
+                    record_problem(failures,n,'; '.join(r['issues']),time.time())
                     l['detailAvailable']=True
                     STATE.put({**l,'issues':r['issues'][:],'detailAvailable':True})
                     if not old or old.get('issues'):DETAIL.put(r)

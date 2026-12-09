@@ -8,7 +8,7 @@ on:
       mode:
         description: Operation
         type: choice
-        options: [validate, start, stop, resume, continue]
+        options: [validate, start, stop, resume, continue, latest]
         default: validate
   schedule:
     - cron: '*/10 * * * *'
@@ -81,9 +81,9 @@ jobs:
       - name: Daily incremental discovery after initial collection
         if: success()
         env:
-          MODE: ${{ inputs.mode || 'scheduled' }}
+          MODE: ${{ inputs.mode || (github.event_name == 'push' && contains(github.event.head_commit.message || '', '[collect latest]') && 'latest') || 'scheduled' }}
         run: |
-          if [ "$MODE" = scheduled ]; then python -u scripts/collect_latest.py; fi
+          if [ "$MODE" = scheduled ] || [ "$MODE" = latest ]; then python -u scripts/collect_latest.py; fi
       - name: Continue collection after normal exit or short cooldown
         if: success()
         env:
