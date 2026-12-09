@@ -150,8 +150,10 @@ def main():
                     if r['issues']:record_problem(failures,n,'; '.join(r['issues']),time.time())
                     save_queue()
                 # Checkpoint known information before a potentially failing image request.
+                checkpointed=False
                 if not image_ready:
                     store_observation()
+                    checkpointed=True
                     if r.get('image_source')==url_expected:
                         image_response=net.fetch(url_expected)
                         if image_response.status_code==200:
@@ -162,9 +164,8 @@ def main():
                         DETAIL.put(r)
                 if r['issues']:
                     # Do not consume two retry attempts for one detail fetch.
-                    if image_ready or str(n) not in failures:
-                        if image_ready and str(n) in failures:failures[str(n)]['reason']='; '.join(r['issues'])
-                        else:record_problem(failures,n,'; '.join(r['issues']),time.time())
+                    if checkpointed:failures[str(n)]['reason']='; '.join(r['issues'])
+                    else:record_problem(failures,n,'; '.join(r['issues']),time.time())
                     l['detailAvailable']=True
                     STATE.put({**l,'issues':r['issues'][:],'detailAvailable':True})
                     if not old or old.get('issues'):DETAIL.put(r)
