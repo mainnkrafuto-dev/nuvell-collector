@@ -1,37 +1,175 @@
 {
   "dexNo": 9592,
-  "name": "ドーヴァーオーズ",
+  "heading": "獣神化：星墓の白き軍勢 ドーヴァーオーズ",
   "formation": "獣神化",
+  "name": "星墓の白き軍勢 ドーヴァーオーズ",
   "element": "木",
+  "race": "ユニバース",
+  "shot": "反射",
+  "battleType": "バランス",
+  "rarity": "★6",
   "source_url": "https://game.technophere.com/monst/char/9592/#f9592",
-  "listingOnly": true,
-  "race": "不明",
-  "shot": "不明",
-  "battleType": "不明",
-  "rarity": null,
   "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9592.webp",
-  "stats": {},
-  "abilityRows": {},
-  "pageMetadata": {},
+  "pageMetadata": {
+    "入手方法": [
+      "破界の星墓（恒常）"
+    ],
+    "登場": [
+      "破界の星墓"
+    ]
+  },
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,102",
+          "18,271",
+          "294.8"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "6,250",
+          "104.55"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "超アンチダメージウォール マインスイーパーL アンチウィンド 水属性キラー（ラック）"
+        ],
+        [
+          "ゲージショット",
+          "超アンチワープ（ラック） ユニバキラー"
+        ],
+        [
+          "ストライクショット",
+          "圧倒的な軍勢の力でスピードとパワーがアップ 16+4ターン"
+        ],
+        [
+          "友情コンボ",
+          "クロススパイラルレイ （木） 副友情 超絶跳弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "ガイド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17102",
+      "attack": "18271",
+      "speed": "294.8"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "6250",
+      "speed": "104.55"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "超アンチダメージウォール マインスイーパーL アンチウィンド 水属性キラー（ラック）",
+        "abilities": [
+          "超アンチダメージウォール",
+          "マインスイーパーL",
+          "アンチウィンド",
+          "水属性キラー（ラック）"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "超アンチワープ（ラック） ユニバキラー",
+        "abilities": [
+          "超アンチワープ（ラック）",
+          "ユニバキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "圧倒的な軍勢の力でスピードとパワーがアップ 16+4ターン",
+        "abilities": [],
+        "subtexts": [
+          "16+4ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "クロススパイラルレイ （木） 副友情 超絶跳弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "クロススパイラルレイ （木）",
+            "annotations": [
+              "（木）"
+            ]
+          },
+          {
+            "text": "副友情 超絶跳弾 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "ガイド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
   "issues": [
-    "missing acquisition",
-    "missing basic: battleType",
-    "missing basic: race",
-    "missing basic: rarity",
-    "missing basic: shot",
-    "missing detail",
-    "missing row: アビリティ",
-    "missing row: ストライクショット",
-    "missing row: 友情コンボ",
-    "missing stat: Lv120",
-    "missing stat: Lv極",
-    "missing stat: タス最大値"
+    "missing stat: Lv120"
   ],
   "statAvailability": {
-    "Lv極": "required_missing",
+    "Lv極": "present",
     "Lv120": "required_missing",
-    "タス最大値": "required_missing"
+    "タス最大値": "present"
   },
-  "statsWithTasu": {},
-  "observedAt": 1796784864
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22002",
+      "attack": "24521",
+      "speed": "399.35"
+    }
+  }
 }

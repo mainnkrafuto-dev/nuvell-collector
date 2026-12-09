@@ -6,17 +6,6 @@
   "source_url": "https://game.technophere.com/monst/char/9592/#f9592",
   "detailAvailable": true,
   "issues": [
-    "missing acquisition",
-    "missing basic: battleType",
-    "missing basic: race",
-    "missing basic: rarity",
-    "missing basic: shot",
-    "missing detail",
-    "missing row: アビリティ",
-    "missing row: ストライクショット",
-    "missing row: 友情コンボ",
-    "missing stat: Lv120",
-    "missing stat: Lv極",
-    "missing stat: タス最大値"
+    "missing stat: Lv120"
   ]
 }
