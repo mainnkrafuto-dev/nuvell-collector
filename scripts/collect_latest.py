@@ -64,6 +64,23 @@ def merge_partial(old, new):
                 merged['statsWithTasu'][level]={k:str(Decimal(v)+Decimal(merged['stats']['タス最大値'][k])) for k,v in merged['stats'][level].items()}
     return merged
 
+def seed_listing_records(queue, failures, now):
+    changed=False
+    for items in queue.values():
+        for l in items:
+            n=l['dexNo']
+            if DETAIL.character_path(n).exists():continue
+            if not isinstance(n,int) or n<=0 or not l.get('name') or l.get('element') not in ('火','水','木','光','闇') or not re.fullmatch(r'https://game\.technophere\.com/monst/char/\d+/#f'+str(n),l.get('source_url','')):continue
+            record=listing_observation(l)
+            record['issues'].append('missing image')
+            record['observedAt']=int(now)
+            DETAIL.put(record)
+            l['detailAvailable']=True
+            STATE.put({**l,'issues':record['issues'][:],'detailAvailable':True})
+            if str(n) in failures:failures[str(n)]['reason']='; '.join(record['issues'])
+            changed=True
+    return changed
+
 def main():
     now=time.time()
     state=STATE.state()
@@ -74,6 +91,12 @@ def main():
         print('Daily discovery blocked by collection stage or manual control');return
     previous=read(STATE.root/'listing.json',{})
     failures=read(STATE.root/'retry.json',{})
+    # Existing verified queue entries can be published without any source request
+    # or change to the existing next-retry timestamp.
+    if seed_listing_records(previous.get('pending',{}),failures,now):
+        write(STATE.root/'listing.json',previous)
+        write(STATE.root/'retry.json',failures)
+        commit(['catalog/latest-state','catalog/full/characters'],'Checkpoint verified listing-only catalog identities')
     retry_due=any(v.get('retryAt',0)<=now for v in failures.values()) or any(str(r['dexNo']) not in failures for items in previous.get('pending',{}).values() for r in items)
     if now<max(state.get('notBefore',0),image.get('notBefore',0),full.get('notBefore',0)) or (now<state.get('lastListing',state.get('lastSuccess',0))+DAY and not retry_due):
         print('Daily discovery not due');return
@@ -121,19 +144,7 @@ def main():
             write(STATE.root/'listing.json',{'dexNos':sorted(current),'pending':queue})
             write(STATE.root/'retry.json',failures)
             checkpoint()
-        # Persist verified listing-only observations even before the next detail retry.
-        # Existing records and known identity conflicts are never overwritten.
-        for items in queue.values():
-            for l in items:
-                n=l['dexNo']
-                old=read(DETAIL.character_path(n))
-                if old:continue
-                record=listing_observation(l)
-                record['issues'].append('missing image')
-                record['observedAt']=int(time.time())
-                DETAIL.put(record)
-                l['detailAvailable']=True
-                STATE.put({**l,'issues':record['issues'][:],'detailAvailable':True})
+        seed_listing_records(queue,failures,time.time())
         save_queue()
         for url,items in list(queue.items()):
             expected={r['dexNo']:r for r in items if failures.get(str(r['dexNo']),{}).get('retryAt',0)<=time.time()}
