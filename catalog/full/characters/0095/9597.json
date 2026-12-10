@@ -1,37 +1,190 @@
 {
   "dexNo": 9597,
-  "name": "無明",
+  "heading": "獣神化：闇に沈みし未来視の少女 無明",
   "formation": "獣神化",
+  "name": "闇に沈みし未来視の少女 無明",
   "element": "闇",
+  "race": "魔人",
+  "shot": "反射",
+  "battleType": "スピード",
+  "rarity": "★6",
   "source_url": "https://game.technophere.com/monst/char/9597/#f9597",
-  "listingOnly": true,
-  "race": "不明",
-  "shot": "不明",
-  "battleType": "不明",
-  "rarity": null,
   "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9597.webp",
-  "stats": {},
-  "abilityRows": {},
-  "pageMetadata": {},
-  "issues": [
-    "missing acquisition",
-    "missing basic: battleType",
-    "missing basic: race",
-    "missing basic: rarity",
-    "missing basic: shot",
-    "missing detail",
-    "missing row: アビリティ",
-    "missing row: ストライクショット",
-    "missing row: 友情コンボ",
-    "missing stat: Lv120",
-    "missing stat: Lv極",
-    "missing stat: タス最大値"
-  ],
-  "statAvailability": {
-    "Lv極": "required_missing",
-    "Lv120": "required_missing",
-    "タス最大値": "required_missing"
+  "pageMetadata": {
+    "入手方法": [
+      "ドロップ（期間限定）"
+    ],
+    "登場": [
+      "超究極・兵"
+    ]
   },
-  "statsWithTasu": {},
-  "observedAt": 1796936547
+  "tables": [
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--stats"
+      ],
+      "rows": [
+        [
+          "",
+          "HP",
+          "攻撃力",
+          "スピード"
+        ],
+        [
+          "Lv極",
+          "17,637",
+          "17,157",
+          "346.13"
+        ],
+        [
+          "Lv120",
+          "18,991",
+          "17,949",
+          "363.2"
+        ],
+        [
+          "タス最大値",
+          "4,900",
+          "5,900",
+          "123.25"
+        ]
+      ]
+    },
+    {
+      "classes": [
+        "msl-table",
+        "msl-table--abil"
+      ],
+      "rows": [
+        [
+          "アビリティ",
+          "アンチ重力バリア 超アンチダメージウォール マインスイーパーM ダウンポジションキラー"
+        ],
+        [
+          "ゲージショット",
+          "アンチワープ ソウルスティール"
+        ],
+        [
+          "ストライクショット",
+          "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 12+8ターン"
+        ],
+        [
+          "友情コンボ",
+          "ハイエナジーサークル （闇） 副友情 超絶拡大爆破弾 （無）"
+        ],
+        [
+          "ラックスキル",
+          "シールド"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "Lv極": {
+      "hp": "17637",
+      "attack": "17157",
+      "speed": "346.13"
+    },
+    "Lv120": {
+      "hp": "18991",
+      "attack": "17949",
+      "speed": "363.2"
+    },
+    "タス最大値": {
+      "hp": "4900",
+      "attack": "5900",
+      "speed": "123.25"
+    }
+  },
+  "abilityRows": {
+    "アビリティ": [
+      {
+        "label": "アビリティ",
+        "text": "アンチ重力バリア 超アンチダメージウォール マインスイーパーM ダウンポジションキラー",
+        "abilities": [
+          "アンチ重力バリア",
+          "超アンチダメージウォール",
+          "マインスイーパーM",
+          "ダウンポジションキラー"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ゲージショット": [
+      {
+        "label": "ゲージショット",
+        "text": "アンチワープ ソウルスティール",
+        "abilities": [
+          "アンチワープ",
+          "ソウルスティール"
+        ],
+        "subtexts": [],
+        "lines": []
+      }
+    ],
+    "ストライクショット": [
+      {
+        "label": "ストライクショット",
+        "text": "スピードとパワーがアップ＆停止後に一定期間、アクセラレータ状態になる 12+8ターン",
+        "abilities": [],
+        "subtexts": [
+          "12+8ターン"
+        ],
+        "lines": []
+      }
+    ],
+    "友情コンボ": [
+      {
+        "label": "友情コンボ",
+        "text": "ハイエナジーサークル （闇） 副友情 超絶拡大爆破弾 （無）",
+        "abilities": [],
+        "subtexts": [],
+        "lines": [
+          {
+            "text": "ハイエナジーサークル （闇）",
+            "annotations": [
+              "（闇）"
+            ]
+          },
+          {
+            "text": "副友情 超絶拡大爆破弾 （無）",
+            "annotations": [
+              "副友情",
+              "（無）"
+            ]
+          }
+        ]
+      }
+    ],
+    "ラックスキル": [
+      {
+        "label": "ラックスキル",
+        "text": "シールド",
+        "abilities": [],
+        "subtexts": [],
+        "lines": []
+      }
+    ]
+  },
+  "issues": [],
+  "statAvailability": {
+    "Lv極": "present",
+    "Lv120": "present",
+    "タス最大値": "present"
+  },
+  "statsWithTasu": {
+    "Lv極": {
+      "hp": "22537",
+      "attack": "23057",
+      "speed": "469.38"
+    },
+    "Lv120": {
+      "hp": "23891",
+      "attack": "23849",
+      "speed": "486.45"
+    }
+  },
+  "observedAt": 1796936845
 }
