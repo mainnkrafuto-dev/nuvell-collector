@@ -9,7 +9,7 @@
   "shot": "不明",
   "battleType": "不明",
   "rarity": null,
-  "image_source": null,
+  "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9597.webp",
   "stats": {},
   "abilityRows": {},
   "pageMetadata": {},
@@ -25,8 +25,7 @@
     "missing row: 友情コンボ",
     "missing stat: Lv120",
     "missing stat: Lv極",
-    "missing stat: タス最大値",
-    "missing image"
+    "missing stat: タス最大値"
   ],
   "statAvailability": {
     "Lv極": "required_missing",
