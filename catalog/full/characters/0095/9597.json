@@ -1,0 +1,38 @@
+{
+  "dexNo": 9597,
+  "name": "無明",
+  "formation": "獣神化",
+  "element": "闇",
+  "source_url": "https://game.technophere.com/monst/char/9597/#f9597",
+  "listingOnly": true,
+  "race": "不明",
+  "shot": "不明",
+  "battleType": "不明",
+  "rarity": null,
+  "image_source": null,
+  "stats": {},
+  "abilityRows": {},
+  "pageMetadata": {},
+  "issues": [
+    "missing acquisition",
+    "missing basic: battleType",
+    "missing basic: race",
+    "missing basic: rarity",
+    "missing basic: shot",
+    "missing detail",
+    "missing row: アビリティ",
+    "missing row: ストライクショット",
+    "missing row: 友情コンボ",
+    "missing stat: Lv120",
+    "missing stat: Lv極",
+    "missing stat: タス最大値",
+    "missing image"
+  ],
+  "statAvailability": {
+    "Lv極": "required_missing",
+    "Lv120": "required_missing",
+    "タス最大値": "required_missing"
+  },
+  "statsWithTasu": {},
+  "observedAt": 1796936547
+}

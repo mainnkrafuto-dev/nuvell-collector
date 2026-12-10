@@ -1,0 +1,23 @@
+{
+  "dexNo": 9597,
+  "name": "無明",
+  "formation": "獣神化",
+  "element": "闇",
+  "source_url": "https://game.technophere.com/monst/char/9597/#f9597",
+  "detailAvailable": true,
+  "issues": [
+    "missing acquisition",
+    "missing basic: battleType",
+    "missing basic: race",
+    "missing basic: rarity",
+    "missing basic: shot",
+    "missing detail",
+    "missing row: アビリティ",
+    "missing row: ストライクショット",
+    "missing row: 友情コンボ",
+    "missing stat: Lv120",
+    "missing stat: Lv極",
+    "missing stat: タス最大値",
+    "missing image"
+  ]
+}

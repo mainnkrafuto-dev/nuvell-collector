@@ -1,6 +1,5 @@
 {
   "dexNos": [
-    9427,
     9428,
     9429,
     9433,
@@ -79,7 +78,8 @@
     9590,
     9592,
     9593,
-    9595
+    9595,
+    9597
   ],
   "pending": {
     "https://game.technophere.com/monst/char/9592/": [
@@ -89,6 +89,16 @@
         "formation": "獣神化",
         "element": "木",
         "source_url": "https://game.technophere.com/monst/char/9592/#f9592",
+        "detailAvailable": true
+      }
+    ],
+    "https://game.technophere.com/monst/char/9597/": [
+      {
+        "dexNo": 9597,
+        "name": "無明",
+        "formation": "獣神化",
+        "element": "闇",
+        "source_url": "https://game.technophere.com/monst/char/9597/#f9597",
         "detailAvailable": true
       }
     ]
