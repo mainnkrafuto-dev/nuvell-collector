@@ -65,11 +65,30 @@ def protect_policy_wait(state,now):
             return True
     return False
 
+def remember_error(state,stage,reason,now):
+    # A bounded last-error record survives later successful runs.
+    state['lastCollectionError']={'stage':stage,'reason':str(reason)[:500],'at':now}
+
+def read_listing(net):
+    # Ordinary listing HTTP/parse failures do not erase the previous listing
+    # or prevent processing independently queued items. Network safety stops
+    # and storage/checkpoint failures deliberately propagate.
+    response=net.fetch(LIST)
+    if response.status_code!=200:
+        remember_error(net.state,'listing','latest listing HTTP '+str(response.status_code),time.time())
+        return None
+    issues=[]
+    try:rows=cards(response.text,issues)
+    except (ValueError,TypeError,KeyError,AttributeError) as exc:
+        remember_error(net.state,'listing','listing parse: '+type(exc).__name__+': '+str(exc),time.time())
+        return None
+    return rows,issues
+
 def record_problem(failures, n, reason, now):
     key=str(n)
     old=failures.get(key,{})
     attempts=old.get('attempts',0)+1
-    failures[key]={**old,'reason':reason,'attempts':attempts,'retryAt':now+random.randint(DETAIL_RETRY_MIN,DAY)}
+    failures[key]={**old,'reason':reason,'attempts':attempts,'lastDetailFailureAt':now,'retryAt':now+random.randint(DETAIL_RETRY_MIN,DAY)}
 
 def icon_url(n):
     return f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
@@ -85,7 +104,7 @@ def image_due(row,failures,now):
 def record_image_problem(failures,n,reason,now):
     f=failures.setdefault(str(n),{})
     attempts=f.get('imageAttempts',0)+1
-    f.update(imageAttempts=attempts,imageReason=reason,imageRetryAt=now+min(DAY,RETRY*2**min(attempts-1,2)))
+    f.update(imageAttempts=attempts,imageReason=reason,lastImageFailureAt=now,imageRetryAt=now+min(DAY,RETRY*2**min(attempts-1,2)))
 
 def collect_pending_image(l,failures,net,save_queue):
     n=l['dexNo'];key=str(n);p=icon_path(n);url=icon_url(n)
@@ -97,12 +116,14 @@ def collect_pending_image(l,failures,net,save_queue):
     if p.exists() and valid_webp(p):return True
     if not image_due(l,failures,time.time()):return False
     response=net.fetch(url)
+    if isinstance(net.state,dict):net.state['lastImageAttemptAt']=time.time()
     try:
         if response.status_code!=200:raise ValueError('image HTTP '+str(response.status_code))
         save_image(response.content,p)
         if not valid_webp(p):raise ValueError('invalid WebP')
     except (ValueError,OSError) as exc:
         record_image_problem(failures,n,str(exc),time.time());save_queue();return False
+    if isinstance(net.state,dict):net.state['lastImageSuccessAt']=time.time();net.state['lastSuccess']=time.time()
     old['image_source']=url
     old['issues']=[x for x in old.get('issues',[]) if x!='missing image']
     DETAIL.put(old)
@@ -195,13 +216,15 @@ def main():
     retry_due=any(failures.get(str(r['dexNo']),{}).get('retryAt',0)<=now or image_due(r,failures,now) for items in previous.get('pending',{}).values() for r in items)
     if now<max(state.get('notBefore',0),image.get('notBefore',0),full.get('notBefore',0)) or (not listing_due(state,now) and not retry_due):
         print('Daily discovery not due');return
-    state.update(enabled=True,status='starting',nextRequestAt=max(state.get('nextRequestAt',0),image.get('nextRequestAt',0),full.get('nextRequestAt',0)),requestCount=0)
+    state.update(enabled=True,status='starting',lastRunStartedAt=now,nextRequestAt=max(state.get('nextRequestAt',0),image.get('nextRequestAt',0),full.get('nextRequestAt',0)),requestCount=0)
     STATE.save_state(state)
     def checkpoint():
         paths=['catalog/latest-state','catalog/full/characters']
         if Path('catalog/images').exists():paths.append('catalog/images')
         commit(paths,'Checkpoint daily catalog discovery')
     net=Network(STATE,checkpoint,now+40*60,base_interval=80,jitter=30)
+    stage='policy'
+    listing_failed=False
     try:
         net.load_policy()
         current=set(previous.get('dexNos',[]))
@@ -211,34 +234,41 @@ def main():
             advance_listing_plan(net.state,time.time())
             STATE.save_state(net.state)
             checkpoint()
-            response=net.fetch(LIST)
-            if response.status_code!=200:net.stop('latest listing unavailable',3600)
-            listing_issues=[]
-            rows=cards(response.text,listing_issues)
-            new_ids={r['dexNo'] for r in rows}
-            if current and not current&new_ids:
-                # Keep pending identities and surface the coverage gap, not a permanent stop.
-                net.state['listingWarning']='Latest listing overlap lost; catch-up coverage not guaranteed'
-            else:net.state.pop('listingWarning',None)
-            current=new_ids
-            found=pending(rows,lambda n:read(DETAIL.character_path(n)),listing_issues)
-            blocked={e['dexNo'] for e in listing_issues}
-            write(STATE.root/'listing-issues.json',listing_issues)
-            net.state['listingIssueCount']=len(listing_issues)
-            # A conflicting listing identity must not be published from stale queued metadata.
-            for url,items in list(queue.items()):
-                queue[url]=[r for r in items if r['dexNo'] not in blocked]
-                if not queue[url]:del queue[url]
-            for n in blocked:failures.pop(str(n),None)
-            for n in blocked:
-                prior=read(STATE.character_path(n))
-                if prior and prior.get('issues'):STATE.put({**prior,'identityBlocked':True})
-            for url,items in found.items():
-                merged={r['dexNo']:r for r in queue.get(url,[])}
-                merged.update({r['dexNo']:{**merged.get(r['dexNo'],{}),**r} for r in items})
-                queue[url]=list(merged.values())
-            net.state['lastListing']=time.time()
+            stage='listing'
+            net.state['lastListingAttemptAt']=time.time()
             STATE.save_state(net.state)
+            result=read_listing(net)
+            if result is None:
+                listing_failed=True
+                STATE.save_state(net.state)
+                checkpoint()
+            else:
+                rows,listing_issues=result
+                new_ids={r['dexNo'] for r in rows}
+                if current and not current&new_ids:
+                    # Keep pending identities and surface the coverage gap, not a permanent stop.
+                    net.state['listingWarning']='Latest listing overlap lost; catch-up coverage not guaranteed'
+                else:net.state.pop('listingWarning',None)
+                current=new_ids
+                found=pending(rows,lambda n:read(DETAIL.character_path(n)),listing_issues)
+                blocked={e['dexNo'] for e in listing_issues}
+                write(STATE.root/'listing-issues.json',listing_issues)
+                net.state['listingIssueCount']=len(listing_issues)
+                # A conflicting listing identity must not be published from stale queued metadata.
+                for url,items in list(queue.items()):
+                    queue[url]=[r for r in items if r['dexNo'] not in blocked]
+                    if not queue[url]:del queue[url]
+                for n in blocked:failures.pop(str(n),None)
+                for n in blocked:
+                    prior=read(STATE.character_path(n))
+                    if prior and prior.get('issues'):STATE.put({**prior,'identityBlocked':True})
+                for url,items in found.items():
+                    merged={r['dexNo']:r for r in queue.get(url,[])}
+                    merged.update({r['dexNo']:{**merged.get(r['dexNo'],{}),**r} for r in items})
+                    queue[url]=list(merged.values())
+                net.state['lastListing']=time.time()
+                net.state['lastSuccess']=net.state['lastListing']
+                STATE.save_state(net.state)
         def save_queue():
             write(STATE.root/'listing.json',{'dexNos':sorted(current),'pending':queue})
             write(STATE.root/'retry.json',failures)
@@ -247,13 +277,16 @@ def main():
         save_queue()
         # The dex-addressed icon is collected before any detail request or parsing.
         # Both paths share the same Network policy, cooldown, lock and request budget.
+        stage='image'
         for items in queue.values():
             for l in items:
                 collect_pending_image(l,failures,net,save_queue)
+        stage='detail'
         for url,items in list(queue.items()):
             expected={r['dexNo']:r for r in items if failures.get(str(r['dexNo']),{}).get('retryAt',0)<=time.time()}
             if not expected:continue
             response=net.fetch(url)
+            net.state['lastDetailAttemptAt']=time.time()
             if response.status_code!=200:
                 for n in expected:record_problem(failures,n,'detail HTTP '+str(response.status_code),time.time())
                 save_queue();continue
@@ -284,6 +317,8 @@ def main():
                 if r.get('image_source') not in (None,'',url_expected):
                     record_problem(failures,n,'invalid image identity',time.time());save_queue();continue
                 r=merge_partial(old,r)
+                net.state['lastDetailSuccessAt']=time.time()
+                net.state['lastSuccess']=net.state['lastDetailSuccessAt']
                 p=icon_path(n)
                 if p.exists() and valid_webp(p):r['image_source']=url_expected
                 else:r['issues'].append('missing image')
@@ -303,14 +338,16 @@ def main():
             # Other forms on a page are not promoted unless independently listed.
         net.state['pendingCount']=sum(len(v) for v in queue.values())
         net.state['retryCount']=len(failures)
-        net.state.update(lastSuccess=time.time(),status='pending_retry' if queue else 'complete',enabled=False,endReason='Some characters will retry automatically' if queue else 'daily discovery complete')
+        net.state.update(lastRunCompletedAt=time.time(),status='pending_retry' if queue or listing_failed else 'complete',enabled=False,endReason='listing failed; queued work continued' if listing_failed else 'Some characters will retry automatically' if queue else 'daily discovery complete')
     except StopCollection as exc:
+        remember_error(net.state,stage,exc,time.time())
         if str(exc)==POLICY_DENIED:
             net.state.update(status='waiting',endReason=str(exc),notBefore=max(net.state.get('notBefore',0),time.time()+DAY))
         elif net.state.get('status') in ('running','starting'):net.state.update(status='waiting',endReason=str(exc))
         print(str(exc),flush=True)
     except Exception as exc:
         # Global faults remain visible and retry later; access-policy stops above are untouched.
+        remember_error(net.state,stage,exc,time.time())
         net.state.update(status='error',endReason=str(exc),notBefore=max(net.state.get('notBefore',0),time.time()+3600))
         raise
     finally:

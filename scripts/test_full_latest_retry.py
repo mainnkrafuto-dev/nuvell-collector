@@ -1,5 +1,5 @@
 import unittest
-from collect_latest import record_problem, merge_partial, listing_observation, record_image_problem, image_due, collect_pending_image, icon_url, RETRY, DAY, DETAIL_RETRY_MIN, listing_window, ensure_listing_plan, listing_due, advance_listing_plan, protect_policy_wait, HALF_DAY, POLICY_DENIED
+from collect_latest import record_problem, merge_partial, listing_observation, record_image_problem, image_due, collect_pending_image, icon_url, RETRY, DAY, DETAIL_RETRY_MIN, listing_window, ensure_listing_plan, listing_due, advance_listing_plan, protect_policy_wait, HALF_DAY, POLICY_DENIED, read_listing, remember_error
 from unittest.mock import patch, Mock
 import tempfile
 from pathlib import Path
@@ -51,6 +51,30 @@ class LatestRetryTest(unittest.TestCase):
         self.assertTrue(protect_policy_wait(state,start+100))
         self.assertEqual(state['notBefore'],start+DAY)
         self.assertFalse(protect_policy_wait(state,start+200))
+
+    def test_listing_failure_is_isolated_but_policy_stop_propagates(self):
+        from full_network import StopCollection
+        net=Mock()
+        net.state={}
+        net.fetch.return_value=Mock(status_code=404)
+        self.assertIsNone(read_listing(net))
+        self.assertEqual(net.state['lastCollectionError']['stage'],'listing')
+        self.assertIn('404',net.state['lastCollectionError']['reason'])
+        net.fetch.return_value=Mock(status_code=200,text='<html>invalid</html>')
+        self.assertIsNone(read_listing(net))
+        self.assertIn('No valid latest listing cards',net.state['lastCollectionError']['reason'])
+        net.fetch.side_effect=StopCollection(POLICY_DENIED)
+        with self.assertRaises(StopCollection):read_listing(net)
+
+    def test_failure_time_and_error_record(self):
+        failures={}
+        record_problem(failures,9592,'missing detail',100)
+        record_image_problem(failures,9592,'missing image',200)
+        self.assertEqual(failures['9592']['lastDetailFailureAt'],100)
+        self.assertEqual(failures['9592']['lastImageFailureAt'],200)
+        state={}
+        remember_error(state,'detail','test error',300)
+        self.assertEqual(state['lastCollectionError'],dict(stage='detail',reason='test error',at=300))
 
     def test_partial_merge_never_erases_known_information(self):
         old=dict(formation='獣神化',race='神',shot='反射',battleType='バランス',rarity='★6',stats={'Lv極':{'hp':'100','attack':'200','speed':'300'}},abilityRows={'アビリティ':[]},pageMetadata={'入手方法':['ガチャ（恒常）']})

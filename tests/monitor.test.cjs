@@ -10,4 +10,8 @@ assert.equal(project(p,l,r,[],{autoResume:false},img,full,now).enabled,false);
 assert.equal(project({...p,nextListingAt:now+3600},l,r,[],c,img,full,now).nextListingAt,now+3600);
 assert.equal(project({...p,nextListingAt:now+3600},l,r,[],c,img,full,now).nextAt,now+3600);
 assert.equal(project({...p,nextListingAt:now+3600,notBefore:now+86400},l,r,[],c,img,full,now).nextAt,now+86400);
+const error={stage:'listing',reason:'latest listing HTTP 404',at:now-100};
+const enhanced=project({...p,lastCollectionError:error,nextListingAt:now+3600},l,{'9592':{...r['9592'],lastDetailFailureAt:now-200,imageAttempts:1,imageRetryAt:now+1000,imageReason:'missing image',lastImageFailureAt:now-300}},[],c,img,full,now);
+assert.equal(enhanced.error.reason,error.reason);assert.equal(enhanced.listingPlanAt,now+3600);assert.equal(enhanced.nextImageAt,now+1000);assert.equal(enhanced.nextDetailAt,r['9592'].retryAt);assert.equal(enhanced.rows[0].lastDetailFailureAt,now-200);
+assert.equal(project({...p,manualReview:true},l,r,[],c,img,full,now).nextDetailAt,null);
 console.log('Daily monitor projection: retry, cooldown, manual pause, running, listing issues and completed PASS');
