@@ -5,7 +5,7 @@ const num=v=>typeof v==='number'&&Number.isFinite(v)?v:0;
 const DAY=86400;
 function reason(v){
  const s=String(v||'');
- const map={'missing detail':'詳細ページ未取得','missing acquisition':'入手方法未掲載','missing image':'画像未取得','missing basic: race':'種族未掲載','missing basic: shot':'撃種未掲載','missing basic: battleType':'戦型未掲載','missing basic: rarity':'レアリティ未掲載','missing stat: Lv120':'Lv120ステータス未掲載','missing stat: Lv極':'Lv極ステータス未掲載','missing stat: タス最大値':'タス最大値未掲載','missing row: アビリティ':'アビリティ未掲載','missing row: ストライクショット':'SS未掲載','missing row: 友情コンボ':'友情未掲載','invalid image identity':'画像の識別情報が不一致','listing/detail identity mismatch':'一覧と詳細の識別情報が不一致','Some characters will retry automatically':'一部キャラは自動再試行','daily discovery complete':'新キャラ収集完了','HTTP 429':'アクセス回数制限','time budget exhausted':'実行時間上限','server error':'取得先サーバーエラー'};
+ const map={'missing detail':'詳細ページ未取得','missing acquisition':'入手方法未掲載','missing image':'画像未取得','missing basic: race':'種族未掲載','missing basic: shot':'撃種未掲載','missing basic: battleType':'戦型未掲載','missing basic: rarity':'レアリティ未掲載','missing stat: Lv120':'Lv120ステータス未掲載','missing stat: Lv極':'Lv極ステータス未掲載','missing stat: タス最大値':'タス最大値未掲載','missing row: アビリティ':'アビリティ未掲載','missing row: ストライクショット':'SS未掲載','missing row: 友情コンボ':'友情未掲載','invalid image identity':'画像の識別情報が不一致','listing/detail identity mismatch':'一覧と詳細の識別情報が不一致','Some characters will retry automatically':'一部キャラは自動再試行','daily discovery complete':'新キャラ収集完了','HTTP 429':'アクセス回数制限','time budget exhausted':'実行時間上限','server error':'取得先サーバーエラー','robots policy disallows or unavailable':'robots.txtによる取得制限・許可確認待ち','robots unavailable':'robots.txt取得不可'};
  return s.split('; ').map(v=>map[v]||v).join(' / ');
 }
 function project(p,l,r,issues,control,image,full,now){
@@ -14,7 +14,8 @@ function project(p,l,r,issues,control,image,full,now){
  const rows=[...pending.values()].map(v=>{const x=r[String(v.dexNo)];return {...v,reason:reason(x?.reason),rawReason:x?.reason||'',attempts:num(x?.attempts),detailRetryAt:num(x?.retryAt),imageRetryAt:num(x?.imageRetryAt),retryAt:x?.imageRetryAt?Math.min(num(x?.retryAt)||Infinity,num(x?.imageRetryAt)):num(x?.retryAt)};}).sort((a,b)=>(a.retryAt||0)-(b.retryAt||0)||a.dexNo-b.dexNo);
  const problems=Array.isArray(issues)?issues:[],bad=new Set(problems.map(x=>x.dexNo));
  const remaining=[...listingIds].filter(n=>pending.has(n)||bad.has(n)).length;
- const due=Math.min(num(p.lastListing||p.lastSuccess)+DAY,...rows.map(x=>x.retryAt||now));
+ const listingAt=num(p.nextListingAt)||num(p.lastListing||p.lastSuccess)+DAY;
+ const due=Math.min(listingAt,...rows.map(x=>x.retryAt||now));
  const gate=Math.max(num(p.notBefore),num(image.notBefore),num(full.notBefore));
  const blocked=p.manualReview||image.manualReview||p.paused||!control.autoResume||image.status!=='complete'||full.status!=='complete'||full.complete!==true||full.reviewRequired;
  const fresh=p.enabled&&p.status==='running'&&now-num(p.heartbeatAt)>=0&&now-num(p.heartbeatAt)<=300;
@@ -29,7 +30,7 @@ function project(p,l,r,issues,control,image,full,now){
  else if(rows.length&&rows.every(x=>x.retryAt>now)){label='再試行待ち'}
  else if(rows.length){label='未処理キャラあり'}
  else if(problems.length){label='一覧の再確認待ち'}
- return {state,label,rows,problems,listingCount:listingIds.size,latestNo:listingIds.size?Math.max(...listingIds):null,remaining,done:listingIds.size-remaining,retryCount:rows.filter(x=>x.attempts>0).length,nextAt:blocked?null:Math.max(now,due,gate),nextListingAt:blocked?null:Math.max(num(p.lastListing||p.lastSuccess)+DAY,gate),enabled:!blocked,gate,reason:reason(p.endReason),rawReason:p.endReason||'',coverageWarning:p.listingWarning||''};
+ return {state,label,rows,problems,listingCount:listingIds.size,latestNo:listingIds.size?Math.max(...listingIds):null,remaining,done:listingIds.size-remaining,retryCount:rows.filter(x=>x.attempts>0).length,nextAt:blocked?null:Math.max(now,due,gate),nextListingAt:blocked?null:Math.max(now,listingAt,gate),enabled:!blocked,gate,reason:reason(p.endReason),rawReason:p.endReason||'',coverageWarning:p.listingWarning||''};
 }
 root.NuvellLatestMonitor=Object.freeze({project,reason});
 if(typeof module!=='undefined')module.exports=root.NuvellLatestMonitor;

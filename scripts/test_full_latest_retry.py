@@ -1,5 +1,5 @@
 import unittest
-from collect_latest import record_problem, merge_partial, listing_observation, record_image_problem, image_due, collect_pending_image, icon_url, RETRY, DAY
+from collect_latest import record_problem, merge_partial, listing_observation, record_image_problem, image_due, collect_pending_image, icon_url, RETRY, DAY, DETAIL_RETRY_MIN, listing_window, ensure_listing_plan, listing_due, advance_listing_plan, protect_policy_wait, HALF_DAY, POLICY_DENIED
 from unittest.mock import patch, Mock
 import tempfile
 from pathlib import Path
@@ -11,13 +11,46 @@ class LatestRetryTest(unittest.TestCase):
     def test_per_character_retry_is_bounded_and_independent(self):
         failed={}
         record_problem(failed,9592,'missing stat: Lv120',100)
-        self.assertEqual(failed['9592']['retryAt'],100+RETRY)
+        self.assertTrue(100+DETAIL_RETRY_MIN<=failed['9592']['retryAt']<=100+DAY)
         self.assertNotIn('9593',failed)
         record_problem(failed,9592,'missing stat: Lv120',200)
-        self.assertEqual(failed['9592']['retryAt'],200+2*RETRY)
+        self.assertTrue(200+DETAIL_RETRY_MIN<=failed['9592']['retryAt']<=200+DAY)
         for i in range(1000):record_problem(failed,9592,'missing',300)
-        self.assertEqual(failed['9592']['retryAt'],300+DAY)
+        self.assertTrue(300+DETAIL_RETRY_MIN<=failed['9592']['retryAt']<=300+DAY)
         self.assertEqual(failed['9592']['attempts'],1002)
+
+    def test_half_day_jst_schedule_persists_and_never_catches_up(self):
+        from datetime import datetime, timezone, timedelta
+        jst=timezone(timedelta(hours=9))
+        start=int(datetime(2026,12,15,tzinfo=jst).timestamp())
+        state={}
+        with patch('collect_latest.random.randint',side_effect=lambda a,b:a+600):
+            self.assertTrue(ensure_listing_plan(state,start))
+            morning=state['nextListingAt']
+            self.assertEqual(listing_window(morning),start)
+            self.assertFalse(ensure_listing_plan(state,start+300))
+            self.assertEqual(state['nextListingAt'],morning)
+            self.assertFalse(listing_due(state,morning-1))
+            self.assertTrue(listing_due(state,morning))
+            advance_listing_plan(state,morning)
+            afternoon=state['nextListingAt']
+            self.assertEqual(listing_window(afternoon),start+HALF_DAY)
+            self.assertFalse(listing_due(state,morning))
+            self.assertTrue(listing_due(state,afternoon))
+            self.assertFalse(listing_due(state,start+DAY))
+            self.assertTrue(ensure_listing_plan(state,start+DAY+120))
+            self.assertGreaterEqual(state['nextListingAt'],start+DAY+120)
+            self.assertEqual(listing_window(state['nextListingAt']),start+DAY)
+
+    def test_legacy_same_window_and_policy_wait(self):
+        start=listing_window(1797246000)
+        state={'lastListing':start+100}
+        self.assertTrue(ensure_listing_plan(state,start+200))
+        self.assertEqual(listing_window(state['nextListingAt']),start+HALF_DAY)
+        state={'endReason':POLICY_DENIED,'endedAt':start,'notBefore':0}
+        self.assertTrue(protect_policy_wait(state,start+100))
+        self.assertEqual(state['notBefore'],start+DAY)
+        self.assertFalse(protect_policy_wait(state,start+200))
 
     def test_partial_merge_never_erases_known_information(self):
         old=dict(formation='獣神化',race='神',shot='反射',battleType='バランス',rarity='★6',stats={'Lv極':{'hp':'100','attack':'200','speed':'300'}},abilityRows={'アビリティ':[]},pageMetadata={'入手方法':['ガチャ（恒常）']})

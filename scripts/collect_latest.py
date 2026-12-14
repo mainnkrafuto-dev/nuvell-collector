@@ -1,5 +1,7 @@
 """Daily incremental detail discovery, using the existing collection lock."""
 import time
+import random
+import math
 from copy import deepcopy
 from decimal import Decimal
 import re
@@ -18,12 +20,56 @@ STATE=Storage(Path('catalog/latest-state'))
 DETAIL=Storage(FULL)
 DAY=86400
 RETRY=6*3600
+HALF_DAY=12*3600
+JST_OFFSET=9*3600
+DETAIL_RETRY_MIN=20*3600
+LISTING_MARGIN=20*60
+POLICY_DENIED='robots policy disallows or unavailable'
+
+def listing_window(now):
+    return int((now+JST_OFFSET)//HALF_DAY)*HALF_DAY-JST_OFFSET
+
+def choose_listing_time(window, now):
+    # Leave room for the existing ten-minute scheduler and request spacing.
+    earliest=max(window,math.ceil(now))
+    latest=window+HALF_DAY-LISTING_MARGIN
+    if earliest>latest:
+        earliest=window+HALF_DAY
+        latest=earliest+HALF_DAY-LISTING_MARGIN
+    return random.randint(earliest,latest)
+
+def ensure_listing_plan(state,now):
+    window=listing_window(now)
+    scheduled=state.get('nextListingAt',0)
+    last=state.get('lastListing',0)
+    # Never redraw a valid plan or replay an expired half-day.
+    if isinstance(scheduled,(int,float)) and window<=scheduled<window+2*HALF_DAY and (last<window or scheduled>=window+HALF_DAY):
+        return False
+    if last>=window:window+=HALF_DAY
+    state['nextListingAt']=choose_listing_time(window,now)
+    return True
+
+def listing_due(state,now):
+    scheduled=state.get('nextListingAt',0)
+    return listing_window(now)<=scheduled<=now and state.get('lastListing',0)<listing_window(now)
+
+def advance_listing_plan(state,now):
+    state['nextListingAt']=choose_listing_time(listing_window(now)+HALF_DAY,now)
+
+def protect_policy_wait(state,now):
+    # Do not request any disallowed URL; reduce policy recheck traffic.
+    if state.get('endReason')==POLICY_DENIED:
+        until=state.get('endedAt',now)+DAY
+        if until>state.get('notBefore',0):
+            state['notBefore']=until
+            return True
+    return False
 
 def record_problem(failures, n, reason, now):
     key=str(n)
     old=failures.get(key,{})
     attempts=old.get('attempts',0)+1
-    failures[key]={**old,'reason':reason,'attempts':attempts,'retryAt':now+min(DAY,RETRY*2**min(attempts-1,2))}
+    failures[key]={**old,'reason':reason,'attempts':attempts,'retryAt':now+random.randint(DETAIL_RETRY_MIN,DAY)}
 
 def icon_url(n):
     return f'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
@@ -141,8 +187,13 @@ def main():
         write(STATE.root/'listing.json',previous)
         write(STATE.root/'retry.json',failures)
         commit(['catalog/latest-state','catalog/full/characters'],'Checkpoint verified listing-only catalog identities')
-    retry_due=any(v.get('retryAt',0)<=now for v in failures.values()) or any(str(r['dexNo']) not in failures or image_due(r,failures,now) for items in previous.get('pending',{}).values() for r in items)
-    if now<max(state.get('notBefore',0),image.get('notBefore',0),full.get('notBefore',0)) or (now<state.get('lastListing',state.get('lastSuccess',0))+DAY and not retry_due):
+    plan_changed=ensure_listing_plan(state,now)
+    policy_changed=protect_policy_wait(state,now)
+    if plan_changed or policy_changed:
+        STATE.save_state(state)
+        commit(['catalog/latest-state'],'Persist next collection schedule')
+    retry_due=any(failures.get(str(r['dexNo']),{}).get('retryAt',0)<=now or image_due(r,failures,now) for items in previous.get('pending',{}).values() for r in items)
+    if now<max(state.get('notBefore',0),image.get('notBefore',0),full.get('notBefore',0)) or (not listing_due(state,now) and not retry_due):
         print('Daily discovery not due');return
     state.update(enabled=True,status='starting',nextRequestAt=max(state.get('nextRequestAt',0),image.get('nextRequestAt',0),full.get('nextRequestAt',0)),requestCount=0)
     STATE.save_state(state)
@@ -155,7 +206,11 @@ def main():
         net.load_policy()
         current=set(previous.get('dexNos',[]))
         queue=previous.get('pending',{})
-        if now>=state.get('lastListing',state.get('lastSuccess',0))+DAY or not current:
+        if listing_due(net.state,time.time()):
+            # Persist the consumed window before requesting, including on failure.
+            advance_listing_plan(net.state,time.time())
+            STATE.save_state(net.state)
+            checkpoint()
             response=net.fetch(LIST)
             if response.status_code!=200:net.stop('latest listing unavailable',3600)
             listing_issues=[]
@@ -250,7 +305,9 @@ def main():
         net.state['retryCount']=len(failures)
         net.state.update(lastSuccess=time.time(),status='pending_retry' if queue else 'complete',enabled=False,endReason='Some characters will retry automatically' if queue else 'daily discovery complete')
     except StopCollection as exc:
-        if net.state.get('status') in ('running','starting'):net.state.update(status='waiting',endReason=str(exc))
+        if str(exc)==POLICY_DENIED:
+            net.state.update(status='waiting',endReason=str(exc),notBefore=max(net.state.get('notBefore',0),time.time()+DAY))
+        elif net.state.get('status') in ('running','starting'):net.state.update(status='waiting',endReason=str(exc))
         print(str(exc),flush=True)
     except Exception as exc:
         # Global faults remain visible and retry later; access-policy stops above are untouched.

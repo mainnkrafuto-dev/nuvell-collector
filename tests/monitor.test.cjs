@@ -7,4 +7,7 @@ assert.equal(project({...p,status:'running',enabled:true,heartbeatAt:now},l,r,[]
 assert.equal(project(p,l,r,[{dexNo:9593,reason:'bad'}],c,img,full,now).done,1);
 assert.equal(project({...p,status:'complete'},{dexNos:[9595],pending:{}},{},[],c,img,full,now).rows.length,0);
 assert.equal(project(p,l,r,[],{autoResume:false},img,full,now).enabled,false);
+assert.equal(project({...p,nextListingAt:now+3600},l,r,[],c,img,full,now).nextListingAt,now+3600);
+assert.equal(project({...p,nextListingAt:now+3600},l,r,[],c,img,full,now).nextAt,now+3600);
+assert.equal(project({...p,nextListingAt:now+3600,notBefore:now+86400},l,r,[],c,img,full,now).nextAt,now+86400);
 console.log('Daily monitor projection: retry, cooldown, manual pause, running, listing issues and completed PASS');
