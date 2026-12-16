@@ -1,21 +1,26 @@
 {
-  "enabled": true,
-  "notBefore": 1797332371.4604888,
+  "enabled": false,
+  "notBefore": 1797479443.8329816,
   "failures": 0,
-  "status": "running",
+  "status": "waiting",
   "nextRequestAt": 1797393141.8039453,
   "requestCount": 1,
   "heartbeatAt": 1797393039.0533416,
-  "elapsed": 9.72747802734375e-05,
+  "elapsed": 4.779762029647827,
   "rateLimitStreak": 0,
   "manualReview": false,
   "endReason": "robots policy disallows or unavailable",
-  "endedAt": 1797245971.4604888,
+  "endedAt": 1797393043.8330076,
   "lastListing": 1796936547.4261663,
   "pendingCount": 1,
   "retryCount": 1,
   "lastSuccess": 1796936848.267047,
   "listingIssueCount": 0,
   "nextListingAt": 1797400230,
-  "lastRunStartedAt": 1797393036.9231353
+  "lastRunStartedAt": 1797393036.9231353,
+  "lastCollectionError": {
+    "stage": "detail",
+    "reason": "robots policy disallows or unavailable",
+    "at": 1797393043.8329766
+  }
 }
