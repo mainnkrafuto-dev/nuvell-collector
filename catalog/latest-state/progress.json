@@ -1,16 +1,16 @@
 {
-  "enabled": true,
-  "notBefore": 1797479443.8330076,
+  "enabled": false,
+  "notBefore": 1797584149.042122,
   "failures": 0,
-  "status": "running",
+  "status": "waiting",
   "nextRequestAt": 1797497844.7327878,
   "requestCount": 1,
   "heartbeatAt": 1797497744.051703,
-  "elapsed": 9.250640869140625e-05,
+  "elapsed": 4.990535020828247,
   "rateLimitStreak": 0,
   "manualReview": false,
   "endReason": "robots policy disallows or unavailable",
-  "endedAt": 1797393043.8330076,
+  "endedAt": 1797497749.0421464,
   "lastListing": 1796936547.4261663,
   "pendingCount": 1,
   "retryCount": 1,
@@ -21,6 +21,6 @@
   "lastCollectionError": {
     "stage": "detail",
     "reason": "robots policy disallows or unavailable",
-    "at": 1797393043.8329766
+    "at": 1797497749.042118
   }
 }
