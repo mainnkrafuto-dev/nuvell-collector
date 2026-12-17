@@ -1,6 +1,6 @@
 {
   "enabled": false,
-  "notBefore": 1797584149.042122,
+  "notBefore": 1797584149.0421464,
   "failures": 0,
   "status": "waiting",
   "nextRequestAt": 1797497844.7327878,
@@ -16,7 +16,7 @@
   "retryCount": 1,
   "lastSuccess": 1796936848.267047,
   "listingIssueCount": 0,
-  "nextListingAt": 1797499901,
+  "nextListingAt": 1797524163,
   "lastRunStartedAt": 1797497741.8713403,
   "lastCollectionError": {
     "stage": "detail",
