@@ -1,12 +1,12 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notBefore": 0,
   "failures": 0,
-  "status": "running",
+  "status": "pending_retry",
   "nextRequestAt": 1797577971.7624247,
   "requestCount": 1,
-  "heartbeatAt": 1797577899.9372494,
-  "elapsed": 9.703636169433594e-05,
+  "heartbeatAt": 1797554885.918976,
+  "elapsed": 7.336843252182007,
   "rateLimitStreak": 0,
   "manualReview": false,
   "endReason": "listing failed; queued work continued",
@@ -30,7 +30,6 @@
   "lastListingAttemptAt": 1797554890.1218133,
   "listingPolicyRetryAt": 1797641290.1241639,
   "lastRunCompletedAt": 1797554893.2556906,
-  "lastPolicyDiagnosticAt": 1797577899.9350836,
   "policyDiagnostics": {
     "checkedAt": 1797577902.8434796,
     "httpStatus": 200,
@@ -141,5 +140,6 @@
       }
     },
     "minimumIntervalSeconds": 60
-  }
+  },
+  "lastPolicyDiagnosticAt": 1797577899.9350836
 }
