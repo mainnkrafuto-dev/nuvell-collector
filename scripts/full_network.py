@@ -1,6 +1,7 @@
 """Network policy helpers. No requests are made on import."""
 import time
 import random
+import hashlib
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlsplit
@@ -31,6 +32,7 @@ class Network:
         self.session = requests.Session()
         self.session.headers['User-Agent'] = AGENT
         self.policy = None
+        self.policy_report = None
         self.base_interval = base_interval
         self.jitter = jitter
         self.interval = base_interval
@@ -106,14 +108,26 @@ class Network:
         response = self.request(BASE+'/robots.txt')
         self.policy = RobotFileParser()
         if response.status_code == 404:
-            self.policy.parse([])
+            body = ''
         elif response.status_code == 200:
-            self.policy.parse(response.text.splitlines())
+            body = response.text
         else:
             self.stop('robots unavailable',3600)
+        # Keep a bounded, inspectable record of the public robots directives.
+        if len(body.encode('utf-8'))>512*1024 or '<html' in body[:4096].lower() or '<!doctype html' in body[:4096].lower():
+            self.policy = None
+            self.stop('robots response is not a usable policy',3600)
+        lines = body.splitlines()
+        self.policy.parse(lines)
+        directives = [line.split('#',1)[0].strip() for line in lines]
+        directives = [line for line in directives if line.partition(':')[0].strip().lower() in ('user-agent','allow','disallow','crawl-delay','request-rate')]
+        samples = {'listing':'/monst/characters/','detail':'/monst/char/9592/','image':'/monst/wp-content/uploads/monst-lab/icon/9592.webp'}
+        self.policy_report = {'checkedAt':time.time(),'httpStatus':response.status_code,'agent':AGENT,'sha256':hashlib.sha256(body.encode('utf-8')).hexdigest(),'directives':directives[:200],'truncated':len(directives)>200,'checks':{key:{'path':path,'allowed':self.policy.can_fetch(AGENT,BASE+path)} for key,path in samples.items()}}
+        self.state['policyDiagnostics'] = self.policy_report
         delay = self.policy.crawl_delay(AGENT)
         rate = self.policy.request_rate(AGENT)
         self.interval = max(self.base_interval, delay or 0, rate.seconds/rate.requests if rate and rate.requests else 0)
+        self.policy_report['minimumIntervalSeconds'] = self.interval
         self.state['nextRequestAt'] = max(self.state.get('nextRequestAt',0),time.time()+self.interval)
         self.storage.save_state(self.state)
         self.checkpoint()

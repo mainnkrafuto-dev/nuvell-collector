@@ -3,6 +3,7 @@ import time
 import random
 import math
 import os
+import json
 from copy import deepcopy
 from decimal import Decimal
 import re
@@ -220,6 +221,32 @@ def seed_listing_records(queue, failures, now):
             changed=True
     return changed
 
+def diagnose_policy(state, full, image, now):
+    # Explicit operator diagnostic: one policy request only, no page or image
+    # requests, and never override global access/429/cooldown/manual stops.
+    if now<max(state.get('notBefore',0),image.get('notBefore',0),full.get('notBefore',0)):
+        print('Policy diagnostic blocked by global cooldown');return
+    if now-state.get('lastPolicyDiagnosticAt',0)<DAY:
+        print('Policy diagnostic already attempted within 24 hours');return
+    prior=dict(state)
+    state.update(enabled=True,status='starting',lastPolicyDiagnosticAt=now,nextRequestAt=max(state.get('nextRequestAt',0),image.get('nextRequestAt',0),full.get('nextRequestAt',0)))
+    STATE.save_state(state)
+    def checkpoint():
+        commit(['catalog/latest-state'],'Checkpoint policy diagnostic')
+    net=Network(STATE,checkpoint,now+5*60,base_interval=60,jitter=30)
+    try:
+        net.load_policy()
+        print('POLICY_DIAGNOSTIC '+json.dumps(net.policy_report,ensure_ascii=False),flush=True)
+        prior.update(policyDiagnostics=net.policy_report,lastPolicyDiagnosticAt=now,nextRequestAt=net.state['nextRequestAt'])
+        STATE.save_state(prior)
+    except StopCollection as exc:
+        remember_error(net.state,'policy',exc,time.time())
+        net.state.update(enabled=False,lastPolicyDiagnosticAt=now)
+        STATE.save_state(net.state)
+        print('Policy diagnostic stopped: '+str(exc),flush=True)
+    finally:
+        checkpoint()
+
 def main():
     now=time.time()
     state=STATE.state()
@@ -228,6 +255,8 @@ def main():
     full=DETAIL.state()
     if not ready(FULL) or image.get('status')!='complete' or not control.get('autoResume') or image.get('manualReview') or state.get('manualReview') or state.get('paused'):
         print('Daily discovery blocked by collection stage or manual control');return
+    if os.environ.get('MODE')=='diagnose':
+        diagnose_policy(state,full,image,now);return
     previous=read(STATE.root/'listing.json',{})
     failures=read(STATE.root/'retry.json',{})
     # Existing verified queue entries can be published without any source request

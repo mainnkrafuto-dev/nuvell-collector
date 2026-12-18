@@ -70,6 +70,25 @@ class ResilienceTests(unittest.TestCase):
             self.net.request(BASE+'/icon/1.webp')
         self.assertFalse(self.store.state()['enabled'])
 
+    def test_policy_diagnostic_records_rules_and_never_fetches_denied_page(self):
+        r=self.response(200,body=b'User-agent: *\nDisallow: /monst/\n')
+        r.text='User-agent: *\nDisallow: /monst/\n'
+        self.net.load_policy()
+        report=self.store.state()['policyDiagnostics']
+        self.assertEqual(report['httpStatus'],200)
+        self.assertEqual(report['directives'],['User-agent: *','Disallow: /monst/'])
+        self.assertFalse(any(v['allowed'] for v in report['checks'].values()))
+        with self.assertRaises(StopCollection):
+            self.net.fetch(BASE+'/monst/characters/')
+        self.net.session.get.assert_called_once()
+
+    def test_html_policy_response_fails_closed(self):
+        r=self.response(200,body=b'<html>challenge</html>')
+        r.text='<html>challenge</html>'
+        with self.assertRaises(StopCollection):
+            self.net.load_policy()
+        self.assertIsNone(self.net.policy)
+
     def test_cooldown_blocks_requests(self):
         self.net.state['notBefore'] = time.time()+3600
         with self.assertRaises(StopCollection):
