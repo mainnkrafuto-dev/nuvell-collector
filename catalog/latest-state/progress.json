@@ -1,16 +1,16 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notBefore": 0,
   "failures": 0,
-  "status": "running",
+  "status": "pending_retry",
   "nextRequestAt": 1797607567.1564033,
   "requestCount": 1,
   "heartbeatAt": 1797607462.150072,
-  "elapsed": 9.846687316894531e-05,
+  "elapsed": 5.587708234786987,
   "rateLimitStreak": 0,
   "manualReview": false,
-  "endReason": "listing failed; queued work continued",
-  "endedAt": 1797554893.2556937,
+  "endReason": "Some characters will retry automatically",
+  "endedAt": 1797607467.737683,
   "lastListing": 1796936547.4261663,
   "pendingCount": 1,
   "retryCount": 1,
@@ -19,9 +19,9 @@
   "nextListingAt": 1797628344,
   "lastRunStartedAt": 1797607460.3555713,
   "lastCollectionError": {
-    "stage": "listing",
+    "stage": "detail",
     "reason": "robots policy disallows or unavailable",
-    "at": 1797554890.1241639
+    "at": 1797607466.29596
   },
   "detailPolicyMigration": {
     "dexNo": 9592,
@@ -29,7 +29,7 @@
   },
   "lastListingAttemptAt": 1797554890.1218133,
   "listingPolicyRetryAt": 1797641290.1241639,
-  "lastRunCompletedAt": 1797554893.2556906,
+  "lastRunCompletedAt": 1797607467.737678,
   "policyDiagnostics": {
     "checkedAt": 1797607464.3714612,
     "httpStatus": 200,
