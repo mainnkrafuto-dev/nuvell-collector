@@ -1,15 +1,15 @@
 {
   "enabled": false,
-  "notBefore": 1797584149.0421464,
+  "notBefore": 0,
   "failures": 0,
-  "status": "waiting",
+  "status": "pending_retry",
   "nextRequestAt": 1797497844.7327878,
   "requestCount": 1,
   "heartbeatAt": 1797497744.051703,
   "elapsed": 4.990535020828247,
   "rateLimitStreak": 0,
   "manualReview": false,
-  "endReason": "robots policy disallows or unavailable",
+  "endReason": "legacy detail-only policy wait moved to individual retry",
   "endedAt": 1797497749.0421464,
   "lastListing": 1796936547.4261663,
   "pendingCount": 1,
@@ -22,5 +22,9 @@
     "stage": "detail",
     "reason": "robots policy disallows or unavailable",
     "at": 1797497749.042118
+  },
+  "detailPolicyMigration": {
+    "dexNo": 9592,
+    "previousNotBefore": 1797584149.0421464
   }
 }

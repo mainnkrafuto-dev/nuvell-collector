@@ -1,5 +1,5 @@
 import unittest
-from collect_latest import record_problem, merge_partial, listing_observation, record_image_problem, image_due, collect_pending_image, icon_url, RETRY, DAY, DETAIL_RETRY_MIN, listing_window, ensure_listing_plan, listing_due, advance_listing_plan, protect_policy_wait, HALF_DAY, POLICY_DENIED, read_listing, remember_error, fetch_for_task
+from collect_latest import record_problem, merge_partial, listing_observation, record_image_problem, image_due, collect_pending_image, icon_url, RETRY, DAY, DETAIL_RETRY_MIN, listing_window, ensure_listing_plan, listing_due, advance_listing_plan, protect_policy_wait, HALF_DAY, POLICY_DENIED, read_listing, remember_error, fetch_for_task, request_listing_now
 from unittest.mock import patch, Mock
 import tempfile
 from pathlib import Path
@@ -84,6 +84,16 @@ class LatestRetryTest(unittest.TestCase):
             self.assertEqual(fetch_for_task(net,'listing','listing',Mock()).status_code,200)
         self.assertNotIn('notBefore',net.state)
         self.assertEqual(net.state['lastCollectionError']['stage'],'detail')
+
+    def test_manual_latest_consumes_only_current_unattempted_window(self):
+        start=listing_window(1797246000)
+        state={'nextListingAt':start+3000}
+        self.assertTrue(request_listing_now(state,start+100))
+        self.assertTrue(listing_due(state,start+100))
+        state['lastListingAttemptAt']=start+100
+        self.assertFalse(request_listing_now(state,start+200))
+        state={'listingPolicyRetryAt':start+300}
+        self.assertFalse(request_listing_now(state,start+200))
 
     def test_listing_policy_wait_independent_of_detail_retries(self):
         start=listing_window(1797246000)

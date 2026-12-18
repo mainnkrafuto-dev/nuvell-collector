@@ -2,6 +2,7 @@
 import time
 import random
 import math
+import os
 from copy import deepcopy
 from decimal import Decimal
 import re
@@ -47,6 +48,13 @@ def ensure_listing_plan(state,now):
         return False
     if last>=window:window+=HALF_DAY
     state['nextListingAt']=choose_listing_time(window,now)
+    return True
+
+def request_listing_now(state,now):
+    # Manual latest run may consume the current window early, not repeat it.
+    window=listing_window(now)
+    if max(state.get('lastListing',0),state.get('lastListingAttemptAt',0))>=window or now<state.get('listingPolicyRetryAt',0):return False
+    state['nextListingAt']=int(now)
     return True
 
 def listing_due(state,now):
@@ -229,6 +237,7 @@ def main():
         write(STATE.root/'retry.json',failures)
         commit(['catalog/latest-state','catalog/full/characters'],'Checkpoint verified listing-only catalog identities')
     plan_changed=ensure_listing_plan(state,now)
+    if os.environ.get('MODE')=='latest':plan_changed=request_listing_now(state,now) or plan_changed
     policy_changed=protect_policy_wait(state,now)
     if plan_changed or policy_changed:
         STATE.save_state(state)
