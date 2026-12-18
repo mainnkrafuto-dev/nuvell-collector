@@ -19,12 +19,14 @@
   "nextListingAt": 1797584749,
   "lastRunStartedAt": 1797554884.1115577,
   "lastCollectionError": {
-    "stage": "detail",
+    "stage": "listing",
     "reason": "robots policy disallows or unavailable",
-    "at": 1797497749.042118
+    "at": 1797554890.1241639
   },
   "detailPolicyMigration": {
     "dexNo": 9592,
     "previousNotBefore": 1797584149.0421464
-  }
+  },
+  "lastListingAttemptAt": 1797554890.1218133,
+  "listingPolicyRetryAt": 1797641290.1241639
 }
