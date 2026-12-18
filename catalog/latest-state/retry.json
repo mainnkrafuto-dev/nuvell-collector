@@ -1,7 +1,8 @@
 {
   "9592": {
-    "reason": "missing stat: Lv120",
-    "attempts": 4,
-    "retryAt": 1797584149.0421464
+    "reason": "robots policy disallows or unavailable",
+    "attempts": 5,
+    "retryAt": 1797693866.29596,
+    "lastDetailFailureAt": 1797607466.29596
   }
 }
