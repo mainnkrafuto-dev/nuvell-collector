@@ -31,7 +31,7 @@
   "listingPolicyRetryAt": 1797641290.1241639,
   "lastRunCompletedAt": 1797554893.2556906,
   "policyDiagnostics": {
-    "checkedAt": 1797577902.8434796,
+    "checkedAt": 1797607464.3714612,
     "httpStatus": 200,
     "agent": "nuvell-catalog/2.0",
     "sha256": "d401a2755ef69196fdd9487292e5ab16c48004b8392f78c0aea3d00375933b22",
@@ -139,7 +139,7 @@
         "allowed": false
       }
     },
-    "minimumIntervalSeconds": 60
+    "minimumIntervalSeconds": 80
   },
   "lastPolicyDiagnosticAt": 1797577899.9350836
 }
