@@ -34,7 +34,7 @@ function project(p,l,r,issues,control,image,full,now){
  else if(rows.length&&rows.every(x=>x.retryAt>now)){label='再試行待ち'}
  else if(rows.length){label='未処理キャラあり'}
  else if(problems.length){label='一覧の再確認待ち'}
- return {state,label,rows,problems,error:error?{...error,message:reason(error.reason)}:null,listingPlanAt:listingAt,nextDetailAt:blocked||detailAt===null?null:Math.max(now,detailAt,gate),nextImageAt:blocked||imageAt===null?null:Math.max(now,imageAt,gate),listingCount:listingIds.size,latestNo:listingIds.size?Math.max(...listingIds):null,remaining,done:listingIds.size-remaining,retryCount:rows.filter(x=>x.attempts>0).length,nextAt:blocked?null:Math.max(now,due,gate),nextListingAt:blocked?null:Math.max(now,listingAt,gate),enabled:!blocked,gate,reason:reason(p.endReason),rawReason:p.endReason||'',coverageWarning:p.listingWarning||''};
+ return {state,label,rows,problems,error:error?{...error,message:reason(error.reason)}:null,listingPlanAt:listingAt,nextDetailAt:blocked||detailAt===null?null:Math.max(now,detailAt,gate),nextImageAt:blocked||imageAt===null?null:Math.max(now,imageAt,gate),listingCount:listingIds.size,latestNo:listingIds.size?Math.max(...listingIds):null,remaining,done:listingIds.size-remaining,retryCount:rows.filter(x=>x.attempts>0).length,nextAt:blocked?null:Math.max(now,due,gate),nextListingAt:blocked?null:Math.max(now,listingAt,gate,num(p.listingPolicyRetryAt)),enabled:!blocked,gate,reason:reason(p.endReason),rawReason:p.endReason||'',coverageWarning:p.listingWarning||''};
 }
 root.NuvellLatestMonitor=Object.freeze({project,reason});
 if(typeof module!=='undefined')module.exports=root.NuvellLatestMonitor;

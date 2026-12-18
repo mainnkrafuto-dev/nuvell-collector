@@ -51,7 +51,7 @@ def ensure_listing_plan(state,now):
 
 def listing_due(state,now):
     scheduled=state.get('nextListingAt',0)
-    return listing_window(now)<=scheduled<=now and state.get('lastListing',0)<listing_window(now)
+    return listing_window(now)<=scheduled<=now and state.get('lastListing',0)<listing_window(now) and now>=state.get('listingPolicyRetryAt',0)
 
 def advance_listing_plan(state,now):
     state['nextListingAt']=choose_listing_time(listing_window(now)+HALF_DAY,now)
@@ -69,11 +69,26 @@ def remember_error(state,stage,reason,now):
     # A bounded last-error record survives later successful runs.
     state['lastCollectionError']={'stage':stage,'reason':str(reason)[:500],'at':now}
 
+def fetch_for_task(net,url,stage,on_denied):
+    """An explicitly disallowed URL does not authorize requests to that URL.
+    Other tasks still use the same verified robots policy, rate and global stops.
+    """
+    try:
+        return net.fetch(url)
+    except StopCollection as exc:
+        if str(exc)!=POLICY_DENIED or net.policy is None:
+            raise
+        now=time.time()
+        remember_error(net.state,stage,exc,now)
+        on_denied(now)
+        return None
+
 def read_listing(net):
-    # Ordinary listing HTTP/parse failures do not erase the previous listing
-    # or prevent processing independently queued items. Network safety stops
-    # and storage/checkpoint failures deliberately propagate.
-    response=net.fetch(LIST)
+    # URL-specific denial is recorded without fetching the denied resource.
+    # Global network safety stops and storage/checkpoint failures propagate.
+    response=fetch_for_task(net,LIST,'listing',lambda now:net.state.update(listingPolicyRetryAt=now+DAY))
+    if response is None:return None
+    net.state.pop('listingPolicyRetryAt',None)
     if response.status_code!=200:
         remember_error(net.state,'listing','latest listing HTTP '+str(response.status_code),time.time())
         return None
@@ -115,7 +130,12 @@ def collect_pending_image(l,failures,net,save_queue):
     if old.get('image_source') not in (None,'',url):return False
     if p.exists() and valid_webp(p):return True
     if not image_due(l,failures,time.time()):return False
-    response=net.fetch(url)
+    def denied(now):
+        record_image_problem(failures,n,POLICY_DENIED,now)
+        failures[key]['imageRetryAt']=now+DAY
+        save_queue()
+    response=fetch_for_task(net,url,'image',denied)
+    if response is None:return False
     if isinstance(net.state,dict):net.state['lastImageAttemptAt']=time.time()
     try:
         if response.status_code!=200:raise ValueError('image HTTP '+str(response.status_code))
@@ -285,7 +305,13 @@ def main():
         for url,items in list(queue.items()):
             expected={r['dexNo']:r for r in items if failures.get(str(r['dexNo']),{}).get('retryAt',0)<=time.time()}
             if not expected:continue
-            response=net.fetch(url)
+            def denied(now):
+                for n in expected:
+                    record_problem(failures,n,POLICY_DENIED,now)
+                    failures[str(n)]['retryAt']=now+DAY
+                save_queue()
+            response=fetch_for_task(net,url,'detail',denied)
+            if response is None:continue
             net.state['lastDetailAttemptAt']=time.time()
             if response.status_code!=200:
                 for n in expected:record_problem(failures,n,'detail HTTP '+str(response.status_code),time.time())

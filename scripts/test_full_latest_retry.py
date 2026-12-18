@@ -1,5 +1,5 @@
 import unittest
-from collect_latest import record_problem, merge_partial, listing_observation, record_image_problem, image_due, collect_pending_image, icon_url, RETRY, DAY, DETAIL_RETRY_MIN, listing_window, ensure_listing_plan, listing_due, advance_listing_plan, protect_policy_wait, HALF_DAY, POLICY_DENIED, read_listing, remember_error
+from collect_latest import record_problem, merge_partial, listing_observation, record_image_problem, image_due, collect_pending_image, icon_url, RETRY, DAY, DETAIL_RETRY_MIN, listing_window, ensure_listing_plan, listing_due, advance_listing_plan, protect_policy_wait, HALF_DAY, POLICY_DENIED, read_listing, remember_error, fetch_for_task
 from unittest.mock import patch, Mock
 import tempfile
 from pathlib import Path
@@ -52,7 +52,7 @@ class LatestRetryTest(unittest.TestCase):
         self.assertEqual(state['notBefore'],start+DAY)
         self.assertFalse(protect_policy_wait(state,start+200))
 
-    def test_listing_failure_is_isolated_but_policy_stop_propagates(self):
+    def test_listing_failure_is_isolated_but_global_stop_propagates(self):
         from full_network import StopCollection
         net=Mock()
         net.state={}
@@ -63,8 +63,33 @@ class LatestRetryTest(unittest.TestCase):
         net.fetch.return_value=Mock(status_code=200,text='<html>invalid</html>')
         self.assertIsNone(read_listing(net))
         self.assertIn('No valid latest listing cards',net.state['lastCollectionError']['reason'])
+        net.policy=object()
         net.fetch.side_effect=StopCollection(POLICY_DENIED)
+        with patch('collect_latest.time.time',return_value=100):
+            self.assertIsNone(read_listing(net))
+        self.assertEqual(net.state['listingPolicyRetryAt'],100+DAY)
+        net.policy=None
         with self.assertRaises(StopCollection):read_listing(net)
+        net.policy=object()
+        net.fetch.side_effect=StopCollection('HTTP 429')
+        with self.assertRaises(StopCollection):read_listing(net)
+
+    def test_denied_detail_does_not_block_independent_listing(self):
+        from full_network import StopCollection
+        net=Mock();net.policy=object();net.state={};denied=Mock()
+        net.fetch.side_effect=[StopCollection(POLICY_DENIED),Mock(status_code=200)]
+        with patch('collect_latest.time.time',return_value=100):
+            self.assertIsNone(fetch_for_task(net,'detail','detail',denied))
+            denied.assert_called_once_with(100)
+            self.assertEqual(fetch_for_task(net,'listing','listing',Mock()).status_code,200)
+        self.assertNotIn('notBefore',net.state)
+        self.assertEqual(net.state['lastCollectionError']['stage'],'detail')
+
+    def test_listing_policy_wait_independent_of_detail_retries(self):
+        start=listing_window(1797246000)
+        state={'nextListingAt':start+100,'listingPolicyRetryAt':start+300}
+        self.assertFalse(listing_due(state,start+200))
+        self.assertTrue(listing_due(state,start+300))
 
     def test_failure_time_and_error_record(self):
         failures={}
