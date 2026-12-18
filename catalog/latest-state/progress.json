@@ -1,12 +1,12 @@
 {
-  "enabled": false,
+  "enabled": true,
   "notBefore": 0,
   "failures": 0,
-  "status": "pending_retry",
-  "nextRequestAt": 1797554988.7666395,
+  "status": "running",
+  "nextRequestAt": 1797577971.7624247,
   "requestCount": 1,
-  "heartbeatAt": 1797554885.918976,
-  "elapsed": 7.336843252182007,
+  "heartbeatAt": 1797577899.9372494,
+  "elapsed": 9.703636169433594e-05,
   "rateLimitStreak": 0,
   "manualReview": false,
   "endReason": "listing failed; queued work continued",
@@ -29,5 +29,6 @@
   },
   "lastListingAttemptAt": 1797554890.1218133,
   "listingPolicyRetryAt": 1797641290.1241639,
-  "lastRunCompletedAt": 1797554893.2556906
+  "lastRunCompletedAt": 1797554893.2556906,
+  "lastPolicyDiagnosticAt": 1797577899.9350836
 }
