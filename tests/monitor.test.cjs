@@ -58,3 +58,11 @@ assert.equal(manual.label,'画像収集中');assert.equal(manual.imagesOnly,true
 manual=projectManual({...complete,mode:'images_only',results:{icon:{added:[9599]}}},finished,null,{...manifest,localIcons:[9599],missingIcons:[9600]},stamp,stamp);
 assert.deepEqual(manual.imageAdded,[9599]);assert.deepEqual(manual.missing,[9600]);
 console.log('Image-only status and unresolved source records PASS');
+
+
+manual=projectManual({...complete,mode:'reviewed_seed'}, {...finished,steps:[...finished.steps,{name:'Replay previously collected records offline',status:'completed',conclusion:'success'}]},null,manifest,stamp,stamp,false,{manualReview:true,notBefore:stamp+3600});
+assert.equal(manual.stages[1].label,'保存済みデータ照合');
+assert.equal(manual.stages[1].status,'success');
+assert.ok(manual.notice.includes('手動補完待ち'));
+assert.ok(manual.queue.find(x=>x.dexNo===9599).reason.includes('手動補完待ち'));
+console.log('Offline replay and image policy status PASS');

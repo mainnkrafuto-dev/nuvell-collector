@@ -37,7 +37,7 @@ function project(p,l,r,issues,control,image,full,now){
  return {state,label,rows,problems,error:error?{...error,message:reason(error.reason)}:null,listingPlanAt:listingAt,nextDetailAt:blocked||detailAt===null?null:Math.max(now,detailAt,gate),nextImageAt:blocked||imageAt===null?null:Math.max(now,imageAt,gate),listingCount:listingIds.size,latestNo:listingIds.size?Math.max(...listingIds):null,remaining,done:listingIds.size-remaining,retryCount:rows.filter(x=>x.attempts>0).length,nextAt:blocked?null:Math.max(now,due,gate),nextListingAt:blocked?null:Math.max(now,listingAt,gate,num(p.listingPolicyRetryAt)),enabled:!blocked,gate,reason:reason(p.endReason),rawReason:p.endReason||'',coverageWarning:p.listingWarning||''};
 }
 /* Only show confirmed stages and counts. Never render source names or raw URLs. */
-function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false){
+function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false,imagePolicy=null){
  const validId=n=>Number.isSafeInteger(n)&&n>0;
  const ids=v=>Array.isArray(v)?[...new Set(v.filter(validId))].sort((a,b)=>a-b):[];
  const report=summary&&s.endedAt&&Number.isFinite(summary.updatedAt)&&summary.updatedAt>=s.startedAt-1&&summary.updatedAt<=s.endedAt+5?summary:null;
@@ -57,13 +57,16 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
  ]).filter(n=>n>floor&&!published?.has(n)):null;
  const unresolved=held?ids([...held,...(reportUnresolved||[])]):null;
  const imagesOnly=s.mode==='images_only';
+ const cachedReplay=s.mode==='reviewed_seed'&&((job?.steps||[]).some(x=>x.name==='Replay previously collected records offline')||!!result?.delta);
+ const blockedImages=!!missing?.length&&!!imagePolicy?.manualReview;
+ const waitingImages=!!missing?.length&&!blockedImages&&num(imagePolicy?.notBefore)>now;
  const imageAdded=result&&Array.isArray(result.icon?.added)&&Array.isArray(manifest?.localIcons)?
   ids(result.icon.added).filter(n=>manifest.localIcons.includes(n)):null;
  const current=job&&Array.isArray(job.steps)&&String(job.run_id)===String(s.runId)&&!apiWarning&&Number.isFinite(checkedAt)&&now-checkedAt<=360&&(!s.endedAt||checkedAt>=s.endedAt);
  const stepMap=new Map(current?job.steps.map(x=>[x.name,x]):[]);
  const definitions=[
   ['事前検証',['Offline regression before requests','Acquire durable access/publication marker','Stage known verified facts without network']],
-  [imagesOnly?'画像収集':'新キャラ収集',['Owner-triggered live delta collection only']],
+  [imagesOnly?'画像収集':cachedReplay?'保存済みデータ照合':'新キャラ収集',[cachedReplay?'Replay previously collected records offline':'Owner-triggered live delta collection only']],
   ['データ検証',['Validate preservation, details and local image coverage','Browser-test staged catalog without external source requests']],
   ['本番反映',['Save checkpoint and publish only verified catalog','Request and verify live Pages catalog']]
  ];
@@ -94,6 +97,8 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
  else if(s.status==='failed'){state='error';label='更新に失敗';notice='チェックポイントを確認してください。自動再試行は行いません。'}
  else if(s.status==='validated_commit'){state='unknown';label='検証済み・配信確認待ち';notice='保存済みです。配信の完了は実行ログで確認してください。'}
  else if(s.status==='running'){label='実行状態を確認中';notice='実行記録がありますが、現在の工程は未確認です。'}
+ if(blockedImages)notice+=' 画像は取得制限により手動補完待ちです。';
+ else if(waitingImages)notice+=' 画像は取得条件の確認待ちです。';
  const reasons=new Map();
  for(const k of ['seed','delta'])for(const x of result?.[k]?.held||[])for(const n of ids(x.dexNos)){
   const map={'older unmapped dex':'図鑑番号・進化形態の確認が必要','existing family or no proven earlier form':'既存キャラ・進化分岐の確認が必要','ambiguous successor':'上位進化の対応が未確定','partial prior group':'進化分岐の対応が未確定','family, acquisition or source identity not fully verified':'識別情報・分類の照合が未完了'};
@@ -102,7 +107,7 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
  for(const x of report?.unmatchedGameWithLabels||[])if(validId(x.dexNo)&&!reasons.has(x.dexNo))reasons.set(x.dexNo,'詳細の照合が未完了');
  for(const n of reportUnresolved||[])if(!reasons.has(n))reasons.set(n,'詳細情報・識別情報の確認が必要');
  const details=new Map((Array.isArray(manifest?.additions)?manifest.additions:[]).map(x=>[x.dexNo,x.fullName]));
- const queue=ids([...(unresolved||[]),...(missing||[])]).map(n=>({dexNo:n,name:typeof details.get(n)==='string'?details.get(n):'',reason:[reasons.get(n),missing?.includes(n)?'画像未取得':null].filter(Boolean).join(' ／ ')||'データの確認が必要',published:published?published.has(n):null}));
+ const queue=ids([...(unresolved||[]),...(missing||[])]).map(n=>({dexNo:n,name:typeof details.get(n)==='string'?details.get(n):'',reason:[reasons.get(n),missing?.includes(n)?(blockedImages?'画像未取得・手動補完待ち':waitingImages?'画像未取得・取得条件待ち':'画像未取得'):null].filter(Boolean).join(' ／ ')||'データの確認が必要',published:published?published.has(n):null}));
  const issues=report?report.pages?.filter(p=>p.status!=='parsed').length:null;
  return {state,label,imagesOnly,imageAdded,stages,done,total:stages.length,stageKnown:!!current,notice,added,reflected,observed,held:unresolved,missing,queue,
   latestNo:active?.length?active[active.length-1]:null,activeCount:active?.length??null,
@@ -113,4 +118,5 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
 root.NuvellLatestMonitor=Object.freeze({project,reason,projectManual});
 if(typeof module!=='undefined')module.exports=root.NuvellLatestMonitor;
 })(globalThis);
+
 

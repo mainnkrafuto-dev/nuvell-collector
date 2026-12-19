@@ -78,14 +78,18 @@ function renderManual(m,s){
 async function loadLatest(){
  try{
   const t='?t='+Date.now();
-  const [state,manifest,summary]=await Promise.all([
+  const [state,manifest,summary,policy]=await Promise.all([
    json(updateRaw+'source-policy/manual-update.json'+t),
    json('https://mainnkrafuto-dev.github.io/nuvell/catalog/terminal-candidate/manifest.json'+t).catch(()=>null),
-   json(updateRaw+'source-policy/manual-review/summary.json'+t).catch(()=>null)
+   json(updateRaw+'source-policy/manual-review/summary.json'+t).catch(()=>null),
+   json(updateRaw+'source-policy/progress.json'+t).catch(()=>null)
   ]);
   if(!state||typeof state.status!=='string')throw Error('Invalid checkpoint');
   const cache=await fetchManualJob(state.runId);
-  renderManual(NuvellLatestMonitor.projectManual(state,cache.job,summary,manifest,Date.now()/1000,cache.checkedAt,cache.warning),state);
+  const imageOrigins=['patchwiki.biligame.com','img.gamewith.jp'].map(k=>policy?.[k]);
+  const allRestricted=imageOrigins.every(p=>p&&(p.manualReview===true||Number(p.notBefore)>Date.now()/1000));
+  const imagePolicy=allRestricted?{manualReview:imageOrigins.some(p=>p.manualReview===true),notBefore:Math.min(...imageOrigins.map(p=>p.manualReview===true?Infinity:Number(p.notBefore)||0))}:null;
+  renderManual(NuvellLatestMonitor.projectManual(state,cache.job,summary,manifest,Date.now()/1000,cache.checkedAt,cache.warning,imagePolicy),state);
  }catch{
   renderManual(NuvellLatestMonitor.projectManual({},null,null,null,Date.now()/1000),{});
   $('latestNotice').textContent='更新状況を取得できませんでした。実行ログを確認してください。';
@@ -98,3 +102,4 @@ try{selectMonitorTab(localStorage.getItem('nuvell-monitor-tab-v2')||'latest')}ca
 let refreshing=false;async function refreshAll(){if(refreshing)return;refreshing=true;$('refresh').disabled=true;try{await Promise.all([load(),loadImages(),loadLatest()])}finally{refreshing=false;$('refresh').disabled=false}}
 $('refresh').onclick=refreshAll;refreshAll();setInterval(()=>{if(!document.hidden)refreshAll()},60000);
 </script></html>
+
