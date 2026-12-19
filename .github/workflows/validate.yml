@@ -1,6 +1,9 @@
 name: Validate collector offline
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/source_merge.py', 'scripts/test_full_source_merge.py']
   pull_request:
     branches: [main]
 permissions:
