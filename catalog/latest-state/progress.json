@@ -19,16 +19,16 @@
   "nextListingAt": 1797673054,
   "lastRunStartedAt": 1797646671.816245,
   "lastCollectionError": {
-    "stage": "detail",
+    "stage": "listing",
     "reason": "robots policy disallows or unavailable",
-    "at": 1797607466.29596
+    "at": 1797646678.1849306
   },
   "detailPolicyMigration": {
     "dexNo": 9592,
     "previousNotBefore": 1797584149.0421464
   },
-  "lastListingAttemptAt": 1797554890.1218133,
-  "listingPolicyRetryAt": 1797641290.1241639,
+  "lastListingAttemptAt": 1797646678.183633,
+  "listingPolicyRetryAt": 1797733078.1849306,
   "lastRunCompletedAt": 1797607467.737678,
   "policyDiagnostics": {
     "checkedAt": 1797646674.5487273,
