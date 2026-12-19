@@ -26,3 +26,31 @@ python -m unittest discover -s scripts -p 'test_full_source_merge.py' -v
 - 今回の実装は正規化済み入力の統合・検証基盤。生HTMLパーサー、実際の自動通信、全図鑑収集は未実装かつ未検証。収集許可後、取得元ごとのポリシーと独立したバックオフを実装し、実HTML/画像を少数検証してから段階的に収集する。
 - 下流の `nuvell-preview/tools/plan-terminal-forms.py` と `build-recognition-index.py` は攻略Lab URL/フラグメントに依存する。旧URLは過去の出典としてそのまま残し、安定した図鑑No.と検証済みの進化関係を別フィールドで扱う。新サイトのURLを旧URLに偽装しない。分類、詳細変換、増分適用、ローカル画像の寸法/切り抜き、認識packの一致と回帰検査まで接続する前に本番配布しない。
 - GameWithの公開利用規約 https://gamewith.jp/terms は過大な負荷・権利侵害等を禁止。BWIKIおよび画像CDNのrobotsと画像再利用許諾、GameWithのモンストサブドメインのrobots・利用条件は未確認。過去のGameWith CDN robots 403 も尊重。許可を確認できない場合は許可済みの素材・エクスポートを用いたレビューを継続する。
+
+## 第2段階：ローカル正規化と既存カタログへの非破壊接続（2026-12-19）
+
+BWIKIの共通規約 https://wiki.biligame.com/wiki/WIKI社区规则 の「使用规则」「知识产权」を確認。ゲーム別の別規定が優先される例外はあるが、外部転載は原則として権利者の許可と出典表示が必要。ゲーム素材の権利は別途確認する。怪物弹珠個別板の例外・両サイトの自動取得許可、各取得ホストのrobotsは未確認。未許諾素材の再配布・大量取得を開始しない。
+
+### 正規化（source_normalize.py）
+
+許可済み資料から形態ごとに整理したローカルJSONだけを入力する。生HTMLの自動抽出ではない。入力は `{"characters":[...]}`。主なフィールドは `name_ja`（掲載された日本語正式名）、`formation`、`element`、BWIKIの `dexNo`、`source_url`、必要に応じて `image_source`、`race`、`shot`、`battleType`、`rarity`、`acquisition`、`abilities`（base/gauge/connect/shot/assistの明示アイテム配列）、`statRows`（各行 level、basis、hp、attack、speed）とする。basis は raw / bonus / with_tasu / gauge_with_tasu。最大LV表示だけでbasisを決めない。未対応語彙・不明な取得方法・数値の基準は未解決とし、他方で補完できても警告を保存。未対応アビリティが含まれるグループを完全な一覧と偽らない。失敗した行の同一性もマージ時の重複検査に渡す。
+
+```sh
+python scripts/source_normalize.py --source bwiki --input review-input/bwiki-reviewed.json --output review-data/bwiki.json
+python scripts/source_normalize.py --source gamewith --input review-input/gamewith-reviewed.json --output review-data/gamewith.json
+python scripts/source_merge.py --bwiki review-data/bwiki.json --gamewith review-data/gamewith.json --output review-output/merged.json
+```
+
+### 進化と画像の統合レビュー（source_review_bridge.py）
+
+既存previewの `catalog/terminal-candidate` を読み取り専用で指定。manifestと全detailsの対応・歴史No.の承認済みretiredToを検証する。旧出典を新URLに置き換えず、同じNo.の身元・属性・形態等の競合を隔離。収集元ページが同じ、同じ名前、No.が隣接するだけでは進化関係と見なさない。別ファイルの明示レビュー済みの進化辺を入力する（例では架空の番号/URL）。
+`[{"from":101,"to":102,"kind":"evolution","reviewed":true,"evidence":[{"source":"bwiki","url":"https://wiki.biligame.com/gwdz/Test","from":101,"to":102}]}]`
+出典・対象・段階・属性・入手方法が確認できない辺、重複や同段階の絵違い推定は隔離する。複数終端の分岐をすべてレビュー候補として残す。画像検査は別途許可済みのローカル画像を入力したときにファイル形式/寸法/ハッシュを読み取り比較するだけ。既存アイコンは変更しない。これは画像一致・認識精度・利用許諾を証明するものではない。
+
+```sh
+python scripts/source_review_bridge.py --catalog /path/to/preview/catalog/terminal-candidate --staged review-output/merged.json --relationships review-input/reviewed-relationships.json --output review-output/bridge.json
+# オプション: --proposed-icons /path/to/authorized/local-icons (No.webp/png/jpg/jpeg)
+python -m unittest discover -s scripts -p 'test_full_source*.py' -v
+```
+
+出力は非公開レビュー用のみ。既存プレビューのplanner・apply・classification・認識pack・本番I/Oには未接続。実地の資料としてBWIKI/GameWithのスカーレット9598–9600の公開事実を手作業で正規化し、実際のpreview 0095 detail shardの既存66体を保持したまま9598→9599/9600の2分岐をレビュー候補として確認した。画像は未取得で、素のステータス不足も残る。現行terminal_detail.pyにはタス未掲載時にタス後合計を拒否する前提があるため、直接掲載された合計値を正しく扱う契約変更とランタイム回帰の検証が次の課題。認識精度の確認は実画像を許可された形で取得できてからとする。

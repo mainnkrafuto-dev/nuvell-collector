@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/source_merge.py', 'scripts/test_full_source_merge.py']
+    paths: ['scripts/source_*.py', 'scripts/test_full_source*.py']
   pull_request:
     branches: [main]
 permissions:

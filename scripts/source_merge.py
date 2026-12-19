@@ -157,6 +157,11 @@ def normalize(source, row):
                     isinstance(x, str) and x.strip() for x in val):
                 raise ValueError('invalid metadata: ' + label)
             result[field][label] = val
+    notes=row.get('normalizationIssues',[])
+    if not isinstance(notes,list) or any(not isinstance(x,str) for x in notes):
+        raise ValueError('invalid normalization issues')
+    if notes:
+        result['normalizationIssues']=list(notes)
     if source == 'bwiki' and row.get('image_source') is not None:
         result['image_source'] = checked_url(source, row['image_source'], image=True)
     return key, result
@@ -212,6 +217,9 @@ def merge(bwiki, gamewith):
                    sourceEvidence=sources, fieldSources={**dict.fromkeys(('dexNo', 'formation'), ['bwiki']),
                    **dict.fromkeys(('name', 'element'), list(SOURCES))},
                    status='staged', publishable=False, issues=[])
+        row['normalizationIssues']={s:list(r.get('normalizationIssues',[])) for s,r in zip(SOURCES,(w,g))}
+        for source,notes in row['normalizationIssues'].items():
+            row['issues'].extend('normalization: '+source+': '+note for note in notes)
         if row['image_source']:
             row['fieldSources']['image_source'] = ['bwiki']
         else:
@@ -281,8 +289,18 @@ def main():
     # Output is deliberately separate from every published/Collector catalog.
     if 'catalog' in args.output.resolve().parts:
         raise SystemExit('Use a separate review directory, not catalog/')
-    read = lambda path: json.loads(path.read_text(encoding='utf-8'))['characters']
-    data = merge(read(args.bwiki), read(args.gamewith))
+    def read(path,source):
+        payload=json.loads(path.read_text(encoding='utf-8'))
+        if payload.get('source',source)!=source:
+            raise ValueError('source batch mismatch')
+        rejected=payload.get('rejectedIdentityRows',[])
+        if not isinstance(rejected,list) or len(rejected)>len(payload.get('normalizationErrors',[])):
+            raise ValueError('invalid rejected identities')
+        return payload['characters']+rejected, payload.get('normalizationErrors',[])
+    b,be=read(args.bwiki,'bwiki')
+    g,ge=read(args.gamewith,'gamewith')
+    data=merge(b,g)
+    data['normalizationErrors']={'bwiki':be,'gamewith':ge}
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open('x', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
