@@ -219,10 +219,10 @@ def collect(net, manifest, bw_urls=(), gw_urls=()):
 def stage(report, manifest, published):
     raw = report['extracted']
     corroborate_maximums(raw['bwiki'], raw['gamewith'])
-    b = adapt_batch('bwiki', {'characters': raw['bwiki']})
+    b = adapt_batch('bwiki', {'characters': raw['bwiki']},allow_absent_element=True)
     g = adapt_batch('gamewith', {'characters': raw['gamewith']})
     combined = merge(b['characters']+b['rejectedIdentityRows'],
-                     g['characters']+g['rejectedIdentityRows'])
+                     g['characters']+g['rejectedIdentityRows'],allow_complementary=True)
     combined['normalizationErrors'] = {'bwiki': b['normalizationErrors'], 'gamewith': g['normalizationErrors']}
     bridge = review(manifest, published, combined, [])
     return combined, bridge

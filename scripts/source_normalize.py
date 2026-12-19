@@ -70,6 +70,23 @@ ABILITY.update({
     '初击克星':'ファーストキラー','Fキラー':'ファーストキラー',
     'SS回合急速':'SSターンヘイスト','SSヘイスト':'SSターンヘイスト',
 })
+# Exact bilingual labels compared on the five 2026 Christmas collaboration
+# forms; no generic suffix translation, and unknown groups still fail closed.
+ABILITY.update({
+    '扫雷者':'マインスイーパー','MS':'マインスイーパー',
+    '扫雷者M':'マインスイーパーM','MSM':'マインスイーパーM',
+    '超扫雷者M':'超マインスイーパーM','超MSM':'超マインスイーパーM',
+    '超扫雷者L':'超マインスイーパーL','超MSL':'超マインスイーパーL',
+    '弱点克星L':'弱点キラーL','超阻停镭射M':'超レーザーストップM','超LSM':'超レーザーストップM',
+    '反转移壁':'アンチ転送壁','反転送壁':'アンチ転送壁',
+    '超反转移壁':'超アンチ転送壁','超反転送壁':'超アンチ転送壁',
+    '护罩':'バリア','反魔法阵':'アンチ魔法陣','反魔法陣':'アンチ魔法陣',
+    '魔封EL':'魔封じEL','魔封':'魔封じ','灵魂窃取L':'ソウルスティールL',
+    'SS回合缩减':'SSターン短縮','SS短縮':'SSターン短縮',
+    '长力量模式':'ロングパワーモード','Lパワーモード':'ロングパワーモード',
+    '回血M':'リジェネM','墙壁增幅M':'壁ブーストM','反減速床':'アンチ減速床',
+    '反減速壁':'アンチ減速壁','超反減速壁':'超アンチ減速壁',
+})
 ABILITY.update({v:v for v in tuple(ABILITY.values())})
 ABILITY_FIELDS={'base':'アビリティ','gauge':'ゲージショット','connect':'コネクトスキル',
                 'shot':'ショットスキル','assist':'アシストスキル'}
@@ -83,7 +100,7 @@ def token(value):
     return unicodedata.normalize('NFKC',value).strip() if isinstance(value,str) else value
 
 
-def adapt(source, raw):
+def adapt(source, raw, *, allow_absent_element=False):
     if source not in SOURCES or not isinstance(raw,dict):
         raise ValueError('invalid raw source record')
     notes=raw.get('extractionIssues',[])
@@ -168,17 +185,17 @@ def adapt(source, raw):
                                                    'abilities':names,'subtexts':[],'lines':[]}] if names else [])
     if 'skillFacts' in raw:norm['skillFacts']=raw['skillFacts']
     # Reject invalid identity/URL using the same downstream contract.
-    _, validated=normalize(source,norm)
+    _, validated=normalize(source,norm,allow_absent_element=allow_absent_element and source=='bwiki' and raw.get('element') is None)
     validated['normalizationIssues']=issues
     return validated
 
 
-def adapt_batch(source, data):
+def adapt_batch(source, data, *, allow_absent_element=False):
     if not isinstance(data,dict) or not isinstance(data.get('characters'),list):
         raise ValueError('expected characters array')
     rows=[];errors=[];rejected=[]
     for row in data['characters']:
-        try:rows.append(adapt(source,row))
+        try:rows.append(adapt(source,row,allow_absent_element=allow_absent_element))
         except (ValueError,TypeError,KeyError,AttributeError) as exc:
             errors.append({'dexNo':row.get('dexNo') if isinstance(row,dict) else None,'reason':str(exc)})
             if isinstance(row,dict):

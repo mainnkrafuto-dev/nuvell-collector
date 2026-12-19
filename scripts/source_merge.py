@@ -144,7 +144,7 @@ def skill_value(label,val):
     raise ValueError('unknown skill fact')
 
 
-def normalize(source, row):
+def normalize(source, row, *, allow_absent_element=False):
     if not isinstance(row, dict):
         raise ValueError('record is not an object')
     url = checked_url(source, row.get('source_url'))
@@ -153,7 +153,7 @@ def normalize(source, row):
     if (source == 'bwiki' or n is not None) and not valid_dex(n):
         raise ValueError('invalid dex number')
     element = row.get('element')
-    if element not in ELEMENTS:
+    if element not in ELEMENTS and not (source=='bwiki' and element is None and allow_absent_element):
         raise ValueError('missing or invalid element')
     result = dict(name=row['name'], formation=key[1], element=element,
                   source_url=url, dexNo=n)
@@ -200,7 +200,22 @@ def normalize(source, row):
     return key, result
 
 
-def merge(bwiki, gamewith):
+def complementary_identity(w,g):
+    # Missing (not contradictory) primary attribute can be complemented only
+    # on exact unique full-name/form pairs with independent matching rarity,
+    # species, battle type and the complete same non-empty base ability set.
+    if w.get('element') is not None or g.get('element') not in ELEMENTS:return False
+    if not all(present(w.get(k)) and w[k]==g.get(k) for k in ('race','battleType','rarity')):return False
+    if w.get('shot') is not None and w['shot']!=g.get('shot'):return False
+    if not present(g.get('shot')):return False
+    a,b=(r.get('abilityRows',{}) for r in (w,g))
+    labels={'アビリティ','ゲージショット','コネクトスキル','ショットスキル','アシストスキル'}
+    if not a.get('アビリティ') or any(a.get(k)!=b.get(k) for k in labels):return False
+    if any('unmapped ability' in note or 'unmapped shot' in note for r in (w,g) for note in r.get('normalizationIssues',[])):return False
+    return True
+
+
+def merge(bwiki, gamewith, *, allow_complementary=False):
     """Return non-publishable candidates, conflicts and unmatched source rows.
 
     BWIKI owns dex/image identity; GameWith supplies Japanese traits where available.
@@ -221,7 +236,7 @@ def merge(bwiki, gamewith):
                 if source == 'bwiki' and valid_dex(n):
                     dex_counts[n] += 1
             try:
-                key, record = normalize(source, row)
+                key, record = normalize(source, row,allow_absent_element=allow_complementary and source=='bwiki' and row.get('element') is None and "missing explicit attribute/hit type" in row.get('normalizationIssues',[]))
                 results[source][key].append(record)
             except (ValueError, TypeError, KeyError, AttributeError) as exc:
                 if isinstance(row, dict):
@@ -241,15 +256,19 @@ def merge(bwiki, gamewith):
             continue
         w, g = w[0], g[0]
         n = w['dexNo']
-        if dex_counts[n] != 1 or w['element'] != g['element'] or (g['dexNo'] is not None and g['dexNo'] != n):
+        complement=allow_complementary and complementary_identity(w,g)
+        if dex_counts[n] != 1 or (w['element'] != g['element'] and not complement) or (g['dexNo'] is not None and g['dexNo'] != n):
             review.append(dict(dexNo=n, reason='conflicting dex or element'))
             continue
         sources = {s: r['source_url'] for s, r in zip(SOURCES, (w, g))}
-        row = dict(dexNo=n, name=g['name'], element=w['element'], formation=w['formation'],
+        row = dict(dexNo=n, name=g['name'], element=g['element'] if complement else w['element'], formation=w['formation'],
                    source_url=w['source_url'], image_source=w.get('image_source'),
                    sourceEvidence=sources, fieldSources={**dict.fromkeys(('dexNo', 'formation'), ['bwiki']),
                    **dict.fromkeys(('name', 'element'), list(SOURCES))},
                    status='staged', publishable=False, issues=[])
+        if complement:
+            row['fieldSources']['element']=['gamewith']
+            row['identityVerification']='unique_exact_form_and_matching_abilities'
         row['normalizationIssues']={s:list(r.get('normalizationIssues',[])) for s,r in zip(SOURCES,(w,g))}
         for source,notes in row['normalizationIssues'].items():
             row['issues'].extend('normalization: '+source+': '+note for note in notes)

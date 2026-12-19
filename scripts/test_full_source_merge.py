@@ -51,6 +51,20 @@ class SourceMergeTests(unittest.TestCase):
         self.assertEqual(len(result['review']),0)
         self.assertTrue(all('familyId' not in r for r in result['characters']))
 
+    def test_complementary_identity_requires_complete_independent_match(self):
+        ability={'アビリティ':[{'label':'アビリティ','text':'アンチワープ','abilities':['アンチワープ']}]}
+        facts={'rarity':6,'race':'亜人','battleType':'パワー','abilityRows':ability}
+        w=row(element=None,normalizationIssues=['missing explicit attribute/hit type'],**facts)
+        g=gw(shot='貫通',**facts)
+        self.assertEqual(merge([w],[g])['characters'],[])
+        r=merge([w],[g],allow_complementary=True)['characters'][0]
+        self.assertEqual(r['fieldSources']['element'],['gamewith'])
+        self.assertEqual(r['identityVerification'],'unique_exact_form_and_matching_abilities')
+        for bad in [{**g,'race':'神'},{**g,'abilityRows':{}},{**g,'dexNo':102},{**g,'abilityRows':{**ability,'ゲージショット':[]}}]:
+            self.assertEqual(merge([w],[bad],allow_complementary=True)['characters'],[])
+        self.assertEqual(merge([w,w],[g],allow_complementary=True)['characters'],[])
+        self.assertEqual(merge([{**w,'element':'水'}],[g],allow_complementary=True)['characters'],[])
+        self.assertEqual(merge([{**w,'normalizationIssues':[]}],[g],allow_complementary=True)['characters'],[])
     def test_element_and_explicit_dex_conflicts_quarantine(self):
         for other in [gw(element='水'),gw(dexNo=102)]:
             result=merge([row()],[other])
