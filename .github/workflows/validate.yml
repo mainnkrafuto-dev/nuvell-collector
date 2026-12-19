@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/source_*.py', 'scripts/test_full_source*.py']
+    paths: ['scripts/source_*.py', 'scripts/test_full_source*.py', '.github/workflows/collect-full.yml']
   pull_request:
     branches: [main]
 permissions:

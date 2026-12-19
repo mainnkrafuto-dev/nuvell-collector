@@ -1,27 +1,26 @@
 name: Collect full character data
+run-name: 新キャラ手動収集（確認用）
 on:
-  push:
-    branches: [main]
-    paths: ['scripts/full_network.py', 'scripts/test_full_resilience.py', 'scripts/collect_latest.py', 'scripts/full_parser.py', 'scripts/latest_discovery.py', 'scripts/test_full_latest_retry.py', '.github/workflows/collect-full.yml']
   workflow_dispatch:
     inputs:
-      mode:
-        description: Retired-source offline operation
-        type: choice
-        options: [validate, stop]
-        default: validate
+      bwiki_urls:
+        description: 'BWIKI詳細URL（一覧で見つからない場合のみ、空白区切り・最大4）'
+        required: false
+        type: string
+      gamewith_urls:
+        description: 'GameWith詳細URL（一覧で見つからない場合のみ、空白区切り・最大3）'
+        required: false
+        type: string
 permissions:
   contents: write
-  actions: write
 concurrency:
   group: catalog-collection
   cancel-in-progress: false
 jobs:
-  collect:
-    # The former origin is retired. Only offline validation or explicit stopping remains.
-    if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'validate' || inputs.mode == 'stop')
+  manual:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.run_attempt == 1
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 19
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,163 +28,8 @@ jobs:
           ref: main
       - uses: actions/checkout@v4
         with:
-          repository: mainnkrafuto-dev/nuvell
-          ref: e4f6ed68ad74457556293a49074f07a369ff2ebd
-          path: fixtures
-          sparse-checkout: catalog/branches
-          persist-credentials: false
-      - run: |
-          mkdir -p catalog/branches
-          cp fixtures/catalog/branches/8680.html catalog/branches/
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install requests beautifulsoup4 pillow lxml
-      - name: Validate
-        run: |
-          python -m compileall -q scripts/full_parser.py scripts/full_storage.py scripts/full_network.py scripts/collect_full.py scripts/collect_latest.py scripts/latest_discovery.py
-          python -m unittest discover -s scripts -p 'test_full*.py'
-      - name: Configure
-        env:
-          MODE: ${{ inputs.mode || 'scheduled' }}
-        run: |
-          git config user.name github-actions[bot]
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          PYTHONPATH=scripts python - <<'PY'
-          import os
-          from full_storage import Storage
-          s=Storage('catalog/full')
-          state=s.state()
-          mode=os.environ['MODE']
-          if mode in ('start','resume','stop'):
-              if mode != 'stop' and state.get('manualReview'):
-                  raise SystemExit('Manual review required before resuming')
-              state['enabled']=mode!='stop'
-              if mode=='stop':
-                  import time
-                  state.update(status='stopped', endReason='manual stop', endedAt=time.time())
-              s.save_state(state)
-          PY
-      - name: Collect or validate
-        env:
-          MODE: ${{ inputs.mode || (github.event_name == 'push' && contains(github.event.head_commit.message || '', '[diagnose policy]') && 'diagnose') || 'scheduled' }}
-        run: |
-          if [ "$MODE" = diagnose ]; then
-            echo 'Policy diagnostic only; skip full collection'
-          elif [ "$MODE" = validate ]; then
-            python scripts/collect_full.py --offline
-          elif [ "$MODE" = stop ]; then
-            git add catalog/full
-            git diff --cached --quiet || (git commit -m 'Stop full collection' && git push)
-          else
-            python -u scripts/collect_full.py
-          fi
-      - name: Daily incremental discovery after initial collection
-        if: success()
-        env:
-          MODE: ${{ inputs.mode || (github.event_name == 'push' && contains(github.event.head_commit.message || '', '[diagnose policy]') && 'diagnose') || (github.event_name == 'push' && contains(github.event.head_commit.message || '', '[collect latest]') && 'latest') || 'scheduled' }}
-        run: |
-          if [ "$MODE" = scheduled ] || [ "$MODE" = latest ] || [ "$MODE" = diagnose ]; then python -u scripts/collect_latest.py; fi
-      - name: Continue collection after normal exit or short cooldown
-        if: success()
-        env:
-          GH_TOKEN: ${{ github.token }}
-          MODE: ${{ inputs.mode || 'scheduled' }}
-        run: |
-          if [ "$MODE" = validate ] || [ "$MODE" = stop ]; then exit 0; fi
-          git fetch origin main
-          git show origin/main:catalog/full/progress.json > /tmp/nuvell-progress.json
-          python - <<'PY'
-          import json, os, subprocess, time
-          with open('/tmp/nuvell-progress.json') as f:
-              p = json.load(f)
-          # Keep long cooldowns on the scheduled recovery path.
-          # Only wait when enough of the job's six-hour budget remains.
-          if (p.get('enabled') is True and p.get('status') == 'cooldown'
-              and not p.get('manualReview') and not p.get('reviewRequired')
-              and not p.get('complete') and p.get('endedAt', 0) >= time.time() - 600):
-              delay = max(0, p.get('notBefore', 0) - time.time())
-              if delay <= 3600 and p.get('elapsed', 21600) + delay < 19800:
-                  print(f'Waiting {delay:.0f}s for cooldown expiry', flush=True)
-                  time.sleep(delay + 1)
-                  subprocess.run(['git','fetch','origin','main'],check=True)
-                  p = json.loads(subprocess.check_output(['git','show','origin/main:catalog/full/progress.json'],text=True))
-                  if (p.get('enabled') is True and p.get('status') == 'cooldown'
-                      and not p.get('manualReview') and not p.get('reviewRequired')
-                      and not p.get('complete') and p.get('notBefore',0) <= time.time()):
-                      subprocess.run(['gh','workflow','run','collect-full.yml','--repo',
-                                      os.environ['GITHUB_REPOSITORY'],'--ref','main',
-                                      '-f','mode=continue'],check=True)
-                  raise SystemExit(0)
-          if (p.get('enabled') is True and p.get('status') == 'waiting'
-              and p.get('endReason') == 'time budget exhausted'
-              and not p.get('manualReview') and not p.get('reviewRequired')
-              and not p.get('complete') and p.get('notBefore', 0) <= time.time()
-              and p.get('endedAt', 0) >= time.time() - 600):
-              subprocess.run(['gh', 'workflow', 'run', 'collect-full.yml', '--repo',
-                              os.environ['GITHUB_REPOSITORY'], '--ref', 'main',
-                              '-f', 'mode=continue'], check=True)
-          PY
-      - name: Generate recovery integrity manifests
-        if: failure() || cancelled()
-        run: |
-          if test -d catalog/full; then python scripts/recovery_manifest.py catalog/full; fi
-      - name: Preserve results on failure
-        if: failure() || cancelled()
-        uses: actions/upload-artifact@v4
-        with:
-          name: full-catalog-recovery
-          path: catalog/full/
-          retention-days: 7
-
-  new-source-policy:
-    # A one-time, explicitly requested diagnostic. Never scheduled or automatically retried.
-    if: github.event_name == 'push' && github.run_attempt == 1 && contains(github.event.head_commit.message || '', '[diagnose new sources]')
-    permissions:
-      contents: read
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Offline source-policy and layout tests
-        run: |
-          python -m unittest discover -s scripts -p 'test_full_source_access.py'
-          python -m unittest discover -s scripts -p 'test_full_source_layout_probe.py'
-      - name: Bounded read-only policy and layout diagnosis
-        run: |
-          if test -f catalog/source-policy/progress.json; then cp catalog/source-policy/progress.json /tmp/source-policy-state.json; fi
-          python -u scripts/source_access.py --source bwiki --source gamewith --state /tmp/source-policy-state.json --report /tmp/source-policy-report.json --inspect-sample
-      - name: Retain diagnostic evidence
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: new-source-policy-report
-          path: |
-            /tmp/source-policy-state.json
-            /tmp/source-policy-report.json
-          retention-days: 7
-          if-no-files-found: ignore
-
-  new-source-sample:
-    # Explicit one-time sample only; never a schedule or an automatic retry.
-    if: github.event_name == 'push' && github.run_attempt == 1 && (contains(github.event.head_commit.message || '', '[extract new sources]') || contains(github.event.head_commit.message || '', '[retry BWIKI sample]'))
-    permissions:
-      contents: read
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
           repository: mainnkrafuto-dev/nuvell-preview
-          ref: e438e70493a15737369f71dc44e94ee322e90107
+          ref: main
           path: preview-reference
           sparse-checkout: |
             catalog/terminal-candidate/manifest.json
@@ -195,28 +39,90 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install lxml
-      - name: Verify source boundary and extraction tests offline
+      - run: pip install lxml pillow
+      - name: Offline regression before any source request
+        run: python -m unittest discover -s scripts -p 'test_full_source*.py'
+      - name: Persist exclusive run marker
+        id: lease
         run: |
-          python -m unittest discover -s scripts -p 'test_full_source_access.py'
-          python -m unittest discover -s scripts -p 'test_full_source_html_extract.py'
-          python -m unittest discover -s scripts -p 'test_full_source_sample_collect.py'
-          python -m unittest discover -s scripts -p 'test_full_source_detail_projection.py'
-      - name: Bounded sample and read-only catalog comparison
+          set -eu
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python - <<'PY'
+          import json, os, time
+          from pathlib import Path
+          p=Path('catalog/source-policy/manual-update.json')
+          state=json.loads(p.read_text())
+          if state.get('status')=='running':
+              raise SystemExit('Previous run has an unresolved checkpoint. Recover its artifact before any further requests.')
+          p.write_text(json.dumps({'schema':1,'status':'running','runId':os.environ['GITHUB_RUN_ID'],
+              'startedAt':time.time(),'publishable':False},indent=2)+'\n')
+          PY
+          git add catalog/source-policy/manual-update.json
+          git commit -m 'Record explicit manual catalog run'
+          git push origin HEAD:main
+      - name: Collect and compare candidate records
+        id: collect
         env:
-          REUSE_GAMEWITH: ${{ contains(github.event.head_commit.message || '', '[retry BWIKI sample]') }}
+          BWIKI_URLS: ${{ inputs.bwiki_urls }}
+          GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
         run: |
-          cp catalog/source-policy/progress.json /tmp/source-policy-state.json
-          args=()
-          if [ "$REUSE_GAMEWITH" = true ]; then args+=(--reuse-gamewith catalog/source-policy/sample-initial-extraction.json); fi
-          python -u scripts/source_sample_collect.py --state /tmp/source-policy-state.json --output /tmp/dual-source-sample --catalog preview-reference/catalog/terminal-candidate "${args[@]}"
-      - name: Retain state and factual candidate evidence
-        if: always()
+          python -u scripts/source_manual_update.py \
+            --state catalog/source-policy/progress.json \
+            --catalog preview-reference/catalog/terminal-candidate \
+            --output /tmp/manual-collection \
+            --bwiki "$BWIKI_URLS" --gamewith "$GAMEWITH_URLS"
+      - name: Persist checkpoint and manual review
+        if: always() && steps.lease.outcome == 'success'
+        env:
+          COLLECT_OUTCOME: ${{ steps.collect.outcome }}
+        run: |
+          set -eu
+          python - <<'PY'
+          import json, os, time, subprocess
+          from pathlib import Path
+          root=Path('catalog/source-policy')
+          p=root/'manual-update.json'
+          state=json.loads(p.read_text())
+          assert state['runId']==os.environ['GITHUB_RUN_ID'] and state['status']=='running'
+          report=Path('/tmp/manual-collection/summary.json')
+          ok=os.environ['COLLECT_OUTCOME']=='success' and report.is_file()
+          state.update(status='review' if ok else 'failed', endedAt=time.time(),
+                       referenceRevision=subprocess.check_output(['git','-C','preview-reference','rev-parse','HEAD'],text=True).strip())
+          if ok:
+              summary=json.loads(report.read_text())
+              state.update(status=summary['status'],observedNewDexNos=summary['observedNewDexNos'],
+                           stagedNewDexNos=summary['stagedNewDexNos'],requests=summary['requests'])
+              out=root/'manual-review'
+              out.mkdir(exist_ok=True)
+              for file in ('extraction.json','merged.json','bridge.json','detail-projection.json','summary.json'):
+                  (out/file).write_bytes((report.parent/file).read_bytes())
+          p.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
+          PY
+          git add catalog/source-policy/progress.json catalog/source-policy/manual-update.json
+          if test -d catalog/source-policy/manual-review; then git add catalog/source-policy/manual-review; fi
+          git commit -m 'Persist manual catalog review and access checkpoint'
+          git push origin HEAD:main
+          if test -f /tmp/manual-collection/summary.json; then
+            python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+          s=json.loads(Path('/tmp/manual-collection/summary.json').read_text())
+          print('## 収集候補（本番未反映）')
+          print('検出No.:', ', '.join(map(str,s['observedNewDexNos'])) or '未確認')
+          print('統合候補No.:', ', '.join(map(str,s['stagedNewDexNos'])) or '未確認')
+          print('既存データ保持:',s['preservedActiveCount'],'体＋履歴',s['preservedHistoricalCount'],'体')
+          print('画像取得なし。索引網羅性・公開可否は未確認。')
+          PY
+          fi
+      - name: Retain report and access checkpoint even on interruption
+        if: always() && steps.lease.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
-          name: dual-source-sample-review
+          name: manual-character-review-${{ github.run_id }}
           path: |
-            /tmp/source-policy-state.json
-            /tmp/dual-source-sample/
-          retention-days: 7
-          if-no-files-found: ignore
+            /tmp/manual-collection/
+            catalog/source-policy/progress.json
+            catalog/source-policy/manual-update.json
+          retention-days: 30
+          if-no-files-found: warn
