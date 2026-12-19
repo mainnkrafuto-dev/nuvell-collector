@@ -3,7 +3,7 @@ import re
 from urllib.parse import urljoin, unquote, urlsplit
 
 from lxml import html
-from source_access import BWIKI, GAMEWITH, BWIKI_IMAGE, scope_url, PolicyStop
+from source_access import BWIKI, GAMEWITH, BWIKI_IMAGE, GAMEWITH_IMAGE, scope_url, PolicyStop
 from source_layout_probe import BAD_TITLE
 from source_normalize import FORMS, ELEMENT, RACE, BATTLE, SHOT, LEVELS, ACQUISITION
 from source_merge import normalize_stat, norm_name, norm_form
@@ -356,8 +356,29 @@ def gw_stats(t):
 def extract_gamewith(body,url):
     s=parse_document(body,url,GAMEWITH)
     records=[];errors=[]
+    # GameWith's compact status icon is independently numbered and explicitly
+    # labelled with the complete Japanese form name. A gallery/portrait,
+    # guessed URL, abbreviated label, or conflicting pair is not evidence.
+    icons={}
+    for i in desc(s,'img'):
+        label=(i.get('alt') or '').strip()
+        if not label.endswith('アイコン'):continue
+        try:key=norm_name(label.removesuffix('アイコン'))
+        except ValueError:continue
+        for attr in ('data-src','src'):
+            u=i.get(attr)
+            if not u:continue
+            try:host,absolute=scope_url(urljoin(url,u))
+            except PolicyStop:continue
+            if host!=GAMEWITH_IMAGE:continue
+            n=int(re.search(r'/(\d+)\.jpg$',urlsplit(absolute).path)[1])
+            icons.setdefault(key,set()).add((n,absolute))
     for m,nodes in gw_sections(s):
         r={'name_ja':m[2],'formation':m[3],'rarity':int(m[1]),'source_url':url,'abilities':{},'statRows':[],'extractionIssues':[]}
+        matches=icons.get(norm_name(r['name_ja']),set())
+        if len(matches)==1:
+            n,icon=next(iter(matches))
+            r['iconEvidence']={'dexNo':n,'url':icon,'label':r['name_ja']+'アイコン'}
         blocks=[x for x in nodes if x.tag=='div' and cls(x,'q_shousai')]
         status=[x for x in nodes if x.tag=='div' and cls(x,'q_shousai_status')]
         if len(blocks)!=1:

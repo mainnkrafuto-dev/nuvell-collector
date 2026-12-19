@@ -21,11 +21,13 @@ LEGACY_AGENT = 'nuvell-catalog/2.0'
 BWIKI = 'wiki.biligame.com'
 BWIKI_IMAGE = 'patchwiki.biligame.com'
 GAMEWITH = 'xn--eckwa2aa3a9c8j8bve9d.gamewith.jp'
-ORIGINS = {'bwiki': (BWIKI, BWIKI_IMAGE), 'gamewith': (GAMEWITH,)}
+GAMEWITH_IMAGE = 'img.gamewith.jp'
+ORIGINS = {'bwiki': (BWIKI, BWIKI_IMAGE), 'gamewith': (GAMEWITH, GAMEWITH_IMAGE)}
 SAMPLES = {
     BWIKI: '/gwdz/鲜血·绯红',
     BWIKI_IMAGE: '/images/gwdz/',
     GAMEWITH: '/article/show/595121',
+    GAMEWITH_IMAGE: '/article_tools/monst/gacha/9599.jpg',
 }
 MIN_SPACING = 80.0
 MAX_ROBOTS_BYTES = 512 * 1024
@@ -67,6 +69,8 @@ def scope_url(url):
         allowed=u.path.startswith('/images/gwdz/') and decoded.startswith('/images/gwdz/') and len(decoded)>13
     elif host==GAMEWITH:
         allowed=bool(re.fullmatch(r'/article/show/[0-9]+/?',u.path))
+    elif host==GAMEWITH_IMAGE:
+        allowed=bool(re.fullmatch(r'/article_tools/monst/gacha/[1-9][0-9]*\.jpg',u.path))
     else:
         allowed=False
     if not allowed:
@@ -280,7 +284,7 @@ class Network:
         if not all(robots_allows(self.policies[host],a,path) for a in (AGENT,LEGACY_AGENT)):
             # Path denial is not bypassed using another UA, host, redirect or mirror.
             raise PolicyStop('robots disallows this path')
-        limit=MAX_IMAGE_BYTES if host==BWIKI_IMAGE else MAX_HTML_BYTES
+        limit=MAX_IMAGE_BYTES if host in (BWIKI_IMAGE,GAMEWITH_IMAGE) else MAX_HTML_BYTES
         before=self.requests
         try:status,body=self.request(host,url,limit)
         finally:self.content_requests+=self.requests-before

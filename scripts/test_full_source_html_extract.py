@@ -58,6 +58,12 @@ class ExtractTests(unittest.TestCase):
         self.assertEqual([r['name_ja'] for r in a['characters']],['テスト','別テスト'])
         self.assertEqual(a['characters'][1]['statRows'][1]['attack'],'240')
         self.assertEqual(a['characters'][1]['statRows'][1]['hp'],'100')
+    def test_exact_labelled_icon(self):
+        icon='<img alt="テストアイコン" src="https://img.gamewith.jp/article_tools/monst/gacha/123.jpg">'
+        a=gamewith(gw()+icon)['characters'][0]
+        self.assertEqual(a['iconEvidence']['dexNo'],123)
+        self.assertNotIn('iconEvidence',gamewith(gw()+icon.replace('テストアイコン','別テストアイコン'))['characters'][0])
+        self.assertNotIn('iconEvidence',gamewith(gw()+icon+icon.replace('/123.jpg','/124.jpg'))['characters'][0])
     def test_gamewith_ambiguous_detail_is_not_identity(self):
         a=gamewith(gw(extra='<div class="q_shousai"></div>'))['characters'][0]
         self.assertNotIn('element',a)

@@ -3,12 +3,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from source_access import (AGENT, LEGACY_AGENT, BWIKI, BWIKI_IMAGE, GAMEWITH,
+from source_access import (AGENT, LEGACY_AGENT, BWIKI, BWIKI_IMAGE, GAMEWITH, GAMEWITH_IMAGE,
     Network, PolicyStop, parse_robots, robots_allows, robots_delay, scope_url)
 
 PAGE='https://wiki.biligame.com/gwdz/Test'
 ICON='https://patchwiki.biligame.com/images/gwdz/a/aa/Q101.png'
 GW='https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/123'
+GW_ICON='https://img.gamewith.jp/article_tools/monst/gacha/9599.jpg'
 
 
 class Fake:
@@ -32,7 +33,7 @@ class SourceAccessTests(unittest.TestCase):
                        sleep=self.fake.sleep,deadline=self.fake.clock()+1000)
 
     def test_exact_authorized_hosts_and_paths(self):
-        for url,host in ((PAGE,BWIKI),(ICON,BWIKI_IMAGE),(GW,GAMEWITH)):
+        for url,host in ((PAGE,BWIKI),(ICON,BWIKI_IMAGE),(GW,GAMEWITH),(GW_ICON,GAMEWITH_IMAGE)):
             self.assertEqual(scope_url(url)[0],host)
         for url in ('https://game.technophere.com/monst/char/123/',
                     'https://www.monster-strike.com/news/x',
@@ -44,7 +45,7 @@ class SourceAccessTests(unittest.TestCase):
                     'https://wiki.biligame.com/gwdz/Test?private=1',
                     'https://wiki.biligame.com/gwdz/Test#fragment',
                     'https://someone@wiki.biligame.com/gwdz/Test',
-                    'http://wiki.biligame.com/gwdz/Test'):
+                    'http://wiki.biligame.com/gwdz/Test','https://img.gamewith.jp/article_tools/monst/gacha/9599.jpg?x=1','https://img.gamewith.jp/article_tools/other/9599.jpg'):
             with self.subTest(url=url),self.assertRaises(PolicyStop):scope_url(url)
 
     def test_permission_source_gate(self):
@@ -148,6 +149,22 @@ class SourceAccessTests(unittest.TestCase):
         with self.assertRaises(PolicyStop):n.fetch(ICON)
         self.assertEqual([x[0] for x in self.fake.calls],
                          ['https://'+BWIKI+'/robots.txt','https://'+BWIKI_IMAGE+'/robots.txt'])
+
+    def test_independent_gamewith_icon_policy(self):
+        robot='https://'+GAMEWITH_IMAGE+'/robots.txt'
+        n=self.net(('gamewith',))
+        self.fake.replies[robot]=(200,{},b'User-agent: *\nDisallow: /article_tools/monst/gacha/')
+        with self.assertRaises(PolicyStop):n.fetch(GW_ICON)
+        self.assertEqual([v[0] for v in self.fake.calls],[robot])
+        self.assertFalse(any(BWIKI_IMAGE in v[0] for v in self.fake.calls))
+
+    def test_gamewith_icon_permission_scope_and_spacing(self):
+        n=self.net()
+        with self.assertRaises(PolicyStop):n.fetch(GW_ICON)
+        self.assertEqual(self.fake.calls,[])
+        n=self.net(('gamewith',));self.assertEqual(n.fetch(GW_ICON),b'data')
+        self.assertGreaterEqual(self.fake.calls[1][2]-self.fake.calls[0][2],80)
+        self.assertEqual(self.fake.calls[1][1],2000000)
 
 
 if __name__=='__main__':unittest.main()
