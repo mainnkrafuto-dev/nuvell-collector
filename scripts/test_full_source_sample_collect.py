@@ -28,6 +28,13 @@ class SampleTests(unittest.TestCase):
         self.assertEqual([x['dexNo'] for x in staged['characters']],[9598,9599,9600])
         self.assertEqual(bridge['candidateReview'][0]['recognitionTargets'],[9599,9600])
         self.assertFalse(bridge['publishable'])
+    def test_reuse_gamewith_without_further_network(self):
+        first=collect(NetworkFixture())
+        n=NetworkFixture();r=collect(n,first)
+        self.assertEqual(n.requests,3)
+        self.assertTrue(r['reusedGameWith'])
+        self.assertTrue(r['completeSample'])
+        self.assertFalse(any(v==GAMEWITH or v==PLAN[1][2] for _,v in n.calls))
     def test_denied_origin_never_retried(self):
         n=NetworkFixture(BWIKI);report=collect(n)
         self.assertFalse(report['completeSample'])

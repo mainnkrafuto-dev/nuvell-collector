@@ -35,6 +35,9 @@ class ExtractTests(unittest.TestCase):
         self.assertEqual(a['characters'][0]['observedMaximums'][0]['attack'],'200')
         self.assertEqual(a['characters'][0]['abilities']['base'],['反传送'])
         self.assertTrue(a['characters'][0]['image_source'].endswith('Q123.png'))
+    def test_live_header_name_in_same_cell(self):
+        a=extract_bwiki(doc(wiki().replace('兽神化前</th></tr><tr><th>テスト','兽神化前 テスト')),BW)
+        self.assertEqual(a['characters'][0]['name_ja'],'テスト')
     def test_bwiki_single_scope(self):
         self.assertEqual(extract_bwiki(doc(wiki(tab=False)),BW)['characters'][0]['dexNo'],123)
     def test_bwiki_foreign_icon_never_adopted(self):

@@ -173,7 +173,7 @@ jobs:
 
   new-source-sample:
     # Explicit one-time sample only; never a schedule or an automatic retry.
-    if: github.event_name == 'push' && github.run_attempt == 1 && contains(github.event.head_commit.message || '', '[extract new sources]')
+    if: github.event_name == 'push' && github.run_attempt == 1 && (contains(github.event.head_commit.message || '', '[extract new sources]') || contains(github.event.head_commit.message || '', '[retry BWIKI sample]'))
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -201,10 +201,15 @@ jobs:
           python -m unittest discover -s scripts -p 'test_full_source_access.py'
           python -m unittest discover -s scripts -p 'test_full_source_html_extract.py'
           python -m unittest discover -s scripts -p 'test_full_source_sample_collect.py'
+          python -m unittest discover -s scripts -p 'test_full_source_detail_projection.py'
       - name: Bounded sample and read-only catalog comparison
+        env:
+          REUSE_GAMEWITH: ${{ contains(github.event.head_commit.message || '', '[retry BWIKI sample]') }}
         run: |
           cp catalog/source-policy/progress.json /tmp/source-policy-state.json
-          python -u scripts/source_sample_collect.py --state /tmp/source-policy-state.json --output /tmp/dual-source-sample --catalog preview-reference/catalog/terminal-candidate
+          args=()
+          if [ "$REUSE_GAMEWITH" = true ]; then args+=(--reuse-gamewith catalog/source-policy/sample-initial-extraction.json); fi
+          python -u scripts/source_sample_collect.py --state /tmp/source-policy-state.json --output /tmp/dual-source-sample --catalog preview-reference/catalog/terminal-candidate "${args[@]}"
       - name: Retain state and factual candidate evidence
         if: always()
         uses: actions/upload-artifact@v4

@@ -10,6 +10,7 @@ from source_html_extract import extract_bwiki, extract_gamewith, corroborate_max
 from source_normalize import adapt_batch
 from source_merge import merge
 from source_review_bridge import read, review
+from source_detail_projection import project_batch
 
 FRESH='https://'+BWIKI+'/gwdz/鲜血·绯红'
 OATH='https://'+BWIKI+'/gwdz/誓约·绯红'
@@ -23,13 +24,31 @@ def save(out,name,data):
         json.dump(data,f,ensure_ascii=False,indent=2);f.write('\n')
 
 
-def collect(net):
+def reusable_gamewith(prior):
+    if prior.get('mode')!='bounded_source_sample' or prior.get('publishable') is not False:
+        raise ValueError('not a prior bounded extraction')
+    pages=[x for x in prior.get('pages',[]) if x.get('url')==GW and x.get('status')=='parsed']
+    rows=prior.get('extracted',{}).get('gamewith',[])
+    if len(pages)!=1 or len(rows)!=3 or any(x.get('source_url')!=GW for x in rows):
+        raise ValueError('previous GameWith sample not verified')
+    normalized=adapt_batch('gamewith',{'characters':rows})
+    if len(normalized['characters'])!=3 or normalized['normalizationErrors']:
+        raise ValueError('prior sample normalization failed')
+    return rows
+
+
+def collect(net,prior=None):
+    reused=reusable_gamewith(prior) if prior is not None else None
     policies={};blocked=set()
-    for host in (BWIKI,GAMEWITH):
+    for host in (BWIKI,) if reused is not None else (BWIKI,GAMEWITH):
         try:policies[host]=net.policy(host)
         except PolicyStop as exc:blocked.add(host);policies[host]={'error':str(exc)}
     raw={'bwiki':[],'gamewith':[]};pages=[];complete=True
     for source,host,url,expected in PLAN:
+        if source=='gamewith' and reused is not None:
+            raw[source].extend(reused)
+            pages.append({'source':source,'url':url,'status':'reused_verified_sample','rows':len(reused),'errors':[]})
+            continue
         if host in blocked:
             complete=False;pages.append({'source':source,'url':url,'status':'not_attempted_host_stopped'});continue
         try:
@@ -51,7 +70,7 @@ def collect(net):
         raw[source].extend(rows)
     return {'mode':'bounded_source_sample','publishable':False,'completeSample':complete,
             'requests':net.requests,'contentRequests':net.content_requests,'successfulContentResponses':net.content_successes,
-            'assetsFetched':False,'origins':policies,'pages':pages,'extracted':raw}
+            'assetsFetched':False,'reusedGameWith':reused is not None,'origins':policies,'pages':pages,'extracted':raw}
 
 
 def stage(report,manifest,published):
@@ -81,6 +100,7 @@ def main():
     p.add_argument('--state',type=Path,required=True)
     p.add_argument('--output',type=Path,required=True)
     p.add_argument('--catalog',type=Path,required=True)
+    p.add_argument('--reuse-gamewith',type=Path,help='reuse previously verified factual extraction; no GameWith network request')
     a=p.parse_args()
     if not a.state.is_file():raise SystemExit('persisted network state required')
     if a.output.exists() or 'catalog' in a.output.resolve().parts:raise SystemExit('new review-only output required')
@@ -91,12 +111,13 @@ def main():
     review(manifest,published,{'mode':'offline_source_review','publishable':False,'characters':[]},[])
     a.output.mkdir(parents=True,exist_ok=False)
     net=Network(('bwiki','gamewith'),a.state,deadline=time.time()+420)
-    report=collect(net)
+    report=collect(net,read(a.reuse_gamewith) if a.reuse_gamewith else None)
     # Always save extraction and status prior to downstream checks.
     save(a.output,'extraction.json',report)
     staged,bridge=stage(report,manifest,published)
     if staged is not None:
         save(a.output,'merged.json',staged);save(a.output,'bridge.json',bridge)
+        save(a.output,'detail-projection.json',project_batch(staged))
     summary={k:v for k,v in report.items() if k!='extracted'}
     summary.update(extractedCounts={k:len(v) for k,v in report['extracted'].items()},
         stagedDexNos=[] if staged is None else [x['dexNo'] for x in staged['characters']],

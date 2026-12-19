@@ -1,0 +1,153 @@
+{
+  "mode": "bounded_source_sample",
+  "publishable": false,
+  "completeSample": false,
+  "requests": 5,
+  "contentRequests": 3,
+  "successfulContentResponses": 3,
+  "assetsFetched": false,
+  "origins": {
+    "wiki.biligame.com": {
+      "httpStatus": 200,
+      "sha256": "b27185b8512bc52c808c602ffa3b7215ff36d1f5609f4f23121295a26b701d21",
+      "checkedAt": "2026-12-19T07:33:59.046119+00:00",
+      "minimumIntervalSeconds": 80.0,
+      "samplePath": "/gwdz/鲜血·绯红",
+      "prefixCheckOnly": false,
+      "sampleAllowed": true
+    },
+    "xn--eckwa2aa3a9c8j8bve9d.gamewith.jp": {
+      "httpStatus": 200,
+      "sha256": "692217f3658d89207ab1075fdbb58cc2be5020c4041f3184a57bb0fb75adf583",
+      "checkedAt": "2026-12-19T07:33:59.751006+00:00",
+      "minimumIntervalSeconds": 80.0,
+      "samplePath": "/article/show/595121",
+      "prefixCheckOnly": false,
+      "sampleAllowed": true
+    }
+  },
+  "pages": [
+    {
+      "source": "bwiki",
+      "url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+      "status": "needs_review",
+      "rows": 0,
+      "errors": [
+        {
+          "reason": "no verified BWIKI form headers"
+        }
+      ],
+      "identityDiagnostics": [
+        {
+          "header": "NO.9598 ★★★★★★ - 兽神化前 スカーレット",
+          "classes": [
+            "",
+            "",
+            "",
+            "resp-tab-content",
+            "resp-tabs-container",
+            "resp-tabs",
+            "main-line-wrap"
+          ],
+          "nearbyJapaneseCells": []
+        },
+        {
+          "header": "NO.9598 绯红 （6★兽神化前）",
+          "classes": [
+            "",
+            "",
+            "",
+            "resp-tab-content",
+            "resp-tabs-container",
+            "resp-tabs",
+            "main-line-wrap"
+          ],
+          "nearbyJapaneseCells": []
+        },
+        {
+          "header": "NO.9599 ★★★★★★ - 兽神化 「鮮血」の魔砲少女 スカーレット",
+          "classes": [
+            "",
+            "",
+            "",
+            "resp-tab-content",
+            "resp-tabs-container",
+            "resp-tabs",
+            "main-line-wrap"
+          ],
+          "nearbyJapaneseCells": []
+        },
+        {
+          "header": "NO.9599 绯红 （6★兽神化）",
+          "classes": [
+            "",
+            "",
+            "",
+            "resp-tab-content",
+            "resp-tabs-container",
+            "resp-tabs",
+            "main-line-wrap"
+          ],
+          "nearbyJapaneseCells": []
+        }
+      ]
+    },
+    {
+      "source": "gamewith",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121",
+      "status": "parsed",
+      "rows": 3,
+      "errors": [],
+      "identityDiagnostics": []
+    },
+    {
+      "source": "bwiki",
+      "url": "https://wiki.biligame.com/gwdz/誓约·绯红",
+      "status": "needs_review",
+      "rows": 0,
+      "errors": [
+        {
+          "reason": "no verified BWIKI form headers"
+        }
+      ],
+      "identityDiagnostics": [
+        {
+          "header": "NO.9600 ★★★★★★ - 兽神化 「誓い」の魔砲少女 スカーレット",
+          "classes": [
+            "",
+            "",
+            "",
+            "resp-tab-content",
+            "resp-tabs-container",
+            "resp-tabs",
+            "main-line-wrap"
+          ],
+          "nearbyJapaneseCells": []
+        },
+        {
+          "header": "NO.9600 绯红 （6★兽神化）",
+          "classes": [
+            "",
+            "",
+            "",
+            "resp-tab-content",
+            "resp-tabs-container",
+            "resp-tabs",
+            "main-line-wrap"
+          ],
+          "nearbyJapaneseCells": []
+        }
+      ]
+    }
+  ],
+  "extractedCounts": {
+    "bwiki": 0,
+    "gamewith": 3
+  },
+  "stagedDexNos": [],
+  "preservedActiveCount": 0,
+  "preservedHistoricalCount": 0,
+  "review": [],
+  "upstreamReview": [],
+  "normalizationErrors": {}
+}

@@ -77,3 +77,9 @@ python -m unittest discover -s scripts -p 'test_full_source*.py' -v
 - source_html_extract.py：lxmlのネットワーク無効HTML解析、BWIKIのNo.＋星数＋形態の詳細ヘッダーとタブ/単一形態スコープ、Qlihuiの当該No.参照、正式日本語名・属性・撃種・戦型・種族・能力等を明示的な行から抽出。関連キャラのNo.やサマリーは採用しない。GameWithの#article-body内、重複するh2#statusを個別セクションとして処理し、q_shousai/q_shousai_statusに限定して詳細/合計値を取得。SS名・ターン/友情名・威力は別の事実候補として保持し、解説文は保存しない。
 - 最大LV表だけではタス強化前後を断定しない。BWIKIのゲージアイコンの有無と同一形態・属性のGameWith明記値が一致した場合に限り基準を付与。それ以外の観測値は別途保持、未確認/不一致を明示する。GameWithのゲージ成功行のHP・速度は直前の明示タス後行と対応する場合に限り補完。確認済み対訳のみ追加し、未対応語彙や欠損を推測しない。
 - source_sample_collect.py：前回の保存済みポリシー状態を必須とし、両詳細ホストのrobots＋BWIKI鮮血/誓約とGameWith595121の各記事のみ（最大5通信）。画像CDN・画像は取得しない。3形態の抽出範囲が揃わない場合は統合を保留。既存previewの固定版 e438e70493a15737369f71dc44e94ee322e90107 のmanifest/details全件に対し読み取り専用照合。自動公開・上書きはなし。明示pushマーカー [extract new sources] の初回のみ。artifactの状態を次回照合前に復元する。
+
+### 初回実抽出と修正（2026-12-19）
+
+- CI [50460412688](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50460412688)：robots2件＋詳細3件の全通信成功、画像0。GameWithの3形態全部で日本語名・属性・種族・撃種・戦型・レア度・アビリティ、タス後値/ゲージ後値、SS名/ターン数・友情名/威力を抽出。BWIKI2ページはNo./星/形態と日本語名が同じthにあるため初期ヘッダー条件が一致せず0形態。統合を安全に停止。既存データは変更なし。全124単体検査CI [50460412689](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50460412689) と旧監査成功。
+- 実HTMLのヘッダー診断で判明した同一th内の日本語名に対応。合成検査追加。初回artifact17298073652の抽出事実と通信stateを保存し、BWIKI側の再検証に限り実ページを再取得（最大3通信）、GameWith側は検証済み3形態を再利用する。制限・待機を引き継ぐ。
+- source_detail_projection.py：直接掲載合計値のレビュー専用表現。タス前/最大値を創作せず、取得根拠、直接掲載/合算確認済みの区別、ゲージ別値を保持。既存詳細のJSローダーは合計値と空のrawを同居させても読み込めることをローカル合成検査で確認。ただし既存公開変換の受入条件は変更せず、公開は保留。

@@ -9,7 +9,7 @@ from source_normalize import FORMS, ELEMENT, RACE, BATTLE, SHOT, LEVELS, ACQUISI
 from source_merge import normalize_stat, norm_name, norm_form
 
 FORM_RX='|'.join(sorted(map(re.escape,FORMS),key=len,reverse=True))
-BW_HEADER=re.compile(r'^NO\.?\s*(\d+)\s*(★{1,6})\s*[-－–—]?\s*('+FORM_RX+r')$',re.I)
+BW_HEADER=re.compile(r'^NO\.?\s*(\d+)\s*(★{1,6})\s*[-－–—]?\s*('+FORM_RX+r')(?:\s+(.+))?$',re.I)
 GW_HEADER=re.compile(r'^[【〖]\s*★([1-6])\s*[】〗]\s*(.+?)\s*[（(]([^（）()]+)[）)]$')
 NUM=re.compile(r'^(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:\s*km/h)?$')
 JP=re.compile(r'[ぁ-ゖァ-ヺー]')
@@ -201,7 +201,9 @@ def extract_bwiki(body,url):
         n=int(m[1]);scope=bw_scope(h,s)
         if scope is None:
             errors.append({'dexNo':n,'reason':'ambiguous form scope'});continue
-        name=bw_name(h,scope)
+        # Observed live layout places the full Japanese name in the same th
+        # as No./stars/form, not in a subsequent table row.
+        name=m[4].strip() if m[4] and 0<len(m[4].strip())<=120 else bw_name(h,scope)
         if not name:
             errors.append({'dexNo':n,'reason':'missing Japanese name in identity table'});continue
         r={'dexNo':n,'name_ja':name,'formation':m[3],'rarity':len(m[2]),'source_url':url}
