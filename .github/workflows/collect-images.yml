@@ -47,6 +47,11 @@ jobs:
           c = read(p, {'autoResume': False})
           s = read(p.parent/'progress.json', {})
           mode = os.environ['MODE']
+          if c.get('legacySourceRetired') and mode not in ('validate','stop'):
+              print('Former source retired; image collection disabled')
+              with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+                  print('run=false',file=f)
+              raise SystemExit(0)
           if mode == 'stop':
               c['autoResume'] = False
               write(p,c)

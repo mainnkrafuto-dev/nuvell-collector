@@ -1,3 +1,4 @@
 {
-  "autoResume": true
+  "autoResume": false,
+  "legacySourceRetired": true
 }

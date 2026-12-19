@@ -1,15 +1,15 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notBefore": 0,
   "failures": 0,
-  "status": "running",
+  "status": "stopped",
   "nextRequestAt": 1797646778.9744322,
   "requestCount": 1,
   "heartbeatAt": 1797646671.81986,
-  "elapsed": 9.799003601074219e-05,
+  "elapsed": 0.00009799003601074219,
   "rateLimitStreak": 0,
   "manualReview": false,
-  "endReason": "Some characters will retry automatically",
+  "endReason": "Former source retired; dual-source migration",
   "endedAt": 1797607467.737683,
   "lastListing": 1796936547.4261663,
   "pendingCount": 1,
@@ -141,5 +141,7 @@
     },
     "minimumIntervalSeconds": 80
   },
-  "lastPolicyDiagnosticAt": 1797577899.9350836
+  "lastPolicyDiagnosticAt": 1797577899.9350836,
+  "paused": true,
+  "legacySourceRetired": true
 }
