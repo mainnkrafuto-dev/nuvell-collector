@@ -1,6 +1,6 @@
 """Form-scoped extraction of factual fields, never publishing or downloading assets."""
 import re
-from urllib.parse import urljoin
+from urllib.parse import urljoin, unquote, urlsplit
 
 from lxml import html
 from source_access import BWIKI, GAMEWITH, BWIKI_IMAGE, scope_url, PolicyStop
@@ -74,12 +74,32 @@ def numbers(c):
     return v.replace(',','').removesuffix('km/h').strip() if NUM.fullmatch(v) else None
 
 
+def icon_labels(img):
+    # MediaWiki can omit alt and expose the file label in the link/title or
+    # thumbnail filename. Only exact known labels are consumed by callers.
+    vals=[img.get('alt'),img.get('title')]
+    a=parent(img,'a')
+    if a is not None:vals.append(a.get('title'))
+    for attr in ('src','data-src'):
+        u=img.get(attr)
+        if u:
+            vals.append(unquote(urlsplit(u).path.rsplit('/',1)[-1]))
+    out=[]
+    for v in vals:
+        if not v:continue
+        v=re.sub(r'^(?:File|文件|ファイル|檔案):','',v.strip(),flags=re.I)
+        v=re.sub(r'^\d+px-','',v)
+        v=re.sub(r'\.png$','',v,flags=re.I)
+        if v:out.append(v)
+    return unique(out)
+
+
 def icon_alt(img):
     return (img.get('alt') or '').strip().removesuffix('.png')
 
 
 def url_for_icon(img,url,n):
-    if icon_alt(img).upper()!=f'Q{n}':return None
+    if f'Q{n}' not in [x.upper() for x in icon_labels(img)]:return None
     v=img.get('data-src') or img.get('src')
     if not v:return None
     try:
@@ -167,7 +187,7 @@ def bw_stat_observations(scope):
             if not value or field in v:bad=True;continue
             v[field]=value
             if field=='attack':
-                gauge=any(re.fullmatch(r'(反射|贯通|貫通)聚能1',icon_alt(i)) for i in desc(c[1],'img'))
+                gauge=any(re.fullmatch(r'(反射|贯通|貫通)聚能1',label) for i in desc(c[1],'img') for label in icon_labels(i))
         try:
             if bad:raise ValueError()
             vals=normalize_stat(v)
@@ -210,12 +230,26 @@ def extract_bwiki(body,url):
         # Attribute and hit-type must occur together in an identity row.
         combos=[]
         for tr in desc(scope,'tr'):
-            a=[icon_alt(i) for i in desc(tr,'img')]
+            a=[label for i in desc(tr,'img') for label in icon_labels(i)]
             e=exactly([x for x in a if x in ELEMENT])
             shot=exactly([x for x in a if x in SHOT])
             if e and shot:combos.append((e,shot))
         ident=exactly(combos)
+        identity_tables=[]
+        for tr in desc(scope,'tr'):
+            vals=[text(c) for c in cells(tr)]
+            if len(vals)==2 and vals[0] in RACE and vals[1] in BATTLE:
+                t=parent(tr,'table')
+                if t is not None and t not in identity_tables:identity_tables.append(t)
+        # Use only the same table as the explicit race/battle row, not the
+        # entire page (friendship and related forms can carry other attributes).
+        if ident is None and len(identity_tables)==1:
+            labels=[label for i in desc(identity_tables[0],'img') for label in icon_labels(i)]
+            elem=exactly([x for x in labels if x in ELEMENT])
+            shot=exactly([x for x in labels if x in SHOT])
+            if elem and shot:ident=(elem,shot)
         if ident:r.update(element=ident[0],shot=ident[1])
+        else:r['identityImageDiagnostics']=[label for t in identity_tables for i in desc(t,'img') for label in icon_labels(i) if len(label)<=60][:24]
         for tr in desc(scope,'tr'):
             vals=[text(c) for c in cells(tr)]
             if len(vals)==2 and vals[0] in RACE and vals[1] in BATTLE:

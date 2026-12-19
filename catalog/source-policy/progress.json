@@ -6,12 +6,12 @@
     "notBefore": 1797750316.627588
   },
   "wiki.biligame.com": {
-    "nextRequestAt": 1797665880.6243932,
-    "lastRequestAt": 1797665799.8334534,
+    "nextRequestAt": 1797666145.6381388,
+    "lastRequestAt": 1797666065.0086768,
     "policy": {
       "httpStatus": 200,
       "sha256": "b27185b8512bc52c808c602ffa3b7215ff36d1f5609f4f23121295a26b701d21",
-      "checkedAt": "2026-12-19T07:33:59.046119+00:00",
+      "checkedAt": "2026-12-19T07:38:23.970991+00:00",
       "minimumIntervalSeconds": 80.0,
       "samplePath": "/gwdz/鲜血·绯红",
       "prefixCheckOnly": false,

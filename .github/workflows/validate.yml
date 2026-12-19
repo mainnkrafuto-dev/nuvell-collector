@@ -41,3 +41,24 @@ jobs:
             image-plan.json
             review-report.json
           retention-days: 7
+
+      - uses: actions/checkout@v4
+        if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message || '', '[replay source sample]') }}
+        with:
+          repository: mainnkrafuto-dev/nuvell-preview
+          ref: e438e70493a15737369f71dc44e94ee322e90107
+          path: preview-reference
+          sparse-checkout: |
+            catalog/terminal-candidate/manifest.json
+            catalog/terminal-candidate/details
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Offline sample replay and whole-catalog verification
+        if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message || '', '[replay source sample]') }}
+        run: python scripts/source_sample_replay.py --extraction catalog/source-policy/sample-retry-extraction.json --evidence catalog/source-policy/sample-reviewed-evidence.json --catalog preview-reference/catalog/terminal-candidate --output /tmp/dual-source-replay
+      - uses: actions/upload-artifact@v4
+        if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message || '', '[replay source sample]') }}
+        with:
+          name: dual-source-offline-replay
+          path: /tmp/dual-source-replay/
+          retention-days: 7

@@ -165,6 +165,7 @@ def adapt(source, raw):
         names=[ABILITY[x] for x in items]
         norm.setdefault('abilityRows',{})[label]=([{'label':label,'text':' / '.join(names),
                                                    'abilities':names,'subtexts':[],'lines':[]}] if names else [])
+    if 'skillFacts' in raw:norm['skillFacts']=raw['skillFacts']
     # Reject invalid identity/URL using the same downstream contract.
     _, validated=normalize(source,norm)
     validated['normalizationIssues']=issues

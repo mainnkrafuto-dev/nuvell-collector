@@ -1,0 +1,109 @@
+{
+  "mode": "bounded_source_sample",
+  "publishable": false,
+  "completeSample": true,
+  "requests": 3,
+  "contentRequests": 2,
+  "successfulContentResponses": 2,
+  "assetsFetched": false,
+  "reusedGameWith": true,
+  "origins": {
+    "wiki.biligame.com": {
+      "httpStatus": 200,
+      "sha256": "b27185b8512bc52c808c602ffa3b7215ff36d1f5609f4f23121295a26b701d21",
+      "checkedAt": "2026-12-19T07:38:23.970991+00:00",
+      "minimumIntervalSeconds": 80.0,
+      "samplePath": "/gwdz/鲜血·绯红",
+      "prefixCheckOnly": false,
+      "sampleAllowed": true
+    }
+  },
+  "pages": [
+    {
+      "source": "bwiki",
+      "url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+      "status": "parsed",
+      "rows": 2,
+      "errors": [],
+      "identityDiagnostics": []
+    },
+    {
+      "source": "gamewith",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121",
+      "status": "reused_verified_sample",
+      "rows": 3,
+      "errors": []
+    },
+    {
+      "source": "bwiki",
+      "url": "https://wiki.biligame.com/gwdz/誓约·绯红",
+      "status": "parsed",
+      "rows": 1,
+      "errors": [],
+      "identityDiagnostics": []
+    }
+  ],
+  "extractedCounts": {
+    "bwiki": 3,
+    "gamewith": 3
+  },
+  "stagedDexNos": [],
+  "preservedActiveCount": 4485,
+  "preservedHistoricalCount": 1,
+  "review": [],
+  "upstreamReview": [
+    {
+      "name": "「誓い」の魔砲少女スカーレット",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "「鮮血」の魔砲少女スカーレット",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "スカーレット",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    }
+  ],
+  "normalizationErrors": {
+    "bwiki": [
+      {
+        "dexNo": 9598,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9599,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9600,
+        "reason": "missing or invalid element"
+      }
+    ],
+    "gamewith": []
+  }
+}

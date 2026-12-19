@@ -1,0 +1,70 @@
+[
+  {
+    "dexNo": 9598,
+    "name_ja": "スカーレット",
+    "formation": "獣神化前",
+    "source_url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+    "reviewed": true,
+    "element": "火",
+    "shot": "反射",
+    "observedMaximums": [
+      {
+        "level": "Lv99",
+        "gaugeDisplayed": false,
+        "hp": "27425",
+        "attack": "34249",
+        "speed": "253.48"
+      }
+    ]
+  },
+  {
+    "dexNo": 9599,
+    "name_ja": "「鮮血」の魔砲少女 スカーレット",
+    "formation": "獣神化",
+    "source_url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+    "reviewed": true,
+    "element": "火",
+    "shot": "反射聚能",
+    "observedMaximums": [
+      {
+        "level": "Lv99",
+        "gaugeDisplayed": true,
+        "hp": "28425",
+        "attack": "44757",
+        "speed": "308.28"
+      },
+      {
+        "level": "Lv120",
+        "gaugeDisplayed": true,
+        "hp": "29898",
+        "attack": "46203",
+        "speed": "325.28"
+      }
+    ]
+  },
+  {
+    "dexNo": 9600,
+    "name_ja": "「誓い」の魔砲少女 スカーレット",
+    "formation": "獣神化",
+    "source_url": "https://wiki.biligame.com/gwdz/誓约·绯红",
+    "reviewed": true,
+    "element": "火",
+    "shot": "反射聚能",
+    "observedMaximums": [
+      {
+        "level": "Lv99",
+        "gaugeDisplayed": true,
+        "hp": "22091",
+        "attack": "32217",
+        "speed": "363.65"
+      },
+      {
+        "level": "Lv120",
+        "gaugeDisplayed": true,
+        "hp": "23436",
+        "attack": "33218",
+        "speed": "382.28"
+      }
+    ]
+  }
+]

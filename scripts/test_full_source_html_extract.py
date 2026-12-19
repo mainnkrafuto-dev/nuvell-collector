@@ -38,6 +38,10 @@ class ExtractTests(unittest.TestCase):
     def test_live_header_name_in_same_cell(self):
         a=extract_bwiki(doc(wiki().replace('兽神化前</th></tr><tr><th>テスト','兽神化前 テスト')),BW)
         self.assertEqual(a['characters'][0]['name_ja'],'テスト')
+    def test_file_title_and_thumbnail_label_fallback(self):
+        body=wiki().replace('<img alt="火"><img alt="反射.png">','<a title="文件:火.png"><img alt=""></a><img alt="" src="https://patchwiki.biligame.com/images/gwdz/50px-反射.png">')
+        x=extract_bwiki(doc(body),BW)['characters'][0]
+        self.assertEqual((x['element'],x['shot']),('火','反射'))
     def test_bwiki_single_scope(self):
         self.assertEqual(extract_bwiki(doc(wiki(tab=False)),BW)['characters'][0]['dexNo'],123)
     def test_bwiki_foreign_icon_never_adopted(self):

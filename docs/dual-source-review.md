@@ -83,3 +83,10 @@ python -m unittest discover -s scripts -p 'test_full_source*.py' -v
 - CI [50460412688](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50460412688)：robots2件＋詳細3件の全通信成功、画像0。GameWithの3形態全部で日本語名・属性・種族・撃種・戦型・レア度・アビリティ、タス後値/ゲージ後値、SS名/ターン数・友情名/威力を抽出。BWIKI2ページはNo./星/形態と日本語名が同じthにあるため初期ヘッダー条件が一致せず0形態。統合を安全に停止。既存データは変更なし。全124単体検査CI [50460412689](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50460412689) と旧監査成功。
 - 実HTMLのヘッダー診断で判明した同一th内の日本語名に対応。合成検査追加。初回artifact17298073652の抽出事実と通信stateを保存し、BWIKI側の再検証に限り実ページを再取得（最大3通信）、GameWith側は検証済み3形態を再利用する。制限・待機を引き継ぐ。
 - source_detail_projection.py：直接掲載合計値のレビュー専用表現。タス前/最大値を創作せず、取得根拠、直接掲載/合算確認済みの区別、ゲージ別値を保持。既存詳細のJSローダーは合計値と空のrawを同居させても読み込めることをローカル合成検査で確認。ただし既存公開変換の受入条件は変更せず、公開は保留。
+
+### 再実測と手動証拠を分離したオフライン統合
+
+- CI [50460812635](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50460812635)：BWIKI robots1件＋詳細2件、通信3件成功、GameWithは前回の実抽出3形態を再利用。BWIKIも9598/9599/9600のNo.・形態・日本語名・種族・戦型・レア度・アビリティ・入手方法・各形態Qアイコン参照を自動取得。属性/撃種の画像ラベルと最大LV表は未抽出のため厳格な正規化で3形態とも隔離。既存全4485アクティブ＋履歴1体の読み込み検証成功、候補公開なし。CI [50460812611](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50460812611) 全131テスト成功。artifact17299130266の状態と抽出事実を保存し、次回の通信待機を維持する。
+- 実ページを目視した事実（BWIKI鮮血・誓約ページの9598/9599/9600の属性・撃種・最大Lv表）を sample-reviewed-evidence.json として独立保存。source_sample_replay.py はNo.＋正式名＋形態＋同一出典URLが一致し、欠損のみの場合にこのレビュー証拠を補う。実抽出の欠損を隠さず、reviewedSourceFieldsを明示。これを使う再生は通信0。既存0095 shardの66体を保持し、3形態統合・9598から2終端へのレビュー候補・フィールド競合0・直接掲載値とゲージ値の分離をローカル確認。全自動抽出成功ではない。
+- BWIKIの画像ラベルはalt以外にMediaWikiのファイルタイトル/thumbnail名の正確なラベルも対応。同じ種族/戦型テーブルのスコープを限定したフォールバックを追加（合成テストのみ、実地再検証前）。最大LV表の自動読み取りは残件。ユーザーの許可報告を尊重しつつ画像CDNへの実画像アクセスは引き続き行わない。
+- source_merge/normalizeでSS名/ターン数・友情名/威力のskillFactsを別群として検証・出典付き統合。解説文や旧形式の完全なabilityRowsを捏造しない。source_discovery_plan.pyを追加、確認済みNo.の新規優先、同一URLの形態単位取得重複抑止、不明/競合は隔離。最新版一覧から欠けた旧No.の自動削除は禁止、全図鑑網羅は未検証。通信なしでの全カタログ照合は既存offline validationの明示pushマーカー [replay source sample] で実行。

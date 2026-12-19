@@ -17,7 +17,7 @@ FORMS = {'進化前', '未進化', '獣神化前', '真獣神化前', '進化', 
          '獣神化', '獣神化・改', '真獣神化'}
 ELEMENTS = {'火', '水', '木', '光', '闇'}
 BASIC = ('race', 'shot', 'battleType', 'rarity')
-GROUPS = ('stats', 'statsWithTasu', 'statsWithGauge', 'abilityRows', 'pageMetadata')
+GROUPS = ('stats', 'statsWithTasu', 'statsWithGauge', 'abilityRows', 'pageMetadata', 'skillFacts')
 IDENTITY_FIELDS = ('element', 'name', 'formation', 'dexNo')
 STAT_FIELDS = {'hp', 'attack', 'speed'}
 STAT_LABELS = {'Lv極', 'Lv120', 'タス最大値'}
@@ -113,6 +113,37 @@ def basic_value(key, value):
     return value
 
 
+
+def skill_value(label,val):
+    # Numeric and named skill facts only. No copied ability descriptions or
+    # manufactured legacy abilityRows. Explicit, bounded source evidence.
+    def name(v):
+        if not isinstance(v,str) or not 0<len(v.strip())<=160:raise ValueError('invalid skill name')
+        return v.strip()
+    if label=='ss':
+        if not isinstance(val,dict) or set(val)!={'name','turns'} or not isinstance(val['turns'],str) or not re.fullmatch(r'\d{1,2}(?:\+\d{1,2})?',val['turns']):
+            raise ValueError('invalid SS facts')
+        return {'name':name(val['name']),'turns':val['turns']}
+    if label=='friendships':
+        if not isinstance(val,list) or not 1<=len(val)<=2:raise ValueError('invalid friendship facts')
+        seen=set();out=[]
+        for r in val:
+            if not isinstance(r,dict) or set(r)!={'name','slot','powers'} or r['slot'] not in ('メイン','サブ') or r['slot'] in seen:
+                raise ValueError('invalid friendship facts')
+            powers=r['powers']
+            if not isinstance(powers,dict) or not powers or not set(powers)<={'Lv99威力','Lv120威力'}:
+                raise ValueError('invalid friendship power')
+            normalized={}
+            for k,v in powers.items():
+                if not isinstance(v,str) or not re.fullmatch(r'\d{1,9}',v):
+                    raise ValueError('invalid friendship power')
+                normalized[k]=str(int(v))
+            out.append({'name':name(r['name']),'slot':r['slot'],'powers':normalized})
+            seen.add(r['slot'])
+        return sorted(out,key=lambda r:r['slot']!='メイン')
+    raise ValueError('unknown skill fact')
+
+
 def normalize(source, row):
     if not isinstance(row, dict):
         raise ValueError('record is not an object')
@@ -153,6 +184,8 @@ def normalize(source, row):
                        not all(isinstance(a, str) and a.strip() for a in x['abilities'])
                        for x in val):
                     raise ValueError('invalid ability entry: ' + label)
+            elif field == 'skillFacts':
+                val = skill_value(label,val)
             elif label not in ('入手方法', '登場') or not isinstance(val, list) or not val or not all(
                     isinstance(x, str) and x.strip() for x in val):
                 raise ValueError('invalid metadata: ' + label)

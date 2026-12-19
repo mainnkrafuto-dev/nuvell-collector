@@ -1,0 +1,305 @@
+{
+  "mode": "bounded_source_sample",
+  "publishable": false,
+  "completeSample": true,
+  "requests": 3,
+  "contentRequests": 2,
+  "successfulContentResponses": 2,
+  "assetsFetched": false,
+  "reusedGameWith": true,
+  "origins": {
+    "wiki.biligame.com": {
+      "httpStatus": 200,
+      "sha256": "b27185b8512bc52c808c602ffa3b7215ff36d1f5609f4f23121295a26b701d21",
+      "checkedAt": "2026-12-19T07:38:23.970991+00:00",
+      "minimumIntervalSeconds": 80.0,
+      "samplePath": "/gwdz/鲜血·绯红",
+      "prefixCheckOnly": false,
+      "sampleAllowed": true
+    }
+  },
+  "pages": [
+    {
+      "source": "bwiki",
+      "url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+      "status": "parsed",
+      "rows": 2,
+      "errors": [],
+      "identityDiagnostics": []
+    },
+    {
+      "source": "gamewith",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121",
+      "status": "reused_verified_sample",
+      "rows": 3,
+      "errors": []
+    },
+    {
+      "source": "bwiki",
+      "url": "https://wiki.biligame.com/gwdz/誓约·绯红",
+      "status": "parsed",
+      "rows": 1,
+      "errors": [],
+      "identityDiagnostics": []
+    }
+  ],
+  "extracted": {
+    "bwiki": [
+      {
+        "dexNo": 9598,
+        "name_ja": "スカーレット",
+        "formation": "兽神化前",
+        "rarity": 6,
+        "source_url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+        "race": "亚人",
+        "battleType": "力量型",
+        "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/7/75/tw76o4vsm2pu58o67j667egcazw98bp.png/70px-Q9598.png",
+        "acquisition": [
+          "激兽神祭"
+        ],
+        "abilities": {
+          "base": [
+            "反传送"
+          ]
+        },
+        "observedMaximums": [],
+        "extractionIssues": [
+          "unreadable BWIKI stat Lv99",
+          "missing explicit attribute/hit type"
+        ]
+      },
+      {
+        "dexNo": 9599,
+        "name_ja": "「鮮血」の魔砲少女 スカーレット",
+        "formation": "兽神化",
+        "rarity": 6,
+        "source_url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+        "race": "亚人",
+        "battleType": "力量型",
+        "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/7/7c/9e5s4nha0opgtpo7r3d7njnyv5lzr0w.png/70px-Q9599.png",
+        "acquisition": [
+          "激兽神祭"
+        ],
+        "abilities": {
+          "base": [
+            "超反传送",
+            "超反风",
+            "超反减速壁",
+            "外侧位置克星EL",
+            "壁SS回合缩减",
+            "聚能倍率保持"
+          ],
+          "gauge": [
+            "反板块"
+          ]
+        },
+        "observedMaximums": [],
+        "extractionIssues": [
+          "unreadable BWIKI stat Lv99",
+          "unreadable BWIKI stat Lv120",
+          "missing explicit attribute/hit type"
+        ]
+      },
+      {
+        "dexNo": 9600,
+        "name_ja": "「誓い」の魔砲少女 スカーレット",
+        "formation": "兽神化",
+        "rarity": 6,
+        "source_url": "https://wiki.biligame.com/gwdz/誓约·绯红",
+        "race": "亚人",
+        "battleType": "平衡型",
+        "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/9/97/py3w1qc13iq0xhrqkrfb5j7w7fftkur.png/70px-Q9600.png",
+        "acquisition": [
+          "激兽神祭"
+        ],
+        "abilities": {
+          "base": [
+            "超反重力护罩",
+            "反伤害壁",
+            "初击克星",
+            "SS回合急速"
+          ],
+          "gauge": [
+            "超反减速壁",
+            "反减速板"
+          ]
+        },
+        "observedMaximums": [],
+        "extractionIssues": [
+          "unreadable BWIKI stat Lv99",
+          "unreadable BWIKI stat Lv120",
+          "missing explicit attribute/hit type"
+        ]
+      }
+    ],
+    "gamewith": [
+      {
+        "name_ja": "「誓い」の魔砲少女 スカーレット",
+        "formation": "獣神化",
+        "rarity": 6,
+        "source_url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121",
+        "abilities": {
+          "base": [
+            "超AGB",
+            "ADW",
+            "Fキラー",
+            "SSヘイスト"
+          ],
+          "gauge": [
+            "超反減速壁",
+            "反減速床"
+          ]
+        },
+        "statRows": [
+          {
+            "level": "Lv120",
+            "basis": "with_tasu",
+            "hp": "23436",
+            "attack": "27682",
+            "speed": "382.28"
+          },
+          {
+            "level": "Lv120",
+            "basis": "gauge_with_tasu",
+            "hp": "23436",
+            "attack": "33218",
+            "speed": "382.28"
+          }
+        ],
+        "extractionIssues": [],
+        "race": "亜人",
+        "shot": "反射",
+        "battleType": "バランス",
+        "element": "火",
+        "skillFacts": {
+          "ss": {
+            "name": "アウェイクニング・オブ・スカーレット",
+            "turns": "16+8"
+          },
+          "friendships": [
+            {
+              "name": "ネオリフレクションリング",
+              "slot": "メイン",
+              "powers": {
+                "Lv99威力": "71750",
+                "Lv120威力": "78750"
+              }
+            },
+            {
+              "name": "超強バウンドヒール",
+              "slot": "サブ",
+              "powers": {
+                "Lv99威力": "0",
+                "Lv120威力": "0"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name_ja": "「鮮血」の魔砲少女 スカーレット",
+        "formation": "獣神化",
+        "rarity": 6,
+        "source_url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121",
+        "abilities": {
+          "base": [
+            "超AW",
+            "超反風",
+            "超反減速壁",
+            "アウトキラーEL",
+            "壁SS短縮",
+            "ゲージ倍率保持"
+          ],
+          "gauge": [
+            "AB"
+          ]
+        },
+        "statRows": [
+          {
+            "level": "Lv120",
+            "basis": "with_tasu",
+            "hp": "29898",
+            "attack": "38503",
+            "speed": "325.28"
+          },
+          {
+            "level": "Lv120",
+            "basis": "gauge_with_tasu",
+            "hp": "29898",
+            "attack": "46203",
+            "speed": "325.28"
+          }
+        ],
+        "extractionIssues": [],
+        "race": "亜人",
+        "shot": "反射",
+        "battleType": "パワー",
+        "element": "火",
+        "skillFacts": {
+          "ss": {
+            "name": "レッドストーン・レイン",
+            "turns": "16+8"
+          },
+          "friendships": [
+            {
+              "name": "ハイアタッチレイ6",
+              "slot": "メイン",
+              "powers": {
+                "Lv99威力": "549107",
+                "Lv120威力": "602679"
+              }
+            },
+            {
+              "name": "爆絶爆発",
+              "slot": "サブ",
+              "powers": {
+                "Lv99威力": "125924",
+                "Lv120威力": "138209"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name_ja": "スカーレット",
+        "formation": "獣神化前",
+        "rarity": 6,
+        "source_url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121",
+        "abilities": {
+          "base": [
+            "AW"
+          ]
+        },
+        "statRows": [
+          {
+            "level": "Lv99",
+            "basis": "with_tasu",
+            "hp": "27425",
+            "attack": "34249",
+            "speed": "253.48"
+          }
+        ],
+        "extractionIssues": [],
+        "race": "亜人",
+        "shot": "反射",
+        "battleType": "パワー",
+        "element": "火",
+        "skillFacts": {
+          "ss": {
+            "name": "戦場に降り立つ魔砲少女",
+            "turns": "12"
+          },
+          "friendships": [
+            {
+              "name": "ハイアタッチレイ6",
+              "slot": "メイン",
+              "powers": {
+                "Lv99威力": "549107"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
