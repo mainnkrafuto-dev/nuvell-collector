@@ -49,3 +49,12 @@ const offline={...finished,steps:finished.steps.map((x,i)=>i===3?{...x,conclusio
 assert.equal(projectManual(complete,offline,null,manifest,stamp,stamp).stages[1].status,'skipped');
 assert.equal(projectManual({status:'ready'},null,null,null,stamp).label,'手動更新待ち');
 console.log('Manual monitor: actual phases, active/complete/failure, missing pictures, verified publication, stale data and redaction PASS');
+const unmerged={...complete,results:{delta:{added:[],held:[]},icon:{added:[]}}};
+const actualReport={...report,observedNewDexNos:[1860,9601,9602,9603],upstreamReview:[{dexNos:[9602]}],normalizationErrors:{bwiki:[{dexNo:9601},{dexNo:1860},{dexNo:9603}]}};
+manual=projectManual(unmerged,finished,actualReport,{...manifest,dualSourceFrontierFloor:9597},stamp,stamp);
+assert.deepEqual(manual.observed,[9601,9602,9603]);assert.deepEqual(manual.held,[9601,9602,9603]);assert.equal(manual.reflected.length,0);
+manual=projectManual({...running,mode:'images_only'},job,null,manifest,stamp,stamp);
+assert.equal(manual.label,'画像収集中');assert.equal(manual.imagesOnly,true);
+manual=projectManual({...complete,mode:'images_only',results:{icon:{added:[9599]}}},finished,null,{...manifest,localIcons:[9599],missingIcons:[9600]},stamp,stamp);
+assert.deepEqual(manual.imageAdded,[9599]);assert.deepEqual(manual.missing,[9600]);
+console.log('Image-only status and unresolved source records PASS');

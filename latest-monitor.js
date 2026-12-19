@@ -48,13 +48,22 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
  const active=manifest&&Array.isArray(manifest.activeDexNos)?ids(manifest.activeDexNos):null;
  const published=active?new Set(active):null;
  const reflected=added&&published?added.filter(n=>published.has(n)):null;
- const observed=report?ids(report.observedNewDexNos):null;
- const unresolved=held&&ids([...held,...(report?.unmatchedGameWithLabels||[]).map(x=>x.dexNo)]);
+ const floor=Number.isSafeInteger(manifest?.dualSourceFrontierFloor)?manifest.dualSourceFrontierFloor:0;
+ const observed=report?ids(report.observedNewDexNos).filter(n=>n>floor):null;
+ const reportUnresolved=report?ids([
+  ...(report.unmatchedGameWithLabels||[]).map(x=>x.dexNo),
+  ...(report.upstreamReview||[]).flatMap(x=>x.dexNos||[]),
+  ...(report.normalizationErrors?.bwiki||[]).map(x=>x.dexNo)
+ ]).filter(n=>n>floor&&!published?.has(n)):null;
+ const unresolved=held?ids([...held,...(reportUnresolved||[])]):null;
+ const imagesOnly=s.mode==='images_only';
+ const imageAdded=result&&Array.isArray(result.icon?.added)&&Array.isArray(manifest?.localIcons)?
+  ids(result.icon.added).filter(n=>manifest.localIcons.includes(n)):null;
  const current=job&&Array.isArray(job.steps)&&String(job.run_id)===String(s.runId)&&!apiWarning&&Number.isFinite(checkedAt)&&now-checkedAt<=360&&(!s.endedAt||checkedAt>=s.endedAt);
  const stepMap=new Map(current?job.steps.map(x=>[x.name,x]):[]);
  const definitions=[
   ['事前検証',['Offline regression before requests','Acquire durable access/publication marker','Stage known verified facts without network']],
-  ['新キャラ収集',['Owner-triggered live delta collection only']],
+  [imagesOnly?'画像収集':'新キャラ収集',['Owner-triggered live delta collection only']],
   ['データ検証',['Validate preservation, details and local image coverage','Browser-test staged catalog without external source requests']],
   ['本番反映',['Save checkpoint and publish only verified catalog','Request and verify live Pages catalog']]
  ];
@@ -80,7 +89,7 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
   notice=report&&report.indexCoverageComplete===false?'一覧の網羅性は未確認です。未検出のキャラが存在する可能性があります。':'検証と公開処理が完了しました。';
  }else if(current&&['in_progress','queued','pending'].includes(job.status)){
   state=job.status==='in_progress'?'running':'unknown';label=job.status==='in_progress'?(stages.find(x=>x.status==='running')?.label||'更新')+'中':'実行待ち';
-  notice='件数は収集・検証後に確定します。';
+  notice=imagesOnly?'不足画像のみ取得し、検証後に反映します。':'件数は収集・検証後に確定します。';
  }else if(s.status==='ready'){state='stopped';label='手動更新待ち';notice='更新する時だけ手動で実行してください。'}
  else if(s.status==='failed'){state='error';label='更新に失敗';notice='チェックポイントを確認してください。自動再試行は行いません。'}
  else if(s.status==='validated_commit'){state='unknown';label='検証済み・配信確認待ち';notice='保存済みです。配信の完了は実行ログで確認してください。'}
@@ -91,10 +100,11 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
   reasons.set(n,map[x.reason]||'データの確認が必要');
  }
  for(const x of report?.unmatchedGameWithLabels||[])if(validId(x.dexNo)&&!reasons.has(x.dexNo))reasons.set(x.dexNo,'詳細の照合が未完了');
+ for(const n of reportUnresolved||[])if(!reasons.has(n))reasons.set(n,'詳細情報・識別情報の確認が必要');
  const details=new Map((Array.isArray(manifest?.additions)?manifest.additions:[]).map(x=>[x.dexNo,x.fullName]));
  const queue=ids([...(unresolved||[]),...(missing||[])]).map(n=>({dexNo:n,name:typeof details.get(n)==='string'?details.get(n):'',reason:[reasons.get(n),missing?.includes(n)?'画像未取得':null].filter(Boolean).join(' ／ ')||'データの確認が必要',published:published?published.has(n):null}));
  const issues=report?report.pages?.filter(p=>p.status!=='parsed').length:null;
- return {state,label,stages,done,total:stages.length,stageKnown:!!current,notice,added,reflected,observed,held:unresolved,missing,queue,
+ return {state,label,imagesOnly,imageAdded,stages,done,total:stages.length,stageKnown:!!current,notice,added,reflected,observed,held:unresolved,missing,queue,
   latestNo:active?.length?active[active.length-1]:null,activeCount:active?.length??null,
   startedAt:s.startedAt,endedAt:s.endedAt,elapsed:s.startedAt?Math.max(0,(s.endedAt||now)-s.startedAt):null,
   requests:typeof report?.contentRequests==='number'?report.contentRequests:report?.requests??null,
