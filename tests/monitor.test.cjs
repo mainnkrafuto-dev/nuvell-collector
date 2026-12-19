@@ -15,3 +15,37 @@ const enhanced=project({...p,lastCollectionError:error,nextListingAt:now+3600},l
 assert.equal(enhanced.error.reason,error.reason);assert.equal(enhanced.listingPlanAt,now+3600);assert.equal(enhanced.nextImageAt,now+1000);assert.equal(enhanced.nextDetailAt,r['9592'].retryAt);assert.equal(enhanced.rows[0].lastDetailFailureAt,now-200);
 assert.equal(project({...p,manualReview:true},l,r,[],c,img,full,now).nextDetailAt,null);
 console.log('Daily monitor projection: retry, cooldown, manual pause, running, listing issues and completed PASS');
+
+
+const {projectManual}=require('../latest-monitor.js');
+const stamp=now,runId='42';
+const stepNames=[
+ 'Offline regression before requests','Acquire durable access/publication marker','Stage known verified facts without network',
+ 'Owner-triggered live delta collection only','Validate preservation, details and local image coverage',
+ 'Browser-test staged catalog without external source requests','Save checkpoint and publish only verified catalog','Request and verify live Pages catalog'];
+const steps=stepNames.map((name,i)=>({name,status:i<3?'completed':i===3?'in_progress':'pending',conclusion:i<3?'success':null}));
+const job={run_id:42,name:'update',status:'in_progress',conclusion:null,steps};
+const running={status:'running',runId,startedAt:stamp-1200};
+const manifest={activeDexNos:[9597,9599,9600],missingIcons:[9599,9600],additions:[{dexNo:9599,fullName:'スカーレット'}]};
+const staleSummary={updatedAt:stamp-2000,observedNewDexNos:[10000],pages:[]};
+let manual=projectManual(running,job,staleSummary,manifest,stamp,stamp);
+assert.equal(manual.label,'新キャラ収集中');assert.deepEqual(manual.stages.map(x=>x.status),['success','running','pending','pending']);
+assert.equal(manual.done,1);assert.equal(manual.reflected,null);assert.equal(manual.observed,null);assert.equal(manual.queue.length,2);assert.equal(manual.latestNo,9600);
+assert.equal(projectManual(running,job,null,manifest,stamp,stamp-361).stageKnown,false);
+assert.equal(projectManual(running,{...job,run_id:41},null,manifest,stamp,stamp).stageKnown,false);
+assert.equal(projectManual(running,job,null,manifest,stamp,stamp,true).state,'unknown');
+const complete={status:'validated_commit',runId,startedAt:stamp-1400,endedAt:stamp-10,results:{seed:{added:[]},delta:{added:[9601],held:[{dexNos:[9602],reason:'family, acquisition or source identity not fully verified'}]}}};
+const finished={...job,status:'completed',conclusion:'success',steps:steps.map(x=>({...x,status:'completed',conclusion:'success'}))};
+const report={updatedAt:stamp-20,observedNewDexNos:[9601,9602],unmatchedGameWithLabels:[{dexNo:9602,reason:'DO NOT DISPLAY SOURCE NAME'}],indexCoverageComplete:false,pages:[],contentRequests:13};
+manual=projectManual(complete,finished,report,{...manifest,activeDexNos:[...manifest.activeDexNos,9601]},stamp,stamp);
+assert.equal(manual.label,'更新完了・要確認あり');assert.equal(manual.done,4);assert.deepEqual(manual.reflected,[9601]);assert.deepEqual(manual.held,[9602]);assert.equal(manual.requests,13);assert.equal(manual.coverageWarning,true);
+assert.equal(manual.queue.find(x=>x.dexNo===9602).published,false);assert.ok(!JSON.stringify(manual).includes('DO NOT DISPLAY'));
+assert.equal(projectManual(complete,job,report,manifest,stamp,stamp-20).label,'検証済み・配信確認待ち');
+assert.equal(projectManual(complete,finished,report,null,stamp,stamp).reflected,null);
+const failed={...job,status:'completed',conclusion:'failure',steps:steps.map((x,i)=>({...x,status:'completed',conclusion:i<3?'success':i===3?'failure':'skipped'}))};
+assert.equal(projectManual({...running,status:'failed'},failed,null,manifest,stamp,stamp).state,'error');
+assert.equal(projectManual(running,failed,null,manifest,stamp,stamp).done,1);
+const offline={...finished,steps:finished.steps.map((x,i)=>i===3?{...x,conclusion:'skipped'}:x)};
+assert.equal(projectManual(complete,offline,null,manifest,stamp,stamp).stages[1].status,'skipped');
+assert.equal(projectManual({status:'ready'},null,null,null,stamp).label,'手動更新待ち');
+console.log('Manual monitor: actual phases, active/complete/failure, missing pictures, verified publication, stale data and redaction PASS');

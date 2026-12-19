@@ -36,6 +36,71 @@ function project(p,l,r,issues,control,image,full,now){
  else if(problems.length){label='一覧の再確認待ち'}
  return {state,label,rows,problems,error:error?{...error,message:reason(error.reason)}:null,listingPlanAt:listingAt,nextDetailAt:blocked||detailAt===null?null:Math.max(now,detailAt,gate),nextImageAt:blocked||imageAt===null?null:Math.max(now,imageAt,gate),listingCount:listingIds.size,latestNo:listingIds.size?Math.max(...listingIds):null,remaining,done:listingIds.size-remaining,retryCount:rows.filter(x=>x.attempts>0).length,nextAt:blocked?null:Math.max(now,due,gate),nextListingAt:blocked?null:Math.max(now,listingAt,gate,num(p.listingPolicyRetryAt)),enabled:!blocked,gate,reason:reason(p.endReason),rawReason:p.endReason||'',coverageWarning:p.listingWarning||''};
 }
-root.NuvellLatestMonitor=Object.freeze({project,reason});
+/* Only show confirmed stages and counts. Never render source names or raw URLs. */
+function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false){
+ const validId=n=>Number.isSafeInteger(n)&&n>0;
+ const ids=v=>Array.isArray(v)?[...new Set(v.filter(validId))].sort((a,b)=>a-b):[];
+ const report=summary&&s.endedAt&&Number.isFinite(summary.updatedAt)&&summary.updatedAt>=s.startedAt-1&&summary.updatedAt<=s.endedAt+5?summary:null;
+ const result=s.status==='validated_commit'||s.status==='failed'?s.results:null;
+ const added=result?ids(['seed','delta'].flatMap(k=>result[k]?.added||[])):null;
+ const held=result?ids(['seed','delta'].flatMap(k=>Array.isArray(result[k]?.held)?result[k].held.flatMap(x=>x.dexNos||[]):[])):null;
+ const missing=manifest&&Array.isArray(manifest.missingIcons)?ids(manifest.missingIcons):null;
+ const active=manifest&&Array.isArray(manifest.activeDexNos)?ids(manifest.activeDexNos):null;
+ const published=active?new Set(active):null;
+ const reflected=added&&published?added.filter(n=>published.has(n)):null;
+ const observed=report?ids(report.observedNewDexNos):null;
+ const unresolved=held&&ids([...held,...(report?.unmatchedGameWithLabels||[]).map(x=>x.dexNo)]);
+ const current=job&&Array.isArray(job.steps)&&String(job.run_id)===String(s.runId)&&!apiWarning&&Number.isFinite(checkedAt)&&now-checkedAt<=360&&(!s.endedAt||checkedAt>=s.endedAt);
+ const stepMap=new Map(current?job.steps.map(x=>[x.name,x]):[]);
+ const definitions=[
+  ['事前検証',['Offline regression before requests','Acquire durable access/publication marker','Stage known verified facts without network']],
+  ['新キャラ収集',['Owner-triggered live delta collection only']],
+  ['データ検証',['Validate preservation, details and local image coverage','Browser-test staged catalog without external source requests']],
+  ['本番反映',['Save checkpoint and publish only verified catalog','Request and verify live Pages catalog']]
+ ];
+ const phase=([label,names])=>{
+  const steps=names.map(n=>stepMap.get(n));
+  let status='unknown';
+  if(current){
+   if(steps.some(x=>x?.conclusion==='failure'))status='failure';
+   else if(steps.some(x=>x?.conclusion==='cancelled'))status='cancelled';
+   else if(steps.every(x=>x?.conclusion==='success'))status='success';
+   else if(steps.every(x=>x?.conclusion==='skipped')&&job.conclusion==='success')status='skipped';
+   else if(steps.some(x=>x?.status==='in_progress')||steps.some(x=>x?.conclusion==='success')&&job.status!=='completed')status='running';
+   else status='pending';
+  }
+  return {label,status};
+ };
+ const stages=definitions.map(phase),done=stages.filter(x=>x.status==='success'||x.status==='skipped').length;
+ const failure=current&&(job.conclusion==='failure'||job.conclusion==='cancelled'||job.conclusion==='timed_out'||stages.some(x=>['failure','cancelled'].includes(x.status)));
+ let state='unknown',label='実行状況未確認',notice='実行状況を確認できません。ログを確認してください。';
+ if(failure){state='error';label=job.conclusion==='cancelled'?'実行中止':'更新に失敗';notice='実行ログを確認してください。自動再試行は行いません。'}
+ else if(current&&job.status==='completed'&&job.conclusion==='success'){
+  state='stopped';label=unresolved?.length||missing?.length?'更新完了・要確認あり':'更新完了';
+  notice=report&&report.indexCoverageComplete===false?'一覧の網羅性は未確認です。未検出のキャラが存在する可能性があります。':'検証と公開処理が完了しました。';
+ }else if(current&&['in_progress','queued','pending'].includes(job.status)){
+  state=job.status==='in_progress'?'running':'unknown';label=job.status==='in_progress'?(stages.find(x=>x.status==='running')?.label||'更新')+'中':'実行待ち';
+  notice='件数は収集・検証後に確定します。';
+ }else if(s.status==='ready'){state='stopped';label='手動更新待ち';notice='更新する時だけ手動で実行してください。'}
+ else if(s.status==='failed'){state='error';label='更新に失敗';notice='チェックポイントを確認してください。自動再試行は行いません。'}
+ else if(s.status==='validated_commit'){state='unknown';label='検証済み・配信確認待ち';notice='保存済みです。配信の完了は実行ログで確認してください。'}
+ else if(s.status==='running'){label='実行状態を確認中';notice='実行記録がありますが、現在の工程は未確認です。'}
+ const reasons=new Map();
+ for(const k of ['seed','delta'])for(const x of result?.[k]?.held||[])for(const n of ids(x.dexNos)){
+  const map={'older unmapped dex':'図鑑番号・進化形態の確認が必要','existing family or no proven earlier form':'既存キャラ・進化分岐の確認が必要','ambiguous successor':'上位進化の対応が未確定','partial prior group':'進化分岐の対応が未確定','family, acquisition or source identity not fully verified':'識別情報・分類の照合が未完了'};
+  reasons.set(n,map[x.reason]||'データの確認が必要');
+ }
+ for(const x of report?.unmatchedGameWithLabels||[])if(validId(x.dexNo)&&!reasons.has(x.dexNo))reasons.set(x.dexNo,'詳細の照合が未完了');
+ const details=new Map((Array.isArray(manifest?.additions)?manifest.additions:[]).map(x=>[x.dexNo,x.fullName]));
+ const queue=ids([...(unresolved||[]),...(missing||[])]).map(n=>({dexNo:n,name:typeof details.get(n)==='string'?details.get(n):'',reason:[reasons.get(n),missing?.includes(n)?'画像未取得':null].filter(Boolean).join(' ／ ')||'データの確認が必要',published:published?published.has(n):null}));
+ const issues=report?report.pages?.filter(p=>p.status!=='parsed').length:null;
+ return {state,label,stages,done,total:stages.length,stageKnown:!!current,notice,added,reflected,observed,held:unresolved,missing,queue,
+  latestNo:active?.length?active[active.length-1]:null,activeCount:active?.length??null,
+  startedAt:s.startedAt,endedAt:s.endedAt,elapsed:s.startedAt?Math.max(0,(s.endedAt||now)-s.startedAt):null,
+  requests:typeof report?.contentRequests==='number'?report.contentRequests:report?.requests??null,
+  issues,coverageWarning:report?.indexCoverageComplete===false,checkedAt:current?checkedAt:null};
+}
+root.NuvellLatestMonitor=Object.freeze({project,reason,projectManual});
 if(typeof module!=='undefined')module.exports=root.NuvellLatestMonitor;
 })(globalThis);
+
