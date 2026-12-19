@@ -1,0 +1,1495 @@
+{
+  "mode": "bounded_sample",
+  "requests": 5,
+  "agent": "CharacterCatalogSync/1.0",
+  "origins": {
+    "patchwiki.biligame.com": {
+      "error": "robots unavailable: HTTP 404",
+      "sampleAllowed": false
+    },
+    "wiki.biligame.com": {
+      "httpStatus": 200,
+      "sha256": "b27185b8512bc52c808c602ffa3b7215ff36d1f5609f4f23121295a26b701d21",
+      "checkedAt": "2026-12-19T07:05:17.503407+00:00",
+      "minimumIntervalSeconds": 80.0,
+      "samplePath": "/gwdz/鲜血·绯红",
+      "prefixCheckOnly": false,
+      "sampleAllowed": true
+    },
+    "xn--eckwa2aa3a9c8j8bve9d.gamewith.jp": {
+      "httpStatus": 200,
+      "sha256": "692217f3658d89207ab1075fdbb58cc2be5020c4041f3184a57bb0fb75adf583",
+      "checkedAt": "2026-12-19T07:05:18.235389+00:00",
+      "minimumIntervalSeconds": 80.0,
+      "samplePath": "/article/show/595121",
+      "prefixCheckOnly": false,
+      "sampleAllowed": true
+    }
+  },
+  "samples": {
+    "wiki.biligame.com": {
+      "status": "inspected",
+      "url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+      "bytes": 143873,
+      "tagCounts": {
+        "link": 20,
+        "meta": 29,
+        "script": 13,
+        "html": 1,
+        "head": 1,
+        "title": 1,
+        "style": 2,
+        "body": 1,
+        "div": 347,
+        "span": 51,
+        "button": 2,
+        "a": 111,
+        "svg": 2,
+        "desc": 2,
+        "path": 2,
+        "img": 94,
+        "li": 51,
+        "form": 1,
+        "input": 4,
+        "i": 5,
+        "h2": 1,
+        "ul": 25,
+        "table": 35,
+        "tbody": 35,
+        "tr": 79,
+        "th": 101,
+        "p": 18,
+        "big": 4,
+        "font": 14,
+        "hr": 17,
+        "b": 7,
+        "br": 8,
+        "small": 10,
+        "h1": 1,
+        "h3": 1,
+        "sup": 3
+      },
+      "anchors": [
+        {
+          "marker": "dex:9598",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs-container"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tab-content"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            }
+          ]
+        },
+        {
+          "marker": "兽神化前",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs-container"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tab-content"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            },
+            {
+              "tag": "font"
+            }
+          ]
+        },
+        {
+          "marker": "兽神化",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs-container"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tab-content"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            },
+            {
+              "tag": "font"
+            }
+          ]
+        },
+        {
+          "marker": "最大LV99",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs-container"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tab-content"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "row"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "col-sm-6"
+              ]
+            },
+            {
+              "tag": "div"
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "juse-f"
+              ]
+            }
+          ]
+        },
+        {
+          "marker": "角色性能",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "main-line-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs-container"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tab-content"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "row"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "col-sm-6"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "support_card-fb-f"
+              ]
+            }
+          ]
+        },
+        {
+          "marker": "被动技能",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "row"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "col-sm-6"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "juse-f"
+              ]
+            }
+          ]
+        },
+        {
+          "marker": "兽神化前",
+          "context": [
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            },
+            {
+              "tag": "font"
+            },
+            {
+              "tag": "small"
+            },
+            {
+              "tag": "small"
+            }
+          ]
+        },
+        {
+          "marker": "兽神化",
+          "context": [
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            },
+            {
+              "tag": "font"
+            },
+            {
+              "tag": "small"
+            },
+            {
+              "tag": "small"
+            }
+          ]
+        },
+        {
+          "marker": "dex:9599",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs-container"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tab-content"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            }
+          ]
+        },
+        {
+          "marker": "最大LV99",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tab-content"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "row"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "col-sm-6"
+              ]
+            },
+            {
+              "tag": "div"
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "tab-content"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "home",
+              "classes": [
+                "tab-pane",
+                "active"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "juse-f"
+              ]
+            }
+          ]
+        },
+        {
+          "marker": "最大LV120",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tab-content"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "row"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "col-sm-6"
+              ]
+            },
+            {
+              "tag": "div"
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "tab-content"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "profile",
+              "classes": [
+                "tab-pane"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "juse-f"
+              ]
+            }
+          ]
+        },
+        {
+          "marker": "兽神化",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tab-content"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            },
+            {
+              "tag": "font"
+            },
+            {
+              "tag": "small"
+            }
+          ]
+        },
+        {
+          "marker": "兽神化",
+          "context": [
+            {
+              "tag": "div",
+              "id": "content",
+              "classes": [
+                "container",
+                "mw-body"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "bodyContent",
+              "classes": [
+                "mw-body-content"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "catlinks",
+              "classes": [
+                "catlinks"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "mw-normal-catlinks",
+              "classes": [
+                "mw-normal-catlinks"
+              ]
+            },
+            {
+              "tag": "ul"
+            },
+            {
+              "tag": "li"
+            },
+            {
+              "tag": "a"
+            }
+          ]
+        },
+        {
+          "marker": "兽神化",
+          "context": [
+            {
+              "tag": "div",
+              "id": "content",
+              "classes": [
+                "container",
+                "mw-body"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "bodyContent",
+              "classes": [
+                "mw-body-content"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "catlinks",
+              "classes": [
+                "catlinks"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "mw-normal-catlinks",
+              "classes": [
+                "mw-normal-catlinks"
+              ]
+            },
+            {
+              "tag": "ul"
+            },
+            {
+              "tag": "li"
+            },
+            {
+              "tag": "a",
+              "classes": [
+                "new"
+              ]
+            }
+          ]
+        }
+      ],
+      "iconReferences": [
+        {
+          "dexNo": 9600,
+          "iconReference": "https://patchwiki.biligame.com/images/gwdz/thumb/9/97/py3w1qc13iq0xhrqkrfb5j7w7fftkur.png/55px-Q9600.png",
+          "context": [
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "filtr-item"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "hero_head"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "hero_head_img"
+              ]
+            },
+            {
+              "tag": "img",
+              "classes": [
+                "img-kk"
+              ]
+            }
+          ]
+        },
+        {
+          "dexNo": 9598,
+          "iconReference": "https://patchwiki.biligame.com/images/gwdz/thumb/7/75/tw76o4vsm2pu58o67j667egcazw98bp.png/60px-Q9598.png",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs"
+              ]
+            },
+            {
+              "tag": "ul",
+              "classes": [
+                "resp-tabs-list",
+                "clearfix"
+              ]
+            },
+            {
+              "tag": "li",
+              "classes": [
+                "bili-list-style"
+              ]
+            },
+            {
+              "tag": "span",
+              "classes": [
+                "tab-panel"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "item_box"
+              ]
+            },
+            {
+              "tag": "img"
+            }
+          ]
+        },
+        {
+          "dexNo": 9599,
+          "iconReference": "https://patchwiki.biligame.com/images/gwdz/thumb/7/7c/9e5s4nha0opgtpo7r3d7njnyv5lzr0w.png/60px-Q9599.png",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "resp-tabs"
+              ]
+            },
+            {
+              "tag": "ul",
+              "classes": [
+                "resp-tabs-list",
+                "clearfix"
+              ]
+            },
+            {
+              "tag": "li",
+              "classes": [
+                "active",
+                "bili-list-style"
+              ]
+            },
+            {
+              "tag": "span",
+              "classes": [
+                "tab-panel"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "item_box"
+              ]
+            },
+            {
+              "tag": "img"
+            }
+          ]
+        },
+        {
+          "dexNo": 9598,
+          "iconReference": "https://patchwiki.biligame.com/images/gwdz/thumb/7/75/tw76o4vsm2pu58o67j667egcazw98bp.png/70px-Q9598.png",
+          "context": [
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            },
+            {
+              "tag": "span",
+              "classes": [
+                "bili-tt"
+              ]
+            },
+            {
+              "tag": "img",
+              "classes": [
+                "Qlihui"
+              ]
+            }
+          ]
+        },
+        {
+          "dexNo": 9599,
+          "iconReference": "https://patchwiki.biligame.com/images/gwdz/thumb/7/7c/9e5s4nha0opgtpo7r3d7njnyv5lzr0w.png/70px-Q9599.png",
+          "context": [
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tbody"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            },
+            {
+              "tag": "span",
+              "classes": [
+                "bili-tt"
+              ]
+            },
+            {
+              "tag": "img",
+              "classes": [
+                "Qlihui"
+              ]
+            }
+          ]
+        }
+      ],
+      "htmlSaved": false,
+      "assetsFetched": false
+    },
+    "xn--eckwa2aa3a9c8j8bve9d.gamewith.jp": {
+      "status": "inspected",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121",
+      "bytes": 341225,
+      "tagCounts": {
+        "html": 1,
+        "head": 1,
+        "title": 1,
+        "script": 63,
+        "meta": 20,
+        "link": 10,
+        "style": 4,
+        "body": 1,
+        "noscript": 96,
+        "iframe": 2,
+        "div": 517,
+        "span": 133,
+        "a": 410,
+        "img": 316,
+        "ul": 21,
+        "li": 192,
+        "i": 43,
+        "button": 23,
+        "form": 3,
+        "input": 17,
+        "table": 50,
+        "tr": 252,
+        "td": 294,
+        "h1": 1,
+        "time": 1,
+        "font": 3,
+        "b": 3,
+        "p": 40,
+        "h2": 12,
+        "h3": 32,
+        "th": 118,
+        "gds-walkthrough-vote": 2,
+        "hr": 13,
+        "h4": 14,
+        "label1": 4,
+        "label2": 4,
+        "label3": 2,
+        "label4": 4,
+        "br": 54,
+        "textarea": 2,
+        "ol": 2,
+        "video": 1
+      },
+      "anchors": [
+        {
+          "marker": "獣神化",
+          "context": [
+            {
+              "tag": "body"
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "page-wrap-2-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "wrapper-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "left-wrap-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "js-article-menu",
+              "classes": [
+                "c-box"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "content-menu"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "tips-vertical-menu_title",
+                "is-m"
+              ]
+            }
+          ]
+        },
+        {
+          "marker": "獣神化",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "left-wrap-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "js-article-menu",
+              "classes": [
+                "c-box"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "content-menu"
+              ]
+            },
+            {
+              "tag": "table",
+              "classes": [
+                "tips-vertical-menu_table"
+              ]
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "td"
+            },
+            {
+              "tag": "a",
+              "classes": [
+                "tips-vertical-menu_item",
+                "gtm-ga4-walkthrough-click-event"
+              ]
+            }
+          ]
+        },
+        {
+          "marker": "ステータス",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article_outline"
+              ]
+            },
+            {
+              "tag": "ul"
+            },
+            {
+              "tag": "li"
+            },
+            {
+              "tag": "a"
+            }
+          ]
+        },
+        {
+          "marker": "獣神化",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article_outline"
+              ]
+            },
+            {
+              "tag": "ul"
+            },
+            {
+              "tag": "li"
+            },
+            {
+              "tag": "a"
+            }
+          ]
+        },
+        {
+          "marker": "ステータス",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "page-wrap-2-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "wrapper-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "main-wrap-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "h2",
+              "id": "stat-simple",
+              "classes": [
+                "article-comment",
+                "js-article-comment"
+              ]
+            }
+          ]
+        },
+        {
+          "marker": "ステータス",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "page-wrap-2-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "wrapper-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "main-wrap-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "h3"
+            }
+          ]
+        },
+        {
+          "marker": "獣神化",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "page-wrap-2-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "wrapper-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "main-wrap-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "h2",
+              "id": "which",
+              "classes": [
+                "article-comment",
+                "js-article-comment"
+              ]
+            }
+          ]
+        },
+        {
+          "marker": "獣神化",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "page-wrap-2-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "wrapper-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "main-wrap-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "h3"
+            }
+          ]
+        },
+        {
+          "marker": "獣神化",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "page-wrap-2-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "wrapper-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "main-wrap-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "h2",
+              "id": "status"
+            }
+          ]
+        },
+        {
+          "marker": "レアリティ",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "q_shousai"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            }
+          ]
+        },
+        {
+          "marker": "アビリティ",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "q_shousai"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            }
+          ]
+        },
+        {
+          "marker": "ステータス",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "q_shousai_status"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "th"
+            }
+          ]
+        },
+        {
+          "marker": "獣神化前",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "page-wrap-2-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "wrapper-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "main-wrap-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "w-for-tips-custom-style"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "article-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "h2",
+              "id": "status"
+            }
+          ]
+        },
+        {
+          "marker": "獣神化",
+          "context": [
+            {
+              "tag": "div",
+              "id": "article-body",
+              "classes": [
+                "is-pc"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "monst-tekisei-table"
+              ]
+            },
+            {
+              "tag": "table"
+            },
+            {
+              "tag": "tr"
+            },
+            {
+              "tag": "td"
+            },
+            {
+              "tag": "div"
+            },
+            {
+              "tag": "a"
+            }
+          ]
+        },
+        {
+          "marker": "獣神化",
+          "context": [
+            {
+              "tag": "div",
+              "classes": [
+                "sub-wrap-3-column"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "c-box",
+                "js-nav-tabs-wrap"
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "js-nav-tabs-content"
+              ]
+            },
+            {
+              "tag": "ol",
+              "id": "ranking_list",
+              "classes": [
+                "ranking-list-small"
+              ]
+            },
+            {
+              "tag": "li",
+              "classes": [
+                "solved-question"
+              ]
+            },
+            {
+              "tag": "a",
+              "classes": [
+                "ranking-content"
+              ]
+            },
+            {
+              "tag": "span",
+              "classes": [
+                "ranking-no-name"
+              ]
+            }
+          ]
+        }
+      ],
+      "iconReferences": [],
+      "htmlSaved": false,
+      "assetsFetched": false
+    }
+  },
+  "contentRequests": 2,
+  "contentFetched": true,
+  "successfulContentResponses": 2,
+  "assetsFetched": false
+}

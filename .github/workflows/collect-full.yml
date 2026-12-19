@@ -158,6 +158,7 @@ jobs:
           python -m unittest discover -s scripts -p 'test_full_source_layout_probe.py'
       - name: Bounded read-only policy and layout diagnosis
         run: |
+          if test -f catalog/source-policy/progress.json; then cp catalog/source-policy/progress.json /tmp/source-policy-state.json; fi
           python -u scripts/source_access.py --source bwiki --source gamewith --state /tmp/source-policy-state.json --report /tmp/source-policy-report.json --inspect-sample
       - name: Retain diagnostic evidence
         if: always()

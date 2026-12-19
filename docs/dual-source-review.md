@@ -63,3 +63,11 @@ python -m unittest discover -s scripts -p 'test_full_source*.py' -v
 - 各ホストのrobotsを独立確認。判定不能・拒否・HTTP 401/403・429・5xx・リダイレクト時は取得を停止し状態を保存。間隔は同一ホスト最低80秒か、より厳しいrobots条件。画像CDNの診断はパス接頭辞の判定にすぎず、各実画像の許可は別途必要。
 - `source_layout_probe.py` は許可された場合のみ各詳細ホスト1ページの構造を確認。生HTML・素材のファイルは保存せず、図鑑番号/DOM構造/画像参照のみを報告する。画像は取得しない。
 - 既存collect-fullワークフローの明示マーカー [diagnose new sources] を含む最初のpush実行のみ。再実行・定期取得は行わない（結果の状態はartifactとして保存）。次のネットワーク検証前に保存状態を復元し、停止条件を引き継ぐ必要がある。常時取得・自動適用・公開は未接続。
+
+### 実測結果（2026-12-19 16:06 JST）
+
+- CI [50457797402](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50457797402) ジョブログおよびartifactを確認。robots 3件、詳細ページ2件、合計5リクエスト、画像0件。BWIKIおよびGameWithの詳細ホストでHTTP200のrobots確認・詳細ページ構造検査が成功。
+- BWIKI鮮血ページ：143873 bytes、`resp-tab-content` の図鑑No.9598/9599、進化前/後の表、Lv99/120の表示区分を確認。No.9600のアイコンは関連形態の参照のみであって、このページに9600の詳細があるとは見なさない。画像参照Q9598/Q9599/Q9600の掲載を確認。GameWith記事595121：341225 bytes、`#article-body` の各形態の `h2#status` と `q_shousai` / `q_shousai_status` の表を確認。重複IDや記事の要約欄と混同しない。
+- 画像ホスト patchwiki.biligame.com のrobots HTTP404。404は明示的拒否とは断定しないが、今回の安全側の設計で取得を保留し、24時間の待機を設定。直接画像を取得していない。画像の許可・配信経路・画質の確認が残る。
+- 初回診断CI50457719449は画像検証テストのPillow不足でネットワーク実行前に失敗。診断対象の標準ライブラリの21テストへ限定した修正90dfef411f203033c4b300523c9e1da0031965ab後は成功。別の既存offline validation [50457719403](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50457719403) で全112単体テスト・既存監査成功。旧画像ワークフロー50457719481は実取得ステップがskipされた。
+- artifact 17297333794 の実状態・報告JSONを `catalog/source-policy/progress.json` と `catalog/source-policy/diagnostic-report.json` に保存。今後の明示的な診断は開始前に保存状態を読み込む。これは生HTML・画像・カタログの配布候補ではない。自動収集は未開始。本番・テスターのデータは未変更。

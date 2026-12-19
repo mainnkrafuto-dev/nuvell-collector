@@ -1,0 +1,36 @@
+{
+  "patchwiki.biligame.com": {
+    "nextRequestAt": 1797663996.6271868,
+    "lastRequestAt": 1797663915.8351345,
+    "lastError": "robots unavailable: HTTP 404",
+    "notBefore": 1797750316.627588
+  },
+  "wiki.biligame.com": {
+    "nextRequestAt": 1797664079.5221488,
+    "lastRequestAt": 1797663997.5044749,
+    "policy": {
+      "httpStatus": 200,
+      "sha256": "b27185b8512bc52c808c602ffa3b7215ff36d1f5609f4f23121295a26b701d21",
+      "checkedAt": "2026-12-19T07:05:17.503407+00:00",
+      "minimumIntervalSeconds": 80.0,
+      "samplePath": "/gwdz/鲜血·绯红",
+      "prefixCheckOnly": false,
+      "sampleAllowed": true
+    },
+    "minimumIntervalSeconds": 80.0
+  },
+  "xn--eckwa2aa3a9c8j8bve9d.gamewith.jp": {
+    "nextRequestAt": 1797664080.0647554,
+    "lastRequestAt": 1797663999.5453331,
+    "policy": {
+      "httpStatus": 200,
+      "sha256": "692217f3658d89207ab1075fdbb58cc2be5020c4041f3184a57bb0fb75adf583",
+      "checkedAt": "2026-12-19T07:05:18.235389+00:00",
+      "minimumIntervalSeconds": 80.0,
+      "samplePath": "/article/show/595121",
+      "prefixCheckOnly": false,
+      "sampleAllowed": true
+    },
+    "minimumIntervalSeconds": 80.0
+  }
+}
