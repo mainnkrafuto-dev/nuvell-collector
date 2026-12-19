@@ -1,0 +1,535 @@
+{
+  "schema": 1,
+  "mode": "offline_source_review",
+  "publishable": false,
+  "characters": [
+    {
+      "dexNo": 9598,
+      "name": "スカーレット",
+      "element": "火",
+      "formation": "獣神化前",
+      "source_url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+      "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/7/75/tw76o4vsm2pu58o67j667egcazw98bp.png/70px-Q9598.png",
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121"
+      },
+      "fieldSources": {
+        "dexNo": [
+          "bwiki"
+        ],
+        "formation": [
+          "bwiki"
+        ],
+        "name": [
+          "bwiki",
+          "gamewith"
+        ],
+        "element": [
+          "bwiki",
+          "gamewith"
+        ],
+        "image_source": [
+          "bwiki"
+        ],
+        "race": [
+          "bwiki",
+          "gamewith"
+        ],
+        "shot": [
+          "bwiki",
+          "gamewith"
+        ],
+        "battleType": [
+          "bwiki",
+          "gamewith"
+        ],
+        "rarity": [
+          "bwiki",
+          "gamewith"
+        ],
+        "statsWithTasu.Lv極": [
+          "bwiki",
+          "gamewith"
+        ],
+        "abilityRows.アビリティ": [
+          "bwiki",
+          "gamewith"
+        ],
+        "pageMetadata.入手方法": [
+          "bwiki"
+        ],
+        "skillFacts.friendships": [
+          "gamewith"
+        ],
+        "skillFacts.ss": [
+          "gamewith"
+        ]
+      },
+      "status": "staged",
+      "publishable": false,
+      "issues": [
+        "normalization: bwiki: unreadable BWIKI stat Lv99",
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "normalization: bwiki: explicit source-page review used: element, shot, observedMaximums",
+        "missing stat: Lv極",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "local icon not verified"
+      ],
+      "normalizationIssues": {
+        "bwiki": [
+          "unreadable BWIKI stat Lv99",
+          "missing explicit attribute/hit type",
+          "explicit source-page review used: element, shot, observedMaximums"
+        ],
+        "gamewith": []
+      },
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "パワー",
+      "rarity": 6,
+      "stats": {},
+      "statsWithTasu": {
+        "Lv極": {
+          "hp": "27425",
+          "attack": "34249",
+          "speed": "253.48"
+        }
+      },
+      "statsWithGauge": {},
+      "abilityRows": {
+        "アビリティ": [
+          {
+            "label": "アビリティ",
+            "text": "アンチワープ",
+            "abilities": [
+              "アンチワープ"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ]
+      },
+      "pageMetadata": {
+        "入手方法": [
+          "ガチャ（限定）"
+        ]
+      },
+      "skillFacts": {
+        "friendships": [
+          {
+            "name": "ハイアタッチレイ6",
+            "slot": "メイン",
+            "powers": {
+              "Lv99威力": "549107"
+            }
+          }
+        ],
+        "ss": {
+          "name": "戦場に降り立つ魔砲少女",
+          "turns": "12"
+        }
+      },
+      "reviewedSourceFields": {
+        "element": {
+          "value": "火",
+          "method": "reviewed_source_page",
+          "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+        },
+        "shot": {
+          "value": "反射",
+          "method": "reviewed_source_page",
+          "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+        },
+        "observedMaximums": {
+          "method": "reviewed_source_page",
+          "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+        }
+      }
+    },
+    {
+      "dexNo": 9599,
+      "name": "「鮮血」の魔砲少女 スカーレット",
+      "element": "火",
+      "formation": "獣神化",
+      "source_url": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+      "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/7/7c/9e5s4nha0opgtpo7r3d7njnyv5lzr0w.png/70px-Q9599.png",
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121"
+      },
+      "fieldSources": {
+        "dexNo": [
+          "bwiki"
+        ],
+        "formation": [
+          "bwiki"
+        ],
+        "name": [
+          "bwiki",
+          "gamewith"
+        ],
+        "element": [
+          "bwiki",
+          "gamewith"
+        ],
+        "image_source": [
+          "bwiki"
+        ],
+        "race": [
+          "bwiki",
+          "gamewith"
+        ],
+        "shot": [
+          "bwiki",
+          "gamewith"
+        ],
+        "battleType": [
+          "bwiki",
+          "gamewith"
+        ],
+        "rarity": [
+          "bwiki",
+          "gamewith"
+        ],
+        "statsWithTasu.Lv120": [
+          "gamewith"
+        ],
+        "statsWithGauge.Lv120": [
+          "bwiki",
+          "gamewith"
+        ],
+        "abilityRows.アビリティ": [
+          "bwiki",
+          "gamewith"
+        ],
+        "abilityRows.ゲージショット": [
+          "bwiki",
+          "gamewith"
+        ],
+        "pageMetadata.入手方法": [
+          "bwiki"
+        ],
+        "skillFacts.friendships": [
+          "gamewith"
+        ],
+        "skillFacts.ss": [
+          "gamewith"
+        ]
+      },
+      "status": "staged",
+      "publishable": false,
+      "issues": [
+        "normalization: bwiki: unreadable BWIKI stat Lv99",
+        "normalization: bwiki: unreadable BWIKI stat Lv120",
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "normalization: bwiki: explicit source-page review used: element, shot, observedMaximums",
+        "normalization: bwiki: maximum basis not corroborated: Lv99",
+        "missing stat: Lv極",
+        "missing stat: Lv120",
+        "missing stat: タス最大値",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "local icon not verified"
+      ],
+      "normalizationIssues": {
+        "bwiki": [
+          "unreadable BWIKI stat Lv99",
+          "unreadable BWIKI stat Lv120",
+          "missing explicit attribute/hit type",
+          "explicit source-page review used: element, shot, observedMaximums",
+          "maximum basis not corroborated: Lv99"
+        ],
+        "gamewith": []
+      },
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "パワー",
+      "rarity": 6,
+      "stats": {},
+      "statsWithTasu": {
+        "Lv120": {
+          "hp": "29898",
+          "attack": "38503",
+          "speed": "325.28"
+        }
+      },
+      "statsWithGauge": {
+        "Lv120": {
+          "hp": "29898",
+          "attack": "46203",
+          "speed": "325.28"
+        }
+      },
+      "abilityRows": {
+        "アビリティ": [
+          {
+            "label": "アビリティ",
+            "text": "超アンチワープ / 超アンチウィンド / 超アンチ減速壁 / アウトポジションキラーEL / 壁SSターン短縮 / ゲージ倍率保持",
+            "abilities": [
+              "超アンチワープ",
+              "超アンチウィンド",
+              "超アンチ減速壁",
+              "アウトポジションキラーEL",
+              "壁SSターン短縮",
+              "ゲージ倍率保持"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ],
+        "ゲージショット": [
+          {
+            "label": "ゲージショット",
+            "text": "アンチブロック",
+            "abilities": [
+              "アンチブロック"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ]
+      },
+      "pageMetadata": {
+        "入手方法": [
+          "ガチャ（限定）"
+        ]
+      },
+      "skillFacts": {
+        "friendships": [
+          {
+            "name": "ハイアタッチレイ6",
+            "slot": "メイン",
+            "powers": {
+              "Lv99威力": "549107",
+              "Lv120威力": "602679"
+            }
+          },
+          {
+            "name": "爆絶爆発",
+            "slot": "サブ",
+            "powers": {
+              "Lv99威力": "125924",
+              "Lv120威力": "138209"
+            }
+          }
+        ],
+        "ss": {
+          "name": "レッドストーン・レイン",
+          "turns": "16+8"
+        }
+      },
+      "reviewedSourceFields": {
+        "element": {
+          "value": "火",
+          "method": "reviewed_source_page",
+          "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+        },
+        "shot": {
+          "value": "反射聚能",
+          "method": "reviewed_source_page",
+          "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+        },
+        "observedMaximums": {
+          "method": "reviewed_source_page",
+          "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+        }
+      }
+    },
+    {
+      "dexNo": 9600,
+      "name": "「誓い」の魔砲少女 スカーレット",
+      "element": "火",
+      "formation": "獣神化",
+      "source_url": "https://wiki.biligame.com/gwdz/誓约·绯红",
+      "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/9/97/py3w1qc13iq0xhrqkrfb5j7w7fftkur.png/70px-Q9600.png",
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/誓约·绯红",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121"
+      },
+      "fieldSources": {
+        "dexNo": [
+          "bwiki"
+        ],
+        "formation": [
+          "bwiki"
+        ],
+        "name": [
+          "bwiki",
+          "gamewith"
+        ],
+        "element": [
+          "bwiki",
+          "gamewith"
+        ],
+        "image_source": [
+          "bwiki"
+        ],
+        "race": [
+          "bwiki",
+          "gamewith"
+        ],
+        "shot": [
+          "bwiki",
+          "gamewith"
+        ],
+        "battleType": [
+          "bwiki",
+          "gamewith"
+        ],
+        "rarity": [
+          "bwiki",
+          "gamewith"
+        ],
+        "statsWithTasu.Lv120": [
+          "gamewith"
+        ],
+        "statsWithGauge.Lv120": [
+          "bwiki",
+          "gamewith"
+        ],
+        "abilityRows.アビリティ": [
+          "bwiki",
+          "gamewith"
+        ],
+        "abilityRows.ゲージショット": [
+          "bwiki",
+          "gamewith"
+        ],
+        "pageMetadata.入手方法": [
+          "bwiki"
+        ],
+        "skillFacts.friendships": [
+          "gamewith"
+        ],
+        "skillFacts.ss": [
+          "gamewith"
+        ]
+      },
+      "status": "staged",
+      "publishable": false,
+      "issues": [
+        "normalization: bwiki: unreadable BWIKI stat Lv99",
+        "normalization: bwiki: unreadable BWIKI stat Lv120",
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "normalization: bwiki: explicit source-page review used: element, shot, observedMaximums",
+        "normalization: bwiki: maximum basis not corroborated: Lv99",
+        "missing stat: Lv極",
+        "missing stat: Lv120",
+        "missing stat: タス最大値",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "local icon not verified"
+      ],
+      "normalizationIssues": {
+        "bwiki": [
+          "unreadable BWIKI stat Lv99",
+          "unreadable BWIKI stat Lv120",
+          "missing explicit attribute/hit type",
+          "explicit source-page review used: element, shot, observedMaximums",
+          "maximum basis not corroborated: Lv99"
+        ],
+        "gamewith": []
+      },
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": 6,
+      "stats": {},
+      "statsWithTasu": {
+        "Lv120": {
+          "hp": "23436",
+          "attack": "27682",
+          "speed": "382.28"
+        }
+      },
+      "statsWithGauge": {
+        "Lv120": {
+          "hp": "23436",
+          "attack": "33218",
+          "speed": "382.28"
+        }
+      },
+      "abilityRows": {
+        "アビリティ": [
+          {
+            "label": "アビリティ",
+            "text": "超アンチ重力バリア / アンチダメージウォール / ファーストキラー / SSターンヘイスト",
+            "abilities": [
+              "超アンチ重力バリア",
+              "アンチダメージウォール",
+              "ファーストキラー",
+              "SSターンヘイスト"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ],
+        "ゲージショット": [
+          {
+            "label": "ゲージショット",
+            "text": "超アンチ減速壁 / アンチ減速床",
+            "abilities": [
+              "超アンチ減速壁",
+              "アンチ減速床"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ]
+      },
+      "pageMetadata": {
+        "入手方法": [
+          "ガチャ（限定）"
+        ]
+      },
+      "skillFacts": {
+        "friendships": [
+          {
+            "name": "ネオリフレクションリング",
+            "slot": "メイン",
+            "powers": {
+              "Lv99威力": "71750",
+              "Lv120威力": "78750"
+            }
+          },
+          {
+            "name": "超強バウンドヒール",
+            "slot": "サブ",
+            "powers": {
+              "Lv99威力": "0",
+              "Lv120威力": "0"
+            }
+          }
+        ],
+        "ss": {
+          "name": "アウェイクニング・オブ・スカーレット",
+          "turns": "16+8"
+        }
+      },
+      "reviewedSourceFields": {
+        "element": {
+          "value": "火",
+          "method": "reviewed_source_page",
+          "url": "https://wiki.biligame.com/gwdz/誓约·绯红"
+        },
+        "shot": {
+          "value": "反射聚能",
+          "method": "reviewed_source_page",
+          "url": "https://wiki.biligame.com/gwdz/誓约·绯红"
+        },
+        "observedMaximums": {
+          "method": "reviewed_source_page",
+          "url": "https://wiki.biligame.com/gwdz/誓约·绯红"
+        }
+      }
+    }
+  ],
+  "review": [],
+  "errors": [],
+  "normalizationErrors": {
+    "bwiki": [],
+    "gamewith": []
+  }
+}

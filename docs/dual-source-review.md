@@ -90,3 +90,8 @@ python -m unittest discover -s scripts -p 'test_full_source*.py' -v
 - 実ページを目視した事実（BWIKI鮮血・誓約ページの9598/9599/9600の属性・撃種・最大Lv表）を sample-reviewed-evidence.json として独立保存。source_sample_replay.py はNo.＋正式名＋形態＋同一出典URLが一致し、欠損のみの場合にこのレビュー証拠を補う。実抽出の欠損を隠さず、reviewedSourceFieldsを明示。これを使う再生は通信0。既存0095 shardの66体を保持し、3形態統合・9598から2終端へのレビュー候補・フィールド競合0・直接掲載値とゲージ値の分離をローカル確認。全自動抽出成功ではない。
 - BWIKIの画像ラベルはalt以外にMediaWikiのファイルタイトル/thumbnail名の正確なラベルも対応。同じ種族/戦型テーブルのスコープを限定したフォールバックを追加（合成テストのみ、実地再検証前）。最大LV表の自動読み取りは残件。ユーザーの許可報告を尊重しつつ画像CDNへの実画像アクセスは引き続き行わない。
 - source_merge/normalizeでSS名/ターン数・友情名/威力のskillFactsを別群として検証・出典付き統合。解説文や旧形式の完全なabilityRowsを捏造しない。source_discovery_plan.pyを追加、確認済みNo.の新規優先、同一URLの形態単位取得重複抑止、不明/競合は隔離。最新版一覧から欠けた旧No.の自動削除は禁止、全図鑑網羅は未検証。通信なしでの全カタログ照合は既存offline validationの明示pushマーカー [replay source sample] で実行。
+
+### 全カタログの非破壊照合完了（2026-12-19）
+
+- Collector b06bbdd743a23a2d4234b4083f27336afe7e89d9 のオフラインCI [50461292187](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50461292187) 成功、全143単体検査・既存監査（3987/欠損0）・全preview固定版照合。通信0、artifact17299400348の内容を取得し検証。スカーレット3形態9598/9599/9600の統合候補、既存全4485アクティブ・1履歴の保持、身元競合0、正規化エラー0、比較可能な能力・数値の競合0。明示レビュー済み進化関係9598→9599/9600を保持し自動個体登録/退役/公開は不可。候補3体のうち進化前は2終端選択レビュー、終端2体は新規形態レビュー。
+- 実artifactのsummary/merged/bridge/detail-projection/frontierを catalog/source-policy/replay/ に保存。直接掲載値の合計/ゲージ区別とSS・友情の事実情報を保持。BWIKIの属性/撃種と最大LV表は今回手動確認の証拠補完を用いた。旧raw/Tasu必須や旧SS/友情行の契約、実画像の有無/画質/BOX認識精度は未解決。全自動の詳細取得・索引網羅・定期収集・公開は開始していない。今後の索引収集は新規No.を優先し、旧No.の一覧欠落を削除判断に使わない。旧収集/公式収集は再開しない。

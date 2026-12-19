@@ -1,0 +1,177 @@
+{
+  "networkRequests": 0,
+  "stagedDexNos": [
+    9598,
+    9599,
+    9600
+  ],
+  "preservedActiveCount": 4485,
+  "preservedHistoricalCount": 1,
+  "candidateReview": [
+    {
+      "dexNo": 9598,
+      "status": "earlier_form_review",
+      "conflicts": [],
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121"
+      },
+      "existingSourceUrl": null,
+      "detailCompatibility": [
+        "totals_without_raw_tasu",
+        "total_without_raw_Lv極"
+      ],
+      "upstreamIssues": [
+        "normalization: bwiki: unreadable BWIKI stat Lv99",
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "normalization: bwiki: explicit source-page review used: element, shot, observedMaximums",
+        "missing stat: Lv極",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "local icon not verified"
+      ],
+      "icon": {
+        "state": "missing_proposed_icon",
+        "existing": null,
+        "proposed": null,
+        "publishable": false
+      },
+      "publishable": false,
+      "recognitionTargets": [
+        9599,
+        9600
+      ],
+      "mappingDecision": "choose_target_review",
+      "automaticRetirement": false
+    },
+    {
+      "dexNo": 9599,
+      "status": "new_form_review",
+      "conflicts": [],
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/鲜血·绯红",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121"
+      },
+      "existingSourceUrl": null,
+      "detailCompatibility": [
+        "totals_without_raw_tasu",
+        "total_without_raw_Lv120"
+      ],
+      "upstreamIssues": [
+        "normalization: bwiki: unreadable BWIKI stat Lv99",
+        "normalization: bwiki: unreadable BWIKI stat Lv120",
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "normalization: bwiki: explicit source-page review used: element, shot, observedMaximums",
+        "normalization: bwiki: maximum basis not corroborated: Lv99",
+        "missing stat: Lv極",
+        "missing stat: Lv120",
+        "missing stat: タス最大値",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "local icon not verified"
+      ],
+      "icon": {
+        "state": "missing_proposed_icon",
+        "existing": null,
+        "proposed": null,
+        "publishable": false
+      },
+      "publishable": false,
+      "recognitionTargets": [],
+      "mappingDecision": "unresolved_review",
+      "automaticRetirement": false
+    },
+    {
+      "dexNo": 9600,
+      "status": "new_form_review",
+      "conflicts": [],
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/誓约·绯红",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121"
+      },
+      "existingSourceUrl": null,
+      "detailCompatibility": [
+        "totals_without_raw_tasu",
+        "total_without_raw_Lv120"
+      ],
+      "upstreamIssues": [
+        "normalization: bwiki: unreadable BWIKI stat Lv99",
+        "normalization: bwiki: unreadable BWIKI stat Lv120",
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "normalization: bwiki: explicit source-page review used: element, shot, observedMaximums",
+        "normalization: bwiki: maximum basis not corroborated: Lv99",
+        "missing stat: Lv極",
+        "missing stat: Lv120",
+        "missing stat: タス最大値",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "local icon not verified"
+      ],
+      "icon": {
+        "state": "missing_proposed_icon",
+        "existing": null,
+        "proposed": null,
+        "publishable": false
+      },
+      "publishable": false,
+      "recognitionTargets": [],
+      "mappingDecision": "unresolved_review",
+      "automaticRetirement": false
+    }
+  ],
+  "normalizationErrors": {
+    "bwiki": [],
+    "gamewith": []
+  },
+  "publishable": false,
+  "reviewedFields": {
+    "9598": {
+      "element": {
+        "value": "火",
+        "method": "reviewed_source_page",
+        "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+      },
+      "shot": {
+        "value": "反射",
+        "method": "reviewed_source_page",
+        "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+      },
+      "observedMaximums": {
+        "method": "reviewed_source_page",
+        "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+      }
+    },
+    "9599": {
+      "element": {
+        "value": "火",
+        "method": "reviewed_source_page",
+        "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+      },
+      "shot": {
+        "value": "反射聚能",
+        "method": "reviewed_source_page",
+        "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+      },
+      "observedMaximums": {
+        "method": "reviewed_source_page",
+        "url": "https://wiki.biligame.com/gwdz/鲜血·绯红"
+      }
+    },
+    "9600": {
+      "element": {
+        "value": "火",
+        "method": "reviewed_source_page",
+        "url": "https://wiki.biligame.com/gwdz/誓约·绯红"
+      },
+      "shot": {
+        "value": "反射聚能",
+        "method": "reviewed_source_page",
+        "url": "https://wiki.biligame.com/gwdz/誓约·绯红"
+      },
+      "observedMaximums": {
+        "method": "reviewed_source_page",
+        "url": "https://wiki.biligame.com/gwdz/誓约·绯红"
+      }
+    }
+  }
+}

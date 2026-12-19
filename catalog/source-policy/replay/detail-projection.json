@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "mode": "direct_total_detail_review",
+  "publishable": false,
+  "characters": [
+    {
+      "dexNo": 9598,
+      "mode": "direct_total_detail_review",
+      "publishable": false,
+      "levels": {
+        "Lv極": {
+          "raw": null,
+          "tasuBonus": null,
+          "withTasu": {
+            "hp": "27425",
+            "attack": "34249",
+            "speed": "253.48"
+          },
+          "withGauge": null,
+          "rawAvailability": "not_available",
+          "tasuAvailability": "not_available",
+          "totalAvailability": "directly_reported",
+          "gaugeAvailability": "not_available",
+          "fieldSources": {
+            "statsWithTasu.Lv極": [
+              "bwiki",
+              "gamewith"
+            ]
+          }
+        },
+        "Lv120": {
+          "raw": null,
+          "tasuBonus": null,
+          "withTasu": null,
+          "withGauge": null,
+          "rawAvailability": "not_available",
+          "tasuAvailability": "not_available",
+          "totalAvailability": "not_available",
+          "gaugeAvailability": "not_available",
+          "fieldSources": {}
+        }
+      },
+      "issues": [],
+      "legacyCompatibilityBlocked": true
+    },
+    {
+      "dexNo": 9599,
+      "mode": "direct_total_detail_review",
+      "publishable": false,
+      "levels": {
+        "Lv極": {
+          "raw": null,
+          "tasuBonus": null,
+          "withTasu": null,
+          "withGauge": null,
+          "rawAvailability": "not_available",
+          "tasuAvailability": "not_available",
+          "totalAvailability": "not_available",
+          "gaugeAvailability": "not_available",
+          "fieldSources": {}
+        },
+        "Lv120": {
+          "raw": null,
+          "tasuBonus": null,
+          "withTasu": {
+            "hp": "29898",
+            "attack": "38503",
+            "speed": "325.28"
+          },
+          "withGauge": {
+            "hp": "29898",
+            "attack": "46203",
+            "speed": "325.28"
+          },
+          "rawAvailability": "not_available",
+          "tasuAvailability": "not_available",
+          "totalAvailability": "directly_reported",
+          "gaugeAvailability": "reported",
+          "fieldSources": {
+            "statsWithTasu.Lv120": [
+              "gamewith"
+            ],
+            "statsWithGauge.Lv120": [
+              "bwiki",
+              "gamewith"
+            ]
+          }
+        }
+      },
+      "issues": [],
+      "legacyCompatibilityBlocked": true
+    },
+    {
+      "dexNo": 9600,
+      "mode": "direct_total_detail_review",
+      "publishable": false,
+      "levels": {
+        "Lv極": {
+          "raw": null,
+          "tasuBonus": null,
+          "withTasu": null,
+          "withGauge": null,
+          "rawAvailability": "not_available",
+          "tasuAvailability": "not_available",
+          "totalAvailability": "not_available",
+          "gaugeAvailability": "not_available",
+          "fieldSources": {}
+        },
+        "Lv120": {
+          "raw": null,
+          "tasuBonus": null,
+          "withTasu": {
+            "hp": "23436",
+            "attack": "27682",
+            "speed": "382.28"
+          },
+          "withGauge": {
+            "hp": "23436",
+            "attack": "33218",
+            "speed": "382.28"
+          },
+          "rawAvailability": "not_available",
+          "tasuAvailability": "not_available",
+          "totalAvailability": "directly_reported",
+          "gaugeAvailability": "reported",
+          "fieldSources": {
+            "statsWithTasu.Lv120": [
+              "gamewith"
+            ],
+            "statsWithGauge.Lv120": [
+              "bwiki",
+              "gamewith"
+            ]
+          }
+        }
+      },
+      "issues": [],
+      "legacyCompatibilityBlocked": true
+    }
+  ]
+}

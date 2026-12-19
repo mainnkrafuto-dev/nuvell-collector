@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "mode": "discovery_review_plan",
+  "publishable": false,
+  "priorActiveCount": 4485,
+  "priorHistoricalCount": 1,
+  "maxPriorDexNo": 9597,
+  "observedDistinctDexNos": 3,
+  "coverageComplete": false,
+  "entries": [
+    {
+      "dexNo": 9598,
+      "state": "new_dex_review",
+      "source_url": "https://wiki.biligame.com/gwdz/%E9%B2%9C%E8%A1%80%C2%B7%E7%BB%AF%E7%BA%A2"
+    },
+    {
+      "dexNo": 9599,
+      "state": "new_dex_review",
+      "source_url": "https://wiki.biligame.com/gwdz/%E9%B2%9C%E8%A1%80%C2%B7%E7%BB%AF%E7%BA%A2"
+    },
+    {
+      "dexNo": 9600,
+      "state": "new_dex_review",
+      "source_url": "https://wiki.biligame.com/gwdz/%E8%AA%93%E7%BA%A6%C2%B7%E7%BB%AF%E7%BA%A2"
+    }
+  ],
+  "detailPageCandidates": [
+    {
+      "source_url": "https://wiki.biligame.com/gwdz/%E8%AA%93%E7%BA%A6%C2%B7%E7%BB%AF%E7%BA%A2",
+      "observedDexNos": [
+        9600
+      ],
+      "priority": "new"
+    },
+    {
+      "source_url": "https://wiki.biligame.com/gwdz/%E9%B2%9C%E8%A1%80%C2%B7%E7%BB%AF%E7%BA%A2",
+      "observedDexNos": [
+        9598,
+        9599
+      ],
+      "priority": "new"
+    }
+  ],
+  "errors": [],
+  "automaticRemoval": [],
+  "automaticRetirement": [],
+  "networkEnabled": false
+}
