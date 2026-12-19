@@ -153,7 +153,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Offline source-policy and layout tests
-        run: python -m unittest discover -s scripts -p 'test_full_source*.py'
+        run: |
+          python -m unittest discover -s scripts -p 'test_full_source_access.py'
+          python -m unittest discover -s scripts -p 'test_full_source_layout_probe.py'
       - name: Bounded read-only policy and layout diagnosis
         run: |
           python -u scripts/source_access.py --source bwiki --source gamewith --state /tmp/source-policy-state.json --report /tmp/source-policy-report.json --inspect-sample
