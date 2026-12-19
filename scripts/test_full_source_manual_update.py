@@ -24,6 +24,12 @@ class ManualUpdate(unittest.TestCase):
                         '<a href="/gwdz/Other"><img alt="Q1.png"><img alt="Q2.png"></a>'
                         '<a href="https://unapproved.test/"><img alt="Q123.png"></a>'))
         self.assertEqual(v,[{'dexNo':9598,'source_url':B}])
+    def test_homepage_separate_title_and_numeric_card(self):
+        body=html('<div class="cards"><div class="card"><a href="/gwdz/Scarlet">绯红</a>'
+                  '<a href="/gwdz/文件:9599.jpg"><img alt="9599.jpg"></a></div>'
+                  '<div class="card"><a href="/gwdz/Other">其他</a><img alt="9601.jpg"></div></div>')
+        self.assertEqual(bw_index(body),[{'dexNo':9599,'source_url':B},
+                                         {'dexNo':9601,'source_url':'https://'+BWIKI+'/gwdz/Other'}])
     def test_gw_article_links_exact_and_ambiguous(self):
         v=gw_index(html('<div id="article-body"><a href="/article/show/595121">スカーレット</a>'
                         '<a href="/article/show/1">スカーレット</a><a href="/article/show/2">別名</a>'

@@ -17,10 +17,11 @@ from source_merge import merge, norm_name
 from source_review_bridge import read, review
 from source_detail_projection import project_batch
 
-BW_INDEX = 'https://' + BWIKI + '/gwdz/弹珠全图鉴'
-GW_INDEX = 'https://' + GAMEWITH + '/article/show/284'
-MAX_BW = 4
-MAX_GW = 3
+BW_INDEX = 'https://' + BWIKI + '/gwdz/首页'
+GW_INDEX = 'https://' + GAMEWITH + '/article/show/26730'
+GW_GACHA = 'https://' + GAMEWITH + '/article/show/284'
+MAX_BW = 16
+MAX_GW = 16
 
 
 def canonical_gamewith(url):
@@ -38,7 +39,7 @@ def page_url(raw, base, host):
         if h == BWIKI and (':' in unquote(urlsplit(u).path).split('/')[-1]
                            or u == scope_url(BW_INDEX)[1]):
             return None
-        if h == GAMEWITH and u == GW_INDEX:
+        if h == GAMEWITH and u in (GW_INDEX, GW_GACHA):
             return None
         return u
     except (PolicyStop, TypeError, ValueError):
@@ -46,34 +47,55 @@ def page_url(raw, base, host):
 
 
 def bw_index(body):
-    """Accept only a single Q-number image explicitly inside a detail link.
-    Absence of server-rendered links is an unknown index, never 'no updates'.
+    """Home latest cards display numeric .jpg illustrations and a separate
+    linked character title. Only accept a single URL and ID in a small card.
+    Verify each number again in the detail parser before accepting facts.
     """
     doc = parse_document(body, BW_INDEX, BWIKI)
-    rows = []
-    for a in doc.xpath('//a[@href][.//img]'):
-        url = page_url(a.get('href'), BW_INDEX, BWIKI)
-        if not url:
-            continue
-        nos = {int(m[1]) for img in a.xpath('.//img') for label in icon_labels(img)
-               if (m := re.fullmatch(r'Q([1-9][0-9]*)', label, re.I))}
-        if len(nos) == 1:
-            rows.append({'dexNo': next(iter(nos)), 'source_url': url})
-    return rows
+    rows = {}
+    def ids(node):
+        out=set()
+        for img in node.xpath('.//img'):
+            for label in icon_labels(img):
+                m=re.fullmatch(r'Q([1-9][0-9]*)|([1-9][0-9]*)\.jpg',label,re.I)
+                if m:out.add(int(m[1] or m[2]))
+        return out
+    for img in doc.xpath('//img'):
+        image_ids = set()
+        for label in icon_labels(img):
+            m = re.fullmatch(r'Q([1-9][0-9]*)|([1-9][0-9]*)\.jpg', label, re.I)
+            if m: image_ids.add(int(m[1] or m[2]))
+        if len(image_ids) != 1: continue
+        n = next(iter(image_ids))
+        for node in list(img.iterancestors())[:5]:
+            if node.tag not in ('a','div','span','td','li','figure'):continue
+            if ids(node) != {n}:break
+            links = {u for a in node.xpath('.//a[@href]') if
+                     (u := page_url(a.get('href'), BW_INDEX, BWIKI))}
+            if node.tag == 'a' and node.get('href'):
+                u = page_url(node.get('href'), BW_INDEX, BWIKI)
+                if u: links.add(u)
+            if len(links) > 1:break
+            if len(links)==1:
+                url=next(iter(links));rows[(n,url)]={'dexNo':n,'source_url':url};break
+    return list(rows.values())
 
 
-def gw_index(body):
-    doc = parse_document(body, GW_INDEX, GAMEWITH)
+def gw_index(body, index_url=GW_INDEX):
+    doc = parse_document(body, index_url, GAMEWITH)
     root = doc.xpath('//*[@id="article-body"]')
     if len(root) != 1:
         return {}
     links = {}
     for a in root[0].xpath('.//a[@href]'):
-        url = page_url(a.get('href'), GW_INDEX, GAMEWITH)
+        url = page_url(a.get('href'), index_url, GAMEWITH)
         name = text(a)
         if url and name and len(name) <= 100:
             try:
                 links.setdefault(norm_name(name), set()).add(url)
+                # Parenthetic branch labels are candidate hints only, never identity proof.
+                m=re.fullmatch(r'(.+?)[（(](?:鮮血|誓い|獣神化|獣神化改|真獣神化|進化|神化)[）)]',name)
+                if m:links.setdefault(norm_name(m[1]),set()).add(url)
             except ValueError:
                 pass
     return links
@@ -97,6 +119,7 @@ def collect(net, manifest, bw_urls=(), gw_urls=()):
     pages = []
     blocked = set()
     raw = {'bwiki': [], 'gamewith': []}
+    form_groups=[]
     known = set(manifest['activeDexNos']) | set(manifest['historicalDexNos'])
     frontier = None
     todo = {}
@@ -137,15 +160,19 @@ def collect(net, manifest, bw_urls=(), gw_urls=()):
         rows = get(BW_INDEX, bw_index, 'index')
         if rows:
             frontier = plan(manifest, rows)
+            floor = manifest.get('dualSourceFrontierFloor', max(known,default=0))
+            eligible={r['dexNo'] for r in rows if r['dexNo']>floor and r['dexNo'] not in known}
             for row in frontier['detailPageCandidates']:
-                if row['priority'] == 'new':
-                    todo[row['source_url']] = {n for n in row['observedDexNos'] if n not in known}
+                ids=set(row['observedDexNos']) & eligible
+                if ids:todo[row['source_url']]=ids
+            todo=dict(sorted(todo.items(),key=lambda x:min(x[1])))
     selected = list(todo)[:MAX_BW]
     deferred = list(todo)[MAX_BW:]
     for url in selected:
         data = get(url, lambda body: extract_bwiki(body, url), 'detail', todo[url])
         if data:
             raw['bwiki'].extend(data['characters'])
+            form_groups.extend(data.get('formGroups',[]))
 
     # GameWith article numbers are not dex numbers. Use exact independently
     # observed Japanese label only to select an article, then match full
@@ -155,10 +182,17 @@ def collect(net, manifest, bw_urls=(), gw_urls=()):
         chosen = list(gw_urls)
     elif any(r['dexNo'] not in known for r in raw['bwiki']):
         links = get(GW_INDEX, gw_index, 'index') or {}
+        # Look for an exact short-name label as a bounded fallback. The detail
+        # merger still requires exact full name, form and independently observed attribute.
+        def hints(row):
+            name=row['name_ja'];return [norm_name(name)]+([norm_name(name.split()[-1])] if len(name.split())>1 else [])
+        if any(not any(links.get(h) for h in hints(r)) for r in raw['bwiki'] if r['dexNo'] not in known):
+            extra=get(GW_GACHA,lambda body:gw_index(body,GW_GACHA),'index') or {}
+            for k,v in extra.items():links.setdefault(k,set()).update(v)
         chosen = []
         for row in raw['bwiki']:
             try:
-                matches = links.get(norm_name(row['name_ja']), set())
+                matches = next((links[h] for h in hints(row) if h in links),set())
             except ValueError:
                 matches = set()
             if len(matches) == 1:
@@ -178,7 +212,7 @@ def collect(net, manifest, bw_urls=(), gw_urls=()):
     return {'mode': 'manual_delta_review', 'publishable': False,
             'indexCoverageComplete': False, 'pages': pages,
             'deferredPages': deferred, 'unmatchedGameWithLabels': unmatched,
-            'frontier': frontier, 'extracted': raw, 'assetsFetched': False,
+            'frontier': frontier, 'extracted': raw, 'formGroups':form_groups,'assetsFetched': False,
             'requests': net.requests, 'contentRequests': net.content_requests}
 
 
@@ -217,7 +251,7 @@ def main():
                  for row in read(path)['characters']]
     review(manifest, published, {'mode':'offline_source_review','publishable':False,'characters':[]}, [])
     args.output.mkdir(parents=True, exist_ok=False)
-    net = Network(('bwiki', 'gamewith'), args.state, deadline=time.time()+660)
+    net = Network(('bwiki', 'gamewith'), args.state, deadline=time.time()+3000)
     report = collect(net, manifest, bw, gw)
     save(args.output/'extraction.json', report)
     merged, bridge = stage(report, manifest, published)

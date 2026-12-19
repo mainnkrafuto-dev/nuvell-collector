@@ -263,6 +263,16 @@ def extract_bwiki(body,url):
         for tr in desc(scope,'tr'):
             if tight(text(tr)).startswith('入手'):
                 methods.extend(text(a) for a in desc(tr,'a') if text(a) in ACQUISITION)
+        if not methods:
+            # Explicit form-local acquisition icon. Do not infer category
+            # merely from the event or rarity.
+            labels=[x for img in desc(scope,'img') for x in icon_labels(img)
+                    if x in ('联动扭蛋小图','聯動扭蛋小图')]
+            if labels:methods=unique(labels)
+            else:
+                for tr in desc(scope,'tr'):
+                    t=tight(text(tr))
+                    if t.startswith('入手') and '联动限定池' in t:methods=['联动限定池']
         if methods:r['acquisition']=unique(methods)
         r['abilities']=bw_abilities(scope)
         r['observedMaximums'],r['extractionIssues']=bw_stat_observations(scope)
@@ -279,7 +289,24 @@ def extract_bwiki(body,url):
                 evidence.append({'header':value,'classes':[p.get('class','') for p in list(cell.iterancestors())[:7]],
                                  'nearbyJapaneseCells':[text(c) for tr in table_rows(next_table)[:2] for c in cells(tr) if JP.search(text(c)) and len(text(c))<=120] if next_table is not None else []})
                 if len(evidence)>=10:break
-    return {'characters':records,'errors':errors,'identityDiagnostics':evidence}
+    # The actual form-selector tab list is explicit relationship evidence,
+    # but only if its Q icons exactly identify the parsed panels in the same
+    # widget. An arbitrary shared page or nearby number is not evidence.
+    groups=[]
+    for tabs in byclass(s,'resp-tabs-list'):
+        container=tabs.getparent()
+        if container is None:continue
+        panels=byclass(container,'resp-tabs-content')+byclass(container,'resp-tab-content')
+        # Scope to one widget and distinct explicit identity headers.
+        actual={int(m[1]) for panel in panels for _,m in bw_headers(panel)}
+        numbers=set()
+        for i in desc(tabs,'img'):
+            for label in icon_labels(i):
+                m=re.fullmatch(r'Q([1-9][0-9]*)',label,re.I)
+                if m:numbers.add(int(m[1]))
+        if len(numbers)>1 and numbers==actual and numbers<={r['dexNo'] for r in records}:
+            groups.append({'dexNos':sorted(numbers),'source_url':url,'method':'explicit_form_tabs'})
+    return {'characters':records,'errors':errors,'identityDiagnostics':evidence,'formGroups':groups}
 
 
 def gw_sections(s):
