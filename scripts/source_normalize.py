@@ -60,6 +60,15 @@ ABILITY={
     '反減速壁':'アンチ減速壁','超反減速壁':'超アンチ減速壁',
     '反减速板':'アンチ減速床','反減速床':'アンチ減速床',
 }
+# Reviewed bilingual abbreviations from the Scarlet sample and the existing
+# catalog's canonical names; do not extrapolate to other kill/SS variants.
+ABILITY.update({
+    '外侧位置克星EL':'アウトポジションキラーEL','アウトキラーEL':'アウトポジションキラーEL',
+    '壁SS回合缩减':'壁SSターン短縮','壁SS短縮':'壁SSターン短縮',
+    '聚能倍率保持':'ゲージ倍率保持','ゲージ倍率保持':'ゲージ倍率保持',
+    '初击克星':'ファーストキラー','Fキラー':'ファーストキラー',
+    'SS回合急速':'SSターンヘイスト','SSヘイスト':'SSターンヘイスト',
+})
 ABILITY.update({v:v for v in tuple(ABILITY.values())})
 ABILITY_FIELDS={'base':'アビリティ','gauge':'ゲージショット','connect':'コネクトスキル',
                 'shot':'ショットスキル','assist':'アシストスキル'}
@@ -76,7 +85,10 @@ def token(value):
 def adapt(source, raw):
     if source not in SOURCES or not isinstance(raw,dict):
         raise ValueError('invalid raw source record')
-    issues=[]
+    notes=raw.get('extractionIssues',[])
+    if not isinstance(notes,list):raise ValueError('invalid extraction issues')
+    issues=list(notes)
+    if any(not isinstance(x,str) for x in issues):raise ValueError('invalid extraction issues')
     norm={}
     for key in ('source_url','dexNo'):
         if key in raw:norm[key]=raw[key]

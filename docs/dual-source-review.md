@@ -71,3 +71,9 @@ python -m unittest discover -s scripts -p 'test_full_source*.py' -v
 - 画像ホスト patchwiki.biligame.com のrobots HTTP404。404は明示的拒否とは断定しないが、今回の安全側の設計で取得を保留し、24時間の待機を設定。直接画像を取得していない。画像の許可・配信経路・画質の確認が残る。
 - 初回診断CI50457719449は画像検証テストのPillow不足でネットワーク実行前に失敗。診断対象の標準ライブラリの21テストへ限定した修正90dfef411f203033c4b300523c9e1da0031965ab後は成功。別の既存offline validation [50457719403](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50457719403) で全112単体テスト・既存監査成功。旧画像ワークフロー50457719481は実取得ステップがskipされた。
 - artifact 17297333794 の実状態・報告JSONを `catalog/source-policy/progress.json` と `catalog/source-policy/diagnostic-report.json` に保存。今後の明示的な診断は開始前に保存状態を読み込む。これは生HTML・画像・カタログの配布候補ではない。自動収集は未開始。本番・テスターのデータは未変更。
+
+## 第4段階：実HTMLの形態単位抽出・少数候補の統合
+
+- source_html_extract.py：lxmlのネットワーク無効HTML解析、BWIKIのNo.＋星数＋形態の詳細ヘッダーとタブ/単一形態スコープ、Qlihuiの当該No.参照、正式日本語名・属性・撃種・戦型・種族・能力等を明示的な行から抽出。関連キャラのNo.やサマリーは採用しない。GameWithの#article-body内、重複するh2#statusを個別セクションとして処理し、q_shousai/q_shousai_statusに限定して詳細/合計値を取得。SS名・ターン/友情名・威力は別の事実候補として保持し、解説文は保存しない。
+- 最大LV表だけではタス強化前後を断定しない。BWIKIのゲージアイコンの有無と同一形態・属性のGameWith明記値が一致した場合に限り基準を付与。それ以外の観測値は別途保持、未確認/不一致を明示する。GameWithのゲージ成功行のHP・速度は直前の明示タス後行と対応する場合に限り補完。確認済み対訳のみ追加し、未対応語彙や欠損を推測しない。
+- source_sample_collect.py：前回の保存済みポリシー状態を必須とし、両詳細ホストのrobots＋BWIKI鮮血/誓約とGameWith595121の各記事のみ（最大5通信）。画像CDN・画像は取得しない。3形態の抽出範囲が揃わない場合は統合を保留。既存previewの固定版 e438e70493a15737369f71dc44e94ee322e90107 のmanifest/details全件に対し読み取り専用照合。自動公開・上書きはなし。明示pushマーカー [extract new sources] の初回のみ。artifactの状態を次回照合前に復元する。
