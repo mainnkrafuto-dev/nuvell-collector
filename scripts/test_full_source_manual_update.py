@@ -2,6 +2,7 @@ import unittest
 from source_access import BWIKI, GAMEWITH, PolicyStop
 from source_manual_update import bw_index, gw_index, explicit_urls, collect, stage, BW_INDEX, GW_INDEX
 from source_access import scope_url
+from test_full_source_html_extract import doc, wiki, gw
 
 B='https://'+BWIKI+'/gwdz/Scarlet'
 G='https://'+GAMEWITH+'/article/show/595121'
@@ -33,6 +34,18 @@ class ManualUpdate(unittest.TestCase):
         with self.assertRaises(PolicyStop):explicit_urls('https://evil.test/x',BWIKI,4)
         with self.assertRaises(ValueError):explicit_urls(G,BWIKI,4)
         self.assertEqual(explicit_urls(B+' '+B,BWIKI,4),[B])
+    def test_default_discovery_to_two_source_review(self):
+        net=Fake({scope_url(BW_INDEX)[1]:fake_html_index(),
+                  B:doc(wiki(9598,'スカーレット')),
+                  GW_INDEX:html('<div id="article-body"><a href="/article/show/595121">スカーレット</a></div>'),
+                  G:doc('<div id="article-body">'+gw('スカーレット')+'</div>')})
+        report=collect(net,MANIFEST)
+        merged,bridge=stage(report,MANIFEST,[{'dexNo':9597}])
+        self.assertEqual(net.calls,[scope_url(BW_INDEX)[1],B,GW_INDEX,G])
+        self.assertEqual([r['dexNo'] for r in merged['characters']],[9598])
+        self.assertEqual(bridge['preservedActiveDexNos'],[9597])
+        self.assertFalse(bridge['publishable'])
+        self.assertFalse(report['assetsFetched'])
     def test_empty_index_is_not_no_new(self):
         net=Fake({scope_url(BW_INDEX)[1]:html('<p>index</p>')})
         report=collect(net,MANIFEST)
