@@ -64,6 +64,11 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
  const waitingImages=!!missing?.length&&!blockedImages&&num(imagePolicy?.notBefore)>now;
  const imageAdded=result&&Array.isArray(result.icon?.added)&&Array.isArray(manifest?.localIcons)?
   ids(result.icon.added).filter(n=>manifest.localIcons.includes(n)):null;
+ const expectedIcons=ids(result?.icon?.added);
+ const liveConfirmed=s.status==='validated_commit'&&
+  ((added?.length||0)+expectedIcons.length>0)&&
+  (!added?.length||reflected?.length===added.length)&&
+  (!expectedIcons.length||imageAdded?.length===expectedIcons.length);
  const current=job&&Array.isArray(job.steps)&&String(job.run_id)===String(s.runId)&&!apiWarning&&Number.isFinite(checkedAt)&&now-checkedAt<=360&&(!s.endedAt||checkedAt>=s.endedAt);
  const stepMap=new Map(current?job.steps.map(x=>[x.name,x]):[]);
  const definitions=[
@@ -83,13 +88,14 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
    else if(steps.some(x=>x?.status==='in_progress')||steps.some(x=>x?.conclusion==='success')&&job.status!=='completed')status='running';
    else status='pending';
   }
+  if(label==='本番反映'&&liveConfirmed)status='success';
   return {label,status};
  };
  const stages=definitions.map(phase),done=stages.filter(x=>x.status==='success'||x.status==='skipped').length;
  const failure=current&&(job.conclusion==='failure'||job.conclusion==='cancelled'||job.conclusion==='timed_out'||stages.some(x=>['failure','cancelled'].includes(x.status)));
  let state='unknown',label='実行状況未確認',notice='実行状況を確認できません。ログを確認してください。';
- if(failure){state='error';label=job.conclusion==='cancelled'?'実行中止':'更新に失敗';notice='実行ログを確認してください。自動再試行は行いません。'}
- else if(current&&job.status==='completed'&&job.conclusion==='success'){
+ if(failure&&!liveConfirmed){state='error';label=job.conclusion==='cancelled'?'実行中止':'更新に失敗';notice='実行ログを確認してください。自動再試行は行いません。'}
+ else if(liveConfirmed||(current&&job.status==='completed'&&job.conclusion==='success')){
   state='stopped';label=unresolved?.length||missing?.length?'更新完了・要確認あり':'更新完了';
   notice=report&&report.indexCoverageComplete===false?'一覧の網羅性は未確認です。未検出のキャラが存在する可能性があります。':'検証と公開処理が完了しました。';
  }else if(current&&['in_progress','queued','pending'].includes(job.status)){
