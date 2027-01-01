@@ -57,6 +57,8 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
  ]).filter(n=>n>floor&&!published?.has(n)):null;
  const unresolved=held?ids([...held,...(reportUnresolved||[])]):null;
  const imagesOnly=s.mode==='images_only';
+ const batchName='Apply verified year end forms and supplied icons offline';
+ const verifiedBatch=s.mode==='reviewed_seed'&&((job?.steps||[]).some(x=>x.name===batchName)||!!(result?.delta&&result?.icon));
  const cachedReplay=s.mode==='reviewed_seed'&&((job?.steps||[]).some(x=>x.name==='Replay previously collected records offline')||!!result?.delta);
  const blockedImages=!!missing?.length&&!!imagePolicy?.manualReview;
  const waitingImages=!!missing?.length&&!blockedImages&&num(imagePolicy?.notBefore)>now;
@@ -66,7 +68,7 @@ function projectManual(s,job,summary,manifest,now,checkedAt=now,apiWarning=false
  const stepMap=new Map(current?job.steps.map(x=>[x.name,x]):[]);
  const definitions=[
   ['事前検証',['Offline regression before requests','Acquire durable access/publication marker','Stage known verified facts without network']],
-  [imagesOnly?'画像収集':cachedReplay?'保存済みデータ照合':'新キャラ収集',[cachedReplay?'Replay previously collected records offline':'Owner-triggered live delta collection only']],
+  [imagesOnly?'画像収集':verifiedBatch?'キャラと画像の反映準備':cachedReplay?'保存済みデータ照合':'新キャラ収集',[verifiedBatch?batchName:cachedReplay?'Replay previously collected records offline':'Owner-triggered live delta collection only']],
   ['データ検証',['Validate preservation, details and local image coverage','Browser-test staged catalog without external source requests']],
   ['本番反映',['Save checkpoint and publish only verified catalog','Request and verify live Pages catalog']]
  ];

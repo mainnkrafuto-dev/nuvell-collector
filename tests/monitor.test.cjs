@@ -66,3 +66,10 @@ assert.equal(manual.stages[1].status,'success');
 assert.ok(manual.notice.includes('手動補完待ち'));
 assert.ok(manual.queue.find(x=>x.dexNo===9599).reason.includes('手動補完待ち'));
 console.log('Offline replay and image policy status PASS');
+
+const combinedJob={...finished,steps:[...finished.steps,{name:'Apply verified year end forms and supplied icons offline',status:'completed',conclusion:'success'}]};
+const combined=projectManual({...complete,mode:'reviewed_seed',results:{delta:{added:[9601]},icon:{added:[9599]}}},combinedJob,null,{...manifest,activeDexNos:[...manifest.activeDexNos,9601],localIcons:[9599]},stamp,stamp);
+assert.equal(combined.stages[1].label,'キャラと画像の反映準備');
+assert.equal(combined.stages[1].status,'success');
+assert.deepEqual(combined.reflected,[9601]);
+assert.deepEqual(combined.imageAdded,[9599]);

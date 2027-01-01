@@ -52,7 +52,7 @@ function renderManual(m,s){
  const displayAdded=m.imagesOnly?m.imageAdded:m.reflected;
  $('latestNumber').replaceChildren(document.createTextNode(displayAdded===null?'—':fmt(displayAdded.length)));
  if(displayAdded!==null){const u=document.createElement('small');u.textContent=m.imagesOnly?'枚':'体';$('latestNumber').append(u)}
- $('latestCount').textContent=(m.imagesOnly?'今回の画像追加':'今回の本番追加')+(m.stageKnown?' ／ '+m.done+' / '+m.total+' 工程完了':'');
+ $('latestCount').textContent=(m.imagesOnly?'今回の画像追加':'今回の本番追加')+(m.stageKnown?' ／ '+m.done+' / '+m.total+' 工程完了':'')+(!m.imagesOnly&&m.imageAdded?.length?' ／ 画像 '+m.imageAdded.length+'枚':'');
  const stages=$('latestStages');stages.replaceChildren();
  for(const item of m.stages){const row=document.createElement('div');row.className='stageRow';row.dataset.state=item.status;const dot=document.createElement('i');const label=document.createElement('span');label.textContent=item.label;const status=document.createElement('strong');status.textContent=stageLabels[item.status];row.append(dot,label,status);stages.append(row)}
  $('latestDetected').textContent=m.observed===null?'—':fmt(m.observed.length);
